@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "ipos": [
   {
    "name": "Crystal Crop Protection",
@@ -147,23 +147,6 @@
    }
   },
   {
-   "name": "Integris Medtech",
-   "aka": [
-    "Integris",
-    "Integris Medtech IPO",
-    "Integris Med Tech",
-    "Integris Medical",
-    "Integris Health"
-   ],
-   "board": "Mainboard",
-   "open": "2026-11-27",
-   "close": "2026-12-01",
-   "listing": "2026-12-04",
-   "band": "",
-   "registrar": "kfin",
-   "allotment": "2026-12-02"
-  },
-  {
    "name": "Airpro Technology India",
    "aka": [
     "Airpro Technology",
@@ -276,6 +259,21 @@
    "band": "₹85 – ₹90",
    "registrar": "mufg",
    "allotment": "2026-12-08"
+  },
+  {
+   "name": "Integris Medtech",
+   "aka": [
+    "Integris",
+    "Integris Medtech IPO",
+    "Integris Med Tech",
+    "Integris Medical",
+    "Integris Health"
+   ],
+   "board": "Mainboard",
+   "open": null,
+   "close": null,
+   "listing": null,
+   "band": ""
   },
   {
    "name": "Casagrand Premier Builder",
@@ -438,22 +436,6 @@
     "Avaada",
     "Avaada Electro IPO",
     "Avada Electro"
-   ],
-   "board": "Mainboard",
-   "open": null,
-   "close": null,
-   "listing": null,
-   "band": ""
-  },
-  {
-   "name": "Hindustan Coca-Cola Holdings",
-   "aka": [
-    "HCCB",
-    "Hindustan Coca-Cola Beverages",
-    "HCCH",
-    "Coca-Cola India",
-    "Coca Cola India bottler",
-    "Hindustan Coca Cola"
    ],
    "board": "Mainboard",
    "open": null,
