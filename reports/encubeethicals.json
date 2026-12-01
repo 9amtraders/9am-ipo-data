@@ -1,0 +1,492 @@
+{
+ "id": "encubeethicals",
+ "name": "Encube Ethicals",
+ "board": "Mainboard",
+ "sector": "Pharmaceuticals (topical formulations)",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-03",
+ "close": "2026-12-07",
+ "listing": "2026-12-10",
+ "band": "₹625 – ₹657",
+ "issueSizeCr": 2830.79,
+ "freshCr": 0.0,
+ "ofsCr": 2830.79,
+ "lotSize": 22,
+ "summary": "Encube Ethicals makes topical and transdermal formulations for generics, CDMO and Indian branded markets from plants in Goa and Indore, sells in about 50 countries, and earned 64.7% of FY26 revenue from the US. Revenue grew from ₹1,086 cr in FY24 to ₹1,849 cr in FY26 and profit rose about 75% in FY26 to ₹436.7 cr, with a 23.6% net margin and debt to equity of 0.13. The ₹2,831 cr issue is entirely an offer for sale by the promoter (average cost ₹0.08 per share) and Frontier Investment Holdings, so the company gets no money. At the upper band the post-issue P/E is about 45.7x and price to book about 10.2x, well above the median of the first four listed peers in the RHP comparison.",
+ "score": 31,
+ "checksScore": 61,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 75% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 15,
+   "detail": "P/E 45.7x vs peer median 25.7x, 78% above."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 61,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "counts": {
+  "pass": 18,
+  "caution": 4,
+  "flag": 6,
+  "na": 5
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 100,
+   "detail": "6 of 6 checks passed"
+  },
+  {
+   "name": "Profitability",
+   "score": 86,
+   "detail": "4 of 5 checks passed · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 20,
+   "detail": "0 of 4 checks passed · 2 flags · 1 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 17,
+   "detail": "0 of 3 checks passed · 2 flags"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 75,
+   "detail": "3 of 4 checks passed · 1 flag"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 60,
+   "detail": "1 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Risk factors",
+   "score": 88,
+   "detail": "3 of 4 checks passed"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹1,085.9 cr (FY24) to ₹1,848.7 cr (FY26), a CAGR of about 30.5%.",
+   "source": "https://www.indmoney.com/blog/ipo/encube-ethicals-ipo-sebi-approval"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹1,085.9 cr, ₹1,344.8 cr, ₹1,848.7 cr (FY24–FY26), up 23.8% and 37.5%.",
+   "source": "https://www.angelone.in/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was 0.13 in FY26 (borrowings ₹221.7 cr vs net worth ₹1,953.6 cr).",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings fell slightly from ₹228.1 cr to ₹221.7 cr over FY24–FY26 while revenue rose about 70%.",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹1,258.4 cr, ₹1,512.8 cr, ₹1,953.6 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Operating cash flow was ₹303.1 cr in FY26, about 69% of the ₹436.7 cr profit (it was negative ₹6.0 cr in H1 FY27).",
+   "source": "https://trendlyne.com/ipo/detail/2549/encube-ethicals-ltd/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax rose about 75% in FY26, from ₹249.6 cr to ₹436.7 cr.",
+   "source": "https://www.angelone.in/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 14.38% (FY24) to 18.56% (FY25) and 23.62% (FY26).",
+   "source": "https://www.angelone.in/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROE was 25.65% in FY26 (RoNW 25.21%).",
+   "source": "https://www.angelone.in/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 32.30% in FY26, up from 18.47% in FY24.",
+   "source": "https://www.angelone.in/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue P/E of about 45.7x (₹19,965 cr market cap / ₹436.7 cr FY26 PAT) vs a peer median of 25.7x (Dr. Reddy's 27.6x, Lupin 17.2x, Zydus 23.8x, Aurobindo 30.0x).",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue price to book of about 10.2x (₹19,965 cr market cap vs ₹1,953.6 cr net worth, unchanged as there is no fresh issue) vs a peer median of 3.6x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market cap to sales figures for the RHP peers were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "caution",
+   "finding": "In the year before the DRHP shares were acquired at prices from nil to ₹493.33 (weighted average ₹11.91), mostly bonus/gift shares; the highest price is about 25% below the ₹657 upper band.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoter and promoter group holding falls from 80.63% to 71.49% after the issue (Trendlyne shows 66.51%).",
+   "source": "https://www.ipoji.com/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "The promoter faces two pending tax proceedings and one material civil case (about ₹0.1 cr in all), and four proceedings involve an independent director.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "The entire issue (about ₹2,831 cr, 4,30,86,594 shares) is an offer for sale; there is no fresh issue.",
+   "source": "https://www.ipoji.com/ipo/encube-ethicals-ipo"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "caution",
+   "finding": "The ₹2,831 cr issue is about 14.2% of the ~₹19,965 cr post-issue market cap (30,38,84,790 shares at ₹657).",
+   "source": "https://chanakyanipothi.com/upcoming_ipos/encube-ethicals-ipo/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "Promoter Mehul Shah's average cost is ₹0.08 per share (over 8,000x below ₹657); Frontier Investment Holdings' is ₹199.31 (about 3.3x).",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "There is no fresh issue, so none of the proceeds go to the company for capex, expansion or R&D.",
+   "source": "https://trendlyne.com/ipo/detail/2549/encube-ethicals-ltd/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds go to debt repayment because the issue is entirely an offer for sale.",
+   "source": "https://trendlyne.com/ipo/detail/2549/encube-ethicals-ltd/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds go to general corporate purposes; the company receives nothing from the offer.",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The company receives no proceeds, so none repay loans from promoters or group companies.",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Outstanding claims against the company (37 tax proceedings and one material civil case) total about ₹113 cr, about 5.8% of ₹1,953.6 cr net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "No criminal cases against the company are listed, but the US Department of Justice is investigating whether the US subsidiary caused improper Medicare claims; no provision has been made.",
+   "source": "https://www.indmoney.com/blog/ipo/encube-ethicals-ipo-sebi-approval"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Top 10 customers gave 59.74% of FY26 revenue (top 5: 42.83%); the top 5 CDMO customers gave 68.06% of CDMO revenue.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Top 10 suppliers together accounted for 35.40% of FY26 raw material and packaging purchases.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Incorporated in September 1995, so over 30 years of operating history.",
+   "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "No qualification, adverse remark or emphasis of matter; the auditors made observations on software audit trails and CARO matters.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf"
+  }
+ ],
+ "peers": [
+  "Dr. Reddy's Laboratories",
+  "Lupin",
+  "Zydus Lifesciences",
+  "Aurobindo Pharma"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   30.5,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   23.62,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   25.65,
+   [
+    11.75,
+    26.9,
+    19.74,
+    9.94
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   32.3,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.13,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   45.7,
+   [
+    27.57,
+    17.23,
+    23.81,
+    30.03
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   10.22,
+   [
+    3.06,
+    4.1,
+    4.43,
+    2.78
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://trendlyne.com/ipo/detail/2549/encube-ethicals-ltd/",
+   "title": "Encube Ethicals IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/encube-ethicals-ipo",
+   "title": "Encube Ethicals IPO — IPOji"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+   "title": "Encube Ethicals IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/encube-ethicals-ipo/3211/",
+   "title": "Encube Ethicals IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/encube-ethicals-ipo",
+   "title": "Encube Ethicals IPO — Angel One"
+  },
+  {
+   "url": "https://www.indmoney.com/blog/ipo/encube-ethicals-ipo-sebi-approval",
+   "title": "Encube Ethicals IPO gets SEBI nod — INDmoney"
+  },
+  {
+   "url": "https://www.mstock.com/articles/encube-ethicals-ipo",
+   "title": "Encube Ethicals IPO — m.Stock"
+  },
+  {
+   "url": "https://chanakyanipothi.com/upcoming_ipos/encube-ethicals-ipo/",
+   "title": "Encube Ethicals IPO — Chanakya Nipothi"
+  },
+  {
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2026/Encube%20Ethicals%20Limited%20-%20AP_p.pdf",
+   "title": "Encube Ethicals abridged prospectus (DRHP stage) — SEBI"
+  }
+ ],
+ "generatedAt": "2026-12-01T08:00:00+05:30"
+}

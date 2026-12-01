@@ -4,17 +4,17 @@
  "board": "Mainboard",
  "sector": "Medical devices & lab solutions",
  "exchange": "NSE, BSE",
- "open": "2026-11-27",
- "close": "2026-12-01",
- "listing": "2026-12-04",
- "band": "TBA",
- "issueSizeCr": 600.0,
+ "open": "2026-12-04",
+ "close": "2026-12-08",
+ "listing": "2026-12-11",
+ "band": "₹450–₹473",
+ "issueSizeCr": 1112.6,
  "freshCr": 600.0,
- "ofsCr": null,
- "lotSize": null,
- "summary": "Integris Medtech makes cardiovascular devices such as drug-eluting stents and supplies laboratory equipment, reagents and services under the BioCal brand, with plants in India, Germany and the Netherlands and about two-thirds of revenue from outside India. Revenue grew from ₹1,348 cr in FY23 to ₹1,902 cr in FY25 and the company swung from a ₹4.9 cr loss to a ₹70.7 cr profit in FY25, but ROE was only 5.35% and borrowings tripled over the period. About ₹510 cr, or 85% of the ₹600 cr fresh issue, goes to repaying subsidiaries' borrowings, with nothing for new capacity, and the promoter Evercure Holdings is selling 1.08 crore shares. The price band was not announced when this was researched, so valuation checks are not rated and all figures come from the DRHP and its October 2026 addendum, not an RHP.",
- "score": 35,
- "checksScore": 46,
+ "ofsCr": 512.6,
+ "lotSize": 31,
+ "summary": "Integris Medtech makes cardiovascular devices such as drug-eluting stents and sells clinical diagnostics and scientific laboratory products, with plants in India, Germany and the Netherlands and most revenue from outside India. Per the RHP, revenue from operations grew from ₹1,553 cr in FY24 to ₹2,579 cr in FY26 and profit rose from ₹70.7 cr to ₹291.7 cr, but ₹169.5 cr of FY26 profit was a one-off gain from deemed disposal of investments, leaving adjusted profit of ₹122.1 cr and an ROE of 12.63%. At the ₹473 upper band the company is valued at ₹5,724 cr, about 19.6x reported FY26 profit (about 46.9x adjusted profit) against a peer median of 43.8x, and 1.29x post-issue book. ₹509.85 cr, about 85% of the ₹600 cr fresh issue, repays subsidiaries' borrowings, and promoter Evercure Holdings sells ₹512.6 cr of shares, 46% of the ₹1,112.6 cr issue.",
+ "score": 45,
+ "checksScore": 61,
  "drivers": [
   {
    "name": "Subscription demand",
@@ -25,56 +25,56 @@
   {
    "name": "Profit growth (RHP)",
    "weight": 20,
-   "score": 85,
-   "detail": "Latest-year profit growth figure not found; scored from the profit growth check."
+   "score": 100,
+   "detail": "Profit after tax grew 312.6% in the latest year in the RHP."
   },
   {
    "name": "P/E vs listed peers",
    "weight": 5,
-   "score": 30,
-   "detail": "Peer P/E figures not found; scored from the P/E check."
+   "score": 100,
+   "detail": "P/E 19.63x vs peer median 43.8x, 55% below."
   },
   {
    "name": "All 33 checks",
    "weight": 25,
-   "score": 46,
+   "score": 61,
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
  "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
-  "pass": 9,
-  "caution": 3,
+  "pass": 15,
+  "caution": 5,
   "flag": 4,
-  "na": 17
+  "na": 9
  },
  "totalChecks": 33,
- "confidence": "low",
+ "confidence": "normal",
  "categories": [
   {
    "name": "Financial health",
-   "score": 83,
-   "detail": "5 of 6 checks passed · 1 flag"
+   "score": 88,
+   "detail": "5 of 6 checks passed · 1 not found"
   },
   {
    "name": "Profitability",
-   "score": 56,
-   "detail": "2 of 5 checks passed · 1 flag · 1 not found"
+   "score": 76,
+   "detail": "3 of 5 checks passed · 1 not found"
   },
   {
    "name": "Valuation vs peers",
-   "score": 30,
-   "detail": "Not found in public sources, scored as neutral"
+   "score": 65,
+   "detail": "2 of 4 checks passed · 2 not found"
   },
   {
    "name": "Promoter & governance",
-   "score": 35,
-   "detail": "0 of 4 checks passed · 3 not found"
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
   },
   {
    "name": "Issue structure",
-   "score": 30,
-   "detail": "Not found in public sources, scored as neutral"
+   "score": 67,
+   "detail": "1 of 3 checks passed"
   },
   {
    "name": "Use of proceeds",
@@ -88,8 +88,8 @@
   },
   {
    "name": "Risk factors",
-   "score": 48,
-   "detail": "1 of 4 checks passed · 3 not found"
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
   }
  ],
  "checks": [
@@ -98,80 +98,80 @@
    "name": "Revenue growth",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Revenue from operations rose from ₹1,348.1 cr (FY23) to ₹1,902.5 cr (FY25), a CAGR of about 18.8%.",
-   "source": "https://chanakyanipothi.com/integris-medtech-ipo/"
+   "finding": "Revenue from operations rose from ₹1,553.4 cr (FY24) to ₹2,578.6 cr (FY26), a CAGR of about 28.8%.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "fh2",
    "name": "Revenue rose every year",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Revenue grew every year: ₹1,348 cr, ₹1,553 cr, ₹1,902 cr (FY23–FY25).",
-   "source": "https://chanakyanipothi.com/integris-medtech-ipo/"
+   "finding": "Revenue grew every year: ₹1,553.4 cr, ₹1,902.5 cr, ₹2,578.6 cr (FY24–FY26).",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "fh3",
    "name": "Debt to equity",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Debt to equity was about 0.20 at June 2025 (borrowings ₹793.4 cr vs net worth ₹3,890.0 cr).",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "finding": "Debt to equity was 0.36 at March and June 2026 per the RHP KPIs (borrowings ₹831.1 cr vs net worth ₹3,836.3 cr at June 2026).",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "fh4",
    "name": "Debt growing slower than revenue",
    "category": "Financial health",
-   "status": "flag",
-   "finding": "Borrowings rose 211% (₹556.5 cr to ₹1,729.5 cr) while revenue rose 41% over FY23–FY25; they fell to ₹793.4 cr by June 2025.",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "status": "pass",
+   "finding": "Borrowings rose 2.4% (₹813.1 cr to ₹832.5 cr) while revenue rose 66% over FY24–FY26, though they spiked to ₹1,729.5 cr in FY25.",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "fh5",
    "name": "Net worth rising",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Net worth rose every year: ₹2,629.5 cr, ₹2,681.0 cr, ₹2,752.5 cr (FY23–FY25).",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "finding": "Net worth rose every year: ₹2,681.0 cr, ₹2,752.5 cr, ₹3,789.8 cr (FY24–FY26).",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "fh6",
    "name": "Positive operating cash flow",
    "category": "Financial health",
-   "status": "pass",
-   "finding": "Operating cash flow was ₹155.5 cr in FY25, more than twice the ₹70.7 cr profit.",
-   "source": "https://trendlyne.com/ipo/detail/2243/integris-medtech-ltd"
+   "status": "na",
+   "finding": "FY26 operating cash flow was not found in public sources (FY25 was ₹155.5 cr).",
+   "source": ""
   },
   {
    "id": "pr1",
    "name": "Profit growth",
    "category": "Profitability",
    "status": "pass",
-   "finding": "Profit after tax turned from a ₹4.9 cr loss in FY24 to a ₹70.7 cr profit in FY25.",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "finding": "PAT rose 313% from ₹70.7 cr (FY25) to ₹291.7 cr (FY26); excluding a ₹169.5 cr exceptional gain, adjusted PAT was ₹122.1 cr.",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "pr2",
    "name": "Profit margin trend",
    "category": "Profitability",
    "status": "pass",
-   "finding": "Net margin improved from losses in FY23 (−₹40.5 cr) and FY24 (−₹4.9 cr) to 3.72% in FY25.",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "finding": "PAT margin improved from a loss in FY24 (−₹4.9 cr) to 3.72% in FY25 and 11.31% in FY26.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "pr3",
    "name": "Return on equity",
    "category": "Profitability",
-   "status": "flag",
-   "finding": "ROE was 5.35% in FY25 (RoNW 1.48%).",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "status": "caution",
+   "finding": "ROE was 12.63% in FY26 (RoNW 7.47%).",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "pr4",
    "name": "Return on capital employed",
    "category": "Profitability",
-   "status": "caution",
-   "finding": "ROCE was 14.51% in FY25.",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "status": "pass",
+   "finding": "ROCE was 19.94% in FY26.",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "pr5",
@@ -185,24 +185,24 @@
    "id": "va1",
    "name": "P/E vs listed peers",
    "category": "Valuation vs peers",
-   "status": "na",
-   "finding": "The price band was not announced, so the post-issue P/E cannot be worked out; DRHP peers trade at 54.0x–56.0x.",
-   "source": ""
+   "status": "pass",
+   "finding": "Post-issue P/E is 19.6x (₹5,724.4 cr market cap / ₹291.7 cr FY26 PAT) vs a peer median of 43.8x (Poly Medicure 51.55x, Laxmi Dental 36.06x); on adjusted PAT of ₹122.1 cr it would be 46.9x, 7% above the median.",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "va2",
    "name": "Price to book vs listed peers",
    "category": "Valuation vs peers",
-   "status": "na",
-   "finding": "The price band was not announced, so the post-issue price to book cannot be worked out.",
-   "source": ""
+   "status": "pass",
+   "finding": "Post-issue price to book is 1.29x (₹5,724.4 cr / ₹4,436.3 cr, i.e. June 2026 net worth ₹3,836.3 cr plus ₹600 cr fresh issue) vs a peer median of 4.93x (5.45x, 4.40x).",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "va3",
    "name": "Market cap to sales vs listed peers",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "The price band was not announced, so market cap to sales cannot be worked out.",
+   "finding": "Market cap to FY26 revenue is 2.22x (₹5,724.4 cr / ₹2,578.6 cr), but peer price-to-sales figures were not found.",
    "source": ""
   },
   {
@@ -210,24 +210,24 @@
    "name": "Recent pre-IPO share price",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "No share issues or transfers in the 12 months before the IPO, or their prices, were found in public sources.",
+   "finding": "No share issues or transfers in the 12 months before the IPO with their prices were found in public sources.",
    "source": ""
   },
   {
    "id": "pg1",
    "name": "Promoter holding after the issue",
    "category": "Promoter & governance",
-   "status": "na",
-   "finding": "Promoters hold 83.24% before the issue; the post-issue holding is not published yet.",
-   "source": ""
+   "status": "pass",
+   "finding": "Promoter and promoter group holding falls from 83.24% to 66.28% after the issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/integris-medtech-ipo/2774/"
   },
   {
    "id": "pg2",
    "name": "No pledged promoter shares",
    "category": "Promoter & governance",
-   "status": "na",
-   "finding": "No information on pledged promoter shares was found.",
-   "source": ""
+   "status": "flag",
+   "finding": "Under a facilities agreement with Barclays Bank, promoter Evercure Holdings' shareholding was required to be encumbered.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "pg3",
@@ -249,33 +249,33 @@
    "id": "is1",
    "name": "Offer for sale share of the issue",
    "category": "Issue structure",
-   "status": "na",
-   "finding": "The OFS of 1.08 crore shares has no rupee value until the price band is set, so its share of the issue is unknown.",
-   "source": ""
+   "status": "caution",
+   "finding": "The ₹512.6 cr offer for sale is 46.1% of the ₹1,112.6 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/integris-medtech-ipo/2774/"
   },
   {
    "id": "is2",
    "name": "Free float after listing",
    "category": "Issue structure",
-   "status": "na",
-   "finding": "Issue size and market cap are unknown until the price band is set.",
-   "source": ""
+   "status": "caution",
+   "finding": "The ₹1,112.6 cr issue is 19.4% of the ₹5,724.4 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/integris-medtech-ipo/2774/"
   },
   {
    "id": "is3",
    "name": "Selling shareholders' cost",
    "category": "Issue structure",
-   "status": "na",
-   "finding": "Evercure Holdings is selling shares, but its average acquisition cost was not found.",
-   "source": ""
+   "status": "pass",
+   "finding": "Evercure Holdings' weighted average acquisition cost is ₹203.43 per share; the ₹473 upper band is 2.3x that.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "up1",
    "name": "Money for growth",
    "category": "Use of proceeds",
    "status": "flag",
-   "finding": "None of the ₹600 cr fresh issue funds capex or expansion; it goes to repaying borrowings and general corporate purposes.",
-   "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   "finding": "None of the ₹600 cr fresh issue funds capex or expansion; it goes to repaying subsidiaries' borrowings and general corporate purposes.",
+   "source": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
   },
   {
    "id": "up2",
@@ -283,14 +283,14 @@
    "category": "Use of proceeds",
    "status": "flag",
    "finding": "₹509.85 cr, or about 85% of the ₹600 cr fresh issue, goes to repaying subsidiaries' borrowings.",
-   "source": "https://www.indmoney.com/blog/ipo/integris-medtech-ipo-fresh-issue-cut-debt-repayment"
+   "source": "https://www.angelone.in/news/ipos/integris-medtech-sets-price-band-at-450-473-opens-on-december-4-2026"
   },
   {
    "id": "up3",
    "name": "General corporate purposes",
    "category": "Use of proceeds",
    "status": "na",
-   "finding": "The general corporate purposes amount is not stated; at most about ₹90 cr is left before expenses.",
+   "finding": "The general corporate purposes amount is not stated; at most about ₹90 cr is left before issue expenses.",
    "source": ""
   },
   {
@@ -306,7 +306,7 @@
    "name": "Litigation against the company",
    "category": "Legal & litigation",
    "status": "pass",
-   "finding": "Tax and regulatory claims against subsidiaries total about ₹17.5 cr, under 1% of the ₹3,890 cr net worth.",
+   "finding": "Tax and regulatory claims against subsidiaries total about ₹17.5 cr per the DRHP study, under 1% of the ₹3,836 cr net worth.",
    "source": "https://newboard.in/ipo/integris-medtech"
   },
   {
@@ -314,8 +314,8 @@
    "name": "Criminal or regulatory cases",
    "category": "Legal & litigation",
    "status": "caution",
-   "finding": "One regulatory proceeding against promoters (₹15.09 cr) is paid in full and awaiting closure; no criminal cases against the company are reported.",
-   "source": "https://newboard.in/ipo/integris-medtech"
+   "finding": "The RHP notes past FEMA procedural non-compliances and RoC adjudication orders, and a ₹15.09 cr regulatory proceeding involving a promoter was paid in full; no criminal cases against the company are reported.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "lg3",
@@ -329,17 +329,17 @@
    "id": "rk1",
    "name": "Customer concentration",
    "category": "Risk factors",
-   "status": "na",
-   "finding": "Top-10 customer share was not found in public sources.",
-   "source": ""
+   "status": "pass",
+   "finding": "Top 10 customers contributed 14.11% of FY26 revenue.",
+   "source": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis"
   },
   {
    "id": "rk2",
    "name": "Supplier dependence",
    "category": "Risk factors",
-   "status": "na",
-   "finding": "It works with over 200 suppliers, but supplier concentration figures were not found.",
-   "source": ""
+   "status": "flag",
+   "finding": "Six critical raw materials come from a single supplier, and dependence on single- or limited-source suppliers is called out as a risk.",
+   "source": "https://www.ipoji.com/blog/integris-medtech-ipo-business-financials/"
   },
   {
    "id": "rk3",
@@ -367,7 +367,7 @@
    "Revenue growth (CAGR)",
    "%",
    "high",
-   18.8,
+   28.8,
    [
     null,
     null
@@ -377,7 +377,7 @@
    "Net profit margin",
    "%",
    "high",
-   3.72,
+   11.31,
    [
     null,
     null
@@ -387,17 +387,17 @@
    "Return on equity",
    "%",
    "high",
-   5.35,
+   12.63,
    [
-    12.26,
-    16.09
+    10.57,
+    12.0
    ]
   ],
   [
    "Return on capital employed",
    "%",
    "high",
-   14.51,
+   19.94,
    [
     null,
     null
@@ -407,7 +407,7 @@
    "Debt to equity",
    "x",
    "low",
-   0.2,
+   0.36,
    [
     null,
     null
@@ -417,52 +417,64 @@
    "P/E (post-issue, upper band)",
    "x",
    "low",
-   null,
+   19.63,
    [
-    56.02,
-    53.95
+    51.55,
+    36.06
    ]
   ],
   [
    "Price to book (post-issue)",
    "x",
    "low",
-   null,
+   1.29,
    [
-    6.87,
-    8.81
+    5.45,
+    4.4
    ]
   ]
  ],
  "sources": [
   {
-   "url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
-   "title": "Integris Medtech IPO details — Chittorgarh"
+   "url": "https://www.chittorgarh.com/ipo_faqs/integris-medtech-ipo/2774/",
+   "title": "Integris Medtech IPO FAQs (dates, band, market cap, holding) — Chittorgarh"
   },
   {
-   "url": "https://www.chittorgarh.com/ipo-recommendation/integris-medtech-ipo/2774",
-   "title": "Integris Medtech IPO peer comparison — Chittorgarh"
+   "url": "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/",
+   "title": "Integris Medtech IPO details and RHP financials — InvestorGain"
   },
   {
-   "url": "https://trendlyne.com/ipo/detail/2243/integris-medtech-ltd",
-   "title": "Integris Medtech IPO — Trendlyne"
+   "url": "https://www.equityresearchindia.com/post/integris-medtech-ipo-4-8-dec-analysis",
+   "title": "Integris Medtech IPO RHP analysis — Equity Research India"
   },
   {
-   "url": "https://chanakyanipothi.com/integris-medtech-ipo/",
-   "title": "Integris Medtech IPO review — Chanakya Nipothi"
+   "url": "https://www.ipoji.com/ipo/integris-medtech-ipo",
+   "title": "Integris Medtech IPO details and peers — IPO Ji"
+  },
+  {
+   "url": "https://www.ipoji.com/blog/integris-medtech-ipo-business-financials/",
+   "title": "Integris Medtech business, financials and RHP risks — IPO Ji"
+  },
+  {
+   "url": "https://www.business-standard.com/markets/ipo/integris-medtech-pricesipo-at-450-473-share-mafatlal-sees-5-3-premium-126113001493_1.html",
+   "title": "Integris Medtech prices IPO at ₹450–473 — Business Standard"
+  },
+  {
+   "url": "https://www.angelone.in/news/ipos/integris-medtech-sets-price-band-at-450-473-opens-on-december-4-2026",
+   "title": "Integris Medtech sets price band at ₹450–473 — Angel One"
+  },
+  {
+   "url": "https://upstox.com/news/market-news/ipo/integris-medtech-ipo-opens-dec-4-price-band-set-at-450-473-per-share-check-lot-size/article-204136/",
+   "title": "Integris Medtech IPO opens Dec 4 — Upstox"
   },
   {
    "url": "https://newboard.in/ipo/integris-medtech",
    "title": "Integris Medtech DRHP study — newboard"
   },
   {
-   "url": "https://www.indmoney.com/blog/ipo/integris-medtech-ipo-fresh-issue-cut-debt-repayment",
-   "title": "Integris Medtech fresh issue cut — INDmoney"
-  },
-  {
-   "url": "https://upstox.com/news/market-news/ipo/ipo-watch-two-mainboard-ip-os-to-open-next-week-mahanadi-coalfields-crystal-crop-listing-ahead/article-203777/",
-   "title": "IPO watch: mainboard IPOs next week — Upstox"
+   "url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+   "title": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
   }
  ],
- "generatedAt": "2026-11-21T08:00:00+05:30"
+ "generatedAt": "2026-12-01T08:00:00+05:30"
 }

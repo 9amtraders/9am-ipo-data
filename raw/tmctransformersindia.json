@@ -1,0 +1,257 @@
+{
+ "name": "TMC Transformers (India)",
+ "board": "Mainboard",
+ "sector": "Power and distribution transformers",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-04",
+ "close": "2026-12-08",
+ "listing": "2026-12-11",
+ "priceBand": "₹611 – ₹642",
+ "issueSizeCr": 550,
+ "freshCr": 550,
+ "ofsCr": 0,
+ "lotSize": 23,
+ "researchedOn": "2026-12-01",
+ "summary": "TMC Transformers (India), based in Vadodara, Gujarat, designs and makes power and distribution transformers (oil-filled up to 220 kV, dry-type and compact substations) for railways, metro, renewable, utility and industrial customers, with railways making up 42% of revenue. Revenue rose from ₹247.5 cr in FY24 to ₹417.2 cr in FY26 and profit more than doubled in FY26 to ₹95.7 cr, though operating cash flow turned negative and borrowings jumped to ₹117.4 cr; the June 2026 quarter showed a ₹6.3 cr loss after a ₹40.5 cr exceptional item. The ₹550 cr issue is entirely fresh, with ₹243.3 cr for a new EHV transformer plant at Halol and ₹165.9 cr for working capital. At the upper band the post-issue P/E is about 53x, above the roughly 36x median of the listed peers named in the offer document, and the top 10 customers account for about 75% of revenue.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹247.5 cr (FY24) to ₹417.2 cr (FY26), a CAGR of about 29.8%.",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹247.5 cr, ₹271.7 cr, ₹417.2 cr (FY24–FY26).",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Borrowings of ₹117.4 cr vs net worth of ₹205.3 cr at March 2026 give debt to equity of about 0.57.",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 414% (₹22.9 cr to ₹117.4 cr) while revenue rose about 69% over FY24–FY26.",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹55.4 cr, ₹102.0 cr, ₹205.3 cr (FY24–FY26).",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative at ₹(9.8) cr in FY26, against a profit of ₹95.7 cr.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 105% in FY26, from ₹46.65 cr to ₹95.71 cr.",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin widened from about 6.1% in FY24 (₹15.1 cr on ₹247.5 cr) to 22.94% in FY26.",
+   "source": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 62.28% in FY26 (ROE 75.21%).",
+   "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 79.31% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 53.3x (₹5,099.3 cr market cap / ₹95.71 cr FY26 PAT) vs a peer median of 36.1x (TRIL 37.6x, Voltamp 34.7x, Atlanta Electricals 67.5x, Shilchar 33.2x).",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/tmc-transformers-india-ipo/3177/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 6.75x (₹5,099.3 cr market cap vs ₹755.3 cr net worth = ₹205.3 cr + ₹550 cr fresh issue) vs a peer median of 8.7x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/tmc-transformers-india-ipo/3177/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "flag",
+   "finding": "In the year before filing, equity shares were acquired at a weighted average of ₹11.69 and Series A CCPS at ₹264.32 (bonus-adjusted), both more than 50% below the ₹642 upper band.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoter and promoter group hold 92.68% pre-issue (fully diluted); the ₹550 cr fresh issue is about 10.8% of the ₹5,099 cr post-issue market cap, so they stay well above 51%.",
+   "source": "https://www.multibagg.ai/ipo/tmc-transformers-india-ltd-MBIPO908"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "FY26 payments of ₹27.23 cr (about 6.5% of revenue) to United Insulation Industries entities are flagged as a related-party risk.",
+   "source": "https://www.multibagg.ai/ipo/tmc-transformers-india-ltd-MBIPO908"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "No cases by or against the promoter, but 4 tax cases (about ₹0.39 mn in total) are pending against directors.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹550 cr issue is fresh; there is no offer for sale.",
+   "source": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html"
+  },
+  "is2": {
+   "status": "caution",
+   "finding": "The ₹550 cr issue is about 10.8% of the ₹5,099.3 cr post-issue market cap.",
+   "source": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html"
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹243.3 cr (44.2% of the issue) funds a greenfield EHV transformer plant at Halol, Gujarat.",
+   "source": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the fresh issue is earmarked for debt repayment.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "After capex (₹243.3 cr) and working capital (₹165.9 cr), the remaining ₹140.8 cr (25.6%) covers issue expenses and general corporate purposes, which are capped at 25%.",
+   "source": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "No proceeds go to repaying any loans, so none to promoter entities.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Cases against the company total about ₹1.18 mn (3 tax, 1 regulatory), well under 1% of ₹205 cr net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "No criminal cases; one statutory/regulatory case against the company and 4 small tax cases against directors are outstanding.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "Top 10 customers made up 74.65% of FY26 revenue (top 5: 56.40%); railways are 42.19% of revenue.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  },
+  "rk2": {
+   "status": "caution",
+   "finding": "Top 10 suppliers made up 79.92% of FY26 cost of goods sold with no long-term contracts, called out as a risk; single-supplier shares are not published.",
+   "source": "https://www.multibagg.ai/ipo/tmc-transformers-india-ltd-MBIPO908"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in February 2009, about 17 years of operating history.",
+   "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/"
+  },
+  "rk4": {
+   "status": "caution",
+   "finding": "Auditors included an emphasis of matter in the special purpose consolidated statements for the last three years, and CARO observations in the FY26 standalone reports.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 29.8,
+  "pat_margin": 22.94,
+  "roe": 62.28,
+  "roce": 79.31,
+  "de": 0.57,
+  "pe": 53.3,
+  "pb": 6.75
+ },
+ "patGrowth": 105.2,
+ "peers": [
+  {
+   "name": "Transformers & Rectifiers India",
+   "metrics": {
+    "roe": 19.34,
+    "pe": 37.56,
+    "pb": 6.67
+   }
+  },
+  {
+   "name": "Voltamp Transformers",
+   "metrics": {
+    "roe": 18.07,
+    "pe": 34.65,
+    "pb": 5.91
+   }
+  },
+  {
+   "name": "Atlanta Electricals",
+   "metrics": {
+    "roe": 31.52,
+    "pe": 67.46,
+    "pb": 15.27
+   }
+  },
+  {
+   "name": "Shilchar Technologies",
+   "metrics": {
+    "roe": 37.91,
+    "pe": 33.22,
+    "pb": 10.7
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://topologypro.one/tmc-transformers-ipo-price-band-set-at-611-642-per-share-issue-opens-on-december-4-640405.html",
+   "title": "TMC Transformers IPO price band ₹611-642, opens December 4 (CNBCTV18 report via TopologyPro)"
+  },
+  {
+   "url": "https://indianopinion.org/tmc-transformers-sets-december-4-opening-for-rs-550-crore-ipo",
+   "title": "TMC Transformers sets December 4 opening for ₹550 crore IPO — Indian Opinion"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+   "title": "Tmc Transformers (India) IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/tmc-transformers-india-ipo/3177/",
+   "title": "Tmc Transformers (India) IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo",
+   "title": "TMC Transformers India IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.multibagg.ai/ipo/tmc-transformers-india-ltd-MBIPO908",
+   "title": "Tmc Transformers (India) IPO — Multibagg"
+  },
+  {
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf",
+   "title": "TMC Transformers (India) abridged draft offer document — SEBI"
+  }
+ ]
+}

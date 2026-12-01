@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -755,6 +755,15 @@
      "sources": [
       "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/"
      ]
+    },
+    {
+     "date": "2026-12-01",
+     "low": 1,
+     "high": 1,
+     "sources": [
+      "https://www.investorgain.com/chr-gmp/shree-siddhivinayak-greentech-industries-ipo/3195",
+      "https://www.ipoguru.in/ipo-gmp/shree-siddhivinayak-greentech-industries-sme-ipo"
+     ]
     }
    ]
   },
@@ -882,6 +891,68 @@
      "sources": [
       "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
       "https://www.investorgain.com/chr-gmp/swara-baby-products-ipo/3186"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "low": 2,
+     "high": 2,
+     "sources": [
+      "https://www.investorgain.com/chr-gmp/swara-baby-products-ipo/3186",
+      "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/"
+     ]
+    }
+   ]
+  },
+  "vishwasrefoilsconsumer": {
+   "name": "Vishwas Refoils & Consumer",
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "low": 3,
+     "high": 3,
+     "sources": [
+      "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
+     ]
+    }
+   ]
+  },
+  "encubeethicals": {
+   "name": "Encube Ethicals",
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "low": 166,
+     "high": 166,
+     "sources": [
+      "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
+     ]
+    }
+   ]
+  },
+  "tmctransformersindia": {
+   "name": "TMC Transformers (India)",
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "low": 80,
+     "high": 80,
+     "sources": [
+      "https://www.investorgain.com/chr-gmp/tmc-transformers-india-ipo/3177",
+      "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/"
+     ]
+    }
+   ]
+  },
+  "integrismedtech": {
+   "name": "Integris Medtech",
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "low": 45,
+     "high": 45,
+     "sources": [
+      "https://www.investorgain.com/ipo/integris-medtech-ipo/2029/"
      ]
     }
    ]

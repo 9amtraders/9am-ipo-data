@@ -1,0 +1,237 @@
+{
+ "name": "Shreyas Fabtech",
+ "board": "SME",
+ "sector": "Metal fabrication",
+ "exchange": "NSE Emerge",
+ "open": "2026-12-07",
+ "close": "2026-12-09",
+ "listing": "2026-12-14",
+ "priceBand": "₹66 – ₹70",
+ "issueSizeCr": 40.4,
+ "freshCr": 40.4,
+ "ofsCr": 0,
+ "lotSize": 2000,
+ "researchedOn": "2026-12-01",
+ "summary": "Shreyas Fabtech makes fabricated and press parts, hot-dip galvanised assemblies, aluminium parts, weighbridges and solar mounts at two units in Nashik, Maharashtra, and earned about 64% of FY25 revenue from exports, mainly to the US. Profit rose 42% in FY26 to ₹13.09 cr on a 19.5% net margin, but total income fell about 13% to ₹67.04 cr after more than doubling in FY25, and borrowings grew far faster than revenue. Top 10 customers made up 98% of FY25 revenue, the company was incorporated only in 2022, and most of the ₹40.40 cr fresh issue goes to working capital. At the upper band the post-issue P/E is about 10.8x, below the 24.8x of the one listed peer named, Sambhv Steel Tubes.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Total income rose from ₹35.63 cr (FY24) to ₹67.04 cr (FY26), a CAGR of about 37.2%; FY23 had no revenue.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "fh2": {
+   "status": "flag",
+   "finding": "Total income fell about 13.4% in FY26, to ₹67.04 cr from ₹77.44 cr in FY25.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.40x in FY26 (total debt ₹15.66 cr).",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose from ₹4.56 cr (FY24) to ₹15.66 cr (FY26), up about 243%, while total income rose about 88%.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹16.49 cr (FY24), ₹25.69 cr (FY25), about ₹38.8 cr in FY26 (NAV ₹26.13 x 1.48 cr shares).",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "fh6": {
+   "status": "na",
+   "finding": "FY26 operating cash flow was not found; FY25 was ₹3.75 cr against ₹9.20 cr profit.",
+   "source": ""
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 42.3% in FY26, to ₹13.09 cr from ₹9.20 cr.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin went from about 13.8% (FY24) and 11.9% (FY25) to 19.53% (FY26).",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 40.6% in FY26.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 33.82% in FY25 (the latest figure found).",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "The listed peer's margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 10.8x (₹140.9 cr market cap on 2,01,26,553 shares at ₹70 / ₹13.09 cr FY26 PAT) vs 24.76x for the only listed peer, Sambhv Steel Tubes.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 1.86x (₹140.9 cr market cap / about ₹75.8 cr post-issue net worth) vs 3.5x for Sambhv Steel Tubes.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "The peer's market cap to sales was not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found; a pre-IPO placement of up to ₹8 cr was permitted.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 99.96% before the issue, about 73.7% after the fresh issue of 52,83,600 shares (computed).",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The issue is entirely fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The ₹40.40 cr issue is about 29% of the roughly ₹141 cr post-issue market cap at ₹70.",
+   "source": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "Only ₹2.66 cr (about 6.6% of the ₹40.40 cr issue) buys machinery; ₹35.00 cr goes to working capital.",
+   "source": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the proceeds is earmarked for repaying borrowings.",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The amount for general corporate purposes was not found.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The stated objects (machinery, working capital, general corporate purposes) include no loan repayment.",
+   "source": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "flag",
+   "finding": "Top 10 customers made up 98.29% of FY25 revenue, and the US alone 62%.",
+   "source": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo"
+  },
+  "rk2": {
+   "status": "caution",
+   "finding": "Top 10 suppliers were 80.45% of FY25 purchases, and dependence on a few suppliers is called out as a risk; single-supplier shares are not published.",
+   "source": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo"
+  },
+  "rk3": {
+   "status": "flag",
+   "finding": "The company was incorporated on October 4, 2022, and earlier figures are special-purpose combined statements.",
+   "source": "https://www.mstock.com/ipo/shreyas-fabtech-ltd/ipo1220"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 37.2,
+  "pat_margin": 19.53,
+  "roe": 40.6,
+  "roce": 33.82,
+  "de": 0.4,
+  "pe": 10.76,
+  "pb": 1.86
+ },
+ "patGrowth": 42.3,
+ "peers": [
+  {
+   "name": "Sambhv Steel Tubes",
+   "metrics": {
+    "roe": 18.35,
+    "pe": 24.76,
+    "pb": 3.5
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://ipoindex.in/ipo/shreyas-fabtech-sme-ipo/",
+   "title": "Shreyas Fabtech SME IPO — IPO Index"
+  },
+  {
+   "url": "https://ipowatch.in/upcoming-ipo-list/",
+   "title": "Upcoming IPOs 2026 — IPO Watch"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo",
+   "title": "Shreyas Fabtech SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
+   "title": "Shreyas Fabtech IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/shreyas-fabtech-ltd-ipo/",
+   "title": "Shreyas Fabtech IPO — Kotak Neo"
+  },
+  {
+   "url": "https://www.mstock.com/ipo/shreyas-fabtech-ltd/ipo1220",
+   "title": "Shreyas Fabtech IPO — mStock"
+  },
+  {
+   "url": "https://www.equitybulls.com/news/379789/gretex-corporate-services-files-rhp-shreyas-fabtech-s",
+   "title": "Gretex files RHP for Shreyas Fabtech — Equitybulls"
+  },
+  {
+   "url": "https://investorgain.com/report/live-ipo-gmp/331/all",
+   "title": "Live IPO GMP — Investorgain"
+  }
+ ]
+}
