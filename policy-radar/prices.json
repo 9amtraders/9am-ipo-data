@@ -1,36 +1,36 @@
 {
- "updated": "2026-11-30",
- "as_of": "2026-11-30",
- "nifty_now": 26150.55,
+ "updated": "2026-12-02",
+ "as_of": "2026-12-02",
+ "nifty_now": 25670.0,
  "unmapped": [],
  "policies": {
   "almm-cells-2026": {
    "policy_date": "2026-06-01",
    "base_date": "2026-05-29",
    "nifty_before": 23547.75,
-   "nifty_chg": 11.05,
+   "nifty_chg": 9.01,
    "verdict": "Fell",
    "basis": "watch",
-   "avg_chg": -21.89,
+   "avg_chg": -23.9,
    "up": 0,
    "down": 2,
-   "vs_nifty": -32.94,
+   "vs_nifty": -32.91,
    "stocks": [
     {
      "name": "Waaree Energies",
      "group": "watch",
      "symbol": "WAAREEENER",
      "before": 3140.8,
-     "now": 2432.2,
-     "chg": -22.56
+     "now": 2350.0,
+     "chg": -25.18
     },
     {
      "name": "Premier Energies",
      "group": "watch",
      "symbol": "PREMIERENE",
      "before": 1061.0,
-     "now": 835.9,
-     "chg": -21.22
+     "now": 821.0,
+     "chg": -22.62
     }
    ]
   },
@@ -38,37 +38,37 @@
    "policy_date": "2026-11-09",
    "base_date": "2026-11-06",
    "nifty_before": 25030.35,
-   "nifty_chg": 4.48,
+   "nifty_chg": 2.56,
    "verdict": "Fell",
    "basis": "named",
-   "avg_chg": -4.72,
+   "avg_chg": -6.37,
    "up": 0,
    "down": 3,
-   "vs_nifty": -9.2,
+   "vs_nifty": -8.93,
    "stocks": [
     {
      "name": "Hindalco",
      "group": "named",
      "symbol": "HINDALCO",
      "before": 958.4,
-     "now": 927.3,
-     "chg": -3.24
+     "now": 921.4,
+     "chg": -3.86
     },
     {
      "name": "NALCO",
      "group": "named",
      "symbol": "NATIONALUM",
      "before": 325.75,
-     "now": 313.25,
-     "chg": -3.84
+     "now": 304.55,
+     "chg": -6.51
     },
     {
      "name": "Vedanta",
      "group": "named",
      "symbol": "VEDL",
      "before": 261.75,
-     "now": 243.18,
-     "chg": -7.09
+     "now": 238.9,
+     "chg": -8.73
     }
    ]
   },
@@ -76,21 +76,21 @@
    "policy_date": "2026-09-24",
    "base_date": "2026-09-23",
    "nifty_before": 23446.8,
-   "nifty_chg": 11.53,
+   "nifty_chg": 9.48,
    "verdict": "Fell",
    "basis": "watch",
-   "avg_chg": -7.62,
+   "avg_chg": -8.21,
    "up": 0,
    "down": 1,
-   "vs_nifty": -19.15,
+   "vs_nifty": -17.69,
    "stocks": [
     {
      "name": "Hindalco",
      "group": "watch",
      "symbol": "HINDALCO",
      "before": 1003.8,
-     "now": 927.3,
-     "chg": -7.62
+     "now": 921.4,
+     "chg": -8.21
     }
    ]
   },
@@ -98,21 +98,21 @@
    "policy_date": "2026-04-01",
    "base_date": "2026-03-30",
    "nifty_before": 22331.4,
-   "nifty_chg": 17.1,
+   "nifty_chg": 14.95,
    "verdict": "Rose",
    "basis": "watch",
-   "avg_chg": 139.78,
+   "avg_chg": 137.69,
    "up": 1,
    "down": 0,
-   "vs_nifty": 122.68,
+   "vs_nifty": 122.74,
    "stocks": [
     {
      "name": "Aditya Infotech (CP PLUS)",
      "group": "watch",
      "symbol": "CPPLUS",
      "before": 1798.3,
-     "now": 4312.0,
-     "chg": 139.78,
+     "now": 4274.3,
+     "chg": 137.69,
      "note": "big move: check for a split or bonus"
     }
    ]
@@ -121,13 +121,13 @@
    "policy_date": "2026-10-28",
    "base_date": "2026-10-27",
    "nifty_before": 22749.75,
-   "nifty_chg": 14.95,
+   "nifty_chg": 12.84,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 20.62,
+   "avg_chg": 16.57,
    "up": 1,
    "down": 0,
-   "vs_nifty": 5.67,
+   "vs_nifty": 3.73,
    "stocks": [
     {
      "name": "Kalyani Cast-Tech",
@@ -140,24 +140,24 @@
      "group": "named",
      "symbol": "JWL",
      "before": 176.68,
-     "now": 213.12,
-     "chg": 20.62
+     "now": 205.96,
+     "chg": 16.57
     },
     {
      "name": "CONCOR",
      "group": "watch",
      "symbol": "CONCOR",
      "before": 425.15,
-     "now": 423.3,
-     "chg": -0.44
+     "now": 414.0,
+     "chg": -2.62
     },
     {
      "name": "Texmaco Rail & Engineering",
      "group": "watch",
      "symbol": "TEXRAIL",
      "before": 100.58,
-     "now": 121.84,
-     "chg": 21.14
+     "now": 123.13,
+     "chg": 22.42
     }
    ]
   },
@@ -165,21 +165,21 @@
    "policy_date": "2025-09-19",
    "base_date": "2025-09-18",
    "nifty_before": 25423.6,
-   "nifty_chg": 2.86,
+   "nifty_chg": 0.97,
    "verdict": "Rose",
    "basis": "watch",
-   "avg_chg": 17.32,
+   "avg_chg": 16.58,
    "up": 1,
    "down": 0,
-   "vs_nifty": 14.46,
+   "vs_nifty": 15.61,
    "stocks": [
     {
      "name": "Action Construction Equipment",
      "group": "watch",
      "symbol": "ACE",
      "before": 1145.1,
-     "now": 1343.4,
-     "chg": 17.32
+     "now": 1335.0,
+     "chg": 16.58
     }
    ]
   },
@@ -187,45 +187,45 @@
    "policy_date": "2026-11-04",
    "base_date": "2026-11-03",
    "nifty_before": 23810.85,
-   "nifty_chg": 9.83,
+   "nifty_chg": 7.81,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 3.38,
+   "avg_chg": 2.7,
    "up": 2,
    "down": 1,
-   "vs_nifty": -6.45,
+   "vs_nifty": -5.11,
    "stocks": [
     {
      "name": "Vedanta",
      "group": "named",
      "symbol": "VEDL",
      "before": 246.9,
-     "now": 243.18,
-     "chg": -1.51
+     "now": 238.9,
+     "chg": -3.24
     },
     {
      "name": "Hindustan Zinc",
      "group": "named",
      "symbol": "HINDZINC",
      "before": 526.5,
-     "now": 542.0,
-     "chg": 2.94
+     "now": 544.6,
+     "chg": 3.44
     },
     {
      "name": "GMDC",
      "group": "named",
      "symbol": "GMDCLTD",
      "before": 425.6,
-     "now": 462.65,
-     "chg": 8.71
+     "now": 459.2,
+     "chg": 7.89
     },
     {
      "name": "Himadri Speciality Chemical",
      "group": "watch",
      "symbol": "HSCL",
      "before": 529.0,
-     "now": 544.5,
-     "chg": 2.93
+     "now": 542.15,
+     "chg": 2.49
     }
    ]
   },
@@ -233,53 +233,53 @@
    "policy_date": "2026-09-07",
    "base_date": "2026-09-04",
    "nifty_before": 23897.7,
-   "nifty_chg": 9.43,
+   "nifty_chg": 7.42,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 8.38,
+   "avg_chg": 10.38,
    "up": 3,
    "down": 0,
-   "vs_nifty": -1.05,
+   "vs_nifty": 2.96,
    "stocks": [
     {
      "name": "HAL",
      "group": "named",
      "symbol": "HAL",
      "before": 4856.0,
-     "now": 5274.2,
-     "chg": 8.61
+     "now": 5460.0,
+     "chg": 12.44
     },
     {
      "name": "BEL",
      "group": "named",
      "symbol": "BEL",
      "before": 405.35,
-     "now": 410.65,
-     "chg": 1.31
+     "now": 417.5,
+     "chg": 3.0
     },
     {
      "name": "BEML",
      "group": "named",
      "symbol": "BEML",
      "before": 2057.8,
-     "now": 2370.8,
-     "chg": 15.21
+     "now": 2380.9,
+     "chg": 15.7
     },
     {
      "name": "MIDHANI",
      "group": "watch",
      "symbol": "MIDHANI",
      "before": 418.8,
-     "now": 382.1,
-     "chg": -8.76
+     "now": 384.2,
+     "chg": -8.26
     },
     {
      "name": "Astra Microwave",
      "group": "watch",
      "symbol": "ASTRAMICRO",
      "before": 1729.0,
-     "now": 1742.3,
-     "chg": 0.77
+     "now": 1716.8,
+     "chg": -0.71
     }
    ]
   },
@@ -287,29 +287,29 @@
    "policy_date": "2026-08-18",
    "base_date": "2026-08-17",
    "nifty_before": 24287.65,
-   "nifty_chg": 7.67,
-   "verdict": "Mixed",
+   "nifty_chg": 5.69,
+   "verdict": "Rose",
    "basis": "named",
-   "avg_chg": -1.29,
-   "up": 1,
-   "down": 1,
-   "vs_nifty": -8.96,
+   "avg_chg": 3.27,
+   "up": 2,
+   "down": 0,
+   "vs_nifty": -2.42,
    "stocks": [
     {
      "name": "Paras Defence",
      "group": "named",
      "symbol": "PARAS",
      "before": 1388.5,
-     "now": 1399.9,
-     "chg": 0.82
+     "now": 1426.7,
+     "chg": 2.75
     },
     {
      "name": "Zen Technologies",
      "group": "named",
      "symbol": "ZENTEC",
      "before": 1864.5,
-     "now": 1801.1,
-     "chg": -3.4
+     "now": 1935.3,
+     "chg": 3.8
     }
    ]
   },
@@ -317,21 +317,21 @@
    "policy_date": "2026-09-29",
    "base_date": "2026-09-28",
    "nifty_before": 22780.25,
-   "nifty_chg": 14.79,
+   "nifty_chg": 12.69,
    "verdict": "Rose",
    "basis": "watch",
-   "avg_chg": 9.46,
+   "avg_chg": 7.81,
    "up": 1,
    "down": 0,
-   "vs_nifty": -5.33,
+   "vs_nifty": -4.88,
    "stocks": [
     {
      "name": "Aurobindo Pharma",
      "group": "watch",
      "symbol": "AUROPHARMA",
      "before": 1697.5,
-     "now": 1858.0,
-     "chg": 9.46
+     "now": 1830.0,
+     "chg": 7.81
     }
    ]
   },
@@ -339,45 +339,45 @@
    "policy_date": "2026-11-04",
    "base_date": "2026-11-03",
    "nifty_before": 23810.85,
-   "nifty_chg": 9.83,
+   "nifty_chg": 7.81,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 8.88,
+   "avg_chg": 7.72,
    "up": 2,
    "down": 0,
-   "vs_nifty": -0.95,
+   "vs_nifty": -0.09,
    "stocks": [
     {
      "name": "Exide Industries",
      "group": "named",
      "symbol": "EXIDEIND",
      "before": 346.25,
-     "now": 393.3,
-     "chg": 13.59
+     "now": 381.75,
+     "chg": 10.25
     },
     {
      "name": "Amara Raja Energy & Mobility",
      "group": "named",
      "symbol": "ARE&M",
      "before": 696.6,
-     "now": 725.6,
-     "chg": 4.16
+     "now": 732.8,
+     "chg": 5.2
     },
     {
      "name": "JSW Energy",
      "group": "watch",
      "symbol": "JSWENERGY",
      "before": 502.6,
-     "now": 478.2,
-     "chg": -4.85
+     "now": 497.5,
+     "chg": -1.01
     },
     {
      "name": "NHPC",
      "group": "watch",
      "symbol": "NHPC",
      "before": 79.4,
-     "now": 79.47,
-     "chg": 0.09
+     "now": 78.15,
+     "chg": -1.57
     }
    ]
   },
@@ -385,29 +385,29 @@
    "policy_date": "2026-11-17",
    "base_date": "2026-11-16",
    "nifty_before": 25291.1,
-   "nifty_chg": 3.4,
+   "nifty_chg": 1.5,
    "verdict": "Fell",
    "basis": "named",
-   "avg_chg": -4.61,
+   "avg_chg": -6.18,
    "up": 0,
    "down": 2,
-   "vs_nifty": -8.01,
+   "vs_nifty": -7.68,
    "stocks": [
     {
      "name": "JSW Steel",
      "group": "named",
      "symbol": "JSWSTEEL",
      "before": 1334.6,
-     "now": 1332.4,
-     "chg": -0.16
+     "now": 1322.5,
+     "chg": -0.91
     },
     {
      "name": "Tata Steel",
      "group": "named",
      "symbol": "TATASTEEL",
      "before": 182.26,
-     "now": 165.75,
-     "chg": -9.06
+     "now": 161.4,
+     "chg": -11.45
     }
    ]
   },
@@ -415,37 +415,37 @@
    "policy_date": "2026-11-11",
    "base_date": "2026-11-09",
    "nifty_before": 25044.65,
-   "nifty_chg": 4.42,
+   "nifty_chg": 2.5,
    "verdict": "Mixed",
    "basis": "named",
-   "avg_chg": 0.24,
+   "avg_chg": -1.51,
    "up": 1,
    "down": 1,
-   "vs_nifty": -4.18,
+   "vs_nifty": -4.01,
    "stocks": [
     {
      "name": "Mahindra & Mahindra",
      "group": "named",
      "symbol": "M&M",
      "before": 3290.6,
-     "now": 3500.0,
-     "chg": 6.36
+     "now": 3428.2,
+     "chg": 4.18
     },
     {
      "name": "Hyundai Motor India",
      "group": "named",
      "symbol": "HYUNDAI",
      "before": 2110.0,
-     "now": 1986.0,
-     "chg": -5.88
+     "now": 1958.0,
+     "chg": -7.2
     },
     {
      "name": "Tata Motors",
      "group": "watch",
      "symbol": "TMPV",
      "before": 295.0,
-     "now": 260.85,
-     "chg": -11.58
+     "now": 262.85,
+     "chg": -10.9
     }
    ]
   },
@@ -453,21 +453,21 @@
    "policy_date": "2026-11-01",
    "base_date": "2026-10-30",
    "nifty_before": 23053.1,
-   "nifty_chg": 13.44,
+   "nifty_chg": 11.35,
    "verdict": "Rose",
    "basis": "watch",
-   "avg_chg": 18.63,
+   "avg_chg": 19.88,
    "up": 1,
    "down": 0,
-   "vs_nifty": 5.19,
+   "vs_nifty": 8.53,
    "stocks": [
     {
      "name": "Dixon Technologies",
      "group": "watch",
      "symbol": "DIXON",
      "before": 11000.0,
-     "now": 13049.0,
-     "chg": 18.63
+     "now": 13187.0,
+     "chg": 19.88
     }
    ]
   },
@@ -475,45 +475,45 @@
    "policy_date": "2026-07-15",
    "base_date": "2026-07-14",
    "nifty_before": 24052.05,
-   "nifty_chg": 8.72,
+   "nifty_chg": 6.73,
    "verdict": "Fell",
    "basis": "named",
-   "avg_chg": -4.59,
+   "avg_chg": -5.12,
    "up": 1,
    "down": 3,
-   "vs_nifty": -13.31,
+   "vs_nifty": -11.85,
    "stocks": [
     {
      "name": "Dixon Technologies",
      "group": "named",
      "symbol": "DIXON",
      "before": 13365.0,
-     "now": 13049.0,
-     "chg": -2.36
+     "now": 13187.0,
+     "chg": -1.33
     },
     {
      "name": "Kaynes Technology",
      "group": "named",
      "symbol": "KAYNES",
      "before": 3288.4,
-     "now": 2736.5,
-     "chg": -16.78
+     "now": 2706.0,
+     "chg": -17.71
     },
     {
      "name": "Syrma SGS",
      "group": "named",
      "symbol": "SYRMA",
      "before": 1421.8,
-     "now": 1610.9,
-     "chg": 13.3
+     "now": 1594.0,
+     "chg": 12.11
     },
     {
      "name": "Amber Enterprises",
      "group": "named",
      "symbol": "AMBER",
      "before": 7786.5,
-     "now": 6810.0,
-     "chg": -12.54
+     "now": 6730.0,
+     "chg": -13.57
     }
    ]
   },
@@ -521,69 +521,69 @@
    "policy_date": "2026-09-30",
    "base_date": "2026-09-29",
    "nifty_before": 22716.2,
-   "nifty_chg": 15.12,
+   "nifty_chg": 13.0,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 4.14,
+   "avg_chg": 3.52,
    "up": 5,
    "down": 1,
-   "vs_nifty": -10.98,
+   "vs_nifty": -9.48,
    "stocks": [
     {
      "name": "Power Grid",
      "group": "named",
      "symbol": "POWERGRID",
      "before": 261.5,
-     "now": 279.75,
-     "chg": 6.98
+     "now": 266.0,
+     "chg": 1.72
     },
     {
      "name": "Adani Energy Solutions",
      "group": "named",
      "symbol": "ADANIENSOL",
      "before": 1305.8,
-     "now": 1328.9,
-     "chg": 1.77
+     "now": 1359.3,
+     "chg": 4.1
     },
     {
      "name": "GE Vernova T&D India",
      "group": "named",
      "symbol": "GVT&D",
      "before": 4130.3,
-     "now": 4431.0,
-     "chg": 7.28
+     "now": 4340.0,
+     "chg": 5.08
     },
     {
      "name": "Hitachi Energy India",
      "group": "named",
      "symbol": "POWERINDIA",
      "before": 30735.0,
-     "now": 32035.0,
-     "chg": 4.23
+     "now": 32270.0,
+     "chg": 4.99
     },
     {
      "name": "CG Power",
      "group": "named",
      "symbol": "CGPOWER",
      "before": 858.05,
-     "now": 815.0,
-     "chg": -5.02
+     "now": 818.0,
+     "chg": -4.67
     },
     {
      "name": "Transformers & Rectifiers",
      "group": "named",
      "symbol": "TARIL",
      "before": 272.85,
-     "now": 298.95,
-     "chg": 9.57
+     "now": 299.95,
+     "chg": 9.93
     },
     {
      "name": "KEC International",
      "group": "watch",
      "symbol": "KEC",
      "before": 378.35,
-     "now": 295.6,
-     "chg": -21.87
+     "now": 291.25,
+     "chg": -23.02
     }
    ]
   },
@@ -591,45 +591,45 @@
    "policy_date": "2026-04-06",
    "base_date": "2026-04-02",
    "nifty_before": 22713.1,
-   "nifty_chg": 15.13,
+   "nifty_chg": 13.02,
    "verdict": "Fell",
    "basis": "watch",
-   "avg_chg": -5.02,
+   "avg_chg": -4.28,
    "up": 1,
    "down": 3,
-   "vs_nifty": -20.15,
+   "vs_nifty": -17.3,
    "stocks": [
     {
      "name": "Havells",
      "group": "watch",
      "symbol": "HAVELLS",
      "before": 1180.6,
-     "now": 1110.1,
-     "chg": -5.97
+     "now": 1117.0,
+     "chg": -5.39
     },
     {
      "name": "Crompton Greaves Consumer",
      "group": "watch",
      "symbol": "CROMPTON",
      "before": 231.91,
-     "now": 209.06,
-     "chg": -9.85
+     "now": 211.8,
+     "chg": -8.67
     },
     {
      "name": "Bajaj Electricals",
      "group": "watch",
      "symbol": "BAJAJELEC",
      "before": 349.25,
-     "now": 277.8,
-     "chg": -20.46
+     "now": 281.15,
+     "chg": -19.5
     },
     {
      "name": "TTK Prestige",
      "group": "watch",
      "symbol": "TTKPRESTIG",
      "before": 443.55,
-     "now": 515.35,
-     "chg": 16.19
+     "now": 516.4,
+     "chg": 16.42
     }
    ]
   },
@@ -637,37 +637,37 @@
    "policy_date": "2026-10-29",
    "base_date": "2026-10-28",
    "nifty_before": 22698.85,
-   "nifty_chg": 15.21,
+   "nifty_chg": 13.09,
    "verdict": "Fell",
    "basis": "named",
-   "avg_chg": -8.68,
+   "avg_chg": -8.77,
    "up": 0,
    "down": 3,
-   "vs_nifty": -23.89,
+   "vs_nifty": -21.86,
    "stocks": [
     {
      "name": "Jindal Saw",
      "group": "named",
      "symbol": "JINDALSAW",
      "before": 241.05,
-     "now": 240.01,
-     "chg": -0.43
+     "now": 236.67,
+     "chg": -1.82
     },
     {
      "name": "Maharashtra Seamless",
      "group": "named",
      "symbol": "MAHSEAMLES",
      "before": 540.15,
-     "now": 475.1,
-     "chg": -12.04
+     "now": 480.0,
+     "chg": -11.14
     },
     {
      "name": "Kirloskar Ferrous",
      "group": "named",
      "symbol": "KIRLFER",
      "before": 443.4,
-     "now": 383.25,
-     "chg": -13.57
+     "now": 384.15,
+     "chg": -13.36
     }
    ]
   },
@@ -675,37 +675,37 @@
    "policy_date": "2026-10-11",
    "base_date": "2026-10-09",
    "nifty_before": 22520.45,
-   "nifty_chg": 16.12,
+   "nifty_chg": 13.99,
    "verdict": "Mixed",
    "basis": "named",
-   "avg_chg": 1.34,
+   "avg_chg": 0.11,
    "up": 1,
    "down": 2,
-   "vs_nifty": -14.78,
+   "vs_nifty": -13.88,
    "stocks": [
     {
      "name": "Tata Steel",
      "group": "named",
      "symbol": "TATASTEEL",
      "before": 173.8,
-     "now": 165.75,
-     "chg": -4.63
+     "now": 161.4,
+     "chg": -7.13
     },
     {
      "name": "JSW Steel",
      "group": "named",
      "symbol": "JSWSTEEL",
      "before": 1168.0,
-     "now": 1332.4,
-     "chg": 14.08
+     "now": 1322.5,
+     "chg": 13.23
     },
     {
      "name": "SAIL",
      "group": "named",
      "symbol": "SAIL",
      "before": 171.55,
-     "now": 162.26,
-     "chg": -5.42
+     "now": 161.65,
+     "chg": -5.77
     }
    ]
   },
@@ -713,37 +713,37 @@
    "policy_date": "2026-10-24",
    "base_date": "2026-10-23",
    "nifty_before": 22600.0,
-   "nifty_chg": 15.71,
+   "nifty_chg": 13.58,
    "verdict": "Rose",
    "basis": "watch",
-   "avg_chg": 6.64,
+   "avg_chg": 6.95,
    "up": 3,
    "down": 0,
-   "vs_nifty": -9.07,
+   "vs_nifty": -6.63,
    "stocks": [
     {
      "name": "Asian Paints",
      "group": "watch",
      "symbol": "ASIANPAINT",
      "before": 2307.0,
-     "now": 2546.1,
-     "chg": 10.36
+     "now": 2573.8,
+     "chg": 11.56
     },
     {
      "name": "Berger Paints",
      "group": "watch",
      "symbol": "BERGEPAINT",
      "before": 466.35,
-     "now": 470.2,
-     "chg": 0.83
+     "now": 478.2,
+     "chg": 2.54
     },
     {
      "name": "Kansai Nerolac",
      "group": "watch",
      "symbol": "KANSAINER",
      "before": 181.2,
-     "now": 197.01,
-     "chg": 8.73
+     "now": 193.41,
+     "chg": 6.74
     }
    ]
   }
