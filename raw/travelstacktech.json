@@ -1,0 +1,224 @@
+{
+ "name": "Travelstack Tech",
+ "board": "Mainboard",
+ "sector": "Corporate travel management",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-04",
+ "close": "2026-12-08",
+ "listing": "2026-12-11",
+ "priceBand": "₹166 – ₹175",
+ "issueSizeCr": 662.65,
+ "freshCr": 200.0,
+ "ofsCr": 462.65,
+ "lotSize": 85,
+ "researchedOn": "2026-12-02",
+ "summary": "Travelstack Tech (formerly Casa2 Stays, the FabHotels company) runs TravelPlus, a hotels-focused corporate travel management platform used by 528 active enterprise clients, with FabHotels and Via as private-label hotel brands. Revenue from operations grew from ₹548 cr in FY24 to ₹968 cr in FY26, and the company swung to a ₹43.2 cr profit in FY26 after losses, but that profit leans on a ₹37.5 cr deferred tax credit (profit before tax was ₹5.6 cr) and operating cash flow was negative in every period shown. About 70% of the ₹662.65 cr issue is an offer for sale, promoters will hold only about 18.1% after the issue and sell shares acquired at ₹0.18 each, and the fresh money mainly funds working capital (₹108 cr) and debt repayment (₹36 cr). At the upper band the post-issue P/E is about 63.8x FY26 profit and price to book about 6.9x; the RHP names no listed peers.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹547.8 cr (FY24) to ₹968.1 cr (FY26), a CAGR of about 32.9%.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹547.8 cr, ₹716.3 cr, ₹968.1 cr (FY24–FY26).",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.54 at June 30, 2026 (borrowings ₹98.6 cr vs net worth ₹198.2 cr).",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings nearly doubled from ₹41.5 cr (FY25) to ₹80.0 cr (FY26) while revenue rose 35%; the FY24 figure of ₹715.5 cr counted preference shares as debt and isn't comparable.",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: −₹572.8 cr (FY24), ₹130.7 cr (FY25), ₹193.4 cr (FY26) and ₹198.2 cr (June 2026).",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative at −₹35.9 cr in FY26 despite the ₹43.2 cr profit, and negative in every period shown.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax swung from a ₹6.3 cr loss in FY25 to a ₹43.2 cr profit in FY26, though ₹37.5 cr of that was a deferred tax credit.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin improved from −20.8% (FY24) to −0.9% (FY25) and 4.5% (FY26).",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 26.6% in FY26, lifted by the deferred tax credit; it was 1.5% for the June 2026 quarter.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pr4": {
+   "status": "flag",
+   "finding": "ROCE was 6.87% in FY26 and 2.75% for the June 2026 quarter.",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "The RHP's Basis for Offer Price says there are no listed companies in India or globally with a comparable business model, so there is no peer figure.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "va1": {
+   "status": "na",
+   "finding": "Post-issue P/E is about 63.8x FY26 profit, but the RHP's Basis for Offer Price says there are no listed companies in India or globally with a comparable business model, so there is no peer figure.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Post-issue price to book is about 6.9x, but the RHP's Basis for Offer Price says there are no listed companies in India or globally with a comparable business model, so there is no peer figure.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Post-issue market cap is about 2.8x FY26 revenue, but the RHP's Basis for Offer Price says there are no listed companies in India or globally with a comparable business model, so there is no peer figure.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "va4": {
+   "status": "flag",
+   "finding": "The weighted average cost of all shares acquired in the last year is ₹51.27, about 71% below the ₹175 upper band; secondary transfers in December 2025 were at ₹98.74.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pg1": {
+   "status": "flag",
+   "finding": "Promoters and promoter group hold 18.10% after the issue, down from 25.48%.",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "pg2": {
+   "status": "pass",
+   "finding": "The RHP states none of the promoter and promoter group shares are pledged or encumbered.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pg3": {
+   "status": "pass",
+   "finding": "Related-party transactions were ₹2.6 cr in FY26, 0.27% of revenue from operations.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Both promoters are named in a pending court-enforced arbitration claim of ₹6.5 cr over a hotel property; there are no SEBI, tax or other regulatory actions against them.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "is1": {
+   "status": "flag",
+   "finding": "The offer for sale is ₹462.65 cr, about 69.8% of the ₹662.65 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 24.1% of the ₹2,755 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "Promoters' average acquisition cost is ₹0.18 a share, far below the ₹175 upper band; Accel's is ₹36.86 and Qualcomm's ₹14.71.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "None of the ₹200 cr fresh issue goes to capex, expansion, R&D or acquisitions; ₹108 cr (54%) funds working capital.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹36 cr, or 18% of the fresh issue, goes to repaying bank borrowings.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The RHP leaves the general corporate purposes amount blank; it is the ₹56 cr left after working capital and debt repayment, less offer expenses.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The loans to be repaid are from HDFC Bank, Axis Bank and Kotak Mahindra Bank, not promoter or group entities.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "lg1": {
+   "status": "caution",
+   "finding": "Outstanding claims against the company total ₹30.5 cr, about 15.4% of the ₹198.2 cr net worth.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "One criminal complaint (a supplier's unpaid-dues complaint) and one wages complaint are pending against the company; none against promoters or directors.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹24.9 cr at June 30, 2026, 12.58% of net worth.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "The top 50 enterprise clients made up 29.5% of gross transaction value in FY26, so the top 10 are well below 50%.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in the RHP sections read.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated as Casa2 Stays Private Limited on April 2, 2014, so over 12 years of operating history.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The underlying audit reports are unmodified; the auditor's CARO remarks note delayed deposit of statutory dues in FY24–FY26.",
+   "source": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 32.9,
+  "pat_margin": 4.46,
+  "roe": 26.63,
+  "roce": 6.87,
+  "de": 0.54,
+  "pe": 63.8,
+  "pb": 6.92
+ },
+ "patGrowth": null,
+ "peers": [],
+ "sources": [
+  {
+   "url": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf",
+   "title": "Travelstack Tech Red Herring Prospectus — IIFL Capital"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
+   "title": "Travelstack Tech IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/travelstack-tech-ipo-opens-on-december-4-check-price-band-issue-size-key-details-570450-2026-12-01",
+   "title": "Travelstack Tech IPO opens on December 4 — Business Today"
+  },
+  {
+   "url": "https://www.freepressjournal.in/business/travelstack-tech-sets-stage-for-663-crore-ipo-travelplus-operator-targets-2755-crore-valuation",
+   "title": "Travelstack Tech sets stage for ₹663 crore IPO — Free Press Journal"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/travelstack-tech-ipo-2026-cmx4ewf9w000uwrmtl2n9ejln",
+   "title": "Travelstack Tech IPO details — Multibagg"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2326/travelstack-tech-ltd",
+   "title": "Travelstack Tech IPO — Trendlyne"
+  },
+  {
+   "url": "https://zerodha.com/ipo/451692/travelstack-tech",
+   "title": "Travelstack Tech IPO — Zerodha"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -136,15 +136,15 @@
    "allotment": "2026-12-02",
    "sub": {
     "qib": null,
-    "nii": 0.6,
-    "retail": 1.45,
-    "total": 1.03,
-    "asOf": "2026-11-30 17:04",
-    "final": false,
+    "nii": 1.19,
+    "retail": 2.42,
+    "total": 1.8,
+    "asOf": "2026-12-01 17:55",
+    "final": true,
     "retailShares": 1708800,
     "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-2"
+    "retailApps": 1723,
+    "source": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
    }
   },
   {
@@ -161,7 +161,19 @@
    "listing": "2026-12-08",
    "band": "₹163 – ₹172",
    "registrar": "bigshare",
-   "allotment": "2026-12-04"
+   "allotment": "2026-12-04",
+   "sub": {
+    "qib": 3.5,
+    "nii": 3.84,
+    "retail": 4.32,
+    "total": 3.98,
+    "asOf": "2026-12-01 15:15",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": 87,
+    "retailApps": null,
+    "source": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
+   }
   },
   {
    "name": "A J Packaging",
@@ -280,6 +292,26 @@
    "close": "2026-12-08",
    "listing": "2026-12-11",
    "band": "₹611 – ₹642",
+   "registrar": "mufg",
+   "allotment": "2026-12-09"
+  },
+  {
+   "name": "Travelstack Tech",
+   "aka": [
+    "Travelstack",
+    "TravelPlus",
+    "FabHotels",
+    "Fab Hotels",
+    "Travel Stack Tech",
+    "Casa2 Stays",
+    "Travelstack Tech IPO",
+    "FabHotels IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": "₹166 – ₹175",
    "registrar": "mufg",
    "allotment": "2026-12-09"
   },
