@@ -1,0 +1,476 @@
+{
+ "id": "mehtahitechindustries",
+ "name": "Mehta Hitech Industries",
+ "board": "Mainboard",
+ "sector": "Industrial machinery (laser and CNC equipment)",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-08",
+ "close": "2026-12-10",
+ "listing": "2026-12-15",
+ "band": "",
+ "issueSizeCr": null,
+ "freshCr": null,
+ "ofsCr": 0.0,
+ "lotSize": null,
+ "summary": "Mehta Hitech Industries, incorporated in 2000 in Ahmedabad, makes CO2 and fibre laser machines, CNC routers and digital printers from 13 units in Gujarat and sells them through 17 sales and service offices in India. On DRHP figures (no RHP was found), revenue from operations grew from ₹154.5 cr in FY23 to ₹256.1 cr in FY25 and profit after tax rose about 180% in FY25 to ₹18.5 cr, but operating cash flow was negative at ₹-1.3 cr that year. The issue is a fresh issue of 62 lakh shares with no offer for sale, of which ₹70 cr is for a new plant at Sanand GIDC and ₹30 cr for working capital. The price band had not been announced, so the post-issue valuation against listed peers MacPower CNC Machines (P/E 38.5x) and Jyoti CNC Automation (P/E 72.7x) cannot yet be measured.",
+ "score": 57,
+ "checksScore": 61,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 180.1% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 30,
+   "detail": "Peer P/E figures not found; scored from the P/E check."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 61,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "1 red flag took 5 points off.",
+ "counts": {
+  "pass": 16,
+  "caution": 0,
+  "flag": 1,
+  "na": 16
+ },
+ "totalChecks": 33,
+ "confidence": "low",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 83,
+   "detail": "5 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 86,
+   "detail": "4 of 5 checks passed · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 100,
+   "detail": "3 of 3 checks passed"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 65,
+   "detail": "2 of 4 checks passed · 2 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Risk factors",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹154.5 cr (FY23) to ₹256.1 cr (FY25), a CAGR of about 28.8% (DRHP figures).",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹154.5 cr, ₹195.0 cr, ₹256.1 cr (FY23–FY25).",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was about 0.54 at September 2025 (borrowings ₹34.9 cr vs net worth ₹65.1 cr), down from 1.10 in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings rose 50% (₹30.2 cr to ₹45.4 cr) while revenue rose 66% over FY23–FY25, and borrowings fell to ₹34.9 cr by September 2025.",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every period: ₹16.5 cr, ₹22.8 cr, ₹41.4 cr (FY23–FY25) and ₹65.1 cr at September 2025.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow was negative at ₹-1.3 cr in FY25 against a profit of ₹18.5 cr.",
+   "source": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax rose about 180% in FY25, from ₹6.6 cr to ₹18.5 cr.",
+   "source": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 2.36% (FY23) to 7.23% (FY25).",
+   "source": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on net worth was 44.81% in FY25 (ROE 57.77%), helped by the small equity base.",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 36.01% in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band has not been announced, so the post-issue P/E cannot be computed; peer P/Es are 38.5x and 72.7x.",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band has not been announced and peer price-to-book figures were not found.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band has not been announced and peer market cap to sales figures were not found.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "No details of pre-IPO share issues or transfers or their prices were found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters hold 95.16% before the issue, which works out to about 70.4% after the 62 lakh new shares (1.77 cr to 2.39 cr shares).",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The entire issue of 62 lakh shares is fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The 62 lakh new shares are about 26.0% of the 2.39 cr post-issue shares, so the issue is about 26% of post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "₹70 cr goes to a new plant at Sanand GIDC, but the total issue size is not set, so its share of the fresh issue is unknown.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "None of the proceeds go to repaying debt; the objects are capex (₹70 cr), working capital (₹30 cr) and general corporate purposes.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The general corporate purposes amount is not yet set; it is capped at 25% of gross proceeds.",
+   "source": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds repay any loans, including from promoters or group companies.",
+   "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Customer concentration figures were not found; the company describes its customer base as diversified.",
+   "source": ""
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Dependence on a limited number of suppliers and imported components is called out as a risk, but no supplier shares were found.",
+   "source": "https://www.torusdigital.com/ipo/mehta-hitech-industries-ltd-ipo"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Incorporated on June 6, 2000 as Mehta Cad Cam Systems, so about 26 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2328/mehta-hitech-industries-ltd"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "MacPower CNC Machines",
+  "Jyoti CNC Automation"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   28.8,
+   [
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   7.23,
+   [
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   44.81,
+   [
+    17.81,
+    18.74
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   36.01,
+   [
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.54,
+   [
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   null,
+   [
+    38.48,
+    72.68
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   null,
+   [
+    null,
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+   "title": "Mehta Hitech Industries IPO — Chittorgarh"
+  },
+  {
+   "url": "https://ipomarket.in/ipo-calendar/december-2026",
+   "title": "IPO calendar December 2026 — IPO Market"
+  },
+  {
+   "url": "https://ipowatch.in/?p=146606",
+   "title": "Mehta Hitech IPO — IPO Watch"
+  },
+  {
+   "url": "https://www.mstock.com/ipo/mehta-hitech-industries-ltd/ipo1392",
+   "title": "Mehta Hitech Industries IPO dates — m.Stock"
+  },
+  {
+   "url": "https://hdfcsky.com/ipo/mehta-hitech-industries-ipo",
+   "title": "Mehta Hitech Industries IPO financials and peers — HDFC Sky"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/mehta-hitech-industries-ltd-ipo/",
+   "title": "Mehta Hitech Industries IPO financials and cash flow — Kotak Neo"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2328/mehta-hitech-industries-ltd",
+   "title": "Mehta Hitech Industries IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.torusdigital.com/ipo/mehta-hitech-industries-ltd-ipo",
+   "title": "Mehta Hitech Industries IPO risks — Torus Digital"
+  },
+  {
+   "url": "https://www.sebi.gov.in/filings/public-issues/jan-2026/mehta-hitech-industries-limited_98790.html",
+   "title": "Mehta Hitech Industries DRHP filing — SEBI"
+  }
+ ],
+ "generatedAt": "2026-12-03T08:00:00+05:30"
+}

@@ -1,0 +1,237 @@
+{
+ "name": "Gujarat Victory Forging",
+ "board": "Mainboard",
+ "sector": "Non-ferrous metal (copper) recycling",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-07",
+ "close": "2026-12-09",
+ "listing": "2026-12-14",
+ "priceBand": "₹142 – ₹152",
+ "issueSizeCr": 281.2,
+ "freshCr": 98.8,
+ "ofsCr": 182.4,
+ "lotSize": 98,
+ "researchedOn": "2026-12-03",
+ "summary": "Gujarat Victory Forgings, incorporated in 1990 in Vadodara, recycles non-ferrous metal scrap into copper cathodes, copper products such as tubes, busbars and rods, and copper master alloys; copper cathodes made up 51.6% of FY26 revenue. Revenue from operations rose from ₹511 cr in FY24 to ₹817 cr in FY26, and profit jumped 145% in FY26 to ₹49.9 cr, lifting the net margin to 6.1%, but operating cash flow turned negative at −₹32.8 cr as working capital grew. About 65% of the ₹281 cr issue is an offer for sale by a promoter whose average cost is ₹0.01 a share; of the ₹98.8 cr fresh issue, ₹32.9 cr goes to copper cathode capacity and ₹40 cr to repaying debt. At the upper band the post-issue P/E is about 22.5x, below the 27.5x of Jain Resource Recycling, the only listed peer named in the offer document.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹511.2 cr (FY24) to ₹817.0 cr (FY26), a CAGR of about 26.4%.",
+   "source": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹511 cr, ₹608 cr, ₹817 cr (FY24–FY26).",
+   "source": "https://www.angelone.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.30 in FY26 (borrowings ₹40.9 cr vs net worth ₹134.3 cr).",
+   "source": "https://www.chittorgarh.com/compare/gujarat-victory-forging-ipo-vs-monomark-engineering-ipo/83/"
+  },
+  "fh4": {
+   "status": "caution",
+   "finding": "Borrowings rose 60.2% (₹25.5 cr to ₹40.9 cr) while revenue rose 59.8% over FY24–FY26, within 5 percentage points.",
+   "source": "https://www.chittorgarh.com/compare/gujarat-victory-forging-ipo-vs-monomark-engineering-ipo/83/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹64.3 cr, ₹87.0 cr, ₹134.3 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative at −₹32.8 cr in FY26 against a profit of ₹49.9 cr, due to working capital growth.",
+   "source": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 145% in FY26, from ₹20.4 cr to ₹49.9 cr.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin improved from 1.82% (FY24) to 3.35% (FY25) and 6.11% (FY26).",
+   "source": "https://www.angelone.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on equity was 36.42% in FY26 (RoNW 37.19%).",
+   "source": "https://www.chittorgarh.com/compare/gujarat-victory-forging-ipo-vs-monomark-engineering-ipo/83/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 37.60% in FY26.",
+   "source": "https://www.chittorgarh.com/compare/gujarat-victory-forging-ipo-vs-monomark-engineering-ipo/83/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "The listed peer's margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 22.5x (₹1,124 cr market cap vs ₹49.9 cr FY26 profit) vs 27.52x for Jain Resource Recycling, the only listed peer.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/gujarat-victory-forging-ipo/2975/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 4.8x (₹1,124 cr market cap vs ₹233 cr post-issue net worth) vs 6.44x for Jain Resource Recycling.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/gujarat-victory-forging-ipo/2975/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "The peer's market cap to sales was not found in public sources; the IPO's is about 1.4x FY26 revenue.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "A share split and 390-for-1 bonus issue are mentioned, but no dates or prices of share issues or transfers in the last 12 months were found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 74.93% after the issue, down from 99.94%.",
+   "source": "https://www.angelone.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "The draft offer document lists 6 pending tax proceedings against the promoters involving ₹4.5 cr.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "is1": {
+   "status": "flag",
+   "finding": "The ₹182.4 cr offer for sale is 64.9% of the ₹281.2 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 25.0% of the ₹1,124 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "The selling promoter's average cost is ₹0.01 a share (after the split and 390-for-1 bonus) vs the ₹152 upper band.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "₹32.9 cr, or 33.3% of the ₹98.8 cr fresh issue, funds expansion of copper cathode capacity at Unit III, Vadodara.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "up2": {
+   "status": "caution",
+   "finding": "₹40 cr, or 40.5% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount was not found in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "The draft offer document lists claims of ₹9.9 cr against the company (10 tax cases, 1 material civil case), about 9.1% of its ₹109.3 cr net worth at the time.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "There are no criminal cases, but the company reports delayed filings under the Companies Act and has filed compounding applications.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "The top 5 customers gave 60.26% of FY25 revenue; the top-10 share was not found.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Copper scrap is bought on spot orders with no long-term supply contracts; supplier shares were not found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in September 1990, so over 36 years of operating history.",
+   "source": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The statutory auditors made no qualification or adverse remark on the restated financials in the draft offer document.",
+   "source": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 26.4,
+  "pat_margin": 6.11,
+  "roe": 36.42,
+  "roce": 37.6,
+  "de": 0.3,
+  "pe": 22.5,
+  "pb": 4.82
+ },
+ "patGrowth": 144.9,
+ "peers": [
+  {
+   "name": "Jain Resource Recycling",
+   "metrics": {
+    "roe": 22.5,
+    "pe": 27.52,
+    "pb": 6.44
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/gujarat-victory-forging-ipo-opens-on-december-09-check-price-band-issue-size-more-570657-2026-12-02",
+   "title": "Gujarat Victory Forging IPO price band and issue size — Business Today"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/gujarat-victory-forging-ipo/2975/",
+   "title": "Gujarat Victory Forging IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/compare/gujarat-victory-forging-ipo-vs-monomark-engineering-ipo/83/",
+   "title": "Gujarat Victory Forging IPO financials and KPIs — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/gujarat-victory-forging-ipo/2975/",
+   "title": "Gujarat Victory Forging IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/gujarat-victory-forgings-ipo/",
+   "title": "Gujarat Victory Forgings IPO details — Kotak Neo"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/gujarat-victory-forgings-ipo",
+   "title": "Gujarat Victory Forgings IPO — Angel One"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
+   "title": "Gujarat Victory Forging IPO — IPOji"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo",
+   "title": "Gujarat Victory Forgings IPO DRHP summary — IPO Guru"
+  }
+ ]
+}

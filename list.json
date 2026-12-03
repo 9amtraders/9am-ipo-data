@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -139,12 +139,12 @@
     "nii": 1.19,
     "retail": 2.42,
     "total": 1.8,
-    "asOf": "2026-12-01 17:55",
+    "asOf": "2026-12-01 17:04",
     "final": true,
     "retailShares": 1708800,
     "minAppShares": 2400,
-    "retailApps": 1723,
-    "source": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-3"
    }
   },
   {
@@ -163,16 +163,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-04",
    "sub": {
-    "qib": 3.5,
-    "nii": 3.84,
-    "retail": 4.32,
-    "total": 3.98,
-    "asOf": "2026-12-01 15:15",
+    "qib": 10.61,
+    "nii": 60.34,
+    "retail": 30.54,
+    "total": 31.23,
+    "asOf": "2026-12-02",
     "final": false,
-    "retailShares": null,
+    "retailShares": 2546943,
     "minAppShares": 87,
     "retailApps": null,
-    "source": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
+    "source": "https://ipowatch.in/matangi-rubber-ipo-subscription-status/"
    }
   },
   {
@@ -190,7 +190,19 @@
    "listing": "2026-12-08",
    "band": "₹175 – ₹180",
    "registrar": "mufg",
-   "allotment": "2026-12-04"
+   "allotment": "2026-12-04",
+   "sub": {
+    "qib": 11.65,
+    "nii": 5.91,
+    "retail": 7.44,
+    "total": 8.29,
+    "asOf": "2026-12-02",
+    "final": false,
+    "retailShares": 1011200,
+    "minAppShares": 1600,
+    "retailApps": null,
+    "source": "https://www.arthneeti.com/ipo/a-j-packaging-ipo/subscription-status"
+   }
   },
   {
    "name": "Monomark Engineering (India)",
@@ -207,7 +219,19 @@
    "listing": "2026-12-09",
    "band": "₹60 – ₹65",
    "registrar": "bigshare",
-   "allotment": "2026-12-07"
+   "allotment": "2026-12-07",
+   "sub": {
+    "qib": 0.77,
+    "nii": 13.04,
+    "retail": 10.07,
+    "total": 8.06,
+    "asOf": "2026-12-02 16:59",
+    "final": false,
+    "retailShares": 9454500,
+    "minAppShares": 225,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/monomark-engineering-india-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Swara Baby Products",
@@ -225,7 +249,19 @@
    "listing": "2026-12-09",
    "band": "₹105 – ₹111",
    "registrar": "mufg",
-   "allotment": "2026-12-07"
+   "allotment": "2026-12-07",
+   "sub": {
+    "qib": 0.44,
+    "nii": 0.03,
+    "retail": 0.1,
+    "total": 0.18,
+    "asOf": "2026-12-02 17:55",
+    "final": false,
+    "retailShares": 25185811,
+    "minAppShares": 135,
+    "retailApps": null,
+    "source": "https://www.ipoji.com/ipo-subscription/swara-baby-products-ipo"
+   }
   },
   {
    "name": "Vishwas Refoils & Consumer",
@@ -316,6 +352,22 @@
    "allotment": "2026-12-09"
   },
   {
+   "name": "Shree Balajee Tapes & Packaging",
+   "aka": [
+    "Shree Balajee Tapes",
+    "Shree Balaji Tapes",
+    "Balajee Tapes",
+    "Shri Balaji Tapes & Packaging"
+   ],
+   "board": "SME",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": "₹114",
+   "registrar": "mas",
+   "allotment": "2026-12-09"
+  },
+  {
    "name": "Shreyas Fabtech",
    "aka": [
     "Shreyas Fab Tech",
@@ -330,6 +382,83 @@
    "band": "₹66 – ₹70",
    "registrar": "mufg",
    "allotment": "2026-12-10"
+  },
+  {
+   "name": "Gujarat Victory Forging",
+   "aka": [
+    "Gujarat Victory Forgings",
+    "Gujarat Victory",
+    "Victory Forging",
+    "GVFL",
+    "Gujarat Victory Forge"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹142 – ₹152",
+   "registrar": "kfin",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Yogiraj Powertech",
+   "aka": [
+    "Yogiraj Power Tech",
+    "Yogiraj Power",
+    "Yogiraj"
+   ],
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹81",
+   "registrar": "integrated",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Cloud Interiors",
+   "aka": [
+    "Cloud Interior",
+    "Cloud Interiors IPO"
+   ],
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹64 – ₹66",
+   "registrar": "bigshare",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Mehta Hitech Industries",
+   "aka": [
+    "Mehta Hitech",
+    "Mehta Hi-tech",
+    "Mehta Hi Tech Industries",
+    "Mehta Cad Cam"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": "",
+   "registrar": "kfin",
+   "allotment": null
+  },
+  {
+   "name": "Milestone Gears",
+   "aka": [
+    "Milestone Gear",
+    "Milestone Group",
+    "Milestone Gears IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": null,
+   "band": "",
+   "registrar": "kfin",
+   "allotment": null
   },
   {
    "name": "Casagrand Premier Builder",

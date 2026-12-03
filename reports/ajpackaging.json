@@ -13,14 +13,14 @@
  "ofsCr": 4.5,
  "lotSize": 800,
  "summary": "A J Packaging, incorporated in Hyderabad in 1995, makes oval, rectangular and round metal tin cans for FMCG and paint makers such as Asian Paints, Haldiram's and CCL Products, from plants in Hyderabad and Ghaziabad. Revenue fell from ₹210 cr in FY24 to ₹193 cr in FY25 and then rose to ₹223 cr in FY26, while profit after tax rose 54.5% to ₹7.9 cr in FY26, though the net margin is still thin at 3.6%. The ₹54 cr issue is mostly fresh money (₹49.5 cr), and the DRHP put ₹24.5 cr towards working capital and ₹7 cr towards repaying loans; debt to equity was 1.69 before the issue. At the upper band the post-issue P/E is about 23.9x, just below the 26.1x median of listed peers, but the price to book of about 2.0x is well above theirs, and the top ten customers bring in about 70% of revenue.",
- "score": 48,
+ "score": 46,
  "checksScore": 55,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 46,
+   "detail": "Subscribed 7.44x retail, 11.65x QIB, 5.91x NII, 8.29x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",

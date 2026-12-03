@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -171,15 +171,15 @@
     "total": 1.8,
     "retailShares": 1708800,
     "minAppShares": 2400,
-    "retailApps": 1723,
-    "asOf": "2026-12-01 17:55",
+    "retailApps": null,
+    "asOf": "2026-12-01 17:04",
     "final": true,
-    "source": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
+    "source": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-3"
    },
    "allot": {
     "chance": 41.3,
     "oneIn": 2,
-    "basis": "applications"
+    "basis": "estimate"
    }
   },
   {
@@ -196,24 +196,24 @@
    "listing": "2026-12-08",
    "band": "₹163 – ₹172",
    "hasReport": true,
-   "score": 34,
+   "score": 50,
    "registrar": "bigshare",
    "allotment": "2026-12-04",
    "sub": {
-    "qib": 3.5,
-    "nii": 3.84,
-    "retail": 4.32,
-    "total": 3.98,
-    "retailShares": null,
+    "qib": 10.61,
+    "nii": 60.34,
+    "retail": 30.54,
+    "total": 31.23,
+    "retailShares": 2546943,
     "minAppShares": 87,
     "retailApps": null,
-    "asOf": "2026-12-01 15:15",
+    "asOf": "2026-12-02",
     "final": false,
-    "source": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/"
+    "source": "https://ipowatch.in/matangi-rubber-ipo-subscription-status/"
    },
    "allot": {
-    "chance": 23.1,
-    "oneIn": 4,
+    "chance": 3.3,
+    "oneIn": 31,
     "basis": "estimate"
    }
   },
@@ -232,9 +232,26 @@
    "listing": "2026-12-08",
    "band": "₹175 – ₹180",
    "hasReport": true,
-   "score": 48,
+   "score": 46,
    "registrar": "mufg",
-   "allotment": "2026-12-04"
+   "allotment": "2026-12-04",
+   "sub": {
+    "qib": 11.65,
+    "nii": 5.91,
+    "retail": 7.44,
+    "total": 8.29,
+    "retailShares": 1011200,
+    "minAppShares": 1600,
+    "retailApps": null,
+    "asOf": "2026-12-02",
+    "final": false,
+    "source": "https://www.arthneeti.com/ipo/a-j-packaging-ipo/subscription-status"
+   },
+   "allot": {
+    "chance": 13.4,
+    "oneIn": 7,
+    "basis": "estimate"
+   }
   },
   {
    "name": "Monomark Engineering (India)",
@@ -251,9 +268,26 @@
    "listing": "2026-12-09",
    "band": "₹60 – ₹65",
    "hasReport": true,
-   "score": 46,
+   "score": 42,
    "registrar": "bigshare",
-   "allotment": "2026-12-07"
+   "allotment": "2026-12-07",
+   "sub": {
+    "qib": 0.77,
+    "nii": 13.04,
+    "retail": 10.07,
+    "total": 8.06,
+    "retailShares": 9454500,
+    "minAppShares": 225,
+    "retailApps": null,
+    "asOf": "2026-12-02 16:59",
+    "final": false,
+    "source": "https://hdfcsky.com/news/monomark-engineering-india-ipo-subscription-status-day-1"
+   },
+   "allot": {
+    "chance": 9.9,
+    "oneIn": 10,
+    "basis": "estimate"
+   }
   },
   {
    "name": "Swara Baby Products",
@@ -271,9 +305,26 @@
    "listing": "2026-12-09",
    "band": "₹105 – ₹111",
    "hasReport": true,
-   "score": 26,
+   "score": 1,
    "registrar": "mufg",
-   "allotment": "2026-12-07"
+   "allotment": "2026-12-07",
+   "sub": {
+    "qib": 0.44,
+    "nii": 0.03,
+    "retail": 0.1,
+    "total": 0.18,
+    "retailShares": 25185811,
+    "minAppShares": 135,
+    "retailApps": null,
+    "asOf": "2026-12-02 17:55",
+    "final": false,
+    "source": "https://www.ipoji.com/ipo-subscription/swara-baby-products-ipo"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Vishwas Refoils & Consumer",
@@ -374,6 +425,24 @@
    "allotment": "2026-12-09"
   },
   {
+   "name": "Shree Balajee Tapes & Packaging",
+   "aka": [
+    "Shree Balajee Tapes",
+    "Shree Balaji Tapes",
+    "Balajee Tapes",
+    "Shri Balaji Tapes & Packaging"
+   ],
+   "board": "SME",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "band": "₹114",
+   "hasReport": false,
+   "score": null,
+   "registrar": "mas",
+   "allotment": "2026-12-09"
+  },
+  {
    "name": "Shreyas Fabtech",
    "aka": [
     "Shreyas Fab Tech",
@@ -390,6 +459,91 @@
    "score": 37,
    "registrar": "mufg",
    "allotment": "2026-12-10"
+  },
+  {
+   "name": "Gujarat Victory Forging",
+   "aka": [
+    "Gujarat Victory Forgings",
+    "Gujarat Victory",
+    "Victory Forging",
+    "GVFL",
+    "Gujarat Victory Forge"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹142 – ₹152",
+   "hasReport": true,
+   "score": 44,
+   "registrar": "kfin",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Yogiraj Powertech",
+   "aka": [
+    "Yogiraj Power Tech",
+    "Yogiraj Power",
+    "Yogiraj"
+   ],
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹81",
+   "hasReport": false,
+   "score": null,
+   "registrar": "integrated",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Cloud Interiors",
+   "aka": [
+    "Cloud Interior",
+    "Cloud Interiors IPO"
+   ],
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "band": "₹64 – ₹66",
+   "hasReport": false,
+   "score": null,
+   "registrar": "bigshare",
+   "allotment": "2026-12-10"
+  },
+  {
+   "name": "Mehta Hitech Industries",
+   "aka": [
+    "Mehta Hitech",
+    "Mehta Hi-tech",
+    "Mehta Hi Tech Industries",
+    "Mehta Cad Cam"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": "",
+   "hasReport": true,
+   "score": 57,
+   "registrar": "kfin"
+  },
+  {
+   "name": "Milestone Gears",
+   "aka": [
+    "Milestone Gear",
+    "Milestone Group",
+    "Milestone Gears IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": null,
+   "band": "",
+   "hasReport": true,
+   "score": 36,
+   "registrar": "kfin"
   },
   {
    "name": "Casagrand Premier Builder",

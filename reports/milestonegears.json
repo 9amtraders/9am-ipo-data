@@ -1,0 +1,492 @@
+{
+ "id": "milestonegears",
+ "name": "Milestone Gears",
+ "board": "Mainboard",
+ "sector": "Auto components (precision transmission gears)",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-08",
+ "close": "2026-12-10",
+ "listing": "2026-12-15",
+ "band": "",
+ "issueSizeCr": 975.0,
+ "freshCr": 800.0,
+ "ofsCr": 175.0,
+ "lotSize": null,
+ "summary": "Milestone Gears, incorporated in 1984, makes precision transmission components such as bull gears, rear axles and ring gears, mainly for tractor makers (74.2% of FY26 product sales), from nine plants in Punjab, Haryana and Himachal Pradesh. Revenue dipped slightly in FY25 and then rose 37% to ₹728.1 cr in FY26, with profit up 51.9% to ₹33.5 cr and the net margin improving to 4.6%. The ₹975 cr issue is ₹800 cr fresh and ₹175 cr offer for sale; ₹375 cr of the fresh money repays debt, and debt was about 2.8 times net worth in FY26. The top 10 customers give 92.4% of product revenue and one supplier provides 52.5% of purchases; the price band was not announced on the RHP, so the valuation checks could not be done.",
+ "score": 36,
+ "checksScore": 59,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 51.9% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 30,
+   "detail": "Peer P/E figures not found; scored from the P/E check."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 59,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 14,
+  "caution": 8,
+  "flag": 5,
+  "na": 6
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 67,
+   "detail": "3 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 76,
+   "detail": "3 of 5 checks passed · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 43,
+   "detail": "1 of 3 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 75,
+   "detail": "2 of 4 checks passed"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 83,
+   "detail": "2 of 3 checks passed"
+  },
+  {
+   "name": "Risk factors",
+   "score": 38,
+   "detail": "1 of 4 checks passed · 2 flags"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹533.3 cr (FY24) to ₹728.1 cr (FY26), a CAGR of about 16.8%.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "caution",
+   "finding": "Revenue dipped from ₹533.3 cr (FY24) to ₹530.2 cr (FY25), then rose to ₹728.1 cr (FY26).",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings of ₹473.7 cr vs net worth of ₹176.8 cr at June 2026 give debt to equity of about 2.68 (2.76 at FY26).",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "caution",
+   "finding": "Borrowings rose 40.1% (₹315.2 cr to ₹441.8 cr) while revenue rose 36.5% over FY24–FY26.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹104.1 cr, ₹126.3 cr, ₹160.2 cr (FY24–FY26).",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Operating cash flow was ₹38.6 cr in FY26, about 115% of the ₹33.5 cr profit.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax grew 51.9% in FY26, from ₹22.1 cr to ₹33.5 cr.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 1.26% (FY24) to 4.16% (FY25) and 4.60% (FY26).",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on net worth was 20.91% in FY26, up from 17.47% in FY25.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "caution",
+   "finding": "ROCE was 14.48% in FY26, up from 12.23% in FY25.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer margins were not given in the RHP peer table or found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced, so the post-issue P/E can't be compared with the 81.2x peer median.",
+   "source": ""
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced, so post-issue price to book can't be computed.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced and peer market cap to sales figures were not found.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "The RHP says no equity shares were issued in the year before the RHP and no promoter or selling shareholder acquired shares in that year.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Promoter and promoter group hold 91.66% before the issue; the post-issue figure depends on the price band, which was not announced.",
+   "source": ""
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "The RHP states none of the promoters' equity shares are pledged.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "caution",
+   "finding": "FY26 related-party transactions total about ₹16.8 cr (about 2.3% of revenue), but related-party conflicts are called out as a risk factor.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "Two tax proceedings worth ₹1.4 cr are pending against the promoters, and an ROC CSR penalty on the company and promoters was upheld in October 2026.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The offer for sale is ₹175 cr, or 17.9% of the ₹975 cr issue.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The price band was not announced, so the post-issue market cap is not known.",
+   "source": ""
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "Selling shareholders' average cost is ₹0.01–0.02 per share (or negligible), far below 1/10 of any price above the ₹2 face value.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "caution",
+   "finding": "₹317.9 cr, or 39.7% of the ₹800 cr fresh issue, funds a new greenfield plant at Baddi, Himachal Pradesh.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "caution",
+   "finding": "₹375 cr, or 46.9% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "General corporate purposes are not fixed, but with offer expenses they can be at most ₹107.1 cr, or 13.4% of gross proceeds.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The loans to be repaid are from HDFC Bank, SBI, EXIM Bank and YES Bank, and the RHP says no net proceeds go to promoters or group companies.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Outstanding litigation against the company totals ₹3.9 cr, about 2.2% of the ₹176.8 cr net worth.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "No criminal cases are pending against the company, promoters or directors, but the ROC imposed a minor CSR penalty of ₹12.7 lakh on the company and ₹0.6 lakh each on the promoters.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹4.3 cr at June 2026, 2.45% of net worth.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The top 10 customers gave 92.43% of FY26 product revenue (largest, Mahindra & Mahindra, 16.98%).",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "One supplier, Jayaswal Neco Industries, accounted for 52.54% of FY26 purchases.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Incorporated on April 27, 1984, so it has more than 40 years of history.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Audit reports carry an emphasis of matter on the change from IGAAP to Ind AS; there are no qualifications.",
+   "source": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  }
+ ],
+ "peers": [
+  "Bharat Forge",
+  "Sona BLW Precision Forgings",
+  "Happy Forgings",
+  "Ramkrishna Forgings"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   16.8,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   4.6,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   20.91,
+   [
+    7.5,
+    13.2,
+    15.2,
+    2.75
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   14.48,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   2.76,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   null,
+   [
+    81.15,
+    89.21,
+    58.78,
+    198.16
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   null,
+   [
+    9.17,
+    9.32,
+    8.32,
+    4.32
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf",
+   "title": "Milestone Gears Red Herring Prospectus (December 2026)"
+  },
+  {
+   "url": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Abridged-Prospectus.pdf",
+   "title": "Milestone Gears Abridged Prospectus"
+  },
+  {
+   "url": "https://milestonegroup.co.in/ipo-disclosures/",
+   "title": "Milestone Gears IPO disclosures page"
+  },
+  {
+   "url": "https://www.feedzop.com/en-us/news/business-and-economy/milestone-gears-ipo-rs-975-cr-launching-dec-8",
+   "title": "Milestone Gears IPO: Rs 975 Cr launching Dec 8 — Feedzop"
+  },
+  {
+   "url": "https://ipo-trend.com/ipo/milestone-gears-ipo/milestonegears/ipo-details",
+   "title": "Milestone Gears IPO details — IPO Trend"
+  },
+  {
+   "url": "https://www.a2zipo.com/ipo/milestone-gears-ipo/2019",
+   "title": "Milestone Gears IPO dates — A2Z IPO"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+   "title": "Milestone Gears IPO — Chittorgarh"
+  },
+  {
+   "url": "https://zerodha.com/ipo/448825/milestone-gears-limited/",
+   "title": "Milestone Gears IPO — Zerodha"
+  },
+  {
+   "url": "https://ipowatch.in/milestone-gears-ipo/",
+   "title": "Milestone Gears IPO — IPO Watch"
+  }
+ ],
+ "generatedAt": "2026-12-03T08:00:00+05:30"
+}
