@@ -40,6 +40,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
            "Accept": "*/*", "Referer": "https://www.nseindia.com/"}
 BHAV_URL = "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_{d:%Y%m%d}_F_0000.csv.zip"
 INDEX_URL = "https://nsearchives.nseindia.com/content/indices/ind_close_all_{d:%d%m%Y}.csv"
+WK52_URL = "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_{d:%d%m%Y}.csv"
 
 # ---------- who counts as an HNI (same rules as the "Chasing HNIs" book) ----------
 ENT = (r"\b(LIMITED|LTD|LLP|PVT|PRIVATE|FUND|FUNDS|CAPITAL|SECURITIES|SECURITY|BROKING|BROKERS|TRUST|BANK|INSURANCE|ASSET|ASSETS|"
@@ -153,6 +154,70 @@ def latest_bhav(today):
     return None, {}
 
 
+_BH, _WK = {}, {}
+
+
+def bhav_on(d, back=6):
+    """Closes on trading day d (or the nearest earlier one), cached for this run."""
+    for k in range(back):
+        x = d - dt.timedelta(days=k)
+        if x.weekday() >= 5: continue
+        if x in _BH:
+            if _BH[x]: return _BH[x]
+            continue
+        raw = fetch(BHAV_URL.format(d=x), tries=1); out = {}
+        if raw:
+            try:
+                z = zipfile.ZipFile(io.BytesIO(raw)); txt = z.read(z.namelist()[0]).decode("utf-8", "ignore")
+                for r in csv.DictReader(io.StringIO(txt)):
+                    sy, sr = (r.get("TckrSymb") or "").strip(), (r.get("SctySrs") or "").strip()
+                    if sy and sr in ("EQ", "BE", "BZ", "SM", "ST", "SZ") and sy not in out:
+                        try: out[sy] = float(r["ClsPric"])
+                        except Exception: pass
+            except Exception: out = {}
+        _BH[x] = out
+        if out: return out
+    return {}
+
+
+def wk52_on(d, back=6):
+    """52-week highs (NSE file, adjusted for corporate actions) on day d or the nearest earlier one."""
+    for k in range(back):
+        x = d - dt.timedelta(days=k)
+        if x.weekday() >= 5: continue
+        if x in _WK:
+            if _WK[x]: return _WK[x]
+            continue
+        raw = fetch(WK52_URL.format(d=x), tries=1); out = {}
+        if raw:
+            lines = raw.decode("utf-8", "ignore").splitlines()
+            h = next((i for i, l in enumerate(lines) if "SYMBOL" in l.upper()), None)
+            if h is not None:
+                for r in csv.DictReader(io.StringIO("\n".join(lines[h:]))):
+                    r = {kk.strip().upper(): (vv or "").strip() for kk, vv in r.items() if kk}
+                    hi = next((r[c] for c in r if "52" in c and "HIGH" in c and "DATE" not in c), None)
+                    try: out[r["SYMBOL"]] = float(hi)
+                    except Exception: pass
+        _WK[x] = out
+        if out: return out
+    return {}
+
+
+COMMON = set("""KUMAR BHAI BHAIYA BEN BEHEN DEVI HUF SHAH PATEL MEHTA JAIN GUPTA AGARWAL AGGARWAL AGRAWAL SHARMA SINGH VERMA
+ KHANNA KAPOOR DOSHI DESAI PAREKH PARIKH SHETH GANDHI MODI JOSHI REDDY RAO NAIR IYER MITTAL GOYAL GOEL BANSAL JINDAL
+ LIMITED INDIA INDUSTRIES ENTERPRISES""".split())
+KNOWN_PAIRS = [(r"SIDDHARTHA YOG", r"DODONA"), (r"JHUNJHUNWALA", r"RARE "), (r"DAMANI", r"DERIVE"), (r"GEHLAUT", r"GEHLAUT")]
+
+
+def words(x): return {w for w in re.sub(r"[^A-Z ]", " ", x.upper()).split() if len(w) >= 4 and w not in COMMON}
+
+
+def related(a, b):
+    """Same family or own firm on both sides of a deal (a guess from names)."""
+    if any(re.search(p, a) and re.search(q, b) or re.search(p, b) and re.search(q, a) for p, q in KNOWN_PAIRS): return True
+    return bool(words(a) & words(b))
+
+
 def backfill_index(idx, today):
     have = {d for d, _ in idx}
     added = 0
@@ -179,6 +244,8 @@ def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {"closes": {}, "factors": {}}
     closes, factors = state["closes"], state.setdefault("factors", {})
     turnover = state.get("turnover", {})
+    tvh = state.setdefault("tvh", {})        # last 20 days of traded value per stock (Rs lakh)
+    ctx = state.setdefault("ctx", {})        # price context of each recent deal, worked out once
 
     # 1) ledger
     rows = []
@@ -208,7 +275,11 @@ def main():
     if bhav:
         syms = {r["s"] for r in rows}
         for s, (c, tv) in bhav.items():
-            if s not in syms: continue
+            if s not in syms:
+                if tv is not None:   # keep traded value for every stock, so new names get a liquidity reading
+                    h = [x for x in tvh.get(s, []) if x[0] != bdate] + [[bdate, round(tv / 1e5, 1)]]
+                    tvh[s] = h[-20:]
+                continue
             if s in closes and closes[s][0] < bdate and closes[s][1] > 0:
                 ratio = c / closes[s][1]
                 gap = (dt.date.fromisoformat(bdate) - dt.date.fromisoformat(closes[s][0])).days
@@ -219,7 +290,10 @@ def main():
                         factors.setdefault(s, []).append([bdate, f]); print(f"  split/bonus detected: {s} x{f:.3f}")
             if not closes.get(s) or closes[s][0] <= bdate:
                 closes[s] = [bdate, round(c, 2)]
-            if tv is not None: turnover[s] = round(tv / 1e5, 1)   # Rs lakh traded that day
+            if tv is not None:
+                turnover[s] = round(tv / 1e5, 1)   # Rs lakh traded that day
+                h = [x for x in tvh.get(s, []) if x[0] != bdate] + [[bdate, turnover[s]]]
+                tvh[s] = h[-20:]
         print(f"prices: {bdate}, {sum(1 for s in syms if s in bhav)} ledger stocks priced")
 
     # 3) benchmark
@@ -319,11 +393,49 @@ def main():
         n = closes.get(s, [None, None])[1]
         return round((n / p - 1) * 100, 1) if n and p else None
 
+    def liqm(s):
+        h = sorted(x[1] for x in tvh.get(s, []))
+        return h[len(h) // 2] if h else turnover.get(s)
+
+    # every deal on the same day and stock (all kinds of clients), to show who was on the other side
+    allday = defaultdict(list)
+    if DEALS.exists():
+        for x in json.loads(DEALS.read_text()).get("deals", []):
+            allday[(x["d"], x["s"])].append((clean(x.get("c", "")), int(x["b"]), float(x["q"])))
+    # each person's earlier investment buys per stock, for "nth buy" and "their record in this stock"
+    buys_ks = defaultdict(list)
+    for r in rows:
+        if r["b"] and not r["i"]: buys_ks[(r["k"], r["s"])].append(r)
+
+    def context(r):
+        key = r["d"] + "|" + r["s"]
+        if key in ctx or offline: return ctx.get(key)
+        d = dt.date.fromisoformat(r["d"])
+        c0 = bhav_on(d).get(r["s"]); c3 = bhav_on(d - dt.timedelta(days=91)).get(r["s"]); hi = wk52_on(d).get(r["s"])
+        r3 = round((c0 / c3 - 1) * 100, 1) if (c0 and c3) else None
+        if r3 is not None and r3 < -40 and any(abs((c0 / c3) / f - 1) < 0.04 for f in FACT): r3 = None   # split in between
+        h52 = round((c0 / hi - 1) * 100, 1) if (c0 and hi and hi >= c0 * 0.98) else None
+        ctx[key] = [r3, h52] if (c0 and (r3 is not None or h52 is not None)) else None
+        return ctx[key]
+
     def card(r):
         k = r["k"]; P = people[k]
-        return dict(d=r["d"], s=r["s"], n=r["n"], id=ids[k], nm=name_of[k], tr=P["tier"], hit=P["hit"], b=r["b"], q=int(r["q"]),
-                    p=r["p"], v=round(r["v"] / CR, 2), t=r["t"], i=r["i"], now=closes.get(r["s"], [None, None])[1],
-                    ch=chg(r["s"], r["ap"]), liq=turnover.get(r["s"]))
+        o = dict(d=r["d"], s=r["s"], n=r["n"], id=ids[k], nm=name_of[k], tr=P["tier"], hit=P["hit"], b=r["b"], q=int(r["q"]),
+                 p=r["p"], v=round(r["v"] / CR, 2), t=r["t"], i=r["i"], now=closes.get(r["s"], [None, None])[1],
+                 ch=chg(r["s"], r["ap"]), liq=liqm(r["s"]))
+        other = sorted((x for x in allday.get((r["d"], r["s"]), []) if x[1] != r["b"] and pkey(x[0]) != k), key=lambda x: -x[2])
+        if other:
+            o["cp"] = [[nice(c) if c.isupper() else c, int(q), 1 if related(r["c"], c) else 0] for c, _, q in other[:2]]
+            o["tx"] = 1 if any(x[2] for x in o["cp"]) else 0
+        if words(r["c"]) & words(r["n"]): o["pr"] = 1          # name matches the company: possibly the promoter family
+        prev = [b for b in buys_ks.get((k, r["s"]), []) if b["d"] < r["d"]]
+        if r["b"] and not r["i"]: o["nth"] = len(prev) + 1
+        if prev:
+            q = sum(b["aq"] for b in prev); avg = sum(b["v"] for b in prev) / q if q else None
+            o["prev"] = [len(prev), prev[0]["d"][:4], round(avg, 2) if avg else None, chg(r["s"], avg) if avg else None]
+        c = context(r)
+        if c: o["ctx"] = c
+        return o
     recent = [card(r) for r in sorted(rec, key=lambda r: (r["d"], r["v"]), reverse=True)]
 
     holders = defaultdict(list)
@@ -358,10 +470,11 @@ def main():
 
     def best_tier_pick():
         for tiers in ((1,), (2,)):
-            c = [r for r in rb if tier_of(r["k"]) in tiers]
-            if c:
-                r = max(c, key=lambda r: (r["d"], r["v"]))
-                o = card(r); o.update(stock_brief(r["s"])); o["n"] = r["n"]; return o
+            c = sorted((r for r in rb if tier_of(r["k"]) in tiers), key=lambda r: (r["d"], r["v"]), reverse=True)
+            for r in c:
+                o = card(r)
+                if o.get("tx"): continue          # skip family / own-firm transfers
+                b_ = stock_brief(r["s"]); b_.pop("liq", None); o.update(b_); o["n"] = r["n"]; return o
         return None
     spot = dict(tier=best_tier_pick(),
                 crowd=crowd_out[0] if crowd_out else None,
@@ -411,14 +524,16 @@ def main():
     # names.json carries every person's grade (changes daily with prices); shards above only change when deals do
     names = sorted(([ids[k], name_of[k], P["tier"], P["hit"], P["ret"], P["idx"], P["invested"], P["stocks"], P["priced"]]
                     for k, P in people.items() if not NOTPERSON.search(k)), key=lambda x: (x[2], x[1]))
-    prices = {s: [closes[s][1], turnover.get(s)] for s in stockname if s in closes}
+    prices = {s: [closes[s][1], liqm(s)] for s in stockname if s in closes}
     (HD / "prices.json").write_text(json.dumps(dict(date=bdate or "", p=prices), separators=(",", ":")))
     (HD / "names.json").write_text(json.dumps(names, ensure_ascii=False, separators=(",", ":")))
     (HD / "radar.json").write_text(json.dumps(radar, ensure_ascii=False, separators=(",", ":")))
     with open(LEDGER, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz, io.TextIOWrapper(gz, newline="") as f:
         w = csv.writer(f); w.writerow(["d", "s", "n", "c", "b", "q", "p", "t", "f"])
         for r in rows: w.writerow([r["d"], r["s"], r["n"], r["c"], r["b"], int(r["q"]), r["p"], r["t"], r["f"]])
-    state["closes"], state["factors"], state["turnover"] = closes, factors, turnover
+    keep = {c["d"] + "|" + c["s"] for c in recent}
+    state["ctx"] = {k: v for k, v in ctx.items() if k in keep}
+    state["closes"], state["factors"], state["turnover"], state["tvh"] = closes, factors, turnover, tvh
     STATE.write_text(json.dumps(state, separators=(",", ":")))
     print(f"radar: {len(recent)} recent deals, tiers {dict(tcount)}, {len(psh)} people shards, {len(ssh)} stock shards")
 

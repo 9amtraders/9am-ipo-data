@@ -112,6 +112,19 @@
 #hr9 table.t tr.cl{cursor:pointer}#hr9 table.t tr.cl:hover td{background:var(--card)}
 #hr9 .foot{margin-top:26px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:14px}
 #hr9 .ld{padding:40px;text-align:center;color:var(--mut)}
+#hr9 .bdg{font-size:10.5px;font-weight:900;letter-spacing:.03em;padding:2px 7px;border-radius:6px;white-space:nowrap}
+#hr9 .bdg.rep{background:rgba(94,231,255,.14);color:#5ee7ff}#hr9 .bdg.pro{background:rgba(255,194,75,.14);color:var(--gold)}#hr9 .bdg.tx{background:rgba(255,77,94,.16);color:var(--red)}
+#hr9 .lq{font-size:11px;font-weight:800;border-radius:6px;padding:2px 6px;white-space:nowrap}
+#hr9 .lq.ok{background:rgba(31,209,139,.12);color:var(--grn)}#hr9 .lq.thin{background:rgba(255,194,75,.12);color:var(--gold)}#hr9 .lq.bad{background:rgba(255,77,94,.14);color:var(--red)}
+#hr9 .ex{font-size:12px;color:#aab4d6;margin-top:5px;display:flex;flex-direction:column;gap:2px}
+#hr9 .ex b{color:var(--txt);font-weight:700}
+#hr9 .deal.txd{opacity:.62}
+#hr9 .deal.wt{box-shadow:0 0 0 2px var(--gold) inset}
+#hr9 .star{background:none;border:1px solid var(--line);color:var(--mut);border-radius:9px;padding:5px 10px;font-weight:800;font-size:13px}
+#hr9 .star.on{color:#0a1128;background:var(--gold);border-color:var(--gold)}
+#hr9 .wl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-2px 0 10px;font-size:12.5px}
+#hr9 .wl .chip{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--txt);cursor:pointer}
+#hr9 .tv{width:100%;height:300px;border:0;border-radius:12px;margin:4px 0 12px;background:var(--card)}
 @media(max-width:900px){#hr9 .grid{grid-template-columns:1fr}#hr9 .spots{grid-template-columns:1fr}}
 @media(max-width:560px){#hr9{padding:18px 12px}#hr9 .deal{grid-template-columns:auto minmax(0,1fr)}#hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}#hr9 .stats{grid-template-columns:1fr 1fr}}
 </style>
@@ -134,12 +147,18 @@
      <div class="seg" id="hr9-win"><button data-v="1" class="on">Latest day</button><button data-v="7">7 days</button><button data-v="30">30 days</button></div>
      <div class="seg" id="hr9-side"><button data-v="b" class="on">Buys</button><button data-v="s">Sells</button><button data-v="a">All</button></div>
      <label class="tog"><input type="checkbox" id="hr9-intra" checked> Hide same-day trades</label>
+     <label class="tog" title="Only stocks that trade ₹1 crore or more a day — ones you could actually buy and sell"><input type="checkbox" id="hr9-liq"> Tradable only</label>
+     <label class="tog"><input type="checkbox" id="hr9-wo"> ★ My watchlist</label>
     </div></div>
+   <div class="wl" id="hr9-wl"></div>
    <div id="hr9-deals"></div>
   </div>
   <div>
    <div class="panel">
     <div class="acc"><button data-acc="held">Held by top HNIs <span>tap to open ▾</span></button><div id="hr9-held" hidden></div></div>
+   </div>
+   <div class="panel" style="margin-top:14px">
+    <div class="acc"><button data-acc="exits">Top-tier HNIs selling <span>tap to open ▾</span></button><div id="hr9-exits" hidden></div></div>
    </div>
    <div class="panel" style="margin-top:14px">
     <div class="acc"><button data-acc="crowd">Bought by many HNIs lately <span>tap to open ▾</span></button><div id="hr9-crowd" hidden></div></div>
@@ -155,7 +174,10 @@
 var BASE=window.HR9_BASE||"https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/smartmoney/hni/";
 var BASE2="https://cdn.jsdelivr.net/gh/9amtraders/9am-ipo-data@main/smartmoney/hni/";
 var $=function(id){return document.getElementById(id)}, R=null, NAMES=null, NM={}, PX={}, cache={}, stack=[];
-var st={win:1,side:"b",intra:true,tier:0,shown:14};
+var st={win:1,side:"b",intra:true,liq:false,wo:false,tier:0,shown:14};
+var W=(function(){try{return JSON.parse(localStorage.getItem("hr9w"))||{h:{},s:{}}}catch(e){return {h:{},s:{}}}})();
+function saveW(){try{localStorage.setItem("hr9w",JSON.stringify(W))}catch(e){}}
+function watched(x){return !!(W.h[x.id]||W.s[x.s])}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function get(path){
   if(cache[path])return cache[path];
@@ -180,6 +202,18 @@ function dfmt(d){var p=d.split("-");return p[2]+" "+["Jan","Feb","Mar","Apr","Ma
 function hit(h,tr){return (h==null||tr==5)?'<span class="mut">· not graded yet</span>':'<span class="mut" title="Share of their past stocks that made money. Not a prediction.">· won '+h+'% of past bets</span>'}
 function thin(l){return (l!=null&&l<100)?'<span class="warn" title="Less than ₹1 crore traded on the last day — hard to buy or sell">THIN ₹'+(l<1?"<1":Math.round(l))+'L/day</span>':''}
 function stkBtn(s,n,small){return '<button class="stk" data-stk="'+esc(s)+'" style="background:'+stkBg(s)+'">'+esc(s.length>11?s.slice(0,10)+"…":s)+(small?'':'<small>'+esc((n||"").slice(0,14))+'</small>')+'</button>'}
+function lq(l){if(l==null)return '';var t=l>=100?"₹"+(l/100>=10?Math.round(l/100):(l/100).toFixed(1))+" Cr/day":"₹"+(l<1?"<1":Math.round(l))+" L/day";
+  return '<span class="lq '+(l>=100?"ok":l>=10?"thin":"bad")+'" title="Typical value traded per day lately. Under ₹1 crore a day is hard to buy and sell.">'+t+(l>=100?'':l>=10?' · thin':' · very thin')+'</span>'}
+function badges(x){var h='';
+  if(x.tx)h+='<span class="bdg tx" title="The other side looks like the same family or the buyer\'s own firm — money moving pockets, not a new bet">FAMILY / OWN-FIRM?</span> ';
+  if(x.nth>=2)h+='<span class="bdg rep" title="They bought this stock before — repeat buys did better in our 10-year study">'+(x.nth==2?"2ND":x.nth==3?"3RD":x.nth+"TH")+' BUY</span> ';
+  if(x.pr)h+='<span class="bdg pro" title="Their name matches the company name — may be the promoter family">PROMOTER?</span> ';
+  return h}
+function extra(x){var a=[];
+  if(x.ctx){var c=x.ctx;a.push('Before the deal: '+(c[0]!=null?'3-month move <b>'+(c[0]>0?"+":"")+Math.round(c[0])+'%</b>':'')+(c[0]!=null&&c[1]!=null?' · ':'')+(c[1]!=null?(c[1]>-1?'<b>at its 52-week high</b>':'<b>'+Math.abs(Math.round(c[1]))+'%</b> below 52-week high'):''))}
+  if(x.prev){var p=x.prev;a.push('Earlier in this stock: '+p[0]+' buy'+(p[0]>1?'s':'')+' since '+p[1]+(p[2]?', avg '+rs(p[2]):'')+(p[3]!=null?' → now '+pc(p[3],1):''))}
+  if(x.cp&&x.cp.length)a.push('Other side: '+x.cp.map(function(c){return '<b>'+esc(c[0])+'</b> ('+qty(c[1])+')'+(c[2]?' <span class="r">related?</span>':'')}).join(', '));
+  return a.length?'<div class="ex">'+a.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>':''}
 function hnBtn(id,nm){return '<button class="hn" data-hni="'+esc(id)+'">'+esc(nm)+'</button>'}
 function start(r){
   R=r;
@@ -189,7 +223,7 @@ function start(r){
   renderSpots();renderDeals();renderRight();
   $("hr9-foot").innerHTML="<b>How tiers work.</b> Every individual (HNI) in NSE bulk &amp; block deals since "+dfmt(r.since)+" — "+r.deals.toLocaleString("en-IN")+" deals, "+r.hnis.toLocaleString("en-IN")+" people. HNIs with 3+ priced stocks and ₹5 crore+ put in are graded on profit booked plus shares still held at today's price, against the same money in the Nifty 500 on the same dates. "+
    Object.keys(r.tiers).map(function(t){return tc(t)+" "+esc(r.tiers[t][2])}).join(" · ")+
-   ".<br><br>Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
+   ".<br><br>Badges: “2nd buy” = they bought this stock before (repeat buys did better in our 10-year study); “Promoter?” = their name matches the company; “Family / own-firm?” = the other side of the deal looks related, so it may be money moving pockets. Liquidity = typical value traded per day over the last 20 sessions; under ₹1 crore a day is hard to follow. Charts by TradingView. Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
 }
 function spotHtml(cls,lab,o,body){
   if(!o)return '<div class="spot '+cls+'"><div class="lab">'+lab+'</div><div class="sym">—</div><div class="nm">Nothing this month yet</div></div>';
@@ -207,29 +241,34 @@ function filtered(){
   return R.recent.filter(function(x){
     if(st.win==1?x.d!==d0:x.d<lims)return false;
     if(st.side=="b"&&!x.b)return false;if(st.side=="s"&&x.b)return false;
-    if(st.intra&&x.i)return false;if(st.tier&&x.tr!=st.tier)return false;return true});
+    if(st.intra&&x.i)return false;if(st.tier&&x.tr!=st.tier)return false;
+    if(st.liq&&!(x.liq>=100))return false;if(st.wo&&!watched(x))return false;return true});
 }
 function renderDeals(){
   var L=filtered(),h="",last="";
   L.sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:(a.tr-b.tr)||(b.v-a.v)});
   L.slice(0,st.shown).forEach(function(x){
     if(x.d!==last){h+='<div class="day">'+dfmt(x.d)+'</div>';last=x.d}
-    h+='<div class="deal '+(x.b?"buy":"sell")+'">'+stkBtn(x.s,x.n)+
-     '<div><div class="who2">'+hnBtn(x.id,x.nm)+tc(x.tr)+'</div>'+
-     '<div class="meta"><span class="side '+(x.b?"b":"s")+'">'+(x.b?"BUY":"SELL")+'</span> '+qty(x.q)+' @ '+rs(x.p)+' · '+x.t.toLowerCase()+(x.i?' · same-day trade':'')+' '+hit(x.hit,x.tr)+' '+thin(x.liq)+'</div></div>'+
+    h+='<div class="deal '+(x.b?"buy":"sell")+(x.tx?" txd":"")+(watched(x)?" wt":"")+'">'+stkBtn(x.s,x.n)+
+     '<div><div class="who2">'+hnBtn(x.id,x.nm)+tc(x.tr)+badges(x)+'</div>'+
+     '<div class="meta"><span class="side '+(x.b?"b":"s")+'">'+(x.b?"BUY":"SELL")+'</span> '+qty(x.q)+' @ '+rs(x.p)+' · '+x.t.toLowerCase()+(x.i?' · same-day trade':'')+' '+hit(x.hit,x.tr)+' '+lq(x.liq)+'</div>'+extra(x)+'</div>'+
      '<div class="amt"><div class="v">'+cr(x.v)+'</div><div class="c">'+(x.ch!=null?'since '+pc(x.ch,1):'')+'</div></div></div>';
   });
   if(!L.length)h='<div class="empty">No deals match these filters.</div>';
   if(L.length>st.shown)h+='<button class="more" data-more="1">Show '+Math.min(20,L.length-st.shown)+' more of '+L.length+'</button>';
   $("hr9-deals").innerHTML=h;
+  var wh=Object.keys(W.h),ws=Object.keys(W.s);
+  $("hr9-wl").innerHTML=(wh.length||ws.length)?'<span class="mut">★ Watching:</span>'+wh.map(function(id){return '<span class="chip" data-hni="'+esc(id)+'">'+esc(W.h[id])+'</span>'}).join("")+ws.map(function(sy){return '<span class="chip" data-stk="'+esc(sy)+'">'+esc(sy)+'</span>'}).join(""):'<span class="mut" style="font-size:12px">Tip: tap ★ Watch inside any HNI or stock to follow it here. Saved on this device only.</span>';
 }
 function liRow(o,extra){
   return '<div class="li" data-stk="'+esc(o.s)+'"><div class="mini" style="background:'+stkBg(o.s)+'">'+esc(o.s.slice(0,9))+'</div><div class="b1"><div class="t">'+esc(o.n)+'</div><div class="s">'+extra+'</div></div><div class="x">'+pc(o.hch)+'<div class="s" style="font-weight:600">vs their cost</div></div></div>';
 }
 function renderRight(){
   var mx=Math.max.apply(null,R.held.map(function(o){return o.holders}).concat([1]));
-  $("hr9-held").innerHTML=R.held.slice(0,15).map(function(o){return liRow(o,o.holders+' holding · '+o.t12+' top-tier · avg '+rs(o.avg)+' '+thin(o.liq)+'<div class="bar"><i style="width:'+Math.round(o.holders/mx*100)+'%"></i></div>')}).join("")||'<div class="empty">Nothing yet</div>';
-  $("hr9-crowd").innerHTML=R.crowd.slice(0,15).map(function(o){return liRow(o,o.buyers+' HNIs bought · '+cr(o.val)+' · last '+dfmt(o.last)+' '+thin(o.liq))}).join("")||'<div class="empty">Nothing yet</div>';
+  $("hr9-held").innerHTML=R.held.slice(0,15).map(function(o){return liRow(o,o.holders+' holding · '+o.t12+' top-tier · avg '+rs(o.avg)+' '+lq(o.liq)+'<div class="bar"><i style="width:'+Math.round(o.holders/mx*100)+'%"></i></div>')}).join("")||'<div class="empty">Nothing yet</div>';
+  var ex=R.recent.filter(function(x){return !x.b&&!x.i&&x.tr<=2&&!x.tx});
+  $("hr9-exits").innerHTML=ex.slice(0,15).map(function(x){return '<div class="li" data-stk="'+esc(x.s)+'"><div class="mini" style="background:'+stkBg(x.s)+'">'+esc(x.s.slice(0,9))+'</div><div class="b1"><div class="t">'+tc(x.tr)+' '+esc(x.nm)+'</div><div class="s">sold '+cr(x.v)+' of '+esc(x.n)+' · '+dfmt(x.d)+'</div></div><div class="x">'+rs(x.p)+'<div class="s" style="font-weight:600">'+(x.ch!=null?'since '+pc(x.ch):'')+'</div></div></div>'}).join("")||'<div class="empty">No Tier 1–2 HNI sold in the last 30 days.</div>';
+  $("hr9-crowd").innerHTML=R.crowd.slice(0,15).map(function(o){return liRow(o,o.buyers+' HNIs bought · '+cr(o.val)+' · last '+dfmt(o.last)+' '+lq(o.liq))}).join("")||'<div class="empty">Nothing yet</div>';
 }
 /* drawer: a small history of views so "Back" works */
 var cur=null;
@@ -248,7 +287,7 @@ function showHni(id){
   Promise.all([get("people/"+shard(id)+".json"),names()]).then(function(a){
     var p=a[0][id];if(!p)throw 0;var g=NM[id]||[id,p.nm,5,null,null,null,0,0,0];
     var tier=g[2],tl=R.tiers[tier];
-    var h='<div>'+tc(tier)+' <span class="mut" style="font-size:13px;font-weight:700">'+esc(tl[1])+'</span></div><div class="dh">'+esc(p.nm)+'</div>'+
+    var h='<div style="display:flex;gap:8px;align-items:center">'+tc(tier)+' <span class="mut" style="font-size:13px;font-weight:700">'+esc(tl[1])+'</span> <button class="star'+(W.h[id]?" on":"")+'" data-wh="'+esc(id)+'" data-nm="'+esc(p.nm)+'">'+(W.h[id]?"★ Watching":"☆ Watch")+'</button></div><div class="dh">'+esc(p.nm)+'</div>'+
      '<div class="mut" style="font-size:13px">'+p.n+' deals since '+dfmt(p.first)+' · last '+dfmt(p.last)+(p.intra?' · '+p.intra+' were same-day trades':'')+'</div>'+
      '<div class="stats"><div class="st"><div class="l">Won</div><div class="v">'+(g[3]==null?"–":g[3]+"%")+'</div><div class="mut" style="font-size:11px">of '+g[8]+' priced stocks</div></div>'+
      '<div class="st"><div class="l">Their return</div><div class="v">'+pc(g[4],1)+'</div><div class="mut" style="font-size:11px">Nifty 500 same money '+pc(g[5])+'</div></div>'+
@@ -268,8 +307,9 @@ function showStock(s){
   get("stocks/"+shard(s)+".json").then(function(D){
     var o=D[s];if(!o)throw 0;o.now=pxNow(s);o.liq=pxLiq(s);
     var hs=o.holders,t12=hs.filter(function(x){return x.tr<=2}).length,cost=0,q=0;hs.forEach(function(x){if(x.avg){cost+=x.avg*x.sh;q+=x.sh}});var avg=q?cost/q:null;
-    var h='<div class="stk" style="background:'+stkBg(s)+';display:inline-flex;height:40px;cursor:default">'+esc(s)+'</div><div class="dh" style="margin-top:8px">'+esc(o.n)+'</div>'+
-     '<div class="mut" style="font-size:13px">Last close '+rs(o.now)+' '+thin(o.liq)+'</div>'+
+    var h='<div style="display:flex;gap:8px;align-items:center"><div class="stk" style="background:'+stkBg(s)+';display:inline-flex;height:40px;cursor:default">'+esc(s)+'</div><button class="star'+(W.s[s]?" on":"")+'" data-ws="'+esc(s)+'" data-nm="'+esc(o.n)+'">'+(W.s[s]?"★ Watching":"☆ Watch")+'</button></div><div class="dh" style="margin-top:8px">'+esc(o.n)+'</div>'+
+     '<div class="mut" style="font-size:13px">Last close '+rs(o.now)+' '+lq(o.liq)+'</div>'+
+     '<iframe class="tv" loading="lazy" title="'+esc(s)+' chart" src="https://s.tradingview.com/widgetembed/?symbol=NSE%3A'+encodeURIComponent(s)+'&interval=D&range=12M&style=3&theme=dark&timezone=Asia%2FKolkata&hidesidetoolbar=1&hidetoptoolbar=1&symboledit=0&saveimage=0&withdateranges=1&hideideas=1&locale=en"></iframe>'+
      '<div class="stats"><div class="st"><div class="l">Still holding</div><div class="v">'+hs.length+'</div><div class="mut" style="font-size:11px">'+t12+' are Tier 1–2</div></div>'+
      '<div class="st"><div class="l">Their avg cost</div><div class="v">'+rs(avg)+'</div><div class="mut" style="font-size:11px">now '+pc(avg&&o.now?(o.now/avg-1)*100:null)+'</div></div>'+
      '<div class="st"><div class="l">Ever bought</div><div class="v">'+o.buyers+'</div><div class="mut" style="font-size:11px">'+o.sellers+' HNIs sold</div></div></div>'+
@@ -294,9 +334,10 @@ function doSearch(q){
 /* events */
 var root=$("hr9");
 root.addEventListener("click",function(e){
-  var t=e.target.closest("[data-stk],[data-hni],[data-tier],[data-more],[data-close],[data-back],[data-tab],[data-acc],#hr9-win button,#hr9-side button");if(!t)return;
+  var t=e.target.closest("[data-wh],[data-ws],[data-stk],[data-hni],[data-tier],[data-more],[data-close],[data-back],[data-tab],[data-acc],#hr9-win button,#hr9-side button");if(!t)return;
   if(t.closest(".sres"))$("hr9-sr").style.display="none";
   if(t.dataset.close){closeDr();return}
+  if(t.dataset.wh||t.dataset.ws){var m=t.dataset.wh?W.h:W.s,k=t.dataset.wh||t.dataset.ws;if(m[k])delete m[k];else m[k]=t.dataset.nm;saveW();t.classList.toggle("on",!!m[k]);t.textContent=m[k]?"★ Watching":"☆ Watch";renderDeals();return}
   if(t.dataset.back){cur=stack.pop();show(cur);return}
   if(t.dataset.tab){var tab=$("hr9-tab");tab.innerHTML=t.dataset.tab=="pos"?tab._p:tab._d;t.parentNode.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b===t)});return}
   if(t.dataset.acc){var p=$("hr9-"+t.dataset.acc);p.hidden=!p.hidden;t.querySelector("span").textContent=p.hidden?"tap to open ▾":"tap to close ▴";return}
@@ -312,6 +353,8 @@ function setOn(b){b.parentNode.querySelectorAll("button").forEach(function(x){x.
 $("hr9-ov").addEventListener("click",closeDr);
 document.addEventListener("keydown",function(e){if(e.key=="Escape")closeDr()});
 $("hr9-intra").addEventListener("change",function(e){st.intra=e.target.checked;st.shown=14;renderDeals()});
+$("hr9-liq").addEventListener("change",function(e){st.liq=e.target.checked;st.shown=14;renderDeals()});
+$("hr9-wo").addEventListener("change",function(e){st.wo=e.target.checked;st.shown=14;renderDeals()});
 var tmr;$("hr9-q").addEventListener("input",function(e){clearTimeout(tmr);var v=e.target.value;tmr=setTimeout(function(){doSearch(v)},180)});
 document.addEventListener("click",function(e){if(!e.target.closest(".search"))$("hr9-sr").style.display="none"});
 Promise.all([get("radar.json"),get("prices.json").catch(function(){return {p:{}}})]).then(function(a){PX=a[1].p||{};start(a[0])}).catch(function(){$("hr9-spots").innerHTML='<div class="ld">The radar could not load right now. Please refresh in a minute.</div>'});
