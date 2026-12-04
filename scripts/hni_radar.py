@@ -304,8 +304,11 @@ def surveillance():
         if isinstance(o, dict):
             sym = o.get("symbol") or o.get("Symbol")
             if sym:
-                st_ = next((str(v) for k, v in o.items() if re.search(r"stage|survind|asmsurv|gsm", k, re.I) and v not in (None, "")), "")
-                st_ = re.sub(r"(?i)stage\s*", "", st_).strip()
+                st_ = ""
+                for kk, v in o.items():   # only a real stage value: 1-6 or I-VI, possibly written "Stage II"
+                    m = re.fullmatch(r"(?i)\s*(?:stage\s*)?([1-6]|i{1,3}|iv|vi?|v)\s*", str(v or ""))
+                    if m and re.search(r"stage|survind|asmsurv", kk, re.I):
+                        st_ = m.group(1).upper(); break
                 lab = kind + (" LT" if "long" in where.lower() else " ST" if "short" in where.lower() else "")
                 lab += (" Stage " + roman.get(st_, st_)) if st_ else ""
                 out.setdefault(str(sym).strip(), lab)
