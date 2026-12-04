@@ -1,145 +1,152 @@
 <!-- HNI Radar — 9AM Traders Academy (private tool page; set the WordPress page to noindex)
      Data: smartmoney/hni/*.json in 9amtraders/9am-ipo-data, rebuilt every weekday evening by scripts/hni_radar.py -->
-<div id="hr9">
+<div id="hr9" class="hr9">
 <style>
-#hr9{--bg:#0a1128;--bg2:#0f1a3d;--card:#131f45;--card2:#182756;--line:#25356a;--txt:#eef1fa;--mut:#8f9bc0;--red:#ff4d5e;--brand:#e3262f;--grn:#1fd18b;--gold:#ffc24b;
+.hr9{--bg:#0a1128;--bg2:#0f1a3d;--card:#131f45;--card2:#182756;--line:#25356a;--txt:#eef1fa;--mut:#8f9bc0;--red:#ff4d5e;--brand:#e3262f;--grn:#1fd18b;--gold:#ffc24b;
  --t1:#1fd18b;--t2:#9be15d;--t3:#ffc24b;--t4:#ff4d5e;--t5:#7c87ad;
- font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--txt);line-height:1.45;border-radius:20px;padding:24px 20px 32px;position:relative;overflow:hidden;
+ font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--txt);line-height:1.45}
+#hr9{border-radius:20px;padding:24px 20px 32px;position:relative;overflow:hidden;
  background:radial-gradient(1100px 520px at 85% -10%,#24306e 0%,transparent 60%),radial-gradient(800px 460px at -10% 20%,#3a1230 0%,transparent 55%),var(--bg)}
-#hr9 *{box-sizing:border-box}#hr9 p,#hr9 h1,#hr9 h2,#hr9 h3{margin:0}
-#hr9 button{font:inherit;cursor:pointer}
-#hr9 .wrap{max-width:1240px;margin:0 auto}
-#hr9 .mut{color:var(--mut)}#hr9 .g{color:var(--grn)}#hr9 .r{color:var(--red)}
-#hr9 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.hr9 *{box-sizing:border-box}.hr9 p,.hr9 h1,.hr9 h2,.hr9 h3{margin:0}
+.hr9 button{font:inherit;cursor:pointer}
+.hr9 .wrap{max-width:1240px;margin:0 auto}
+.hr9 .mut{color:var(--mut)}.hr9 .g{color:var(--grn)}.hr9 .r{color:var(--red)}
+.hr9 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
 /* top */
-#hr9 .top{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:18px}
-#hr9 .live{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:rgba(255,194,75,.1);border:1px solid rgba(255,194,75,.35);padding:4px 11px;border-radius:999px;margin-bottom:10px}
-#hr9 .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:hr9p 1.6s infinite}
+.hr9 .top{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:18px}
+.hr9 .live{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:rgba(255,194,75,.1);border:1px solid rgba(255,194,75,.35);padding:4px 11px;border-radius:999px;margin-bottom:10px}
+.hr9 .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:hr9p 1.6s infinite}
 @keyframes hr9p{0%{box-shadow:0 0 0 0 rgba(255,194,75,.7)}70%{box-shadow:0 0 0 9px rgba(255,194,75,0)}100%{box-shadow:0 0 0 0 rgba(255,194,75,0)}}
-#hr9 h1{font-size:clamp(30px,4.6vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.02}
-#hr9 h1 b{background:linear-gradient(90deg,#ff4d5e,#ffc24b 55%,#1fd18b);-webkit-background-clip:text;background-clip:text;color:transparent}
-#hr9 .sub{color:#c3cbe6;font-size:15.5px;margin-top:8px;max-width:640px}
-#hr9 .search{position:relative;min-width:290px;flex:0 1 380px}
-#hr9 .search input{width:100%;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:12px 14px 12px 40px;font-size:15px;outline:none}
-#hr9 .search input:focus{border-color:var(--gold)}
-#hr9 .search svg{position:absolute;left:13px;top:13px;opacity:.6}
-#hr9 .sres{position:absolute;left:0;right:0;top:48px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;max-height:330px;overflow:auto;z-index:20;display:none;box-shadow:0 20px 40px rgba(0,0,0,.45)}
-#hr9 .sres div{padding:9px 12px;display:flex;gap:10px;align-items:center;cursor:pointer;font-size:14px;border-bottom:1px solid rgba(255,255,255,.04)}
-#hr9 .sres div:hover{background:var(--card2)}
+.hr9 h1{font-size:clamp(30px,4.6vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.02}
+.hr9 h1 b{background:linear-gradient(90deg,#ff4d5e,#ffc24b 55%,#1fd18b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hr9 .sub{color:#c3cbe6;font-size:15.5px;margin-top:8px;max-width:640px}
+.hr9 .search{position:relative;min-width:290px;flex:0 1 380px}
+.hr9 .search input{width:100%;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:12px 14px 12px 40px;font-size:15px;outline:none}
+.hr9 .search input:focus{border-color:var(--gold)}
+.hr9 .search svg{position:absolute;left:13px;top:13px;opacity:.6}
+.hr9 .sres{position:absolute;left:0;right:0;top:48px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;max-height:330px;overflow:auto;z-index:20;display:none;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.hr9 .sres div{padding:9px 12px;display:flex;gap:10px;align-items:center;cursor:pointer;font-size:14px;border-bottom:1px solid rgba(255,255,255,.04)}
+.hr9 .sres div:hover{background:var(--card2)}
 /* tier chips */
-#hr9 .tc{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:900;letter-spacing:.04em;padding:3px 9px;border-radius:999px;color:#0a1128;white-space:nowrap}
-#hr9 .tc.t1{background:var(--t1)}#hr9 .tc.t2{background:var(--t2)}#hr9 .tc.t3{background:var(--t3)}#hr9 .tc.t4{background:var(--t4);color:#fff}#hr9 .tc.t5{background:#2a3766;color:#c7cfea}
-#hr9 .legend{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 20px}
-#hr9 .legend button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:7px 11px;display:flex;gap:8px;align-items:center;font-size:12.5px}
-#hr9 .legend button.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
-#hr9 .legend .n{font-weight:800;font-family:"JetBrains Mono",monospace}
+.hr9 .tc{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:900;letter-spacing:.04em;padding:3px 9px;border-radius:999px;color:#0a1128;white-space:nowrap}
+.hr9 .tc.t1{background:var(--t1)}.hr9 .tc.t2{background:var(--t2)}.hr9 .tc.t3{background:var(--t3)}.hr9 .tc.t4{background:var(--t4);color:#fff}.hr9 .tc.t5{background:#2a3766;color:#c7cfea}
+.hr9 .legend{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 20px}
+.hr9 .legend button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:7px 11px;display:flex;gap:8px;align-items:center;font-size:12.5px}
+.hr9 .legend button.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.hr9 .legend .n{font-weight:800;font-family:"JetBrains Mono",monospace}
 /* spotlight */
-#hr9 .spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
-#hr9 .spot{position:relative;border-radius:18px;padding:18px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.08);transition:transform .15s}
-#hr9 .spot:hover{transform:translateY(-3px)}
-#hr9 .spot.s1{background:linear-gradient(145deg,#0f5a43,#0c2b3e 70%)}
-#hr9 .spot.s2{background:linear-gradient(145deg,#6b1530,#2a1238 70%)}
-#hr9 .spot.s3{background:linear-gradient(145deg,#6a4a0a,#22204a 70%)}
-#hr9 .spot .lab{font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
-#hr9 .spot .sym{font-size:34px;font-weight:900;letter-spacing:-.02em;margin-top:6px;line-height:1}
-#hr9 .spot .nm{font-size:13px;opacity:.8;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#hr9 .spot .row{display:flex;gap:16px;margin-top:14px;flex-wrap:wrap}
-#hr9 .spot .k{font-size:11px;opacity:.7;text-transform:uppercase;letter-spacing:.05em}
-#hr9 .spot .v{font-size:18px;font-weight:800;font-family:"JetBrains Mono",monospace}
-#hr9 .spot .who{margin-top:12px;font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-#hr9 .spot:after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hr9 .spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.hr9 .spot{position:relative;border-radius:18px;padding:18px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.08);transition:transform .15s}
+.hr9 .spot:hover{transform:translateY(-3px)}
+.hr9 .spot.s1{background:linear-gradient(145deg,#0f5a43,#0c2b3e 70%)}
+.hr9 .spot.s2{background:linear-gradient(145deg,#6b1530,#2a1238 70%)}
+.hr9 .spot.s3{background:linear-gradient(145deg,#6a4a0a,#22204a 70%)}
+.hr9 .spot .lab{font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.hr9 .spot .sym{font-size:34px;font-weight:900;letter-spacing:-.02em;margin-top:6px;line-height:1}
+.hr9 .spot .nm{font-size:13px;opacity:.8;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hr9 .spot .row{display:flex;gap:16px;margin-top:14px;flex-wrap:wrap}
+.hr9 .spot .k{font-size:11px;opacity:.7;text-transform:uppercase;letter-spacing:.05em}
+.hr9 .spot .v{font-size:18px;font-weight:800;font-family:"JetBrains Mono",monospace}
+.hr9 .spot .who{margin-top:12px;font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.hr9 .spot:after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
 /* layout */
-#hr9 .grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:start}
-#hr9 .panel{background:rgba(19,31,69,.75);border:1px solid var(--line);border-radius:18px;padding:16px}
-#hr9 .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-#hr9 h2{font-size:20px;font-weight:850;letter-spacing:-.01em}
-#hr9 .seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:3px}
-#hr9 .seg button{background:none;border:0;color:var(--mut);padding:5px 10px;border-radius:7px;font-size:12.5px;font-weight:700}
-#hr9 .seg button.on{background:var(--card2);color:var(--txt)}
-#hr9 .tog{font-size:12.5px;color:var(--mut);display:flex;gap:6px;align-items:center;cursor:pointer}
+.hr9 .grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:start}
+.hr9 .panel{background:rgba(19,31,69,.75);border:1px solid var(--line);border-radius:18px;padding:16px}
+.hr9 .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hr9 h2{font-size:20px;font-weight:850;letter-spacing:-.01em}
+.hr9 .seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:3px}
+.hr9 .seg button{background:none;border:0;color:var(--mut);padding:5px 10px;border-radius:7px;font-size:12.5px;font-weight:700}
+.hr9 .seg button.on{background:var(--card2);color:var(--txt)}
+.hr9 .tog{font-size:12.5px;color:var(--mut);display:flex;gap:6px;align-items:center;cursor:pointer}
 /* deal cards */
-#hr9 .day{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 2px 8px}
-#hr9 .deal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
-#hr9 .deal.buy{border-left:4px solid var(--grn)}#hr9 .deal.sell{border-left:4px solid var(--red)}
-#hr9 .stk{min-width:86px;height:52px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:12.5px;letter-spacing:.02em;padding:0 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);cursor:pointer;border:0}
-#hr9 .stk small{font-size:10px;font-weight:700;opacity:.85}
-#hr9 .who2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-#hr9 .hn{font-weight:800;font-size:15px;color:var(--txt);background:none;border:0;padding:0;text-align:left;border-bottom:1px dashed rgba(255,255,255,.25)}
-#hr9 .hn:hover{color:var(--gold)}
-#hr9 .meta{font-size:12.5px;color:var(--mut);margin-top:3px}
-#hr9 .side{font-size:11px;font-weight:900;padding:2px 7px;border-radius:6px}
-#hr9 .side.b{background:rgba(31,209,139,.15);color:var(--grn)}#hr9 .side.s{background:rgba(255,77,94,.15);color:var(--red)}
-#hr9 .amt{text-align:right}
-#hr9 .amt .v{font-weight:900;font-size:17px;font-family:"JetBrains Mono",monospace}
-#hr9 .amt .c{font-size:12.5px;font-weight:800}
-#hr9 .warn{font-size:11px;font-weight:800;color:var(--gold);background:rgba(255,194,75,.12);border-radius:6px;padding:2px 6px}
-#hr9 .more{width:100%;margin-top:6px;background:none;border:1px dashed var(--line);color:var(--mut);border-radius:12px;padding:10px;font-weight:700}
-#hr9 .more:hover{color:var(--txt);border-color:var(--mut)}
-#hr9 .empty{padding:30px;text-align:center;color:var(--mut)}
+.hr9 .day{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 2px 8px}
+.hr9 .deal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.hr9 .deal.buy{border-left:4px solid var(--grn)}.hr9 .deal.sell{border-left:4px solid var(--red)}
+.hr9 .stk{min-width:86px;height:52px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:12.5px;letter-spacing:.02em;padding:0 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);cursor:pointer;border:0}
+.hr9 .stk small{font-size:10px;font-weight:700;opacity:.85}
+.hr9 .who2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hr9 .hn{font-weight:800;font-size:15px;color:var(--txt);background:none;border:0;padding:0;text-align:left;border-bottom:1px dashed rgba(255,255,255,.25)}
+.hr9 .hn:hover{color:var(--gold)}
+.hr9 .meta{font-size:12.5px;color:var(--mut);margin-top:3px}
+.hr9 .side{font-size:11px;font-weight:900;padding:2px 7px;border-radius:6px}
+.hr9 .side.b{background:rgba(31,209,139,.15);color:var(--grn)}.hr9 .side.s{background:rgba(255,77,94,.15);color:var(--red)}
+.hr9 .amt{text-align:right}
+.hr9 .amt .v{font-weight:900;font-size:17px;font-family:"JetBrains Mono",monospace}
+.hr9 .amt .c{font-size:12.5px;font-weight:800}
+.hr9 .warn{font-size:11px;font-weight:800;color:var(--gold);background:rgba(255,194,75,.12);border-radius:6px;padding:2px 6px}
+.hr9 .more{width:100%;margin-top:6px;background:none;border:1px dashed var(--line);color:var(--mut);border-radius:12px;padding:10px;font-weight:700}
+.hr9 .more:hover{color:var(--txt);border-color:var(--mut)}
+.hr9 .empty{padding:30px;text-align:center;color:var(--mut)}
 /* right lists */
-#hr9 .li{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer;border-radius:10px}
-#hr9 .li:hover{background:var(--card2)}
-#hr9 .li .mini{width:44px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#fff;flex:none;text-align:center;line-height:1.05;padding:0 3px;overflow:hidden}
-#hr9 .li .b1{flex:1;min-width:0}
-#hr9 .li .t{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#hr9 .li .s{font-size:12px;color:var(--mut)}
-#hr9 .li .x{text-align:right;font-family:"JetBrains Mono",monospace;font-weight:800;font-size:13.5px}
-#hr9 .bar{height:5px;border-radius:3px;background:var(--line);margin-top:5px;overflow:hidden}
-#hr9 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--t1),var(--gold))}
-#hr9 .acc{margin-top:16px}
-#hr9 .acc>button{width:100%;display:flex;justify-content:space-between;align-items:center;background:none;border:0;color:var(--txt);padding:4px 2px 10px;font-size:20px;font-weight:850}
-#hr9 .acc>button span{font-size:13px;color:var(--mut);font-weight:700}
+.hr9 .li{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer;border-radius:10px}
+.hr9 .li:hover{background:var(--card2)}
+.hr9 .li .mini{width:44px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#fff;flex:none;text-align:center;line-height:1.05;padding:0 3px;overflow:hidden}
+.hr9 .li .b1{flex:1;min-width:0}
+.hr9 .li .t{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hr9 .li .s{font-size:12px;color:var(--mut)}
+.hr9 .li .x{text-align:right;font-family:"JetBrains Mono",monospace;font-weight:800;font-size:13.5px}
+.hr9 .bar{height:5px;border-radius:3px;background:var(--line);margin-top:5px;overflow:hidden}
+.hr9 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--t1),var(--gold))}
+.hr9 .acc{margin-top:16px}
+.hr9 .acc>button{width:100%;display:flex;justify-content:space-between;align-items:center;background:none;border:0;color:var(--txt);padding:4px 2px 10px;font-size:20px;font-weight:850}
+.hr9 .acc>button span{font-size:13px;color:var(--mut);font-weight:700}
 /* drawer */
-#hr9 .ov{position:fixed;inset:0;background:rgba(3,7,20,.65);backdrop-filter:blur(3px);z-index:99998;opacity:0;pointer-events:none;transition:opacity .2s}
-#hr9 .ov.on{opacity:1;pointer-events:auto}
-#hr9 .dr{position:fixed;top:0;right:0;height:100%;width:min(620px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:99999;transform:translateX(105%);transition:transform .25s ease;overflow:auto;padding:22px 20px 40px;color:var(--txt);font-family:Inter,system-ui,sans-serif}
-#hr9 .dr.on{transform:none}
-#hr9 .x9{position:sticky;top:0;float:right;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;width:36px;height:36px;font-size:18px;z-index:2}
-#hr9 .back{display:block;background:none;border:0;color:var(--mut);font-size:13px;font-weight:700;padding:0;margin-bottom:12px}
-#hr9 .dh{font-size:26px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:4px 0 6px;padding-right:44px}
-#hr9 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
-#hr9 .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
-#hr9 .st .l{font-size:10.5px;color:var(--mut);font-weight:800;text-transform:uppercase;letter-spacing:.05em}
-#hr9 .st .v{font-size:19px;font-weight:900;font-family:"JetBrains Mono",monospace;margin-top:2px}
-#hr9 .note{font-size:12.5px;color:#c3cbe6;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0 14px}
-#hr9 .tabs{display:flex;gap:6px;margin:6px 0 10px}
-#hr9 .tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:7px 12px;font-weight:800;font-size:13px}
-#hr9 .tabs button.on{color:var(--txt);border-color:var(--gold)}
-#hr9 table.t{width:100%;border-collapse:collapse;font-size:12.5px}
-#hr9 table.t th{text-align:left;color:var(--mut);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;padding:6px 5px;border-bottom:1px solid var(--line);font-weight:800}
-#hr9 table.t td{padding:7px 5px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
-#hr9 table.t td.n,#hr9 table.t th.n{text-align:right;font-family:"JetBrains Mono",monospace}
-#hr9 table.t tr.cl{cursor:pointer}#hr9 table.t tr.cl:hover td{background:var(--card)}
-#hr9 .foot{margin-top:26px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:14px}
-#hr9 .ld{padding:40px;text-align:center;color:var(--mut)}
-#hr9 .bdg{font-size:10.5px;font-weight:900;letter-spacing:.03em;padding:2px 7px;border-radius:6px;white-space:nowrap}
-#hr9 .bdg.rep{background:rgba(94,231,255,.14);color:#5ee7ff}#hr9 .bdg.pro{background:rgba(255,194,75,.14);color:var(--gold)}#hr9 .bdg.tx{background:rgba(255,77,94,.16);color:var(--red)}
-#hr9 .lq{font-size:11px;font-weight:800;border-radius:6px;padding:2px 6px;white-space:nowrap}
-#hr9 .lq.ok{background:rgba(31,209,139,.12);color:var(--grn)}#hr9 .lq.thin{background:rgba(255,194,75,.12);color:var(--gold)}#hr9 .lq.bad{background:rgba(255,77,94,.14);color:var(--red)}
-#hr9 .ex{font-size:12px;color:#aab4d6;margin-top:5px;display:flex;flex-direction:column;gap:2px}
-#hr9 .ex b{color:var(--txt);font-weight:700}
-#hr9 .deal.txd{opacity:.62}
-#hr9 .deal.wt{box-shadow:0 0 0 2px var(--gold) inset}
-#hr9 .star{background:none;border:1px solid var(--line);color:var(--mut);border-radius:9px;padding:5px 10px;font-weight:800;font-size:13px}
-#hr9 .star.on{color:#0a1128;background:var(--gold);border-color:var(--gold)}
-#hr9 .wl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-2px 0 10px;font-size:12.5px}
-#hr9 .wl .chip{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--txt);cursor:pointer}
-#hr9 .sv{font-size:10.5px;font-weight:900;letter-spacing:.03em;padding:2px 7px;border-radius:6px;background:#ff4d5e;color:#fff;white-space:nowrap}
-#hr9 .trk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 10px}
-#hr9 .trk div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
-#hr9 .trk b{display:block;font-size:18px;font-family:"JetBrains Mono",monospace}
-#hr9 .trk span{font-size:11px;color:var(--mut)}
-#hr9 .ls{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
-#hr9 .ls span{font-size:11px;border-radius:6px;padding:2px 7px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#c3cbe6;white-space:nowrap}
-#hr9 .ls span b{color:var(--txt)}#hr9 .ls span.gd{border-color:rgba(31,209,139,.45)}#hr9 .ls span.bd{border-color:rgba(255,77,94,.45)}
-#hr9 .mcl{font-size:12px;color:#aab4d6;margin-top:3px}
-#hr9 .mcl b{color:var(--txt)}
-#hr9 .lsn{margin-top:18px}
-#hr9 .lsn .tabs{flex-wrap:wrap}
-#hr9 .lsn td .bar{width:70px;display:inline-block;vertical-align:middle;margin:0 0 0 6px}
-#hr9 .tv{width:100%;height:300px;border:0;border-radius:12px;margin:4px 0 12px;background:var(--card)}
-@media(max-width:900px){#hr9 .grid{grid-template-columns:1fr}#hr9 .spots{grid-template-columns:1fr}}
-@media(max-width:560px){#hr9 .ls span{white-space:normal}#hr9{padding:18px 12px}#hr9 .deal{grid-template-columns:auto minmax(0,1fr)}#hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}#hr9 .stats{grid-template-columns:1fr 1fr}}
+.hr9 .ov{position:fixed;inset:0;background:rgba(3,7,20,.65);backdrop-filter:blur(3px);z-index:99998;opacity:0;pointer-events:none;transition:opacity .2s}
+.hr9 .ov.on{opacity:1;pointer-events:auto}
+.hr9 .dr{position:fixed;top:0;right:0;height:100%;width:min(620px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:99999;transform:translateX(105%);transition:transform .25s ease;overflow:auto;padding:22px 20px 40px;color:var(--txt);font-family:Inter,system-ui,sans-serif}
+.hr9 .dr.on{transform:none}
+.hr9 .x9{position:sticky;top:0;float:right;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;width:36px;height:36px;font-size:18px;z-index:2}
+.hr9 .back{display:block;background:none;border:0;color:var(--mut);font-size:13px;font-weight:700;padding:0;margin-bottom:12px}
+.hr9 .dh{font-size:26px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:4px 0 6px;padding-right:44px}
+.hr9 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.hr9 .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
+.hr9 .st .l{font-size:10.5px;color:var(--mut);font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.hr9 .st .v{font-size:19px;font-weight:900;font-family:"JetBrains Mono",monospace;margin-top:2px}
+.hr9 .note{font-size:12.5px;color:#c3cbe6;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0 14px}
+.hr9 .tabs{display:flex;gap:6px;margin:6px 0 10px}
+.hr9 .tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:7px 12px;font-weight:800;font-size:13px}
+.hr9 .tabs button.on{color:var(--txt);border-color:var(--gold)}
+.hr9 table.t{width:100%;border-collapse:collapse;font-size:12.5px}
+.hr9 table.t th{text-align:left;color:var(--mut);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;padding:6px 5px;border-bottom:1px solid var(--line);font-weight:800}
+.hr9 table.t td{padding:7px 5px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
+.hr9 table.t td.n,.hr9 table.t th.n{text-align:right;font-family:"JetBrains Mono",monospace}
+.hr9 table.t tr.cl{cursor:pointer}.hr9 table.t tr.cl:hover td{background:var(--card)}
+.hr9 .foot{margin-top:26px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:14px}
+.hr9 .ld{padding:40px;text-align:center;color:var(--mut)}
+.hr9 .bdg{font-size:10.5px;font-weight:900;letter-spacing:.03em;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.hr9 .bdg.rep{background:rgba(94,231,255,.14);color:#5ee7ff}.hr9 .bdg.pro{background:rgba(255,194,75,.14);color:var(--gold)}.hr9 .bdg.tx{background:rgba(255,77,94,.16);color:var(--red)}
+.hr9 .lq{font-size:11px;font-weight:800;border-radius:6px;padding:2px 6px;white-space:nowrap}
+.hr9 .lq.ok{background:rgba(31,209,139,.12);color:var(--grn)}.hr9 .lq.thin{background:rgba(255,194,75,.12);color:var(--gold)}.hr9 .lq.bad{background:rgba(255,77,94,.14);color:var(--red)}
+.hr9 .ex{font-size:12px;color:#aab4d6;margin-top:5px;display:flex;flex-direction:column;gap:2px}
+.hr9 .ex b{color:var(--txt);font-weight:700}
+.hr9 .deal.txd{opacity:.62}
+.hr9 .deal.wt{box-shadow:0 0 0 2px var(--gold) inset}
+.hr9 .star{background:none;border:1px solid var(--line);color:var(--mut);border-radius:9px;padding:5px 10px;font-weight:800;font-size:13px}
+.hr9 .star.on{color:#0a1128;background:var(--gold);border-color:var(--gold)}
+.hr9 .wl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-2px 0 10px;font-size:12.5px}
+.hr9 .wl .chip{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--txt);cursor:pointer}
+.hr9 .sv{font-size:10.5px;font-weight:900;letter-spacing:.03em;padding:2px 7px;border-radius:6px;background:#ff4d5e;color:#fff;white-space:nowrap}
+.hr9 .trk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 10px}
+.hr9 .trk div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.hr9 .trk b{display:block;font-size:18px;font-family:"JetBrains Mono",monospace}
+.hr9 .trk span{font-size:11px;color:var(--mut)}
+.hr9 .ls{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.hr9 .ls span{font-size:11px;border-radius:6px;padding:2px 7px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#c3cbe6;white-space:nowrap}
+.hr9 .ls span b{color:var(--txt)}.hr9 .ls span.gd{border-color:rgba(31,209,139,.45)}.hr9 .ls span.bd{border-color:rgba(255,77,94,.45)}
+.hr9 .mcl{font-size:12px;color:#aab4d6;margin-top:3px}
+.hr9 .mcl b{color:var(--txt)}
+.hr9 .lsn{margin-top:18px}
+.hr9 .lsn .tabs{flex-wrap:wrap}
+.hr9 .lsn td .bar{width:70px;display:inline-block;vertical-align:middle;margin:0 0 0 6px}
+.hr9 .tv{width:100%;height:300px;border:0;border-radius:12px;margin:4px 0 12px;background:var(--card)}
+@media(max-width:900px){.hr9 .grid{grid-template-columns:1fr}.hr9 .spots{grid-template-columns:1fr}}
+.hr9 .ch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 8px 4px;margin:6px 0 12px}
+.hr9 .ch svg{display:block;width:100%;height:auto}
+.hr9 .chl{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--mut);padding:2px 4px 4px}
+.hr9 .px{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:4px 0 2px}
+.hr9 .px b{font-size:30px;font-weight:900;font-family:"JetBrains Mono",monospace;letter-spacing:-.02em}
+.hr9 .amt .nw{font-size:12px;color:var(--mut);margin-top:2px}
+@media(max-width:560px){.hr9 .ls span{white-space:normal}#hr9{padding:18px 12px}.hr9 .deal{grid-template-columns:auto minmax(0,1fr)}.hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}.hr9 .stats{grid-template-columns:1fr 1fr}}
 </style>
 <div class="wrap">
  <div class="top">
@@ -193,8 +200,8 @@
  </div>
  <div class="foot" id="hr9-foot"></div>
 </div>
-<div class="ov" id="hr9-ov"></div>
-<aside class="dr" id="hr9-dr" aria-hidden="true"></aside>
+<div class="hr9" id="hr9-portal"><div class="ov" id="hr9-ov"></div>
+<aside class="dr" id="hr9-dr" aria-hidden="true"></aside></div>
 <script>
 (function(){
 var BASE=window.HR9_BASE||"https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/smartmoney/hni/";
@@ -267,7 +274,7 @@ function start(r){
   var PT=(r.lessons||{}).time||[];if(PT.length==3)$("hr9-pat").innerHTML='⏳ <b>10-year lesson:</b> the typical HNI buy was <b class="r">'+(PT[1][2]>0?"+":"")+Math.round(PT[1][2])+'%</b> after 1 year (worst dip about '+Math.round(PT[0][2])+'%) but <b class="g">'+(PT[2][2]>0?"+":"")+Math.round(PT[2][2])+'%</b> after 3 years. Most bets go down first — patience did the work.';else $("hr9-pat").style.display="none";
   $("hr9-foot").innerHTML="<b>How tiers work.</b> Every individual (HNI) in NSE (and, from Dec 2026, BSE) bulk &amp; block deals since "+dfmt(r.since)+" — "+r.deals.toLocaleString("en-IN")+" deals, "+r.hnis.toLocaleString("en-IN")+" people. HNIs with 3+ priced stocks and ₹5 crore+ put in are graded on profit booked plus shares still held at today's price, against the same money in the Nifty 500 on the same dates. "+
    Object.keys(r.tiers).map(function(t){return tc(t)+" "+esc(r.tiers[t][2])}).join(" · ")+
-   ".<br><br>Badges: “2nd buy” = they bought this stock before (repeat buys did better in our 10-year study); “Promoter?” = their name matches the company; “Family / own-firm?” = the other side of the deal looks related, so it may be money moving pockets. Liquidity = typical value traded per day over the last 20 sessions; under ₹1 crore a day is hard to follow. Red tags such as “GSM Stage II” are NSE's surveillance lists (extra margin, trade-for-trade or once-a-week trading). Deals come from NSE and BSE bulk &amp; block deal lists. The track record counts every Tier 1–2 buy shown since launch, followed to today. Charts by TradingView. Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
+   ".<br><br>Badges: “2nd buy” = they bought this stock before (repeat buys did better in our 10-year study); “Promoter?” = their name matches the company; “Family / own-firm?” = the other side of the deal looks related, so it may be money moving pockets. Liquidity = typical value traded per day over the last 20 sessions; under ₹1 crore a day is hard to follow. Red tags such as “GSM Stage II” are NSE's surveillance lists (extra margin, trade-for-trade or once-a-week trading). Deals come from NSE and BSE bulk &amp; block deal lists. The track record counts every Tier 1–2 buy shown since launch, followed to today. Charts: weekly NSE closing prices, adjusted for splits and bonuses. Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
 }
 function spotHtml(cls,lab,o,body){
   if(!o)return '<div class="spot '+cls+'"><div class="lab">'+lab+'</div><div class="sym">—</div><div class="nm">Nothing this month yet</div></div>';
@@ -298,7 +305,7 @@ function renderDeals(){
      '<div class="meta"><span class="side '+(x.b?"b":"s")+'">'+(x.b?"BUY":"SELL")+'</span> '+qty(x.q)+' @ '+rs(x.p)+' · '+x.t.toLowerCase().replace("bse-","BSE ")+(x.i?' · same-day trade':'')+' '+hit(x.hit,x.tr)+' '+lq(x.liq)+'</div>'+
      ((x.mcb||x.sec)?'<div class="mcl">'+(x.mcb?'Company worth <b>'+mcr(x.mcb)+'</b> at this price'+(x.mc?' · '+mcr(x.mc)+' now':''):'')+(x.sec?(x.mcb?' · ':'')+esc(x.sec):'')+'</div>':'')+
      extra(x)+(x.b?lessonsFor(x):'')+'</div>'+
-     '<div class="amt"><div class="v">'+cr(x.v)+'</div><div class="c">'+(x.ch!=null?'since '+pc(x.ch,1):'')+'</div></div></div>';
+     '<div class="amt"><div class="v">'+cr(x.v)+'</div><div class="c">'+(x.ch!=null?'since '+pc(x.ch,1):'')+'</div>'+(x.now?'<div class="nw">now '+rs(x.now)+'</div>':'')+'</div></div>';
   });
   if(!L.length)h='<div class="empty">No deals match these filters.</div>';
   if(L.length>st.shown)h+='<button class="more" data-more="1">Show '+Math.min(20,L.length-st.shown)+' more of '+L.length+'</button>';
@@ -319,6 +326,32 @@ function renderLessons(tab){
    T.map(function(r){return '<tr><td><b>'+esc(r[0])+'</b></td><td class="n">'+r[5]+'% <span class="bar"><i style="width:'+Math.round((r[5]||0)/mx*100)+'%"></i></span></td><td class="n">'+r[1].toLocaleString("en-IN")+'</td><td class="n">'+pc(r[2],1)+'</td><td class="n">'+(r[3]==null?"–":r[3]+"%")+'</td><td class="n" style="font-weight:800;color:'+(r[4]>=50?"var(--grn)":r[4]<40?"var(--red)":"var(--gold)")+'">'+(r[4]==null?"–":r[4]+"%")+'</td></tr>'}).join("")+'</table>':'<div class="empty">Company sizes are still being looked up — this table fills in over the next few evenings.</div>')+
    (note?'<div class="note" style="margin-top:10px">'+esc(note)+'</div>':'')+
    '<div class="mut" style="font-size:11.5px;margin-top:6px">This month = share of the '+(L.month||0)+' HNI investment buys in the last 30 days (transfers and same-day trades left out). Past = '+(L.n||0)+' HNI buys since 2017 with a price 3 years later. Typical = the middle result.</div>';
+}
+function drawChart(s,o,avg){
+  get("hist/"+shard(s)+".json").then(function(H){
+    var pts=(H[s]||[]).slice();var box=$("hr9-ch");if(!box)return;
+    if(o.now&&R.priceDate&&(!pts.length||pts[pts.length-1][0]<R.priceDate))pts.push([R.priceDate,o.now]);
+    if(pts.length<4){box.innerHTML='<div class="empty" style="padding:18px">No price history for this stock yet.</div>';return}
+    var W=Math.max(300,Math.round(box.clientWidth-16)),Hh=Math.round(Math.min(240,Math.max(170,W*0.5))),pl=8,pr=58,pt=10,pb=22,t0=Date.parse(pts[0][0]),t1=Date.parse(pts[pts.length-1][0]);
+    var vs=pts.map(function(p){return p[1]}),lo=Math.min.apply(null,vs),hi=Math.max.apply(null,vs);
+    if(avg&&avg>lo*0.5&&avg<hi*1.6){lo=Math.min(lo,avg);hi=Math.max(hi,avg)}
+    var pad=(hi-lo)*0.08||hi*0.05;lo-=pad;hi+=pad;
+    var X=function(t){return pl+(t-t0)/(t1-t0||1)*(W-pl-pr)},Y=function(v){return pt+(hi-v)/(hi-lo)*(Hh-pt-pb)};
+    var line=pts.map(function(p,i){return (i?"L":"M")+X(Date.parse(p[0])).toFixed(1)+","+Y(p[1]).toFixed(1)}).join("");
+    var up=vs[vs.length-1]>=vs[0],col=up?"#1fd18b":"#ff4d5e";
+    var near=function(t){var b=pts[0];for(var i=0;i<pts.length;i++){if(Date.parse(pts[i][0])>=t){b=pts[i];break}b=pts[i]}return b[1]};
+    var mk=(o.deals||[]).filter(function(x){return !x[8]&&Date.parse(x[0])>=t0}).map(function(x){var t=Date.parse(x[0]),xx=X(t),yy=Y(near(t));
+      return x[4]?'<path d="M'+xx.toFixed(1)+','+(yy+4).toFixed(1)+' l-6,11 h12 z" fill="#1fd18b" stroke="#0a1128" stroke-width="1.5"><title>'+esc(dfmt(x[0])+' · '+x[2]+' bought '+qty(x[5])+' @ ₹'+x[6])+'</title></path>'
+        :'<path d="M'+xx.toFixed(1)+','+(yy-4).toFixed(1)+' l-6,-11 h12 z" fill="#ff4d5e" stroke="#0a1128" stroke-width="1.5"><title>'+esc(dfmt(x[0])+' · '+x[2]+' sold '+qty(x[5])+' @ ₹'+x[6])+'</title></path>'}).join("");
+    var ax=[hi-pad,(hi+lo)/2,lo+pad].map(function(v){return '<text x="'+(W-pr+6)+'" y="'+(Y(v)+4).toFixed(1)+'" fill="#8f9bc0" font-size="11" font-family="JetBrains Mono,monospace">'+(v>=1000?Math.round(v).toLocaleString("en-IN"):v.toFixed(v>=100?0:1))+'</text><line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(v).toFixed(1)+'" y2="'+Y(v).toFixed(1)+'" stroke="#25356a" stroke-dasharray="2 4"/>'}).join("");
+    var av=(avg&&avg>lo&&avg<hi)?'<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(avg).toFixed(1)+'" y2="'+Y(avg).toFixed(1)+'" stroke="#ffc24b" stroke-width="1.5" stroke-dasharray="6 4"/><text x="'+(pl+4)+'" y="'+(Y(avg)-5).toFixed(1)+'" fill="#ffc24b" font-size="11">HNI avg cost ₹'+(avg>=100?Math.round(avg):avg.toFixed(1))+'</text>':'';
+    box.innerHTML='<svg viewBox="0 0 '+W+' '+Hh+'" role="img" aria-label="'+esc(s)+' price, last 2 years">'+
+      '<defs><linearGradient id="hr9g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+col+'" stop-opacity=".35"/><stop offset="1" stop-color="'+col+'" stop-opacity="0"/></linearGradient></defs>'+ax+
+      '<path d="'+line+' L'+X(t1).toFixed(1)+','+(Hh-pb)+' L'+X(t0).toFixed(1)+','+(Hh-pb)+' Z" fill="url(#hr9g)"/><path d="'+line+'" fill="none" stroke="'+col+'" stroke-width="2.2" stroke-linejoin="round"/>'+av+mk+
+      '<circle cx="'+X(t1).toFixed(1)+'" cy="'+Y(vs[vs.length-1]).toFixed(1)+'" r="4" fill="'+col+'"/>'+
+      '<text x="'+pl+'" y="'+(Hh-6)+'" fill="#8f9bc0" font-size="11">'+dfmt(pts[0][0])+'</text><text x="'+(W-pr)+'" y="'+(Hh-6)+'" fill="#8f9bc0" font-size="11" text-anchor="end">'+dfmt(pts[pts.length-1][0])+'</text></svg>'+
+      '<div class="chl"><span style="color:#1fd18b">▲ HNI buy</span><span style="color:#ff4d5e">▼ HNI sell</span>'+(av?'<span style="color:#ffc24b">- - avg cost of HNIs still holding</span>':'')+'<span>weekly closes, 2 years · '+(vs[0]?pc((vs[vs.length-1]/vs[0]-1)*100,1)+' over the period':'')+'</span></div>';
+  }).catch(function(){var b=$("hr9-ch");if(b)b.innerHTML='<div class="empty" style="padding:18px">Chart not available for this stock.</div>'});
 }
 function renderTrack(){
   var t=R.track||{n:0,picks:[]};
@@ -379,10 +412,12 @@ function showStock(s){
     var o=D[s];if(!o)throw 0;o.now=pxNow(s);o.liq=pxLiq(s);
     var hs=o.holders,t12=hs.filter(function(x){return x.tr<=2}).length,cost=0,q=0;hs.forEach(function(x){if(x.avg){cost+=x.avg*x.sh;q+=x.sh}});var avg=q?cost/q:null;
     var h='<div style="display:flex;gap:8px;align-items:center"><div class="stk" style="background:'+stkBg(s)+';display:inline-flex;height:40px;cursor:default">'+esc(s)+'</div><button class="star'+(W.s[s]?" on":"")+'" data-ws="'+esc(s)+'" data-nm="'+esc(o.n)+'">'+(W.s[s]?"★ Watching":"☆ Watch")+'</button></div><div class="dh" style="margin-top:8px">'+esc(o.n)+'</div>'+
-     '<div class="mut" style="font-size:13px">Last close '+rs(o.now)+' on '+pxEx(s)+' '+lq(o.liq)+' '+svChip(pxSv(s))+'</div>'+
+     '<div class="px"><b>'+rs(o.now)+'</b><span class="mut" style="font-size:13px">current price · '+pxEx(s)+' close '+(R.priceDate?dfmt(R.priceDate):'')+'</span></div>'+
+     '<div style="font-size:13px;margin-bottom:2px">'+lq(o.liq)+' '+svChip(pxSv(s))+'</div>'+
      '<div class="mcl" style="margin-top:4px">'+(pxSh(s)&&o.now?'Company worth <b>'+mcr(pxSh(s)*o.now/1e7)+'</b> now':'Company size: being looked up (fills in within a few evenings)')+(pxSec(s)?' · '+esc(pxSec(s)):'')+'</div>'+
      lessonsFor({p:o.now,mcb:pxSh(s)&&o.now?pxSh(s)*o.now/1e7:null,sec:pxSec(s),liq:o.liq})+
-     (/^BSE\d/.test(s)?'':'<iframe class="tv" loading="lazy" title="'+esc(s)+' chart" src="https://s.tradingview.com/widgetembed/?symbol='+pxEx(s)+'%3A'+encodeURIComponent(s)+'&interval=D&range=12M&style=3&theme=dark&timezone=Asia%2FKolkata&hidesidetoolbar=1&hidetoptoolbar=1&symboledit=0&saveimage=0&withdateranges=1&hideideas=1&locale=en"></iframe>')+
+     '<div class="ch" id="hr9-ch"><div class="ld" style="padding:30px">Loading chart…</div></div>'+
+
      '<div class="stats"><div class="st"><div class="l">Still holding</div><div class="v">'+hs.length+'</div><div class="mut" style="font-size:11px">'+t12+' are Tier 1–2</div></div>'+
      '<div class="st"><div class="l">Their avg cost</div><div class="v">'+rs(avg)+'</div><div class="mut" style="font-size:11px">now '+pc(avg&&o.now?(o.now/avg-1)*100:null)+'</div></div>'+
      '<div class="st"><div class="l">Ever bought</div><div class="v">'+o.buyers+'</div><div class="mut" style="font-size:11px">'+o.sellers+' HNIs sold</div></div></div>'+
@@ -392,6 +427,7 @@ function showStock(s){
     var pos=hs.length?'<table class="t"><tr><th>HNI</th><th class="n">Shares</th><th class="n">Avg cost</th><th class="n">vs now</th><th class="n">Since</th></tr>'+hs.map(function(x){return '<tr class="cl" data-hni="'+esc(x.id)+'"><td>'+tc(x.tr)+' <b>'+esc(x.nm)+'</b></td><td class="n">'+qty(x.sh)+'</td><td class="n">'+rs(x.avg)+'</td><td class="n">'+pc(x.avg&&o.now?(o.now/x.avg-1)*100:null)+'</td><td class="n">'+dfmt(x.since)+'</td></tr>'}).join("")+'</table>':'<div class="empty">No HNI is known to be holding it now.</div>';
     var dl='<table class="t"><tr><th>Date</th><th>HNI</th><th></th><th class="n">Qty</th><th class="n">Price</th></tr>'+o.deals.map(function(x){return '<tr class="cl" data-hni="'+esc(x[1])+'"><td>'+dfmt(x[0])+'</td><td>'+tc(x[3])+' '+esc(x[2])+'</td><td><span class="side '+(x[4]?"b":"s")+'">'+(x[4]?"BUY":"SELL")+'</span>'+(x[8]?' <span class="mut" style="font-size:11px">same-day</span>':'')+'</td><td class="n">'+qty(x[5])+'</td><td class="n">'+rs(x[6])+'</td></tr>'}).join("")+'</table>';
     var tab=$("hr9-tab");tab.innerHTML=pos;tab._p=pos;tab._d=dl;
+    drawChart(s,o,avg);
   }).catch(function(){openDr('<div class="ld">No HNI deals found for '+esc(s)+'.</div>')});
 }
 /* search */
@@ -405,8 +441,9 @@ function doSearch(q){
   if(NAMES)go();else get("names.json").then(function(n){NAMES=n;go()});
 }
 /* events */
-var root=$("hr9");
-root.addEventListener("click",function(e){
+var root=$("hr9"),portal=$("hr9-portal");
+try{document.body.appendChild(portal)}catch(e){}
+function onClick(e){
   var t=e.target.closest("[data-lt],[data-wh],[data-ws],[data-stk],[data-hni],[data-tier],[data-more],[data-close],[data-back],[data-tab],[data-acc],#hr9-win button,#hr9-side button");if(!t)return;
   if(t.closest(".sres"))$("hr9-sr").style.display="none";
   if(t.dataset.close){closeDr();return}
@@ -422,7 +459,8 @@ root.addEventListener("click",function(e){
   var inDr=$("hr9-dr").contains(t);if(!inDr){stack=[];cur=null}
   if(t.dataset.hni){nav("h",t.dataset.hni);return}
   if(t.dataset.stk){nav("s",t.dataset.stk);return}
-});
+}
+root.addEventListener("click",onClick);portal.addEventListener("click",onClick);
 function setOn(b){b.parentNode.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})}
 $("hr9-ov").addEventListener("click",closeDr);
 document.addEventListener("keydown",function(e){if(e.key=="Escape")closeDr()});

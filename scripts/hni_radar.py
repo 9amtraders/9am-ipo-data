@@ -45,6 +45,7 @@ BSE_BHAV = "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_
 NSE_HOME = "https://www.nseindia.com/reports/asm"
 NSE_SURV = {"ASM": "https://www.nseindia.com/api/reportASM", "GSM": "https://www.nseindia.com/api/reportGSM"}
 TRACK = HD / "track.json"
+HIST_RAW = HD / "hist_raw.json.gz"  # weekly closes per stock for charts (raw, in the share terms of the day they were stored)
 STUDY = HD / "study.csv.gz"         # 10-year study: every priced HNI buy 2017-2026 with its 1- and 3-year result
 SECMASTER = HD / "secmaster.csv"    # NSE symbol <-> BSE code, sector (Value Research export, Sep 2026)
 MCAP_URL = "https://api.bseindia.com/BseIndiaAPI/api/StockTrading/w?flag=&quotetype=EQ&scripcode={code}"
@@ -775,6 +776,39 @@ def main():
                  since="2017-12-01", deals=len(rows), hnis=len(people), tiers={t: TIERS[t] + [tcount[t]] for t in TIERS},
                  recent=recent, spot=spot, held=held_out, crowd=crowd_out, track=trk, lessons=lessons,
                  people={ids[k]: dict(nm=name_of[k], **people[k]) for k in people if ids[k] in need})
+
+    # 7b) weekly price history for the stock charts: add every Friday close we have not stored yet
+    hist = json.loads(gzip.decompress(HIST_RAW.read_bytes())) if HIST_RAW.exists() else {}
+    if not offline and bdate:
+        lastd = max((v[-1][0] for v in hist.values() if v), default="2024-11-01")
+        f0 = dt.date.fromisoformat(lastd) + dt.timedelta(days=7)
+        f0 -= dt.timedelta(days=(f0.weekday() - 4) % 7)      # that week's Friday
+        added = 0
+        while f0 <= dt.date.fromisoformat(bdate):
+            px = bhav_on(f0)
+            if px:
+                for sy in stockname:
+                    if sy in px: hist.setdefault(sy, []).append([f0.isoformat(), round(px[sy], 2)])
+                added += 1
+            f0 += dt.timedelta(days=7)
+        if added:
+            buf = io.BytesIO()
+            with gzip.GzipFile(fileobj=buf, mode="wb", mtime=0) as g: g.write(json.dumps(hist, separators=(",", ":")).encode())
+            HIST_RAW.write_bytes(buf.getvalue())
+            print(f"charts: {added} weekly closes added")
+    hsh = defaultdict(dict)
+    for sy, pts in hist.items():
+        if len(pts) < 4: continue
+        fl = factors.get(sy, [])
+        out = []
+        for d, c in pts[-110:]:
+            f = 1.0
+            for fd, x in fl:
+                if fd > d: f *= x
+            out.append([d, round(c * f, 2)])
+        hsh[shard(sy)][sy] = out
+    (HD / "hist").mkdir(exist_ok=True)
+    write_shards(HD / "hist", hsh)
 
     # 8) per-person and per-stock shards
     pdir, sdir = HD / "people", HD / "stocks"
