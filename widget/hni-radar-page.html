@@ -1,0 +1,320 @@
+<!-- HNI Radar — 9AM Traders Academy (private tool page; set the WordPress page to noindex)
+     Data: smartmoney/hni/*.json in 9amtraders/9am-ipo-data, rebuilt every weekday evening by scripts/hni_radar.py -->
+<div id="hr9">
+<style>
+#hr9{--bg:#0a1128;--bg2:#0f1a3d;--card:#131f45;--card2:#182756;--line:#25356a;--txt:#eef1fa;--mut:#8f9bc0;--red:#ff4d5e;--brand:#e3262f;--grn:#1fd18b;--gold:#ffc24b;
+ --t1:#1fd18b;--t2:#9be15d;--t3:#ffc24b;--t4:#ff4d5e;--t5:#7c87ad;
+ font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--txt);line-height:1.45;border-radius:20px;padding:24px 20px 32px;position:relative;overflow:hidden;
+ background:radial-gradient(1100px 520px at 85% -10%,#24306e 0%,transparent 60%),radial-gradient(800px 460px at -10% 20%,#3a1230 0%,transparent 55%),var(--bg)}
+#hr9 *{box-sizing:border-box}#hr9 p,#hr9 h1,#hr9 h2,#hr9 h3{margin:0}
+#hr9 button{font:inherit;cursor:pointer}
+#hr9 .wrap{max-width:1240px;margin:0 auto}
+#hr9 .mut{color:var(--mut)}#hr9 .g{color:var(--grn)}#hr9 .r{color:var(--red)}
+#hr9 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+/* top */
+#hr9 .top{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:18px}
+#hr9 .live{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:rgba(255,194,75,.1);border:1px solid rgba(255,194,75,.35);padding:4px 11px;border-radius:999px;margin-bottom:10px}
+#hr9 .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:hr9p 1.6s infinite}
+@keyframes hr9p{0%{box-shadow:0 0 0 0 rgba(255,194,75,.7)}70%{box-shadow:0 0 0 9px rgba(255,194,75,0)}100%{box-shadow:0 0 0 0 rgba(255,194,75,0)}}
+#hr9 h1{font-size:clamp(30px,4.6vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.02}
+#hr9 h1 b{background:linear-gradient(90deg,#ff4d5e,#ffc24b 55%,#1fd18b);-webkit-background-clip:text;background-clip:text;color:transparent}
+#hr9 .sub{color:#c3cbe6;font-size:15.5px;margin-top:8px;max-width:640px}
+#hr9 .search{position:relative;min-width:290px;flex:0 1 380px}
+#hr9 .search input{width:100%;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:12px 14px 12px 40px;font-size:15px;outline:none}
+#hr9 .search input:focus{border-color:var(--gold)}
+#hr9 .search svg{position:absolute;left:13px;top:13px;opacity:.6}
+#hr9 .sres{position:absolute;left:0;right:0;top:48px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;max-height:330px;overflow:auto;z-index:20;display:none;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+#hr9 .sres div{padding:9px 12px;display:flex;gap:10px;align-items:center;cursor:pointer;font-size:14px;border-bottom:1px solid rgba(255,255,255,.04)}
+#hr9 .sres div:hover{background:var(--card2)}
+/* tier chips */
+#hr9 .tc{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:900;letter-spacing:.04em;padding:3px 9px;border-radius:999px;color:#0a1128;white-space:nowrap}
+#hr9 .tc.t1{background:var(--t1)}#hr9 .tc.t2{background:var(--t2)}#hr9 .tc.t3{background:var(--t3)}#hr9 .tc.t4{background:var(--t4);color:#fff}#hr9 .tc.t5{background:#2a3766;color:#c7cfea}
+#hr9 .legend{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 20px}
+#hr9 .legend button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:7px 11px;display:flex;gap:8px;align-items:center;font-size:12.5px}
+#hr9 .legend button.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+#hr9 .legend .n{font-weight:800;font-family:"JetBrains Mono",monospace}
+/* spotlight */
+#hr9 .spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+#hr9 .spot{position:relative;border-radius:18px;padding:18px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.08);transition:transform .15s}
+#hr9 .spot:hover{transform:translateY(-3px)}
+#hr9 .spot.s1{background:linear-gradient(145deg,#0f5a43,#0c2b3e 70%)}
+#hr9 .spot.s2{background:linear-gradient(145deg,#6b1530,#2a1238 70%)}
+#hr9 .spot.s3{background:linear-gradient(145deg,#6a4a0a,#22204a 70%)}
+#hr9 .spot .lab{font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+#hr9 .spot .sym{font-size:34px;font-weight:900;letter-spacing:-.02em;margin-top:6px;line-height:1}
+#hr9 .spot .nm{font-size:13px;opacity:.8;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hr9 .spot .row{display:flex;gap:16px;margin-top:14px;flex-wrap:wrap}
+#hr9 .spot .k{font-size:11px;opacity:.7;text-transform:uppercase;letter-spacing:.05em}
+#hr9 .spot .v{font-size:18px;font-weight:800;font-family:"JetBrains Mono",monospace}
+#hr9 .spot .who{margin-top:12px;font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#hr9 .spot:after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
+/* layout */
+#hr9 .grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:start}
+#hr9 .panel{background:rgba(19,31,69,.75);border:1px solid var(--line);border-radius:18px;padding:16px}
+#hr9 .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#hr9 h2{font-size:20px;font-weight:850;letter-spacing:-.01em}
+#hr9 .seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:3px}
+#hr9 .seg button{background:none;border:0;color:var(--mut);padding:5px 10px;border-radius:7px;font-size:12.5px;font-weight:700}
+#hr9 .seg button.on{background:var(--card2);color:var(--txt)}
+#hr9 .tog{font-size:12.5px;color:var(--mut);display:flex;gap:6px;align-items:center;cursor:pointer}
+/* deal cards */
+#hr9 .day{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 2px 8px}
+#hr9 .deal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+#hr9 .deal.buy{border-left:4px solid var(--grn)}#hr9 .deal.sell{border-left:4px solid var(--red)}
+#hr9 .stk{min-width:86px;height:52px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:12.5px;letter-spacing:.02em;padding:0 8px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);cursor:pointer;border:0}
+#hr9 .stk small{font-size:10px;font-weight:700;opacity:.85}
+#hr9 .who2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#hr9 .hn{font-weight:800;font-size:15px;color:var(--txt);background:none;border:0;padding:0;text-align:left;border-bottom:1px dashed rgba(255,255,255,.25)}
+#hr9 .hn:hover{color:var(--gold)}
+#hr9 .meta{font-size:12.5px;color:var(--mut);margin-top:3px}
+#hr9 .side{font-size:11px;font-weight:900;padding:2px 7px;border-radius:6px}
+#hr9 .side.b{background:rgba(31,209,139,.15);color:var(--grn)}#hr9 .side.s{background:rgba(255,77,94,.15);color:var(--red)}
+#hr9 .amt{text-align:right}
+#hr9 .amt .v{font-weight:900;font-size:17px;font-family:"JetBrains Mono",monospace}
+#hr9 .amt .c{font-size:12.5px;font-weight:800}
+#hr9 .warn{font-size:11px;font-weight:800;color:var(--gold);background:rgba(255,194,75,.12);border-radius:6px;padding:2px 6px}
+#hr9 .more{width:100%;margin-top:6px;background:none;border:1px dashed var(--line);color:var(--mut);border-radius:12px;padding:10px;font-weight:700}
+#hr9 .more:hover{color:var(--txt);border-color:var(--mut)}
+#hr9 .empty{padding:30px;text-align:center;color:var(--mut)}
+/* right lists */
+#hr9 .li{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer;border-radius:10px}
+#hr9 .li:hover{background:var(--card2)}
+#hr9 .li .mini{width:44px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#fff;flex:none;text-align:center;line-height:1.05;padding:0 3px;overflow:hidden}
+#hr9 .li .b1{flex:1;min-width:0}
+#hr9 .li .t{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hr9 .li .s{font-size:12px;color:var(--mut)}
+#hr9 .li .x{text-align:right;font-family:"JetBrains Mono",monospace;font-weight:800;font-size:13.5px}
+#hr9 .bar{height:5px;border-radius:3px;background:var(--line);margin-top:5px;overflow:hidden}
+#hr9 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--t1),var(--gold))}
+#hr9 .acc{margin-top:16px}
+#hr9 .acc>button{width:100%;display:flex;justify-content:space-between;align-items:center;background:none;border:0;color:var(--txt);padding:4px 2px 10px;font-size:20px;font-weight:850}
+#hr9 .acc>button span{font-size:13px;color:var(--mut);font-weight:700}
+/* drawer */
+#hr9 .ov{position:fixed;inset:0;background:rgba(3,7,20,.65);backdrop-filter:blur(3px);z-index:99998;opacity:0;pointer-events:none;transition:opacity .2s}
+#hr9 .ov.on{opacity:1;pointer-events:auto}
+#hr9 .dr{position:fixed;top:0;right:0;height:100%;width:min(620px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:99999;transform:translateX(105%);transition:transform .25s ease;overflow:auto;padding:22px 20px 40px;color:var(--txt);font-family:Inter,system-ui,sans-serif}
+#hr9 .dr.on{transform:none}
+#hr9 .x9{position:sticky;top:0;float:right;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;width:36px;height:36px;font-size:18px;z-index:2}
+#hr9 .back{display:block;background:none;border:0;color:var(--mut);font-size:13px;font-weight:700;padding:0;margin-bottom:12px}
+#hr9 .dh{font-size:26px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:4px 0 6px;padding-right:44px}
+#hr9 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+#hr9 .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
+#hr9 .st .l{font-size:10.5px;color:var(--mut);font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+#hr9 .st .v{font-size:19px;font-weight:900;font-family:"JetBrains Mono",monospace;margin-top:2px}
+#hr9 .note{font-size:12.5px;color:#c3cbe6;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0 14px}
+#hr9 .tabs{display:flex;gap:6px;margin:6px 0 10px}
+#hr9 .tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:7px 12px;font-weight:800;font-size:13px}
+#hr9 .tabs button.on{color:var(--txt);border-color:var(--gold)}
+#hr9 table.t{width:100%;border-collapse:collapse;font-size:12.5px}
+#hr9 table.t th{text-align:left;color:var(--mut);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;padding:6px 5px;border-bottom:1px solid var(--line);font-weight:800}
+#hr9 table.t td{padding:7px 5px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
+#hr9 table.t td.n,#hr9 table.t th.n{text-align:right;font-family:"JetBrains Mono",monospace}
+#hr9 table.t tr.cl{cursor:pointer}#hr9 table.t tr.cl:hover td{background:var(--card)}
+#hr9 .foot{margin-top:26px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:14px}
+#hr9 .ld{padding:40px;text-align:center;color:var(--mut)}
+@media(max-width:900px){#hr9 .grid{grid-template-columns:1fr}#hr9 .spots{grid-template-columns:1fr}}
+@media(max-width:560px){#hr9{padding:18px 12px}#hr9 .deal{grid-template-columns:auto minmax(0,1fr)}#hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}#hr9 .stats{grid-template-columns:1fr 1fr}}
+</style>
+<div class="wrap">
+ <div class="top">
+  <div>
+   <div class="live"><span class="dot"></span><span id="hr9-upd">Loading…</span></div>
+   <h1>HNI <b>Radar</b></h1>
+   <p class="sub">Every new bulk &amp; block deal by an individual, matched to that person's 10-year record. Tap a name for their history, tap a stock for who is still holding it.</p>
+  </div>
+  <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+   <input id="hr9-q" placeholder="Search an HNI or a stock symbol…" autocomplete="off"><div class="sres" id="hr9-sr"></div></div>
+ </div>
+ <div class="legend" id="hr9-leg"></div>
+ <div class="spots" id="hr9-spots"><div class="ld">Loading the radar…</div></div>
+ <div class="grid">
+  <div class="panel">
+   <div class="ph"><h2>Latest HNI deals</h2>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+     <div class="seg" id="hr9-win"><button data-v="1" class="on">Latest day</button><button data-v="7">7 days</button><button data-v="30">30 days</button></div>
+     <div class="seg" id="hr9-side"><button data-v="b" class="on">Buys</button><button data-v="s">Sells</button><button data-v="a">All</button></div>
+     <label class="tog"><input type="checkbox" id="hr9-intra" checked> Hide same-day trades</label>
+    </div></div>
+   <div id="hr9-deals"></div>
+  </div>
+  <div>
+   <div class="panel">
+    <div class="acc"><button data-acc="held">Held by top HNIs <span>tap to open ▾</span></button><div id="hr9-held" hidden></div></div>
+   </div>
+   <div class="panel" style="margin-top:14px">
+    <div class="acc"><button data-acc="crowd">Bought by many HNIs lately <span>tap to open ▾</span></button><div id="hr9-crowd" hidden></div></div>
+   </div>
+  </div>
+ </div>
+ <div class="foot" id="hr9-foot"></div>
+</div>
+<div class="ov" id="hr9-ov"></div>
+<aside class="dr" id="hr9-dr" aria-hidden="true"></aside>
+<script>
+(function(){
+var BASE=window.HR9_BASE||"https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/smartmoney/hni/";
+var BASE2="https://cdn.jsdelivr.net/gh/9amtraders/9am-ipo-data@main/smartmoney/hni/";
+var $=function(id){return document.getElementById(id)}, R=null, NAMES=null, NM={}, PX={}, cache={}, stack=[];
+var st={win:1,side:"b",intra:true,tier:0,shown:14};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function get(path){
+  if(cache[path])return cache[path];
+  var t="?t="+Math.floor(Date.now()/3e5);
+  cache[path]=fetch(BASE+path+t,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()})
+   .catch(function(){return fetch(BASE2+path).then(function(r){if(!r.ok)throw 0;return r.json()})})
+   .catch(function(e){delete cache[path];throw e});
+  return cache[path];
+}
+function names(){return NAMES?Promise.resolve(NAMES):get("names.json").then(function(n){NAMES=n;n.forEach(function(r){NM[r[0]]=r});return n})}
+function pxNow(s){var x=PX[s];return x?x[0]:null}
+function pxLiq(s){var x=PX[s];return x?x[1]:null}
+function shard(s){var c=String(s).toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,2);return c.length==2?c:(c+"_").slice(0,2)}
+function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h}
+function stkBg(s){var h=hue(s);return "linear-gradient(140deg,hsl("+h+",70%,46%),hsl("+((h+40)%360)+",65%,32%))"}
+function tc(t){var L=R&&R.tiers&&R.tiers[t];return '<span class="tc t'+t+'" title="'+esc(L?L[1]+": "+L[2]:"")+'">TIER '+t+'</span>'}
+function cr(v){if(v==null)return "–";return v>=100?"₹"+Math.round(v).toLocaleString("en-IN")+" Cr":v>=1?"₹"+v.toFixed(1)+" Cr":"₹"+Math.round(v*100)+" L"}
+function rs(v){if(v==null)return "–";return "₹"+(v>=1000?Math.round(v).toLocaleString("en-IN"):v>=100?v.toFixed(1):v.toFixed(2))}
+function pc(v,b){if(v==null)return '<span class="mut">–</span>';var c=v>0?"g":v<0?"r":"";return '<span class="'+c+'"'+(b?' style="font-weight:800"':'')+'>'+(v>0?"+":"")+(Math.abs(v)>=100?Math.round(v).toLocaleString("en-IN"):v.toFixed(1))+'%</span>'}
+function qty(q){return q>=1e7?(q/1e7).toFixed(2)+" Cr":q>=1e5?(q/1e5).toFixed(2)+" L":q.toLocaleString("en-IN")}
+function dfmt(d){var p=d.split("-");return p[2]+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1]-1]+" "+p[0].slice(2)}
+function hit(h,tr){return (h==null||tr==5)?'<span class="mut">· not graded yet</span>':'<span class="mut" title="Share of their past stocks that made money. Not a prediction.">· won '+h+'% of past bets</span>'}
+function thin(l){return (l!=null&&l<100)?'<span class="warn" title="Less than ₹1 crore traded on the last day — hard to buy or sell">THIN ₹'+(l<1?"<1":Math.round(l))+'L/day</span>':''}
+function stkBtn(s,n,small){return '<button class="stk" data-stk="'+esc(s)+'" style="background:'+stkBg(s)+'">'+esc(s.length>11?s.slice(0,10)+"…":s)+(small?'':'<small>'+esc((n||"").slice(0,14))+'</small>')+'</button>'}
+function hnBtn(id,nm){return '<button class="hn" data-hni="'+esc(id)+'">'+esc(nm)+'</button>'}
+function start(r){
+  R=r;
+  $("hr9-upd").textContent="Updated "+r.updated+" · deals to "+dfmt(r.lastDeal);
+  var L="";for(var t=1;t<=5;t++){var T=r.tiers[t];L+='<button data-tier="'+t+'" title="'+esc(T[2])+'">'+tc(t)+'<span>'+esc(T[1])+'</span><span class="n">'+T[3].toLocaleString("en-IN")+'</span></button>'}
+  $("hr9-leg").innerHTML=L;
+  renderSpots();renderDeals();renderRight();
+  $("hr9-foot").innerHTML="<b>How tiers work.</b> Every individual (HNI) in NSE bulk &amp; block deals since "+dfmt(r.since)+" — "+r.deals.toLocaleString("en-IN")+" deals, "+r.hnis.toLocaleString("en-IN")+" people. HNIs with 3+ priced stocks and ₹5 crore+ put in are graded on profit booked plus shares still held at today's price, against the same money in the Nifty 500 on the same dates. "+
+   Object.keys(r.tiers).map(function(t){return tc(t)+" "+esc(r.tiers[t][2])}).join(" · ")+
+   ".<br><br>Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
+}
+function spotHtml(cls,lab,o,body){
+  if(!o)return '<div class="spot '+cls+'"><div class="lab">'+lab+'</div><div class="sym">—</div><div class="nm">Nothing this month yet</div></div>';
+  return '<div class="spot '+cls+'" data-stk="'+esc(o.s)+'"><div class="lab">'+lab+'</div><div class="sym">'+esc(o.s)+'</div><div class="nm">'+esc(o.n)+'</div>'+body+'</div>';
+}
+function renderSpots(){
+  var s=R.spot,a=s.tier,b=s.crowd,c=s.held;
+  $("hr9-spots").innerHTML=
+   spotHtml("s1","★ Top-tier HNI just bought",a,a?'<div class="row"><div><div class="k">Bought at</div><div class="v">'+rs(a.p)+'</div></div><div><div class="k">Since</div><div class="v">'+pc(a.ch,1)+'</div></div><div><div class="k">Size</div><div class="v">'+cr(a.v)+'</div></div></div><div class="who">'+tc(a.tr)+' '+esc(a.nm)+' · '+dfmt(a.d)+(a.hit!=null&&a.tr<5?' · won '+a.hit+'% of past bets':'')+'</div>':'')+
+   spotHtml("s2","👥 Most HNIs bought lately",b,b?'<div class="row"><div><div class="k">HNIs buying</div><div class="v">'+b.buyers+'</div></div><div><div class="k">Money in</div><div class="v">'+cr(b.val)+'</div></div><div><div class="k">Last buy</div><div class="v" style="font-size:15px">'+dfmt(b.last)+'</div></div></div><div class="who">'+(b.who||[]).slice(0,3).map(function(w){return tc(w.tr)+' '+esc(w.nm)}).join(" · ")+'</div>':'')+
+   spotHtml("s3","💼 Held by the most top HNIs",c,c?'<div class="row"><div><div class="k">Still holding</div><div class="v">'+c.holders+' HNIs</div></div><div><div class="k">Their avg cost</div><div class="v">'+rs(c.avg)+'</div></div><div><div class="k">Now</div><div class="v">'+pc(c.hch,1)+'</div></div></div><div class="who">'+c.t12+' are Tier 1–2 · '+(c.top||[]).slice(0,2).map(function(w){return tc(w.tr)+' '+esc(w.nm)}).join(" · ")+'</div>':'');
+}
+function filtered(){
+  var d0=R.lastDeal,lim=new Date(d0);lim.setDate(lim.getDate()-(st.win-1));var lims=lim.toISOString().slice(0,10);
+  return R.recent.filter(function(x){
+    if(st.win==1?x.d!==d0:x.d<lims)return false;
+    if(st.side=="b"&&!x.b)return false;if(st.side=="s"&&x.b)return false;
+    if(st.intra&&x.i)return false;if(st.tier&&x.tr!=st.tier)return false;return true});
+}
+function renderDeals(){
+  var L=filtered(),h="",last="";
+  L.sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:(a.tr-b.tr)||(b.v-a.v)});
+  L.slice(0,st.shown).forEach(function(x){
+    if(x.d!==last){h+='<div class="day">'+dfmt(x.d)+'</div>';last=x.d}
+    h+='<div class="deal '+(x.b?"buy":"sell")+'">'+stkBtn(x.s,x.n)+
+     '<div><div class="who2">'+hnBtn(x.id,x.nm)+tc(x.tr)+'</div>'+
+     '<div class="meta"><span class="side '+(x.b?"b":"s")+'">'+(x.b?"BUY":"SELL")+'</span> '+qty(x.q)+' @ '+rs(x.p)+' · '+x.t.toLowerCase()+(x.i?' · same-day trade':'')+' '+hit(x.hit,x.tr)+' '+thin(x.liq)+'</div></div>'+
+     '<div class="amt"><div class="v">'+cr(x.v)+'</div><div class="c">'+(x.ch!=null?'since '+pc(x.ch,1):'')+'</div></div></div>';
+  });
+  if(!L.length)h='<div class="empty">No deals match these filters.</div>';
+  if(L.length>st.shown)h+='<button class="more" data-more="1">Show '+Math.min(20,L.length-st.shown)+' more of '+L.length+'</button>';
+  $("hr9-deals").innerHTML=h;
+}
+function liRow(o,extra){
+  return '<div class="li" data-stk="'+esc(o.s)+'"><div class="mini" style="background:'+stkBg(o.s)+'">'+esc(o.s.slice(0,9))+'</div><div class="b1"><div class="t">'+esc(o.n)+'</div><div class="s">'+extra+'</div></div><div class="x">'+pc(o.hch)+'<div class="s" style="font-weight:600">vs their cost</div></div></div>';
+}
+function renderRight(){
+  var mx=Math.max.apply(null,R.held.map(function(o){return o.holders}).concat([1]));
+  $("hr9-held").innerHTML=R.held.slice(0,15).map(function(o){return liRow(o,o.holders+' holding · '+o.t12+' top-tier · avg '+rs(o.avg)+' '+thin(o.liq)+'<div class="bar"><i style="width:'+Math.round(o.holders/mx*100)+'%"></i></div>')}).join("")||'<div class="empty">Nothing yet</div>';
+  $("hr9-crowd").innerHTML=R.crowd.slice(0,15).map(function(o){return liRow(o,o.buyers+' HNIs bought · '+cr(o.val)+' · last '+dfmt(o.last)+' '+thin(o.liq))}).join("")||'<div class="empty">Nothing yet</div>';
+}
+/* drawer: a small history of views so "Back" works */
+var cur=null;
+function openDr(html){var d=$("hr9-dr");d.innerHTML='<button class="x9" data-close="1">✕</button>'+(stack.length?'<button class="back" data-back="1">← Back</button>':'')+html;d.classList.add("on");d.scrollTop=0;$("hr9-ov").classList.add("on");d.setAttribute("aria-hidden","false")}
+function closeDr(){$("hr9-dr").classList.remove("on");$("hr9-ov").classList.remove("on");stack=[];cur=null}
+function nav(type,id){if(cur&&$("hr9-dr").classList.contains("on"))stack.push(cur);cur={type:type,id:id};show(cur)}
+function show(v){if(v.type=="h")showHni(v.id);else showStock(v.id)}
+function loading(t){openDr('<div class="ld">Loading '+esc(t)+'…</div>');}
+function posRet(o){var now=pxNow(o.s),m=Math.min(o.bq,o.sq),real=(o.bq&&o.sq)?m*(o.savg-o.bavg):0,gain=null,cost=null;
+  if(!o.bq)return null;
+  if(o.hold){if(now==null)return null;var rem=o.bq-o.sq;gain=real+rem*(now-o.bavg);cost=(o.sq?m*o.bavg:0)+rem*o.bavg}
+  else if(o.sq){gain=real;cost=m*o.bavg}
+  return cost?gain/cost*100:null}
+function showHni(id){
+  loading("history");
+  Promise.all([get("people/"+shard(id)+".json"),names()]).then(function(a){
+    var p=a[0][id];if(!p)throw 0;var g=NM[id]||[id,p.nm,5,null,null,null,0,0,0];
+    var tier=g[2],tl=R.tiers[tier];
+    var h='<div>'+tc(tier)+' <span class="mut" style="font-size:13px;font-weight:700">'+esc(tl[1])+'</span></div><div class="dh">'+esc(p.nm)+'</div>'+
+     '<div class="mut" style="font-size:13px">'+p.n+' deals since '+dfmt(p.first)+' · last '+dfmt(p.last)+(p.intra?' · '+p.intra+' were same-day trades':'')+'</div>'+
+     '<div class="stats"><div class="st"><div class="l">Won</div><div class="v">'+(g[3]==null?"–":g[3]+"%")+'</div><div class="mut" style="font-size:11px">of '+g[8]+' priced stocks</div></div>'+
+     '<div class="st"><div class="l">Their return</div><div class="v">'+pc(g[4],1)+'</div><div class="mut" style="font-size:11px">Nifty 500 same money '+pc(g[5])+'</div></div>'+
+     '<div class="st"><div class="l">Put in</div><div class="v">'+cr(g[6])+'</div><div class="mut" style="font-size:11px">'+g[7]+' stocks bought</div></div></div>'+
+     '<div class="note">'+esc(tl[2])+'. '+(tier==5?'Not graded until they have 3 priced stocks and ₹5 crore in.':'Graded on profit booked plus shares still held at today\'s price.')+' Past results are not a prediction.</div>'+
+     '<div class="tabs"><button class="on" data-tab="pos">Stocks ('+p.pos.length+')</button><button data-tab="dl">All deals ('+p.deals.length+')</button></div><div id="hr9-tab"></div>';
+    openDr(h);
+    var pos='<table class="t"><tr><th>Stock</th><th class="n">In</th><th class="n">Avg buy</th><th class="n">Sold at</th><th class="n">Now</th><th class="n">Result</th></tr>'+
+      p.pos.map(function(o){return '<tr class="cl" data-stk="'+esc(o.s)+'"><td><b>'+esc(o.s)+'</b><div class="mut" style="font-size:11px">'+(!o.bq?'sold only':o.hold?'still holding':'sold')+' · since '+dfmt(o.first)+'</div></td><td class="n">'+(o.bv?cr(o.bv):'–')+'</td><td class="n">'+rs(o.bavg)+'</td><td class="n">'+(o.savg?rs(o.savg):'–')+'</td><td class="n">'+rs(pxNow(o.s))+'</td><td class="n">'+pc(posRet(o),1)+'</td></tr>'}).join("")+'</table>';
+    var dl='<table class="t"><tr><th>Date</th><th>Stock</th><th></th><th class="n">Qty</th><th class="n">Price</th><th class="n">Since</th></tr>'+
+      p.deals.slice(0,300).map(function(x){var n=pxNow(x[1]);return '<tr class="cl" data-stk="'+esc(x[1])+'"><td>'+dfmt(x[0])+'</td><td><b>'+esc(x[1])+'</b></td><td><span class="side '+(x[2]?"b":"s")+'">'+(x[2]?"BUY":"SELL")+'</span>'+(x[6]?' <span class="mut" style="font-size:11px">same-day</span>':'')+'</td><td class="n">'+qty(x[3])+'</td><td class="n">'+rs(x[4])+'</td><td class="n">'+pc(x[2]&&n&&x[7]?(n/x[7]-1)*100:null)+'</td></tr>'}).join("")+'</table>';
+    var tab=$("hr9-tab");tab.innerHTML=pos;tab._p=pos;tab._d=dl;
+  }).catch(function(){openDr('<div class="ld">Could not load this history. Try again in a minute.</div>')});
+}
+function showStock(s){
+  loading(s);
+  get("stocks/"+shard(s)+".json").then(function(D){
+    var o=D[s];if(!o)throw 0;o.now=pxNow(s);o.liq=pxLiq(s);
+    var hs=o.holders,t12=hs.filter(function(x){return x.tr<=2}).length,cost=0,q=0;hs.forEach(function(x){if(x.avg){cost+=x.avg*x.sh;q+=x.sh}});var avg=q?cost/q:null;
+    var h='<div class="stk" style="background:'+stkBg(s)+';display:inline-flex;height:40px;cursor:default">'+esc(s)+'</div><div class="dh" style="margin-top:8px">'+esc(o.n)+'</div>'+
+     '<div class="mut" style="font-size:13px">Last close '+rs(o.now)+' '+thin(o.liq)+'</div>'+
+     '<div class="stats"><div class="st"><div class="l">Still holding</div><div class="v">'+hs.length+'</div><div class="mut" style="font-size:11px">'+t12+' are Tier 1–2</div></div>'+
+     '<div class="st"><div class="l">Their avg cost</div><div class="v">'+rs(avg)+'</div><div class="mut" style="font-size:11px">now '+pc(avg&&o.now?(o.now/avg-1)*100:null)+'</div></div>'+
+     '<div class="st"><div class="l">Ever bought</div><div class="v">'+o.buyers+'</div><div class="mut" style="font-size:11px">'+o.sellers+' HNIs sold</div></div></div>'+
+     '<div class="tabs"><button class="on" data-tab="pos">Holding now ('+hs.length+')</button><button data-tab="dl">HNI deals ('+o.deals.length+')</button></div><div id="hr9-tab"></div>'+
+     '<div class="note">“Holding” = bought in the last two years with no bulk/block sale seen since. They may have sold in smaller trades.</div>';
+    openDr(h);
+    var pos=hs.length?'<table class="t"><tr><th>HNI</th><th class="n">Shares</th><th class="n">Avg cost</th><th class="n">vs now</th><th class="n">Since</th></tr>'+hs.map(function(x){return '<tr class="cl" data-hni="'+esc(x.id)+'"><td>'+tc(x.tr)+' <b>'+esc(x.nm)+'</b></td><td class="n">'+qty(x.sh)+'</td><td class="n">'+rs(x.avg)+'</td><td class="n">'+pc(x.avg&&o.now?(o.now/x.avg-1)*100:null)+'</td><td class="n">'+dfmt(x.since)+'</td></tr>'}).join("")+'</table>':'<div class="empty">No HNI is known to be holding it now.</div>';
+    var dl='<table class="t"><tr><th>Date</th><th>HNI</th><th></th><th class="n">Qty</th><th class="n">Price</th></tr>'+o.deals.map(function(x){return '<tr class="cl" data-hni="'+esc(x[1])+'"><td>'+dfmt(x[0])+'</td><td>'+tc(x[3])+' '+esc(x[2])+'</td><td><span class="side '+(x[4]?"b":"s")+'">'+(x[4]?"BUY":"SELL")+'</span>'+(x[8]?' <span class="mut" style="font-size:11px">same-day</span>':'')+'</td><td class="n">'+qty(x[5])+'</td><td class="n">'+rs(x[6])+'</td></tr>'}).join("")+'</table>';
+    var tab=$("hr9-tab");tab.innerHTML=pos;tab._p=pos;tab._d=dl;
+  }).catch(function(){openDr('<div class="ld">No HNI deals found for '+esc(s)+'.</div>')});
+}
+/* search */
+function doSearch(q){
+  var box=$("hr9-sr");q=q.trim();if(q.length<2){box.style.display="none";return}
+  var go=function(){var Q=q.toUpperCase(),out=[];
+    var syms={};R.recent.concat(R.held,R.crowd).forEach(function(x){syms[x.s]=x.n});
+    if(/^[A-Z0-9&-]{2,}$/.test(Q))out.push('<div data-stk="'+esc(Q)+'"><span class="stk" style="height:26px;min-width:60px;font-size:11px;background:'+stkBg(Q)+'">'+esc(Q)+'</span> Look up stock '+esc(Q)+(syms[Q]?' · '+esc(syms[Q]):'')+'</div>');
+    var ql=q.toLowerCase(),n=0;for(var i=0;i<NAMES.length&&n<25;i++){if(NAMES[i][1].toLowerCase().indexOf(ql)>=0){out.push('<div data-hni="'+esc(NAMES[i][0])+'">'+tc(NAMES[i][2])+' '+esc(NAMES[i][1])+'</div>');n++}}
+    box.innerHTML=out.join("")||'<div class="mut">No match</div>';box.style.display="block"};
+  if(NAMES)go();else get("names.json").then(function(n){NAMES=n;go()});
+}
+/* events */
+var root=$("hr9");
+root.addEventListener("click",function(e){
+  var t=e.target.closest("[data-stk],[data-hni],[data-tier],[data-more],[data-close],[data-back],[data-tab],[data-acc],#hr9-win button,#hr9-side button");if(!t)return;
+  if(t.closest(".sres"))$("hr9-sr").style.display="none";
+  if(t.dataset.close){closeDr();return}
+  if(t.dataset.back){cur=stack.pop();show(cur);return}
+  if(t.dataset.tab){var tab=$("hr9-tab");tab.innerHTML=t.dataset.tab=="pos"?tab._p:tab._d;t.parentNode.querySelectorAll("button").forEach(function(b){b.classList.toggle("on",b===t)});return}
+  if(t.dataset.acc){var p=$("hr9-"+t.dataset.acc);p.hidden=!p.hidden;t.querySelector("span").textContent=p.hidden?"tap to open ▾":"tap to close ▴";return}
+  if(t.dataset.more){st.shown+=20;renderDeals();return}
+  if(t.dataset.tier){var v=+t.dataset.tier;st.tier=st.tier==v?0:v;st.shown=14;$("hr9-leg").querySelectorAll("button").forEach(function(b){b.classList.toggle("on",+b.dataset.tier==st.tier)});renderDeals();return}
+  if(t.parentNode&&t.parentNode.id=="hr9-win"){st.win=+t.dataset.v;st.shown=14;setOn(t);renderDeals();return}
+  if(t.parentNode&&t.parentNode.id=="hr9-side"){st.side=t.dataset.v;st.shown=14;setOn(t);renderDeals();return}
+  var inDr=$("hr9-dr").contains(t);if(!inDr){stack=[];cur=null}
+  if(t.dataset.hni){nav("h",t.dataset.hni);return}
+  if(t.dataset.stk){nav("s",t.dataset.stk);return}
+});
+function setOn(b){b.parentNode.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})}
+$("hr9-ov").addEventListener("click",closeDr);
+document.addEventListener("keydown",function(e){if(e.key=="Escape")closeDr()});
+$("hr9-intra").addEventListener("change",function(e){st.intra=e.target.checked;st.shown=14;renderDeals()});
+var tmr;$("hr9-q").addEventListener("input",function(e){clearTimeout(tmr);var v=e.target.value;tmr=setTimeout(function(){doSearch(v)},180)});
+document.addEventListener("click",function(e){if(!e.target.closest(".search"))$("hr9-sr").style.display="none"});
+Promise.all([get("radar.json"),get("prices.json").catch(function(){return {p:{}}})]).then(function(a){PX=a[1].p||{};start(a[0])}).catch(function(){$("hr9-spots").innerHTML='<div class="ld">The radar could not load right now. Please refresh in a minute.</div>'});
+})();
+</script>
+</div>

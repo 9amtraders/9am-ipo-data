@@ -58,6 +58,17 @@ jobs:
           git pull --rebase
           git push
 
+      - name: Update HNI Radar (tiers, histories, holdings)
+        if: github.event_name != 'push'
+        run: |
+          python scripts/hni_radar.py
+          git config user.name  "9am-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add smartmoney/hni
+          git diff --cached --quiet || git commit -m "HNI radar $(date -u +%F)"
+          git pull --rebase
+          git push
+
       - name: Render the page
         run: python scripts/render_smart_money.py
 
