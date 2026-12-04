@@ -45,6 +45,10 @@ BSE_BHAV = "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_
 NSE_HOME = "https://www.nseindia.com/reports/asm"
 NSE_SURV = {"ASM": "https://www.nseindia.com/api/reportASM", "GSM": "https://www.nseindia.com/api/reportGSM"}
 TRACK = HD / "track.json"
+STUDY = HD / "study.csv.gz"         # 10-year study: every priced HNI buy 2017-2026 with its 1- and 3-year result
+SECMASTER = HD / "secmaster.csv"    # NSE symbol <-> BSE code, sector (Value Research export, Sep 2026)
+MCAP_URL = "https://api.bseindia.com/BseIndiaAPI/api/StockTrading/w?flag=&quotetype=EQ&scripcode={code}"
+MCAP_PER_RUN = 300                  # BSE look-ups per evening; shares are cached for 60 days
 LAUNCH = "2026-12-04"      # the radar went live; its own track record counts picks from this day
 WK52_URL = "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_{d:%d%m%Y}.csv"
 
@@ -290,6 +294,32 @@ def bse_deals(today, days=10):
     return out
 
 
+def bse_mcap(code):
+    raw = bse_get(MCAP_URL.format(code=code))
+    try: js = json.loads(raw.decode("utf-8-sig", "replace")) if raw else None
+    except Exception: js = None
+    if not isinstance(js, dict): return None
+    for k in ("MktCapFull", "MktCapFF", "mktcap", "MarketCap"):
+        try:
+            v = float(str(js.get(k)).replace(",", ""))
+            if v > 0: return v          # Rs crore
+        except Exception: pass
+    return None
+
+
+PRICE_B = [(0, 10, "Under ₹10"), (10, 50, "₹10–50"), (50, 100, "₹50–100"), (100, 250, "₹100–250"), (250, 1000, "₹250–1,000"), (1000, 1e12, "Above ₹1,000")]
+SIZE_B = [(0, 100, "Under ₹100 Cr"), (100, 500, "₹100–500 Cr"), (500, 2000, "₹500–2,000 Cr"), (2000, 10000, "₹2,000–10,000 Cr"), (10000, 1e12, "Above ₹10,000 Cr")]
+LIQ_B = [(0, 10, "Under ₹10 L a day"), (10, 100, "₹10 L – ₹1 Cr a day"), (100, 1000, "₹1–10 Cr a day"), (1000, 1e12, "Over ₹10 Cr a day")]
+RUN_B = [(-1e9, -20, "After a 20%+ fall"), (-20, 20, "Flat (within ±20%)"), (20, 50, "After a 20–50% rise"), (50, 1e9, "After a 50%+ rise")]
+
+
+def band(v, B):
+    if v is None: return None
+    for lo, hi, lab in B:
+        if lo <= v < hi: return lab
+    return None
+
+
 # ---------- NSE surveillance lists (ASM / GSM) ----------
 def surveillance():
     """symbol -> short label such as 'GSM Stage II' or 'ASM LT Stage I' (empty if NSE refuses)."""
@@ -351,6 +381,14 @@ def main():
     turnover = state.get("turnover", {})
     tvh = state.setdefault("tvh", {})        # last 20 days of traded value per stock (Rs lakh)
     ctx = state.setdefault("ctx", {})        # price context of each recent deal, worked out once
+    shares = state.setdefault("shares", {})  # symbol -> [shares outstanding, date looked up]
+    SEC, BSECODE = {}, {}
+    if SECMASTER.exists():
+        with open(SECMASTER) as f:
+            for r in csv.DictReader(f):
+                if r.get("nse_symbol"):
+                    SEC[r["nse_symbol"]] = r.get("sector") or ""
+                    if r.get("bse_scrip_code"): BSECODE[r["nse_symbol"]] = r["bse_scrip_code"]
 
     # 1) ledger
     rows = []
@@ -381,6 +419,9 @@ def main():
         seen.add(k); bse_new += 1
         rows.append(dict(d=x["d"], s=sym, n=x["n"] or sym, c=x["c"], b=x["b"], q=x["q"], p=x["p"], t=x["t"], f=1.0))
     if bse_all: print(f"BSE: {len(bse_all)} deals read, {bse_new} new HNI deals")
+    for code, v in bse_px.items():
+        BSECODE.setdefault(v[0] or ("BSE" + code), code)
+    BSECODE.update({("BSE" + c): c for c in bse_px})
     rows = [r for r in rows if not RIGHTS.search(r["s"])]
     rows.sort(key=lambda r: (r["d"], r["s"], r["c"]))
     print(f"ledger: {len(rows)} HNI deals ({added} new)")
@@ -520,6 +561,29 @@ def main():
         while sid in used: sid = f"{base}-{i}"; i += 1
         used.add(sid); ids[k] = sid
 
+    # 6b) shares outstanding (from BSE market cap), for market cap now and at the time of each buy
+    last_day0 = max(r["d"] for r in rows)
+    cut0 = (dt.date.fromisoformat(last_day0) - dt.timedelta(days=RECENT_DAYS)).isoformat()
+    want = [r["s"] for r in sorted(rows, key=lambda r: r["d"], reverse=True) if r["d"] > cut0]
+    want += [p["s"] for L in pos.values() for p in L if p["holding"]]
+    want += [r["s"] for r in rows]
+    stale = (dt.date.fromisoformat(last_day0) - dt.timedelta(days=60)).isoformat()
+    todo, seen_s = [], set()
+    for sy in want:
+        if sy in seen_s: continue
+        seen_s.add(sy)
+        if sy in BSECODE and closes.get(sy) and (sy not in shares or shares[sy][1] < stale): todo.append(sy)
+    got = 0
+    if not offline:
+        for sy in todo[:MCAP_PER_RUN]:
+            mc = bse_mcap(BSECODE[sy])
+            bclose = (bse_px.get(BSECODE[sy]) or (None, None, None))[2] or closes[sy][1]
+            if mc and bclose:
+                n_sh = mc * 1e7 / bclose
+                if n_sh > 1e4: shares[sy] = [round(n_sh), last_day0]; got += 1
+            time.sleep(0.4)
+        print(f"market caps: {got} looked up, {sum(1 for x in todo[MCAP_PER_RUN:])} still waiting, {len(shares)} known")
+
     # 7) recent deals and spotlights
     last_day = max(r["d"] for r in rows)
     cutoff = (dt.date.fromisoformat(last_day) - dt.timedelta(days=RECENT_DAYS)).isoformat()
@@ -573,9 +637,59 @@ def main():
         c = context(r)
         if c: o["ctx"] = c
         if surv.get(r["s"]): o["sv"] = surv[r["s"]]
+        if SEC.get(r["s"]): o["sec"] = SEC[r["s"]]
+        sh = shares.get(r["s"], [None])[0]
+        if sh:
+            nowp = closes.get(r["s"], [None, None])[1]
+            if nowp: o["mc"] = round(sh * nowp / 1e7, 1)
+            o["mcb"] = round(sh * r["ap"] / 1e7, 1)
         if r["t"].startswith("BSE"): o["x"] = "BSE"
         return o
     recent = [card(r) for r in sorted(rec, key=lambda r: (r["d"], r["v"]), reverse=True)]
+
+    # 10-year lessons, side by side with what HNIs are buying this month
+    lessons = {}
+    if STUDY.exists():
+        study = []
+        with gzip.open(STUDY, "rt") as f:
+            for r in csv.DictReader(f):
+                g = lambda k: float(r[k]) if r.get(k) not in (None, "") else None
+                sh = shares.get(r["s"], [None])[0]
+                study.append(dict(p=g("p"), y3=g("y3"), ix3=g("ix3"), tv=g("tv"), pre=g("pre3m"), rep=r["rep"] == "1",
+                                  sec=r["sec"], mcb=(sh * g("ap") / 1e7) if (sh and g("ap")) else None))
+        mine = [c for c in recent if c["b"] and not c["i"] and not c.get("tx")]
+
+        def table(key, B=None, label=None):
+            rowsL, groups = [], defaultdict(list)
+            for x in study:
+                v = x[key] if B is None else band(x[key], B)
+                if v is not None and x["y3"] is not None: groups[v].append(x)
+            nowc = defaultdict(int)
+            for c in mine:
+                v = label(c)
+                if v: nowc[v] += 1
+            order = [b[2] for b in B] if B else sorted(groups, key=lambda k: -len(groups[k]))
+            tot = sum(nowc.values()) or 1
+            for k in order:
+                G = groups.get(k, [])
+                if len(G) < 15 and not nowc.get(k): continue
+                ys = sorted(x["y3"] for x in G)
+                rowsL.append([k, len(G), ys[len(ys) // 2] if ys else None, round(sum(1 for y in ys if y > 0) / len(ys) * 100) if ys else None,
+                              round(sum(1 for x in G if x["ix3"] is not None and x["y3"] > x["ix3"]) / len(G) * 100) if G else None,
+                              round(nowc.get(k, 0) / tot * 100)])
+            return rowsL
+        lessons = dict(
+            price=table("p", PRICE_B, lambda c: band(c["p"], PRICE_B)),
+            size=table("mcb", SIZE_B, lambda c: band(c.get("mcb"), SIZE_B)),
+            sector=table("sec", None, lambda c: c.get("sec")),
+            liq=table("tv", LIQ_B, lambda c: band(c.get("liq"), LIQ_B)),
+            run=table("pre", RUN_B, lambda c: band((c.get("ctx") or [None])[0], RUN_B)),
+            rep=[[k, len(G), sorted(x["y3"] for x in G)[len(G) // 2], round(sum(1 for x in G if x["y3"] > 0) / len(G) * 100),
+                  round(sum(1 for x in G if x["ix3"] is not None and x["y3"] > x["ix3"]) / len(G) * 100),
+                  round(sum(1 for c in mine if (c.get("nth", 1) > 1) == rp) / (len(mine) or 1) * 100)]
+                 for k, rp in (("Bought once", False), ("Bought again", True))
+                 for G in [[x for x in study if x["rep"] == rp and x["y3"] is not None]] if G],
+            n=sum(1 for x in study if x["y3"] is not None), sized=sum(1 for x in study if x["mcb"] and x["y3"] is not None), month=len(mine))
 
     holders = defaultdict(list)
     active = (dt.date.fromisoformat(last_day) - dt.timedelta(days=730)).isoformat()   # still-held = bought in the last 2 years, no sale seen
@@ -655,7 +769,7 @@ def main():
     need = {c["id"] for c in recent} | {x["id"] for b in held_out + crowd_out for x in b["top"] + b.get("who", [])}
     radar = dict(updated=dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M IST"), lastDeal=last_day, priceDate=bdate or "",
                  since="2017-12-01", deals=len(rows), hnis=len(people), tiers={t: TIERS[t] + [tcount[t]] for t in TIERS},
-                 recent=recent, spot=spot, held=held_out, crowd=crowd_out, track=trk,
+                 recent=recent, spot=spot, held=held_out, crowd=crowd_out, track=trk, lessons=lessons,
                  people={ids[k]: dict(nm=name_of[k], **people[k]) for k in people if ids[k] in need})
 
     # 8) per-person and per-stock shards
@@ -688,7 +802,8 @@ def main():
     # names.json carries every person's grade (changes daily with prices); shards above only change when deals do
     names = sorted(([ids[k], name_of[k], P["tier"], P["hit"], P["ret"], P["idx"], P["invested"], P["stocks"], P["priced"]]
                     for k, P in people.items() if not NOTPERSON.search(k)), key=lambda x: (x[2], x[1]))
-    prices = {s: [closes[s][1], liqm(s), surv.get(s), "BSE" if s in bse_only else "NSE"] for s in stockname if s in closes}
+    prices = {s: [closes[s][1], liqm(s), surv.get(s), "BSE" if s in bse_only else "NSE", shares.get(s, [None])[0], SEC.get(s, "")]
+              for s in stockname if s in closes}
     (HD / "prices.json").write_text(json.dumps(dict(date=bdate or "", p=prices), separators=(",", ":")))
     (HD / "names.json").write_text(json.dumps(names, ensure_ascii=False, separators=(",", ":")))
     (HD / "radar.json").write_text(json.dumps(radar, ensure_ascii=False, separators=(",", ":")))
