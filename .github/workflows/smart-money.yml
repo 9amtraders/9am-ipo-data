@@ -61,6 +61,7 @@ jobs:
       - name: Update HNI Radar (tiers, histories, holdings)
         if: github.event_name != 'push'
         run: |
+          pip install -q curl_cffi || true
           python scripts/hni_radar.py
           git config user.name  "9am-bot"
           git config user.email "actions@users.noreply.github.com"

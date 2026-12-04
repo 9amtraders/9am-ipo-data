@@ -25,7 +25,7 @@ Tiers (HNIs with 3+ different stocks and Rs 5 crore+ put in, priced positions on
 Educational data only. Not a buy/sell recommendation.
 """
 import bisect, csv, gzip, io, json, os, re, sys, time, zipfile, datetime as dt
-import urllib.request
+import urllib.request, http.cookiejar
 from collections import defaultdict
 from pathlib import Path
 
@@ -40,6 +40,12 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
            "Accept": "*/*", "Referer": "https://www.nseindia.com/"}
 BHAV_URL = "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_{d:%Y%m%d}_F_0000.csv.zip"
 INDEX_URL = "https://nsearchives.nseindia.com/content/indices/ind_close_all_{d:%d%m%Y}.csv"
+BSE_DEALS = "https://api.bseindia.com/BseIndiaAPI/api/BulkDealData_ng/w?DealType={t}&sc_code=&FDate={a:%d/%m/%Y}&TDate={b:%d/%m/%Y}"
+BSE_BHAV = "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_{d:%Y%m%d}_F_0000.CSV"
+NSE_HOME = "https://www.nseindia.com/reports/asm"
+NSE_SURV = {"ASM": "https://www.nseindia.com/api/reportASM", "GSM": "https://www.nseindia.com/api/reportGSM"}
+TRACK = HD / "track.json"
+LAUNCH = "2026-12-04"      # the radar went live; its own track record counts picks from this day
 WK52_URL = "https://nsearchives.nseindia.com/content/CM_52_wk_High_low_{d:%d%m%Y}.csv"
 
 # ---------- who counts as an HNI (same rules as the "Chasing HNIs" book) ----------
@@ -122,10 +128,11 @@ def write_shards(folder, data):
         if f.name not in keep: f.unlink()
 
 
-def fetch(url, tries=3):
+def fetch(url, tries=3, opener=None, headers=None):
+    op = opener.open if opener else urllib.request.urlopen
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=40) as r:
+            with op(urllib.request.Request(url, headers=headers or HEADERS), timeout=40) as r:
                 return r.read()
         except Exception as e:
             if i == tries - 1: print("  fetch failed:", url, e)
@@ -218,6 +225,101 @@ def related(a, b):
     return bool(words(a) & words(b))
 
 
+# ---------- BSE (bulk/block deals and closing prices) ----------
+_BSE = None
+
+
+def bse_get(url):
+    """BSE answers only browser-like clients that visited bseindia.com first (curl_cffi, as in build_order_wins.py)."""
+    global _BSE
+    try:
+        from curl_cffi import requests as cffi
+    except ImportError:
+        print("  curl_cffi not installed: BSE skipped"); return None
+    if _BSE is None:
+        _BSE = cffi.Session(impersonate="chrome")
+        try: _BSE.get("https://www.bseindia.com/", headers={"Referer": "https://www.google.com/"}, timeout=30)
+        except Exception as e: print("  BSE warm-up failed:", e)
+    for i in range(3):
+        try:
+            r = _BSE.get(url, headers={"Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com"}, timeout=40)
+            if r.status_code == 200: return r.content
+            if r.status_code in (401, 403, 429): print("  BSE refused:", r.status_code); return None
+        except Exception as e:
+            print("  BSE error:", e)
+        time.sleep(3 + 3 * i)
+    return None
+
+
+def bse_bhav(today):
+    """BSE closes and traded value, keyed by BSE scrip code: code -> (symbol, name, close, traded value Rs)."""
+    for k in range(8):
+        d = today - dt.timedelta(days=k)
+        if d.weekday() >= 5: continue
+        raw = bse_get(BSE_BHAV.format(d=d))
+        if not raw or b"," not in raw[:200]: continue
+        out = {}
+        for r in csv.DictReader(io.StringIO(raw.decode("utf-8", "ignore"))):
+            try:
+                out[(r.get("FinInstrmId") or "").strip()] = ((r.get("TckrSymb") or "").strip(), (r.get("FinInstrmNm") or "").strip(),
+                                                              float(r["ClsPric"]), float(r.get("TtlTrfVal") or 0))
+            except Exception: pass
+        if out: return d.isoformat(), out
+    return None, {}
+
+
+def bse_deals(today, days=10):
+    """BSE bulk + block deals of the last `days` days, in the radar's row shape (symbol filled in later)."""
+    a, b, out = today - dt.timedelta(days=days), today, []
+    for t, kind in (("1", "BULK"), ("2", "BLOCK")):
+        raw = bse_get(BSE_DEALS.format(t=t, a=a, b=b))
+        if not raw: continue
+        try: js = json.loads(raw)
+        except Exception: continue
+        rows = js.get("Table") if isinstance(js, dict) else js
+        for r in rows or []:
+            g = lambda *ks: next((str(r[k]).strip() for k in ks if r.get(k) not in (None, "")), "")
+            ds = g("DEAL_DATE", "DealDate")
+            try: d = dt.date.fromisoformat(ds[:10]) if "-" in ds[:10] else dt.datetime.strptime(ds[:10], "%d/%m/%Y").date()
+            except Exception: continue
+            side = g("TRANSACTION_TYPE", "TransactionType").upper()[:1]
+            try: q = float(g("QUANTITY", "Qty").replace(",", "")); p = float(g("PRICE", "Price").replace(",", ""))
+            except Exception: continue
+            out.append(dict(d=d.isoformat(), code=g("SCRIP_CODE", "ScripCode"), n=g("ScripName", "scripname", "SCRIP_NAME"),
+                            c=clean(g("CLIENT_NAME", "ClientName")), b=1 if side in ("B", "P") else 0, q=q, p=p, t="BSE-" + kind))
+    return out
+
+
+# ---------- NSE surveillance lists (ASM / GSM) ----------
+def surveillance():
+    """symbol -> short label such as 'GSM Stage II' or 'ASM LT Stage I' (empty if NSE refuses)."""
+    jar = http.cookiejar.CookieJar()
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    if fetch(NSE_HOME, tries=2, opener=op) is None: return {}
+    hdr = dict(HEADERS, Accept="application/json, text/plain, */*", Referer=NSE_HOME)
+    out = {}
+    roman = {"1": "I", "2": "II", "3": "III", "4": "IV", "5": "V", "6": "VI"}
+
+    def walk(o, kind, where=""):
+        if isinstance(o, dict):
+            sym = o.get("symbol") or o.get("Symbol")
+            if sym:
+                st_ = next((str(v) for k, v in o.items() if re.search(r"stage|survind|asmsurv|gsm", k, re.I) and v not in (None, "")), "")
+                st_ = re.sub(r"(?i)stage\s*", "", st_).strip()
+                lab = kind + (" LT" if "long" in where.lower() else " ST" if "short" in where.lower() else "")
+                lab += (" Stage " + roman.get(st_, st_)) if st_ else ""
+                out.setdefault(str(sym).strip(), lab)
+            for k, v in o.items(): walk(v, kind, where + "/" + str(k))
+        elif isinstance(o, list):
+            for v in o: walk(v, kind, where)
+    for kind, url in NSE_SURV.items():
+        raw = fetch(url, tries=2, opener=op, headers=hdr)
+        if raw:
+            try: walk(json.loads(raw), kind)
+            except Exception as e: print("  surveillance parse failed:", kind, e)
+    return out
+
+
 def backfill_index(idx, today):
     have = {d for d, _ in idx}
     added = 0
@@ -263,6 +365,19 @@ def main():
             if k in seen: continue
             seen.add(k); added += 1
             rows.append(dict(d=x["d"], s=x["s"], n=x.get("n", x["s"]), c=c, b=int(x["b"]), q=float(x["q"]), p=float(x["p"]), t=x.get("t", "BULK").upper(), f=1.0))
+    # BSE deals: symbol = BSE ticker (same as NSE for dual-listed companies, so histories join up)
+    bse_date, bse_px = (None, {}) if offline else bse_bhav(today)
+    bse_new = 0
+    bse_all = [] if offline else bse_deals(today)
+    for x in bse_all:
+        sym = (bse_px.get(x["code"]) or ("", "", 0, 0))[0] or ("BSE" + x["code"])
+        x["s"] = sym
+        if not x["c"] or not is_hni(x["c"], sym): continue
+        k = (x["d"], sym, x["c"], x["b"], int(x["q"]))
+        if k in seen: continue
+        seen.add(k); bse_new += 1
+        rows.append(dict(d=x["d"], s=sym, n=x["n"] or sym, c=x["c"], b=x["b"], q=x["q"], p=x["p"], t=x["t"], f=1.0))
+    if bse_all: print(f"BSE: {len(bse_all)} deals read, {bse_new} new HNI deals")
     rows = [r for r in rows if not RIGHTS.search(r["s"])]
     rows.sort(key=lambda r: (r["d"], r["s"], r["c"]))
     print(f"ledger: {len(rows)} HNI deals ({added} new)")
@@ -295,6 +410,23 @@ def main():
                 h = [x for x in tvh.get(s, []) if x[0] != bdate] + [[bdate, turnover[s]]]
                 tvh[s] = h[-20:]
         print(f"prices: {bdate}, {sum(1 for s in syms if s in bhav)} ledger stocks priced")
+    bse_only = set(state.get("bseOnly", []))
+    if bse_px and bse_date:
+        syms = {r["s"] for r in rows}; nb = 0
+        for code, (sym, nm, c, tv) in bse_px.items():
+            key = sym if sym in syms else ("BSE" + code if ("BSE" + code) in syms else None)
+            if not key or key in bhav: continue          # NSE price wins for dual-listed stocks
+            bse_only.add(key)
+            if not closes.get(key) or closes[key][0] <= bse_date:
+                closes[key] = [bse_date, round(c, 2)]; nb += 1
+            h = [x for x in tvh.get(key, []) if x[0] != bse_date] + [[bse_date, round(tv / 1e5, 1)]]
+            tvh[key] = h[-20:]; turnover[key] = round(tv / 1e5, 1)
+        print(f"prices: {nb} BSE-only stocks priced from BSE")
+    surv = {} if offline else surveillance()
+    if surv: print(f"surveillance: {len(surv)} stocks in ASM/GSM")
+    if not surv: surv = state.get("surv", {})          # keep yesterday's list if NSE refused today
+    state["surv"] = surv
+    state["bseOnly"] = sorted(bse_only)
 
     # 3) benchmark
     idx = []
@@ -402,6 +534,8 @@ def main():
     if DEALS.exists():
         for x in json.loads(DEALS.read_text()).get("deals", []):
             allday[(x["d"], x["s"])].append((clean(x.get("c", "")), int(x["b"]), float(x["q"])))
+    for x in bse_all:
+        allday[(x["d"], x["s"])].append((x["c"], x["b"], x["q"]))
     # each person's earlier investment buys per stock, for "nth buy" and "their record in this stock"
     buys_ks = defaultdict(list)
     for r in rows:
@@ -435,6 +569,8 @@ def main():
             o["prev"] = [len(prev), prev[0]["d"][:4], round(avg, 2) if avg else None, chg(r["s"], avg) if avg else None]
         c = context(r)
         if c: o["ctx"] = c
+        if surv.get(r["s"]): o["sv"] = surv[r["s"]]
+        if r["t"].startswith("BSE"): o["x"] = "BSE"
         return o
     recent = [card(r) for r in sorted(rec, key=lambda r: (r["d"], r["v"]), reverse=True)]
 
@@ -480,6 +616,31 @@ def main():
                 crowd=crowd_out[0] if crowd_out else None,
                 held=held_out[0] if held_out else None)
 
+    # the radar's own track record: every Tier 1-2 investment buy it showed since launch, followed to today
+    track = json.loads(TRACK.read_text()) if TRACK.exists() else {"since": LAUNCH, "picks": []}
+    have = {(t["d"], t["s"], t["id"]) for t in track["picks"]}
+    for c in recent:
+        if c["d"] >= LAUNCH and c["b"] and not c["i"] and not c.get("tx") and c["tr"] <= 2 and (c["d"], c["s"], c["id"]) not in have:
+            track["picks"].append(dict(d=c["d"], s=c["s"], n=c["n"], id=c["id"], nm=c["nm"], tr=c["tr"], p=c["p"], ix=iat(c["d"])))
+            have.add((c["d"], c["s"], c["id"]))
+    for t in track["picks"]:
+        f = 1.0
+        for d, x in factors.get(t["s"], []):
+            if d > t["d"]: f *= x
+        now = closes.get(t["s"], [None, None])[1]
+        t["ch"] = round((now / (t["p"] * f) - 1) * 100, 1) if now else None
+        t["ixch"] = round((INOW / t["ix"] - 1) * 100, 1) if t.get("ix") else None
+        age = (dt.date.fromisoformat(last_day) - dt.date.fromisoformat(t["d"])).days
+        for m, days in (("m1", 30), ("m3", 91), ("m6", 182)):
+            if age >= days and m not in t and t["ch"] is not None: t[m] = [t["ch"], t["ixch"]]   # frozen when reached
+    TRACK.write_text(json.dumps(track, ensure_ascii=False, separators=(",", ":")))
+    done = [t for t in track["picks"] if t.get("ch") is not None]
+    srt = sorted(t["ch"] for t in done)
+    trk = dict(since=track["since"], n=len(track["picks"]), up=sum(1 for t in done if t["ch"] > 0),
+               med=srt[len(srt) // 2] if srt else None,
+               beat=sum(1 for t in done if t["ixch"] is not None and t["ch"] > t["ixch"]),
+               picks=sorted(track["picks"], key=lambda t: t["d"], reverse=True)[:40])
+
     tcount = defaultdict(int)
     for k, P in people.items():
         if not NOTPERSON.search(k): tcount[P["tier"]] += 1
@@ -491,7 +652,7 @@ def main():
     need = {c["id"] for c in recent} | {x["id"] for b in held_out + crowd_out for x in b["top"] + b.get("who", [])}
     radar = dict(updated=dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M IST"), lastDeal=last_day, priceDate=bdate or "",
                  since="2017-12-01", deals=len(rows), hnis=len(people), tiers={t: TIERS[t] + [tcount[t]] for t in TIERS},
-                 recent=recent, spot=spot, held=held_out, crowd=crowd_out,
+                 recent=recent, spot=spot, held=held_out, crowd=crowd_out, track=trk,
                  people={ids[k]: dict(nm=name_of[k], **people[k]) for k in people if ids[k] in need})
 
     # 8) per-person and per-stock shards
@@ -524,7 +685,7 @@ def main():
     # names.json carries every person's grade (changes daily with prices); shards above only change when deals do
     names = sorted(([ids[k], name_of[k], P["tier"], P["hit"], P["ret"], P["idx"], P["invested"], P["stocks"], P["priced"]]
                     for k, P in people.items() if not NOTPERSON.search(k)), key=lambda x: (x[2], x[1]))
-    prices = {s: [closes[s][1], liqm(s)] for s in stockname if s in closes}
+    prices = {s: [closes[s][1], liqm(s), surv.get(s), "BSE" if s in bse_only else "NSE"] for s in stockname if s in closes}
     (HD / "prices.json").write_text(json.dumps(dict(date=bdate or "", p=prices), separators=(",", ":")))
     (HD / "names.json").write_text(json.dumps(names, ensure_ascii=False, separators=(",", ":")))
     (HD / "radar.json").write_text(json.dumps(radar, ensure_ascii=False, separators=(",", ":")))
