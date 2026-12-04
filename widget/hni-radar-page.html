@@ -139,7 +139,7 @@
 #hr9 .lsn td .bar{width:70px;display:inline-block;vertical-align:middle;margin:0 0 0 6px}
 #hr9 .tv{width:100%;height:300px;border:0;border-radius:12px;margin:4px 0 12px;background:var(--card)}
 @media(max-width:900px){#hr9 .grid{grid-template-columns:1fr}#hr9 .spots{grid-template-columns:1fr}}
-@media(max-width:560px){#hr9{padding:18px 12px}#hr9 .deal{grid-template-columns:auto minmax(0,1fr)}#hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}#hr9 .stats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){#hr9 .ls span{white-space:normal}#hr9{padding:18px 12px}#hr9 .deal{grid-template-columns:auto minmax(0,1fr)}#hr9 .amt{grid-column:1/-1;text-align:left;display:flex;gap:14px;align-items:baseline}#hr9 .stats{grid-template-columns:1fr 1fr}}
 </style>
 <div class="wrap">
  <div class="top">
@@ -163,6 +163,7 @@
      <label class="tog" title="Only stocks that trade ₹1 crore or more a day — ones you could actually buy and sell"><input type="checkbox" id="hr9-liq"> Tradable only</label>
      <label class="tog"><input type="checkbox" id="hr9-wo"> ★ My watchlist</label>
     </div></div>
+   <div class="note" id="hr9-pat" style="margin:0 0 10px;font-size:12.5px"></div>
    <div class="wl" id="hr9-wl"></div>
    <div id="hr9-deals"></div>
   </div>
@@ -187,7 +188,7 @@
  <div class="panel lsn" id="hr9-lsn">
   <div class="ph"><h2>What worked in 10 years — and what HNIs are buying now</h2></div>
   <div class="mut" style="font-size:13px;margin:-6px 0 8px">Every priced HNI buy from 2017 to 2026, grouped the same way as this month's buys. Tap a tab.</div>
-  <div class="tabs" id="hr9-lt"><button class="on" data-lt="price">Share price</button><button data-lt="size">Company size</button><button data-lt="sector">Sector</button><button data-lt="liq">Liquidity</button><button data-lt="run">Price run before</button><button data-lt="rep">Repeat buys</button></div>
+  <div class="tabs" id="hr9-lt"><button class="on" data-lt="price">Share price</button><button data-lt="size">Company size</button><button data-lt="sector">Sector</button><button data-lt="liq">Liquidity</button><button data-lt="run">Price run before</button><button data-lt="rep">Repeat buys</button><button data-lt="time">Patience</button></div>
   <div id="hr9-lb"></div>
  </div>
  <div class="foot" id="hr9-foot"></div>
@@ -263,6 +264,7 @@ function start(r){
   var L="";for(var t=1;t<=5;t++){var T=r.tiers[t];L+='<button data-tier="'+t+'" title="'+esc(T[2])+'">'+tc(t)+'<span>'+esc(T[1])+'</span><span class="n">'+T[3].toLocaleString("en-IN")+'</span></button>'}
   $("hr9-leg").innerHTML=L;
   renderSpots();renderDeals();renderRight();renderTrack();renderLessons("price");
+  var PT=(r.lessons||{}).time||[];if(PT.length==3)$("hr9-pat").innerHTML='⏳ <b>10-year lesson:</b> the typical HNI buy was <b class="r">'+(PT[1][2]>0?"+":"")+Math.round(PT[1][2])+'%</b> after 1 year (worst dip about '+Math.round(PT[0][2])+'%) but <b class="g">'+(PT[2][2]>0?"+":"")+Math.round(PT[2][2])+'%</b> after 3 years. Most bets go down first — patience did the work.';else $("hr9-pat").style.display="none";
   $("hr9-foot").innerHTML="<b>How tiers work.</b> Every individual (HNI) in NSE (and, from Dec 2026, BSE) bulk &amp; block deals since "+dfmt(r.since)+" — "+r.deals.toLocaleString("en-IN")+" deals, "+r.hnis.toLocaleString("en-IN")+" people. HNIs with 3+ priced stocks and ₹5 crore+ put in are graded on profit booked plus shares still held at today's price, against the same money in the Nifty 500 on the same dates. "+
    Object.keys(r.tiers).map(function(t){return tc(t)+" "+esc(r.tiers[t][2])}).join(" · ")+
    ".<br><br>Badges: “2nd buy” = they bought this stock before (repeat buys did better in our 10-year study); “Promoter?” = their name matches the company; “Family / own-firm?” = the other side of the deal looks related, so it may be money moving pockets. Liquidity = typical value traded per day over the last 20 sessions; under ₹1 crore a day is hard to follow. Red tags such as “GSM Stage II” are NSE's surveillance lists (extra margin, trade-for-trade or once-a-week trading). Deals come from NSE and BSE bulk &amp; block deal lists. The track record counts every Tier 1–2 buy shown since launch, followed to today. Charts by TradingView. Only bulk and block deals are visible — smaller sales are not, so “still holding” means no sale was seen in the last two years. “Won X% of past bets” is history, not a probability. Prices: NSE closing prices ("+esc(r.priceDate)+"). Educational data only, not a buy or sell recommendation. © 9AM Traders Academy.";
@@ -305,6 +307,8 @@ function renderDeals(){
   $("hr9-wl").innerHTML=(wh.length||ws.length)?'<span class="mut">★ Watching:</span>'+wh.map(function(id){return '<span class="chip" data-hni="'+esc(id)+'">'+esc(W.h[id])+'</span>'}).join("")+ws.map(function(sy){return '<span class="chip" data-stk="'+esc(sy)+'">'+esc(sy)+'</span>'}).join(""):'<span class="mut" style="font-size:12px">Tip: tap ★ Watch inside any HNI or stock to follow it here. Saved on this device only.</span>';
 }
 function renderLessons(tab){
+  if(tab=="time"){var T=(R.lessons||{}).time||[];
+    $("hr9-lb").innerHTML=T.length?'<table class="t"><tr><th>TYPICAL HNI BUY</th><th class="n">BUYS</th><th class="n">TYPICAL</th><th class="n">IN PROFIT</th></tr>'+T.map(function(r){return '<tr><td><b>'+esc(r[0])+'</b></td><td class="n">'+r[1].toLocaleString("en-IN")+'</td><td class="n">'+pc(r[2],1)+'</td><td class="n">'+(r[0].indexOf("dip")>=0?"–":r[3]+"%")+'</td></tr>'}).join("")+'</table><div class="note" style="margin-top:10px">Most HNI buys went <b>down</b> in the first year — the typical one was still under water after 12 months, and fell about '+Math.abs(Math.round(T[0][2]))+'% at its worst point. The money was made by those who held for 2–4 years. If you follow an HNI, size the position so you can sit through that first-year drop.</div>':'<div class="empty">Not enough data yet.</div>';return}
   var L=R.lessons||{},T=L[tab]||[],mx=Math.max.apply(null,T.map(function(r){return r[5]||0}).concat([1]));
   var head={price:"SHARE PRICE AT BUY",size:"COMPANY WORTH AT BUY",sector:"SECTOR",liq:"TRADED PER DAY",run:"PRICE MOVE IN 3 MONTHS BEFORE",rep:"BOUGHT"}[tab];
   var note={size:(L.sized||0)<500?'Company sizes fill in as market caps are looked up each evening ('+(L.sized||0)+' of '+(L.n||0)+' past buys sized so far).':'',
@@ -339,6 +343,8 @@ function closeDr(){$("hr9-dr").classList.remove("on");$("hr9-ov").classList.remo
 function nav(type,id){if(cur&&$("hr9-dr").classList.contains("on"))stack.push(cur);cur={type:type,id:id};show(cur)}
 function show(v){if(v.type=="h")showHni(v.id);else showStock(v.id)}
 function loading(t){openDr('<div class="ld">Loading '+esc(t)+'…</div>');}
+function dur(a,b){var d=Math.round((new Date(b)-new Date(a))/864e5);return d<1?"under a day":d==1?"1 day":d<60?d+" days":d<730?Math.round(d/30.4)+" months":(d/365).toFixed(1)+" years"}
+function today(){return (R&&R.priceDate)||new Date().toISOString().slice(0,10)}
 function posRet(o){var now=pxNow(o.s),m=Math.min(o.bq,o.sq),real=(o.bq&&o.sq)?m*(o.savg-o.bavg):0,gain=null,cost=null;
   if(!o.bq)return null;
   if(o.hold){if(now==null)return null;var rem=o.bq-o.sq;gain=real+rem*(now-o.bavg);cost=(o.sq?m*o.bavg:0)+rem*o.bavg}
@@ -356,11 +362,14 @@ function showHni(id){
      '<div class="st"><div class="l">Put in</div><div class="v">'+cr(g[6])+'</div><div class="mut" style="font-size:11px">'+g[7]+' stocks bought</div></div></div>'+
      '<div class="note">'+esc(tl[2])+'. '+(tier==5?'Not graded until they have 3 priced stocks and ₹5 crore in.':'Graded on profit booked plus shares still held at today\'s price.')+' Past results are not a prediction.</div>'+
      '<div class="tabs"><button class="on" data-tab="pos">Stocks ('+p.pos.length+')</button><button data-tab="dl">All deals ('+p.deals.length+')</button></div><div id="hr9-tab"></div>';
+    var held=p.pos.filter(function(o){return o.bq&&o.first}).map(function(o){return (new Date(o.hold?today():o.last)-new Date(o.first))/864e5}).sort(function(a,b){return a-b});
+    if(held.length)h=h.replace('<div class="note">','<div class="mut" style="font-size:13px;margin:-4px 0 10px">⏳ Typical time they keep a stock: <b style="color:var(--txt)">'+dur("2000-01-01",new Date(Date.parse("2000-01-01")+held[held.length>>1]*864e5).toISOString().slice(0,10))+'</b> ('+held.length+' stocks)</div><div class="note">');
     openDr(h);
     var pos='<table class="t"><tr><th>Stock</th><th class="n">In</th><th class="n">Avg buy</th><th class="n">Sold at</th><th class="n">Now</th><th class="n">Result</th></tr>'+
-      p.pos.map(function(o){return '<tr class="cl" data-stk="'+esc(o.s)+'"><td><b>'+esc(o.s)+'</b><div class="mut" style="font-size:11px">'+(!o.bq?'sold only':o.hold?'still holding':'sold')+' · since '+dfmt(o.first)+'</div>'+(pxSh(o.s)&&o.bavg?'<div class="mut" style="font-size:11px">worth '+mcr(pxSh(o.s)*o.bavg/1e7)+' when bought'+(pxNow(o.s)?' → '+mcr(pxSh(o.s)*pxNow(o.s)/1e7)+' now':'')+'</div>':'')+'</td><td class="n">'+(o.bv?cr(o.bv):'–')+'</td><td class="n">'+rs(o.bavg)+'</td><td class="n">'+(o.savg?rs(o.savg):'–')+'</td><td class="n">'+rs(pxNow(o.s))+'</td><td class="n">'+pc(posRet(o),1)+'</td></tr>'}).join("")+'</table>';
+      p.pos.map(function(o){return '<tr class="cl" data-stk="'+esc(o.s)+'"><td><b>'+esc(o.s)+'</b><div class="mut" style="font-size:11px">'+(!o.bq?'sold only':o.hold?'still holding · '+dur(o.first,today())+' so far':'kept '+dur(o.first,o.last))+' · since '+dfmt(o.first)+'</div>'+(pxSh(o.s)&&o.bavg?'<div class="mut" style="font-size:11px">worth '+mcr(pxSh(o.s)*o.bavg/1e7)+' when bought'+(pxNow(o.s)?' → '+mcr(pxSh(o.s)*pxNow(o.s)/1e7)+' now':'')+'</div>':'')+'</td><td class="n">'+(o.bv?cr(o.bv):'–')+'</td><td class="n">'+rs(o.bavg)+'</td><td class="n">'+(o.savg?rs(o.savg):'–')+'</td><td class="n">'+rs(pxNow(o.s))+'</td><td class="n">'+pc(posRet(o),1)+'</td></tr>'}).join("")+'</table>';
+    var fb={};p.deals.forEach(function(x){if(x[2]&&!x[6]&&(!fb[x[1]]||x[0]<fb[x[1]]))fb[x[1]]=x[0]});
     var dl='<table class="t"><tr><th>Date</th><th>Stock</th><th></th><th class="n">Qty</th><th class="n">Price</th><th class="n">Since</th></tr>'+
-      p.deals.slice(0,300).map(function(x){var n=pxNow(x[1]);return '<tr class="cl" data-stk="'+esc(x[1])+'"><td>'+dfmt(x[0])+'</td><td><b>'+esc(x[1])+'</b></td><td><span class="side '+(x[2]?"b":"s")+'">'+(x[2]?"BUY":"SELL")+'</span>'+(x[6]?' <span class="mut" style="font-size:11px">same-day</span>':'')+'</td><td class="n">'+qty(x[3])+'</td><td class="n">'+rs(x[4])+'</td><td class="n">'+pc(x[2]&&n&&x[7]?(n/x[7]-1)*100:null)+'</td></tr>'}).join("")+'</table>';
+      p.deals.slice(0,300).map(function(x){var n=pxNow(x[1]);return '<tr class="cl" data-stk="'+esc(x[1])+'"><td>'+dfmt(x[0])+'</td><td><b>'+esc(x[1])+'</b></td><td><span class="side '+(x[2]?"b":"s")+'">'+(x[2]?"BUY":"SELL")+'</span>'+(x[6]?' <span class="mut" style="font-size:11px">same-day</span>':'')+(!x[2]&&!x[6]&&fb[x[1]]&&fb[x[1]]<x[0]?'<div class="mut" style="font-size:11px">after '+dur(fb[x[1]],x[0])+'</div>':'')+'</td><td class="n">'+qty(x[3])+'</td><td class="n">'+rs(x[4])+'</td><td class="n">'+pc(x[2]&&n&&x[7]?(n/x[7]-1)*100:null)+'</td></tr>'}).join("")+'</table>';
     var tab=$("hr9-tab");tab.innerHTML=pos;tab._p=pos;tab._d=dl;
   }).catch(function(){openDr('<div class="ld">Could not load this history. Try again in a minute.</div>')});
 }

@@ -655,7 +655,7 @@ def main():
             for r in csv.DictReader(f):
                 g = lambda k: float(r[k]) if r.get(k) not in (None, "") else None
                 sh = shares.get(r["s"], [None])[0]
-                study.append(dict(p=g("p"), y3=g("y3"), ix3=g("ix3"), tv=g("tv"), pre=g("pre3m"), rep=r["rep"] == "1",
+                study.append(dict(p=g("p"), y1=g("y1"), dd=g("dd1y"), y3=g("y3"), ix3=g("ix3"), tv=g("tv"), pre=g("pre3m"), rep=r["rep"] == "1",
                                   sec=r["sec"], mcb=(sh * g("ap") / 1e7) if (sh and g("ap")) else None))
         mine = [c for c in recent if c["b"] and not c["i"] and not c.get("tx")]
 
@@ -689,6 +689,10 @@ def main():
                   round(sum(1 for c in mine if (c.get("nth", 1) > 1) == rp) / (len(mine) or 1) * 100)]
                  for k, rp in (("Bought once", False), ("Bought again", True))
                  for G in [[x for x in study if x["rep"] == rp and x["y3"] is not None]] if G],
+            time=[[lab, len(v), v[len(v) // 2], round(sum(1 for y in v if y > 0) / len(v) * 100)] for lab, v in (
+                ("Worst dip within the first year", sorted(x["dd"] for x in study if x["dd"] is not None)),
+                ("After 1 year", sorted(x["y1"] for x in study if x["y1"] is not None)),
+                ("After 3 years", sorted(x["y3"] for x in study if x["y3"] is not None))) if v],
             n=sum(1 for x in study if x["y3"] is not None), sized=sum(1 for x in study if x["mcb"] and x["y3"] is not None), month=len(mine))
 
     holders = defaultdict(list)
