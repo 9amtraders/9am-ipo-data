@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -163,16 +163,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-04",
    "sub": {
-    "qib": 10.61,
-    "nii": 60.34,
-    "retail": 30.54,
-    "total": 31.23,
-    "asOf": "2026-12-02",
-    "final": false,
+    "qib": 166.19,
+    "nii": 527.15,
+    "retail": 115.63,
+    "total": 218.26,
+    "asOf": "2026-12-03 17:54",
+    "final": true,
     "retailShares": 2546943,
     "minAppShares": 87,
     "retailApps": null,
-    "source": "https://ipowatch.in/matangi-rubber-ipo-subscription-status/"
+    "source": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/"
    }
   },
   {
@@ -192,16 +192,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-04",
    "sub": {
-    "qib": 11.65,
-    "nii": 5.91,
-    "retail": 7.44,
-    "total": 8.29,
-    "asOf": "2026-12-02",
-    "final": false,
+    "qib": 21.15,
+    "nii": 40.25,
+    "retail": 27.72,
+    "total": 28.56,
+    "asOf": "2026-12-03 17:55",
+    "final": true,
     "retailShares": 1011200,
     "minAppShares": 1600,
-    "retailApps": null,
-    "source": "https://www.arthneeti.com/ipo/a-j-packaging-ipo/subscription-status"
+    "retailApps": 17521,
+    "source": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
    }
   },
   {
@@ -221,16 +221,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-07",
    "sub": {
-    "qib": 0.77,
-    "nii": 13.04,
-    "retail": 10.07,
-    "total": 8.06,
-    "asOf": "2026-12-02 16:59",
+    "qib": 0.9,
+    "nii": 69.74,
+    "retail": 31.9,
+    "total": 31.19,
+    "asOf": "2026-12-04 06:46",
     "final": false,
     "retailShares": 9454500,
     "minAppShares": 225,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/monomark-engineering-india-ipo-subscription-status-day-1"
+    "source": "https://www.ipoguru.in/ipo-subscription/monomark-engineering-india-ipo"
    }
   },
   {
@@ -252,10 +252,10 @@
    "allotment": "2026-12-07",
    "sub": {
     "qib": 0.44,
-    "nii": 0.03,
-    "retail": 0.1,
-    "total": 0.18,
-    "asOf": "2026-12-02 17:55",
+    "nii": 0.08,
+    "retail": 0.17,
+    "total": 0.23,
+    "asOf": "2026-12-03 17:05",
     "final": false,
     "retailShares": 25185811,
     "minAppShares": 135,
@@ -278,7 +278,19 @@
    "listing": "2026-12-10",
    "band": "₹85 – ₹90",
    "registrar": "mufg",
-   "allotment": "2026-12-08"
+   "allotment": "2026-12-08",
+   "sub": {
+    "qib": 1.05,
+    "nii": 7.9,
+    "retail": 1.7,
+    "total": 2.91,
+    "asOf": "2026-12-03 19:30",
+    "final": false,
+    "retailShares": 956800,
+    "minAppShares": 3200,
+    "retailApps": 507,
+    "source": "https://www.ipoguru.in/ipo-subscription/vishwas-refoils-consumer-sme-ipo"
+   }
   },
   {
    "name": "Encube Ethicals",
@@ -295,7 +307,19 @@
    "listing": "2026-12-10",
    "band": "₹625 – ₹657",
    "registrar": "mufg",
-   "allotment": "2026-12-08"
+   "allotment": "2026-12-08",
+   "sub": {
+    "qib": 0.22,
+    "nii": 1.78,
+    "retail": 0.56,
+    "total": 0.73,
+    "asOf": "2026-12-03 21:02",
+    "final": false,
+    "retailShares": 15803200,
+    "minAppShares": 22,
+    "retailApps": null,
+    "source": "https://www.ipoguru.in/ipo-subscription/encube-ethicals-ipo"
+   }
   },
   {
    "name": "Integris Medtech",
@@ -441,9 +465,9 @@
    "open": "2026-12-08",
    "close": "2026-12-10",
    "listing": "2026-12-15",
-   "band": "",
+   "band": "₹225 – ₹240",
    "registrar": "kfin",
-   "allotment": null
+   "allotment": "2026-12-11"
   },
   {
    "name": "Milestone Gears",
@@ -455,10 +479,60 @@
    "board": "Mainboard",
    "open": "2026-12-08",
    "close": "2026-12-10",
-   "listing": null,
-   "band": "",
+   "listing": "2026-12-15",
+   "band": "₹211 – ₹222",
    "registrar": "kfin",
+   "allotment": "2026-12-11"
+  },
+  {
+   "name": "Mother Agri Food",
+   "aka": [
+    "Mother Agri",
+    "Mother Agri Foods",
+    "Mother Agri Food IPO",
+    "Mother Agro Food"
+   ],
+   "board": "SME",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "band": "₹40 – ₹42",
+   "registrar": "purva",
+   "allotment": "2026-12-11"
+  },
+  {
+   "name": "Aditya Creative Ornaments",
+   "aka": [
+    "Aditya Creative",
+    "Aditya Ornaments",
+    "Aditya Creative Ornament",
+    "Aditya Creative Ornaments IPO"
+   ],
+   "board": "SME",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "band": "₹101 – ₹106",
+   "registrar": "integrated",
    "allotment": null
+  },
+  {
+   "name": "InCred Holdings",
+   "aka": [
+    "InCred",
+    "Incred Holding",
+    "InCred Finance",
+    "InCred Financial Services",
+    "InCred Holdings IPO",
+    "Incred IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "band": "",
+   "registrar": "mufg",
+   "allotment": "2026-12-14"
   },
   {
    "name": "Casagrand Premier Builder",

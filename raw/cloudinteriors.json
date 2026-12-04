@@ -1,0 +1,216 @@
+{
+ "name": "Cloud Interiors",
+ "board": "SME",
+ "sector": "Interior fit-out contracting",
+ "exchange": "BSE SME",
+ "open": "2026-12-07",
+ "close": "2026-12-09",
+ "listing": "2026-12-14",
+ "priceBand": "₹64 – ₹66",
+ "issueSizeCr": 43.03,
+ "freshCr": 36.43,
+ "ofsCr": 6.6,
+ "lotSize": 4000,
+ "researchedOn": "2026-12-04",
+ "summary": "Cloud Interiors, based in Tamil Nadu, does turnkey interior fit-outs for offices, laboratories, hospitals, retail outlets and lounges, and makes custom furniture and upholstery in-house; it had 12 ongoing projects worth ₹42.27 cr at February 2026. Total income grew from ₹18.62 cr in FY23 to ₹33.00 cr in FY25, and profit tripled to ₹3.30 cr in FY25 and reached ₹7.53 cr in the 11 months to February 2026, but operating cash flow was negative ₹11.6 cr in that period and borrowings grew much faster than revenue. The ₹43.03 cr issue includes a ₹6.60 cr promoter offer for sale; of the fresh money, ₹15 cr goes to working capital and ₹7.60 cr to a new manufacturing facility. At the upper band the post-issue P/E is about 14.6x on annualised FY26 earnings; no listed peers from the offer document were found to compare against.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Total income rose from ₹18.62 cr (FY23) to ₹33.00 cr (FY25), a CAGR of about 33.1%; it was ₹42.93 cr in the 11 months to February 2026.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Total income grew every year: ₹18.62 cr, ₹28.28 cr, ₹33.00 cr (FY23–FY25).",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.78 at 28 February 2026 (borrowings ₹16.14 cr vs net worth ₹20.66 cr), down from 1.62 in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose from ₹2.41 cr (FY23) to ₹10.16 cr (FY25), up about 322%, while total income rose about 77%.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every period: ₹1.89 cr, ₹2.98 cr, ₹6.28 cr (FY23–FY25) and ₹20.66 cr at February 2026.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹5.9 cr in FY25 against ₹3.3 cr profit, but it was negative ₹11.6 cr in the 11 months to February 2026.",
+   "source": "https://trendlyne.com/ipo/detail/2559/cloud-interiors-ltd/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 206% in FY25, to ₹3.30 cr from ₹1.08 cr; it was ₹7.53 cr in the 11 months to February 2026.",
+   "source": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin rose from about 3.8% (FY23) and 3.9% (FY24) to 10.0% (FY25) and 17.55% in the 11 months to February 2026.",
+   "source": "https://trendlyne.com/ipo/detail/2559/cloud-interiors-ltd/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 36.47% for the 11 months to February 2026 and 52.59% in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 32.32% for the 11 months to February 2026 and 36.60% in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "No listed peers from the RHP's basis for offer price were found, so a peer margin comparison isn't possible.",
+   "source": ""
+  },
+  "va1": {
+   "status": "na",
+   "finding": "No listed peer P/E figures from the RHP were found; the post-issue P/E is about 14.6x on annualised FY26 earnings.",
+   "source": ""
+  },
+  "va2": {
+   "status": "na",
+   "finding": "No listed peer price to book figures were found.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "No listed peer market cap to sales figures were found.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 54.91% after the issue, down from 86.67%.",
+   "source": "https://www.ipoguru.in/ipo/cloud-interiors-sme-ipo"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The offer for sale is ₹6.60 cr, about 15.3% of the ₹43.03 cr issue.",
+   "source": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The ₹43.03 cr issue is about 35.8% of the ₹120.20 cr post-issue market cap.",
+   "source": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The two promoters sell 10 lakh shares, but their average acquisition cost was not found.",
+   "source": ""
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "₹7.60 cr, about 20.9% of the ₹36.43 cr fresh issue, funds a new manufacturing facility; ₹15 cr goes to working capital.",
+   "source": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹2.40 cr, about 6.6% of the fresh issue, repays unsecured borrowings.",
+   "source": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount is not disclosed in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose unsecured loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "Dependence on a limited number of clients for a significant share of revenue is called out as a risk; exact shares are not published.",
+   "source": "https://www.kotakneo.com/ipo/cloud-interiors-ipo/"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Reliance on third-party suppliers is mentioned, but no supplier shares were found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in September 2014, so about 12 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2559/cloud-interiors-ltd/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 33.1,
+  "pat_margin": 17.55,
+  "roe": 36.47,
+  "roce": 32.32,
+  "de": 0.78,
+  "pe": 14.63,
+  "pb": 2.11
+ },
+ "patGrowth": 205.6,
+ "peers": [],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/",
+   "title": "Cloud Interiors IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2559/cloud-interiors-ltd/",
+   "title": "Cloud Interiors Ltd. IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.ipoplatform.com/upcoming-ipo/cloud-interiors-ipo/4694",
+   "title": "Cloud Interiors IPO — IPO Platform"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/cloud-interiors-sme-ipo",
+   "title": "Cloud Interiors SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/cloud-interiors-ipo/",
+   "title": "Cloud Interiors IPO — Kotak Neo"
+  }
+ ]
+}

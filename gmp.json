@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -821,7 +821,12 @@
      ]
     }
    ],
-   "issuePrice": 191
+   "issuePrice": 191,
+   "listing": {
+    "date": "2026-12-03",
+    "open": 192.0,
+    "source": "https://upstox.com/news/market-news/ipo/foodlink-f-and-b-holdings-shares-list-at-0-5-premium-on-nse-here-s-how-much-investors-made-per-lot/article-204385/"
+   }
   },
   "ajpackaging": {
    "name": "A J Packaging",
@@ -869,6 +874,15 @@
       "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
       "https://www.ipoguru.in/ipo-gmp/a-j-packaging-sme-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 14,
+     "high": 14,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -901,6 +915,15 @@
       "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
       "https://www.ipoguru.in/ipo-gmp/matangi-rubber-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 30,
+     "high": 30,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -932,6 +955,15 @@
      "sources": [
       "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
       "https://www.ipoguru.in/ipo-gmp/monomark-engineering-india-ipo"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 18,
+     "high": 18,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
     }
    ]
@@ -1007,6 +1039,15 @@
       "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
       "https://www.ipoguru.in/ipo-gmp/swara-baby-products-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 0.5,
+     "high": 0.5,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -1038,6 +1079,15 @@
       "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
       "https://www.ipoguru.in/ipo-gmp/vishwas-refoils-consumer-sme-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 3,
+     "high": 3,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -1068,6 +1118,15 @@
      "sources": [
       "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
       "https://www.ipoguru.in/ipo-gmp/encube-ethicals-ipo"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 204,
+     "high": 204,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
     }
    ]
@@ -1101,6 +1160,15 @@
       "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
       "https://www.ipoguru.in/ipo-gmp/tmc-transformers-india-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 35,
+     "high": 35,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -1132,6 +1200,15 @@
       "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
       "https://www.ipoguru.in/ipo-gmp/integris-medtech-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 26,
+     "high": 26,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -1154,6 +1231,15 @@
       "https://www.investorgain.com/ipo/travelstack-tech-ipo/2065/",
       "https://www.ipoguru.in/ipo-gmp/travelstack-tech-ipo"
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 2,
+     "high": 2,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
     }
    ]
   },
@@ -1175,6 +1261,71 @@
      "sources": [
       "https://www.investorgain.com/gmp/shreyas-fabtech-ipo-gmp/1797/",
       "https://www.ipoguru.in/ipo-gmp/shreyas-fabtech-sme-ipo"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "low": 3,
+     "high": 3,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
+    }
+   ]
+  },
+  "gujaratvictoryforging": {
+   "name": "Gujarat Victory Forging",
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "low": 19,
+     "high": 19,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
+    }
+   ]
+  },
+  "cloudinteriors": {
+   "name": "Cloud Interiors",
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "low": 3,
+     "high": 3,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
+    }
+   ]
+  },
+  "mehtahitechindustries": {
+   "name": "Mehta Hitech Industries",
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "low": 28,
+     "high": 28,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
+    }
+   ]
+  },
+  "milestonegears": {
+   "name": "Milestone Gears",
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "low": 20,
+     "high": 20,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/",
+      "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
     }
    ]

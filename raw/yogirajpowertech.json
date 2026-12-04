@@ -1,0 +1,241 @@
+{
+ "name": "Yogiraj Powertech",
+ "board": "SME",
+ "sector": "Electrical EPC",
+ "exchange": "NSE Emerge",
+ "open": "2026-12-07",
+ "close": "2026-12-09",
+ "listing": "2026-12-14",
+ "priceBand": "₹81",
+ "issueSizeCr": 52.73,
+ "freshCr": 52.73,
+ "ofsCr": 0,
+ "lotSize": 3200,
+ "researchedOn": "2026-12-04",
+ "summary": "Yogiraj Powertech, incorporated in 2010 and based in Navi Mumbai, carries out turnkey electrical, mechanical and automation EPC projects and O&M contracts, mainly for government and municipal bodies in Maharashtra and Goa. Revenue grew slowly, from ₹86.5 cr in FY24 to ₹96.5 cr in FY26, but profit rose 41% in FY26 to ₹11.41 cr. However, the six months to September 2026 brought only ₹3.11 cr of profit on ₹31.6 cr revenue. Top 5 customers made up 77% of FY25 revenue, contingent liabilities are large against net worth, and debt to equity is 1.21. The ₹52.73 cr fixed-price issue is all fresh money and mostly funds working capital. At ₹81 the post-issue P/E is about 15.7x on FY26 profit (28.7x on annualised half-year profit), against a 27.0x median for the two listed peers named.",
+ "checks": {
+  "fh1": {
+   "status": "caution",
+   "finding": "Revenue from operations rose from ₹86.54 cr (FY24) to ₹96.52 cr (FY26), a CAGR of about 5.6%.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹86.54 cr, ₹91.79 cr, ₹96.52 cr (FY24–FY26).",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.21 in FY26 and at September 2026 (borrowings ₹54.83 cr vs net worth ₹45.16 cr).",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/yogiraj-powertech-ipo/4648"
+  },
+  "fh4": {
+   "status": "caution",
+   "finding": "Over FY24–FY26, borrowings rose about 14% (₹44.60 cr to ₹50.84 cr), while revenue rose about 11.5%.",
+   "source": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹22.57 cr (FY24), ₹30.64 cr (FY25), ₹42.05 cr (FY26) and ₹45.16 cr (Sep 2026).",
+   "source": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo"
+  },
+  "fh6": {
+   "status": "caution",
+   "finding": "FY26 operating cash flow was ₹3.93 cr, about 34% of the ₹11.41 cr profit; FY24 operating cash flow was negative ₹8.90 cr.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 41.4% in FY26, to ₹11.41 cr from ₹8.07 cr.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin rose from about 3.1% (FY24) to 8.8% (FY25) and 11.8% (FY26), based on PAT against revenue from operations.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 27.13% in FY26.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 44.52% in FY25 (the latest reliable full-year figure found).",
+   "source": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins for the listed peers were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E is about 15.7x (₹178.77 cr market cap on 2,20,69,900 shares at ₹81, divided by ₹11.41 cr FY26 PAT), against a peer median of 27.0x (Parth Electricals 44.02x, Lakshya Powertech 9.94x). On annualised half-year profit the P/E is 28.72x.",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book is about 1.83x (₹178.77 cr market cap against ₹45.16 cr Sep-2026 net worth plus ₹52.73 cr issue), against a peer median of about 3.6x (Parth 6.1x, Lakshya 1.0x, from EPS × P/E ÷ NAV).",
+   "source": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found; EPS figures are given on a post-bonus basis, but the bonus terms were not found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 100% before the issue and 70.50% after it.",
+   "source": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The ₹52.73 cr issue is entirely fresh; there is no offer for sale.",
+   "source": "https://www.ipoplatform.com/ipo/yogiraj-powertech-limited/4648"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The ₹52.73 cr issue is about 29.5% of the ₹178.77 cr post-issue market cap.",
+   "source": "https://www.ipoplatform.com/ipo/yogiraj-powertech-limited/4648"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "There are no selling shareholders, because there is no offer for sale.",
+   "source": "https://www.ipoplatform.com/ipo/yogiraj-powertech-limited/4648"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "None of the proceeds funds capex. ₹40.29 cr (about 76% of ₹52.73 cr) goes to working capital, ₹7 cr to general corporate purposes and ₹5.45 cr to issue expenses.",
+   "source": "https://choiceindia.com/ipo/yogiraj-powertech-ipo"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the proceeds is earmarked for repaying borrowings.",
+   "source": "https://choiceindia.com/ipo/yogiraj-powertech-ipo"
+  },
+  "up3": {
+   "status": "pass",
+   "finding": "General corporate purposes take ₹7 cr, or about 13.3% of the ₹52.73 cr gross proceeds.",
+   "source": "https://choiceindia.com/ipo/yogiraj-powertech-ipo"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The stated objects (working capital and general corporate purposes) include no loan repayment.",
+   "source": "https://choiceindia.com/ipo/yogiraj-powertech-ipo"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "One source cites four pending tax proceedings totalling '₹137.98 Cr', but the units look doubtful and could not be confirmed.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "flag",
+   "finding": "At September 2025, contingent liabilities were bank guarantees of ₹17.53 cr and warranties of ₹11.36 cr, about ₹28.9 cr against ₹33.66 cr net worth at that date (about 86%).",
+   "source": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo"
+  },
+  "rk1": {
+   "status": "flag",
+   "finding": "Top 5 customers made up 77.14% of FY25 revenue and 91.09% in the six months to September 2025, mostly government bodies.",
+   "source": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated on March 29, 2010, so more than 16 years of operating history.",
+   "source": "https://choiceindia.com/ipo/yogiraj-powertech-ipo"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 5.6,
+  "pat_margin": 11.82,
+  "roe": 27.13,
+  "roce": 44.52,
+  "de": 1.21,
+  "pe": 15.67,
+  "pb": 1.83
+ },
+ "patGrowth": 41.4,
+ "peers": [
+  {
+   "name": "Parth Electricals and Engineering",
+   "metrics": {
+    "roe": 12.78,
+    "pe": 44.02,
+    "pb": 6.13
+   }
+  },
+  {
+   "name": "Lakshya Powertech",
+   "metrics": {
+    "roe": 9.93,
+    "pe": 9.94,
+    "pb": 0.99
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.kotakneo.com/ipo/yogiraj-powertech-ipo/",
+   "title": "Yogiraj Powertech IPO — Kotak Neo"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo",
+   "title": "Yogiraj Powertech SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/yogiraj-powertech-limited/4648",
+   "title": "Yogiraj Powertech IPO — IPO Platform"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/financial-report/yogiraj-powertech-ipo/4648",
+   "title": "Yogiraj Powertech IPO financial report — IPO Platform"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
+   "title": "Yogiraj Powertech IPO — Chittorgarh"
+  },
+  {
+   "url": "https://choiceindia.com/ipo/yogiraj-powertech-ipo",
+   "title": "Yogiraj Powertech IPO — Choice India"
+  },
+  {
+   "url": "https://www.torusdigital.com/ipo/yogiraj-powertech-ltd-ipo",
+   "title": "Yogiraj Powertech IPO peers — Torus Digital"
+  }
+ ]
+}

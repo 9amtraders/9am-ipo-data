@@ -13,14 +13,14 @@
  "ofsCr": 26.06,
  "lotSize": 87,
  "summary": "Matangi Rubber, incorporated in 2004, makes tyre flaps, tyre tubes and rubber compounds, mostly through contract manufacturing and job work for tyre makers, from seven plants in Uttarakhand, Madhya Pradesh and Tamil Nadu. Revenue grew from ₹90.1 cr in FY24 to ₹129.8 cr in FY26 (a 20% CAGR) and profit rose 11.5% in FY26 to ₹22.3 cr, but operating cash flow was only ₹3.3 cr. The business depends heavily on one customer: JK Tyre & Industries supplied 59.6% of FY26 revenue and the top 10 customers 96%. At the upper band the post-issue P/E is about 22.0x, slightly above the 20.5x median of the listed peers named in the RHP, and 45% of the fresh issue goes to repaying loans.",
- "score": 50,
+ "score": 76,
  "checksScore": 63,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 72,
-   "detail": "Subscribed 30.54x retail, 10.61x QIB, 60.34x NII, 31.23x overall (bidding still open)."
+   "score": 98,
+   "detail": "Subscribed 115.63x retail, 166.19x QIB, 527.15x NII, 218.26x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off.",
+ "capReason": "3 red flags took 15 points off. Raised to 76 (Strong) because the issue is subscribed 150x or more.",
  "counts": {
   "pass": 15,
   "caution": 6,

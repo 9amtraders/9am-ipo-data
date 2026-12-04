@@ -1,0 +1,265 @@
+{
+ "name": "InCred Holdings",
+ "board": "Mainboard",
+ "sector": "NBFC / Financial services",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-09",
+ "close": "2026-12-11",
+ "listing": "2026-12-16",
+ "priceBand": "",
+ "issueSizeCr": null,
+ "freshCr": 750.0,
+ "ofsCr": null,
+ "lotSize": null,
+ "researchedOn": "2026-12-04",
+ "summary": "InCred Holdings is the holding company of InCred Financial Services, an RBI-registered middle-layer NBFC that makes personal, student, secured business and MSME loans and lends to financial institutions; the subsidiary provides nearly all revenue and AUM was about ₹15,881 cr at March 2026. Total income grew from ₹1,296 cr in FY24 to ₹2,573 cr in FY26, but profit rose only 11.4% in FY26 to ₹415.7 cr, the profit margin has fallen two years running and ROE was 10.2%. The issue is a ₹750 cr fresh issue, all to raise the subsidiary's Tier-I capital, plus an offer for sale of 5.72 crore shares led by KKR; promoters hold only 20.97% before the issue and debt to equity was 2.52 at March 2026. The price band has not been announced, so valuation and issue-size checks are not yet possible; the financials come from the restated figures shown with the RHP on Chittorgarh, while peer metrics come from the earlier draft offer document (FY25).",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Total income rose from ₹1,296.1 cr (FY24) to ₹2,572.7 cr (FY26), a CAGR of about 40.9%.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Total income grew every year: ₹1,296 cr, ₹1,894 cr, ₹2,573 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "fh3": {
+   "status": "flag",
+   "finding": "Debt to equity was 2.52 at March 2026 and 3.00 at September 2026.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 115% (₹5,017 cr to ₹10,768 cr) while total income rose about 98% over FY24–FY26.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹3,386.8 cr, ₹3,803.3 cr, ₹4,349.0 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative at -₹2,815.8 cr in FY25 (latest year found), as is typical of a growing lender; the FY26 figure was not found.",
+   "source": "https://www.kotakneo.com/ipo/incred-holdings-ipo/"
+  },
+  "pr1": {
+   "status": "caution",
+   "finding": "Profit after tax grew about 11.4% in FY26, to ₹415.7 cr from ₹373.2 cr.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "pr2": {
+   "status": "flag",
+   "finding": "PAT as a share of total income fell from 23.8% (FY24) to 19.7% (FY25) and 16.2% (FY26).",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "pr3": {
+   "status": "caution",
+   "finding": "Return on equity was 10.20% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "pr4": {
+   "status": "flag",
+   "finding": "ROCE was 9.76% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer profit margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "na",
+   "finding": "The price band has not been announced, so the post-issue P/E cannot be computed.",
+   "source": ""
+  },
+  "va2": {
+   "status": "na",
+   "finding": "The price band has not been announced, so the post-issue price to book cannot be computed.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "The price band has not been announced, so market cap to sales cannot be computed.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found, and the band is not announced.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "flag",
+   "finding": "Promoters hold 20.97% before the issue, so their post-issue holding will be below 35% after the fresh issue dilutes it.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "na",
+   "finding": "The OFS is 5,72,34,563 shares, but its rupee value and share of the issue depend on the unannounced price band.",
+   "source": ""
+  },
+  "is2": {
+   "status": "na",
+   "finding": "The price band has not been announced, so issue size vs post-issue market cap cannot be computed.",
+   "source": ""
+  },
+  "is3": {
+   "status": "na",
+   "finding": "Selling shareholders' acquisition costs and the upper band were not found.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "The net fresh issue proceeds go into subsidiary InCred Financial Services to raise its Tier-I capital for onward lending.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "None of the fresh issue is earmarked for repaying debt.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The amount set aside for general corporate purposes was not found.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "Proceeds are invested as capital in the wholly owned subsidiary; no repayment of promoter or group loans is listed among the objects.",
+   "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found; the company is a retail lender with small-ticket loans.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier or lender concentration figures were not found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "The company was incorporated in January 2011, but its lending business, which provides nearly all revenue, started in 2017.",
+   "source": "https://www.bajajbroking.in/blog/incred-holdings-ipo"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 40.9,
+  "pat_margin": 16.2,
+  "roe": 10.2,
+  "roce": 9.76,
+  "de": 2.52,
+  "pe": null,
+  "pb": null
+ },
+ "patGrowth": 11.4,
+ "peers": [
+  {
+   "name": "Bajaj Finance",
+   "metrics": {
+    "roe": 19.1,
+    "pe": 35.43,
+    "pb": 5.96
+   }
+  },
+  {
+   "name": "HDB Financial Services",
+   "metrics": {
+    "roe": 14.72,
+    "pe": 24.35,
+    "pb": 3.35
+   }
+  },
+  {
+   "name": "Aditya Birla Capital",
+   "metrics": {
+    "roe": 11.03,
+    "pe": 27.3,
+    "pb": 2.79
+   }
+  },
+  {
+   "name": "Poonawalla Fincorp",
+   "metrics": {
+    "roe": -1.2,
+    "pe": null,
+    "pb": 4.13
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+   "title": "InCred Holdings IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/incred-holdings-ipo/2797/",
+   "title": "InCred Holdings IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/incred-holdings-ipo/",
+   "title": "InCred Holdings IPO details — Kotak Neo"
+  },
+  {
+   "url": "https://www.bajajbroking.in/blog/incred-holdings-ipo",
+   "title": "InCred Holdings IPO — Bajaj Broking"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/peer-comparison/incred-holdings-ipo/4513",
+   "title": "InCred Holdings IPO peer comparison — IPO Platform"
+  },
+  {
+   "url": "https://www.5paisa.com/ipo/incred-holdings-ipo",
+   "title": "InCred Holdings IPO — 5paisa"
+  },
+  {
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-plans-change-issue-size-trimmed-pre-placement-scrapped-says-report-569581-2026-11-26",
+   "title": "InCred Holdings trims IPO size — Business Today"
+  },
+  {
+   "url": "https://inc42.com/buzz/incred-holdings-drhp-a-look-at-shareholding-pattern-key-executives/",
+   "title": "InCred Holdings shareholding pattern — Inc42"
+  },
+  {
+   "url": "https://ipowatch.in/?p=142595",
+   "title": "InCred Holdings IPO dates — IPO Watch"
+  }
+ ]
+}

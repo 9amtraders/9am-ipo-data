@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": null,
  "summary": "Monomark Engineering, based in Chittorgarh, Rajasthan, provides industrial operations and maintenance, metal fabrication and project execution for metals, cement, ports and engineering clients. Revenue grew from ₹390 cr in FY24 to ₹562 cr in FY26, and profit rose 42% in FY26 to ₹25.9 cr, though operating cash flow was only ₹8.1 cr. The issue is a fresh issue of 2.70 crore shares with no offer for sale, and ₹120 cr of it is earmarked for working capital, not new capacity. Customer concentration is very high: the top 10 customers gave 91% of FY26 revenue and Hindustan Zinc alone 35%; the price band is not yet announced.",
- "score": 42,
+ "score": 48,
  "checksScore": 69,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 42,
-   "detail": "Subscribed 10.07x retail, 0.77x QIB, 13.04x NII, 8.06x overall (bidding still open)."
+   "score": 54,
+   "detail": "Subscribed 31.9x retail, 0.9x QIB, 69.74x NII, 31.19x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
