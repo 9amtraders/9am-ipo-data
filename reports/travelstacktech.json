@@ -13,14 +13,14 @@
  "ofsCr": 462.65,
  "lotSize": 85,
  "summary": "Travelstack Tech (formerly Casa2 Stays, the FabHotels company) runs TravelPlus, a hotels-focused corporate travel management platform used by 528 active enterprise clients, with FabHotels and Via as private-label hotel brands. Revenue from operations grew from ₹548 cr in FY24 to ₹968 cr in FY26, and the company swung to a ₹43.2 cr profit in FY26 after losses, but that profit leans on a ₹37.5 cr deferred tax credit (profit before tax was ₹5.6 cr) and operating cash flow was negative in every period shown. About 70% of the ₹662.65 cr issue is an offer for sale, promoters will hold only about 18.1% after the issue and sell shares acquired at ₹0.18 each, and the fresh money mainly funds working capital (₹108 cr) and debt repayment (₹36 cr). At the upper band the post-issue P/E is about 63.8x FY26 profit and price to book about 6.9x; the RHP names no listed peers.",
- "score": 12,
+ "score": 0,
  "checksScore": 55,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.09x retail, 0.24x QIB, 0.01x NII, 0.15x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "9 red flags took 45 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "9 red flags took 45 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 16,
   "caution": 2,

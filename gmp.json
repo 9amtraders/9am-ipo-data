@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -924,6 +924,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "low": 26.75,
+     "high": 26.75,
+     "sources": [
+      "https://ipogyani.com/ipo/matangi-rubber-ipo/gmp"
+     ]
     }
    ]
   },
@@ -999,7 +1007,12 @@
      ]
     }
    ],
-   "issuePrice": 99
+   "issuePrice": 99,
+   "listing": {
+    "date": "2026-12-04",
+    "open": 99.9,
+    "source": "https://www.alphave.in/ipo/airpro-technology-india/listing"
+   }
   },
   "swarababyproducts": {
    "name": "Swara Baby Products",
@@ -1169,6 +1182,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "low": 28,
+     "high": 28,
+     "sources": [
+      "https://ipogyani.com/ipo/tmc-transformers-ipo/gmp"
+     ]
     }
    ]
   },
@@ -1285,6 +1306,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "low": 16,
+     "high": 16,
+     "sources": [
+      "https://ipogyani.com/upcoming-ipo"
+     ]
     }
    ]
   },
@@ -1313,6 +1342,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "low": 30,
+     "high": 30,
+     "sources": [
+      "https://ipogyani.com/upcoming-ipo"
+     ]
     }
    ]
   },
@@ -1326,6 +1363,41 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "low": 10,
+     "high": 10,
+     "sources": [
+      "https://ipogyani.com/upcoming-ipo"
+     ]
+    }
+   ]
+  },
+  "incredholdings": {
+   "name": "InCred Holdings",
+   "readings": [
+    {
+     "date": "2026-12-05",
+     "low": 4,
+     "high": 4,
+     "sources": [
+      "https://ipogyani.com/upcoming-ipo",
+      "https://ipogyani.com/ipo/incred-holdings-ipo"
+     ]
+    }
+   ]
+  },
+  "veritasfinance": {
+   "name": "Veritas Finance",
+   "readings": [
+    {
+     "date": "2026-12-05",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://ipogyani.com/upcoming-ipo"
      ]
     }
    ]

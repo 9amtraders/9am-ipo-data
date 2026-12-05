@@ -13,14 +13,14 @@
  "ofsCr": 300.0,
  "lotSize": 135,
  "summary": "Swara Baby Products, promoted by FirstCry parent Brainbees Solutions, is the largest contract manufacturer of disposable hygiene products such as baby and adult diapers in India, with four plants in Madhya Pradesh. Revenue grew from ₹767 cr in FY24 to ₹1,212 cr in FY26 and profit rose 18.5% in FY26 to ₹95.6 cr, but the net margin fell from about 12% to about 8% and borrowings grew faster than revenue to ₹443 cr. At ₹111 the post-issue market cap is ₹3,211.56 cr, about 33.6 times FY26 profit and 3.05 times post-issue book value, and the RHP names no listed peers to compare against. The top 10 customers give 80.3% of revenue and sales to related parties (mainly Brainbees) are about 25.7% of revenue, shares were allotted and transferred at an adjusted ₹22.50 within the last year, and cases are pending against the promoters and a director.",
- "score": 1,
+ "score": 4,
  "checksScore": 61,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.17x retail, 0.44x QIB, 0.08x NII, 0.23x overall (bidding still open)."
+   "score": 6,
+   "detail": "Subscribed 0.3x retail, 1.69x QIB, 0.33x NII, 0.7x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed.",
  "counts": {
   "pass": 17,
   "caution": 4,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -221,16 +221,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-07",
    "sub": {
-    "qib": 0.9,
-    "nii": 69.74,
-    "retail": 31.9,
-    "total": 31.19,
-    "asOf": "2026-12-04 06:46",
-    "final": false,
+    "qib": 133.27,
+    "nii": 270.71,
+    "retail": 87.35,
+    "total": 139.82,
+    "asOf": "2026-12-04 19:54",
+    "final": true,
     "retailShares": 9454500,
     "minAppShares": 225,
     "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/monomark-engineering-india-ipo"
+    "source": "https://www.ipoplatform.com/ipo/subscription/monomark-engineering-india-ipo/4649"
    }
   },
   {
@@ -251,16 +251,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-07",
    "sub": {
-    "qib": 0.44,
-    "nii": 0.08,
-    "retail": 0.17,
-    "total": 0.23,
-    "asOf": "2026-12-03 17:05",
-    "final": false,
+    "qib": 1.69,
+    "nii": 0.33,
+    "retail": 0.3,
+    "total": 0.7,
+    "asOf": "2026-12-04 17:54",
+    "final": true,
     "retailShares": 25185811,
     "minAppShares": 135,
     "retailApps": null,
-    "source": "https://www.ipoji.com/ipo-subscription/swara-baby-products-ipo"
+    "source": "https://www.chittorgarh.com/ipo_subscription/swara-baby-products-ipo/3186/"
    }
   },
   {
@@ -281,15 +281,15 @@
    "allotment": "2026-12-08",
    "sub": {
     "qib": 1.05,
-    "nii": 7.9,
-    "retail": 1.7,
-    "total": 2.91,
-    "asOf": "2026-12-03 19:30",
+    "nii": 9.08,
+    "retail": 2.54,
+    "total": 3.6,
+    "asOf": "2026-12-04 17:08",
     "final": false,
     "retailShares": 956800,
     "minAppShares": 3200,
-    "retailApps": 507,
-    "source": "https://www.ipoguru.in/ipo-subscription/vishwas-refoils-consumer-sme-ipo"
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/vishwas-refoils-consumer-ipo/3230/"
    }
   },
   {
@@ -309,16 +309,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-08",
    "sub": {
-    "qib": 0.22,
-    "nii": 1.78,
-    "retail": 0.56,
-    "total": 0.73,
-    "asOf": "2026-12-03 21:02",
+    "qib": 1.48,
+    "nii": 5.68,
+    "retail": 1.42,
+    "total": 2.35,
+    "asOf": "2026-12-04 17:08",
     "final": false,
-    "retailShares": 15803200,
+    "retailShares": 15033485,
     "minAppShares": 22,
     "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/encube-ethicals-ipo"
+    "source": "https://www.chittorgarh.com/ipo_subscription/encube-ethicals-ipo/3211/"
    }
   },
   {
@@ -336,7 +336,19 @@
    "listing": "2026-12-11",
    "band": "₹450 – ₹473",
    "registrar": "kfin",
-   "allotment": "2026-12-09"
+   "allotment": "2026-12-09",
+   "sub": {
+    "qib": null,
+    "nii": 0.07,
+    "retail": 0.32,
+    "total": 0.08,
+    "asOf": "2026-12-04 17:07",
+    "final": false,
+    "retailShares": 2352225,
+    "minAppShares": 31,
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/integris-medtech-ipo/2774/"
+   }
   },
   {
    "name": "TMC Transformers (India)",
@@ -353,7 +365,19 @@
    "listing": "2026-12-11",
    "band": "₹611 – ₹642",
    "registrar": "mufg",
-   "allotment": "2026-12-09"
+   "allotment": "2026-12-09",
+   "sub": {
+    "qib": null,
+    "nii": 0.11,
+    "retail": 0.62,
+    "total": 0.15,
+    "asOf": "2026-12-04 17:08",
+    "final": false,
+    "retailShares": 853582,
+    "minAppShares": 23,
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/"
+   }
   },
   {
    "name": "Travelstack Tech",
@@ -373,7 +397,19 @@
    "listing": "2026-12-11",
    "band": "₹166 – ₹175",
    "registrar": "mufg",
-   "allotment": "2026-12-09"
+   "allotment": "2026-12-09",
+   "sub": {
+    "qib": 0.24,
+    "nii": 0.01,
+    "retail": 0.09,
+    "total": 0.15,
+    "asOf": "2026-12-04 18:56",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": 85,
+    "retailApps": null,
+    "source": "https://groww.in/ipo/travelstack-tech-ipo"
+   }
   },
   {
    "name": "Shree Balajee Tapes & Packaging",
@@ -389,7 +425,19 @@
    "listing": "2026-12-11",
    "band": "₹114",
    "registrar": "mas",
-   "allotment": "2026-12-09"
+   "allotment": "2026-12-09",
+   "sub": {
+    "qib": null,
+    "nii": 0.12,
+    "retail": 0.39,
+    "total": 0.25,
+    "asOf": "2026-12-04 17:55",
+    "final": false,
+    "retailShares": 691200,
+    "minAppShares": 2400,
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/"
+   }
   },
   {
    "name": "Shreyas Fabtech",
@@ -514,7 +562,7 @@
    "listing": "2026-12-16",
    "band": "₹101 – ₹106",
    "registrar": "integrated",
-   "allotment": null
+   "allotment": "2026-12-14"
   },
   {
    "name": "InCred Holdings",
@@ -530,8 +578,41 @@
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
-   "band": "",
+   "band": "₹123 – ₹130",
    "registrar": "mufg",
+   "allotment": "2026-12-14"
+  },
+  {
+   "name": "Veritas Finance",
+   "aka": [
+    "Veritas Finance Ltd",
+    "Veritas Finance IPO",
+    "Veritas NBFC",
+    "Veritas Finance Chennai",
+    "Veritas Fin"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "band": "₹333 – ₹351",
+   "registrar": "kfin",
+   "allotment": "2026-12-14"
+  },
+  {
+   "name": "Sobo Films Holdings",
+   "aka": [
+    "Sobo Films",
+    "Sobo Films Holding",
+    "SOBO Films",
+    "Sobo Film Holdings"
+   ],
+   "board": "SME",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "band": "₹81",
+   "registrar": "bigshare",
    "allotment": "2026-12-14"
   },
   {

@@ -1,0 +1,488 @@
+{
+ "id": "veritasfinance",
+ "name": "Veritas Finance",
+ "board": "Mainboard",
+ "sector": "NBFC / Financial services",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-09",
+ "close": "2026-12-11",
+ "listing": "2026-12-16",
+ "band": "₹333 – ₹351",
+ "issueSizeCr": 1183.57,
+ "freshCr": 900.0,
+ "ofsCr": 283.57,
+ "lotSize": 42,
+ "summary": "Veritas Finance is a Chennai-based, non-deposit-taking NBFC (RBI middle layer) that lends to small businesses and individuals in rural and semi-urban India through business, affordable home, used commercial vehicle and working capital loans; AUM was about ₹9,134 cr at March 2026, and five southern and eastern states make up 91% of it. Total income grew from ₹1,117 cr in FY24 to ₹1,849 cr in FY26, but profit rose only 12% in FY26 to ₹330.4 cr, the profit margin fell from 21.9% to 17.9% over the period, ROE was 11.25% and debt to equity was 2.36. The ₹1,184 cr issue is a ₹900 cr fresh issue to add capital for onward lending plus a ₹284 cr offer for sale; the company has no identifiable promoter. At the upper band the post-issue P/E is about 16.7x, above the median of the four listed peers named first in the RHP, while price to book is about 1.37x, below their median.",
+ "score": 19,
+ "checksScore": 48,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 50,
+   "detail": "Profit after tax grew 12% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 35,
+   "detail": "P/E 16.67x vs peer median 12.0x, 39% above."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 48,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 11,
+  "caution": 2,
+  "flag": 6,
+  "na": 14
+ },
+ "totalChecks": 33,
+ "confidence": "low",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 50,
+   "detail": "3 of 6 checks passed · 3 flags"
+  },
+  {
+   "name": "Profitability",
+   "score": 32,
+   "detail": "0 of 5 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 77,
+   "detail": "2 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 82,
+   "detail": "3 of 4 checks passed · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Risk factors",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Total income rose from ₹1,117.5 cr (FY24) to ₹1,848.6 cr (FY26), a CAGR of about 28.6%.",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Total income grew every year: ₹1,117 cr, ₹1,557 cr, ₹1,849 cr (FY24–FY26).",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Debt to equity was 2.36 at March 2026 (borrowings ₹7,374.1 cr vs net worth ₹3,127.7 cr).",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings rose about 85% (₹3,996 cr to ₹7,374 cr) while total income rose about 65% over FY24–FY26.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹2,329.6 cr, ₹2,783.2 cr, ₹3,127.7 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow was negative at -₹1,439.7 cr in FY26, as is typical of a growing lender.",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "caution",
+   "finding": "Profit after tax grew about 12.0% in FY26, to ₹330.4 cr from ₹295.1 cr.",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "flag",
+   "finding": "PAT as a share of total income fell from 21.9% (FY24) to 18.9% (FY25) and 17.9% (FY26).",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "caution",
+   "finding": "Return on net worth was 11.25% in FY26, down from 12.27% in FY24.",
+   "source": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "ROCE was not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer profit margins were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue P/E of about 16.7x (₹5,508 cr market cap / ₹330.4 cr FY26 PAT) is about 39% above the 12.0x median of Five Star 10.6x, SBFC 20.7x, Aavas 13.4x and Aptus 9.8x (24% above 13.4x if Sundaram Finance is included).",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue price to book of about 1.37x (₹5,508 cr market cap vs ₹4,028 cr net worth after the ₹900 cr fresh issue) vs a peer median of about 1.78x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "A pre-IPO placement of up to ₹180 cr was allowed, but no share issues or transfers in the 12 months before the IPO were found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "The company has no identifiable promoter, so promoter holding after the issue is nil and all shares are public.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "There is no identifiable promoter, so no promoter shares are pledged.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on regulatory action against directors was found.",
+   "source": ""
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The offer for sale is ₹283.57 cr, about 24.0% of the ₹1,183.57 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The issue is about 21.5% of the ₹5,508 cr post-issue market cap at the upper band.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The selling shareholders' average acquisition costs were not found.",
+   "source": ""
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The net fresh issue proceeds go to augmenting the capital base for onward lending.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "None of the fresh issue is earmarked for repaying debt.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The amount set aside for general corporate purposes was not found.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The only stated object is adding to the capital base for lending; no repayment of promoter or group loans is listed, and there is no promoter.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Customer concentration figures were not found; it is a small-ticket retail lender, though five states hold 91.36% of AUM.",
+   "source": ""
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Lender concentration figures were not found.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Incorporated in April 2015, so about 11 years of operating history.",
+   "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "Five Star Business Finance",
+  "SBFC Finance",
+  "Aavas Financiers",
+  "Aptus Value Housing Finance"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   28.6,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   17.9,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   11.25,
+   [
+    16.09,
+    13.09,
+    13.96,
+    null
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   null,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   2.36,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   16.67,
+   [
+    10.59,
+    20.73,
+    13.44,
+    9.78
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   1.37,
+   [
+    1.58,
+    2.58,
+    1.73,
+    1.82
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+   "title": "Veritas Finance IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/veritas-finance-ipo/2006/",
+   "title": "Veritas Finance IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/veritas-finance-ipo/2006/",
+   "title": "Veritas Finance IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/veritas-finance-ltd-ipo/",
+   "title": "Veritas Finance IPO details — Kotak Neo"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/veritas-finance-ipo",
+   "title": "Veritas Finance IPO — IPOji"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/1872/veritas-finance-ltd",
+   "title": "Veritas Finance IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.indmoney.com/blog/ipo/veritas-finance-ipo-sebi-approval-financials-risks",
+   "title": "Veritas Finance IPO financials and risks — INDmoney"
+  },
+  {
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/veritas-finance-files-drhp-with-sebi-to-launch-ipo-check-details-546286-2026-07-30",
+   "title": "Veritas Finance files DRHP with SEBI — Business Today"
+  }
+ ],
+ "generatedAt": "2026-12-05T08:00:00+05:30"
+}
