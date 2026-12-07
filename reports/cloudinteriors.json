@@ -13,14 +13,14 @@
  "ofsCr": 6.6,
  "lotSize": 4000,
  "summary": "Cloud Interiors, based in Tamil Nadu, does turnkey interior fit-outs for offices, laboratories, hospitals, retail outlets and lounges, and makes custom furniture and upholstery in-house; it had 12 ongoing projects worth ₹42.27 cr at February 2026. Total income grew from ₹18.62 cr in FY23 to ₹33.00 cr in FY25, and profit tripled to ₹3.30 cr in FY25 and reached ₹7.53 cr in the 11 months to February 2026, but operating cash flow was negative ₹11.6 cr in that period and borrowings grew much faster than revenue. The ₹43.03 cr issue includes a ₹6.60 cr promoter offer for sale; of the fresh money, ₹15 cr goes to working capital and ₹7.60 cr to a new manufacturing facility. At the upper band the post-issue P/E is about 14.6x on annualised FY26 earnings; no listed peers from the offer document were found to compare against.",
- "score": 56,
+ "score": 25,
  "checksScore": 58,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 4,
+   "detail": "Subscribed 0.01x retail, 0x QIB, 1.23x NII, 0.31x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "1 red flag took 5 points off.",
+ "capReason": "1 red flag took 5 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 14,
   "caution": 2,

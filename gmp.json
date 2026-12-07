@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -1141,8 +1141,18 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
+    },
+    {
+     "date": "2026-12-07",
+     "low": 215,
+     "high": 220,
+     "sources": [
+      "https://www.ipoguru.in/ipo-gmp/encube-ethicals-ipo",
+      "https://ipogyani.com/ipo/encube-ethicals-ipo/gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 657
   },
   "tmctransformersindia": {
    "name": "TMC Transformers (India)",
@@ -1190,8 +1200,18 @@
      "sources": [
       "https://ipogyani.com/ipo/tmc-transformers-ipo/gmp"
      ]
+    },
+    {
+     "date": "2026-12-07",
+     "low": 29,
+     "high": 29,
+     "sources": [
+      "https://www.ipoguru.in/ipo-gmp/tmc-transformers-ipo",
+      "https://ipogyani.com/ipo/tmc-transformers-ipo/gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 642
   },
   "integrismedtech": {
    "name": "Integris Medtech",

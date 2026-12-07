@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "ipos": [
   {
    "name": "Watrana Rentals",
@@ -281,10 +281,10 @@
    "allotment": "2026-12-08",
    "sub": {
     "qib": 1.05,
-    "nii": 9.08,
-    "retail": 2.54,
-    "total": 3.6,
-    "asOf": "2026-12-04 17:08",
+    "nii": 10.31,
+    "retail": 3.69,
+    "total": 4.45,
+    "asOf": "2026-12-07 10:34",
     "final": false,
     "retailShares": 956800,
     "minAppShares": 3200,
@@ -309,16 +309,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-08",
    "sub": {
-    "qib": 1.48,
-    "nii": 5.68,
-    "retail": 1.42,
-    "total": 2.35,
-    "asOf": "2026-12-04 17:08",
+    "qib": 13.96,
+    "nii": 43.11,
+    "retail": 4.86,
+    "total": 15.61,
+    "asOf": "2026-12-07 13:23",
     "final": false,
     "retailShares": 15033485,
     "minAppShares": 22,
     "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/encube-ethicals-ipo/3211/"
+    "source": "https://www.ipoguru.in/ipo-subscription/encube-ethicals-ipo"
    }
   },
   {
@@ -339,10 +339,10 @@
    "allotment": "2026-12-09",
    "sub": {
     "qib": null,
-    "nii": 0.07,
-    "retail": 0.32,
-    "total": 0.08,
-    "asOf": "2026-12-04 17:07",
+    "nii": 0.16,
+    "retail": 0.53,
+    "total": 0.14,
+    "asOf": "2026-12-07 10:58",
     "final": false,
     "retailShares": 2352225,
     "minAppShares": 31,
@@ -367,16 +367,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-09",
    "sub": {
-    "qib": null,
-    "nii": 0.11,
-    "retail": 0.62,
-    "total": 0.15,
-    "asOf": "2026-12-04 17:08",
+    "qib": 0,
+    "nii": 0.39,
+    "retail": 1.35,
+    "total": 0.36,
+    "asOf": "2026-12-07 14:00",
     "final": false,
     "retailShares": 853582,
     "minAppShares": 23,
     "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/"
+    "source": "https://www.ipoguru.in/ipo-subscription/tmc-transformers-ipo"
    }
   },
   {
@@ -428,10 +428,10 @@
    "allotment": "2026-12-09",
    "sub": {
     "qib": null,
-    "nii": 0.12,
-    "retail": 0.39,
-    "total": 0.25,
-    "asOf": "2026-12-04 17:55",
+    "nii": 0.02,
+    "retail": 0.45,
+    "total": 0.23,
+    "asOf": "2026-12-07 11:00",
     "final": false,
     "retailShares": 691200,
     "minAppShares": 2400,
@@ -453,7 +453,19 @@
    "listing": "2026-12-14",
    "band": "₹66 – ₹70",
    "registrar": "mufg",
-   "allotment": "2026-12-10"
+   "allotment": "2026-12-10",
+   "sub": {
+    "qib": null,
+    "nii": 0.81,
+    "retail": 0.02,
+    "total": 0.19,
+    "asOf": "2026-12-07 11:05",
+    "final": false,
+    "retailShares": 1924000,
+    "minAppShares": 4000,
+    "retailApps": 11,
+    "source": "https://www.ipoguru.in/ipo-subscription/shreyas-fabtech-sme-ipo"
+   }
   },
   {
    "name": "Gujarat Victory Forging",
@@ -470,7 +482,19 @@
    "listing": "2026-12-14",
    "band": "₹142 – ₹152",
    "registrar": "kfin",
-   "allotment": "2026-12-10"
+   "allotment": "2026-12-10",
+   "sub": {
+    "qib": 0.36,
+    "nii": 0.11,
+    "retail": 0.18,
+    "total": 0.21,
+    "asOf": "2026-12-07 11:18",
+    "final": false,
+    "retailShares": 6475000,
+    "minAppShares": 98,
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/gujarat-victory-forging-ipo/2975/"
+   }
   },
   {
    "name": "Yogiraj Powertech",
@@ -485,7 +509,19 @@
    "listing": "2026-12-14",
    "band": "₹81",
    "registrar": "integrated",
-   "allotment": "2026-12-10"
+   "allotment": "2026-12-10",
+   "sub": {
+    "qib": null,
+    "nii": 0,
+    "retail": 0.02,
+    "total": 0.01,
+    "asOf": "2026-12-07 11:05",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": null,
+    "retailApps": null,
+    "source": "https://www.ipoguru.in/ipo-subscription/yogiraj-powertech-ipo"
+   }
   },
   {
    "name": "Cloud Interiors",
@@ -499,7 +535,19 @@
    "listing": "2026-12-14",
    "band": "₹64 – ₹66",
    "registrar": "bigshare",
-   "allotment": "2026-12-10"
+   "allotment": "2026-12-10",
+   "sub": {
+    "qib": 0,
+    "nii": 1.23,
+    "retail": 0.01,
+    "total": 0.31,
+    "asOf": "2026-12-07 11:05",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": null,
+    "retailApps": null,
+    "source": "https://www.ipoguru.in/ipo-subscription/cloud-interiors-ipo"
+   }
   },
   {
    "name": "Mehta Hitech Industries",
@@ -791,6 +839,33 @@
     "HCCB",
     "Hindustan Coca Cola Beverages",
     "Coca Cola IPO"
+   ],
+   "board": "Mainboard",
+   "open": null,
+   "close": null,
+   "listing": null,
+   "band": ""
+  },
+  {
+   "name": "Lalbaba Engineering",
+   "aka": [
+    "Lalbaba",
+    "Lal Baba Engineering",
+    "Lalbaba Engineering IPO"
+   ],
+   "board": "Mainboard",
+   "open": null,
+   "close": null,
+   "listing": null,
+   "band": ""
+  },
+  {
+   "name": "Social Worth Technologies",
+   "aka": [
+    "Social Worth",
+    "EarlySalary",
+    "Fibe",
+    "Social Worth Technologies IPO"
    ],
    "board": "Mainboard",
    "open": null,

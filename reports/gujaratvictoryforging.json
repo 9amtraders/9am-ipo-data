@@ -13,14 +13,14 @@
  "ofsCr": 182.4,
  "lotSize": 98,
  "summary": "Gujarat Victory Forgings, incorporated in 1990 in Vadodara, recycles non-ferrous metal scrap into copper cathodes, copper products such as tubes, busbars and rods, and copper master alloys; copper cathodes made up 51.6% of FY26 revenue. Revenue from operations rose from ₹511 cr in FY24 to ₹817 cr in FY26, and profit jumped 145% in FY26 to ₹49.9 cr, lifting the net margin to 6.1%, but operating cash flow turned negative at −₹32.8 cr as working capital grew. About 65% of the ₹281 cr issue is an offer for sale by a promoter whose average cost is ₹0.01 a share; of the ₹98.8 cr fresh issue, ₹32.9 cr goes to copper cathode capacity and ₹40 cr to repaying debt. At the upper band the post-issue P/E is about 22.5x, below the 27.5x of Jain Resource Recycling, the only listed peer named in the offer document.",
- "score": 44,
+ "score": 19,
  "checksScore": 60,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.18x retail, 0.36x QIB, 0.11x NII, 0.21x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 15,
   "caution": 5,
