@@ -13,14 +13,14 @@
  "ofsCr": 2830.79,
  "lotSize": 22,
  "summary": "Encube Ethicals makes topical and transdermal formulations for generics, CDMO and Indian branded markets from plants in Goa and Indore, sells in about 50 countries, and earned 64.7% of FY26 revenue from the US. Revenue grew from ₹1,086 cr in FY24 to ₹1,849 cr in FY26 and profit rose about 75% in FY26 to ₹436.7 cr, with a 23.6% net margin and debt to equity of 0.13. The ₹2,831 cr issue is entirely an offer for sale by the promoter (average cost ₹0.08 per share) and Frontier Investment Holdings, so the company gets no money. At the upper band the post-issue P/E is about 45.7x and price to book about 10.2x, well above the median of the first four listed peers in the RHP comparison.",
- "score": 32,
+ "score": 40,
  "checksScore": 61,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 53,
-   "detail": "Subscribed 4.86x retail, 13.96x QIB, 43.11x NII, 15.61x overall (bidding still open)."
+   "score": 67,
+   "detail": "Subscribed 8.28x retail, 237.95x QIB, 66.15x NII, 85.95x overall."
   },
   {
    "name": "Profit growth (RHP)",

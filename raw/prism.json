@@ -1,0 +1,257 @@
+{
+ "name": "PRISM",
+ "board": "Mainboard",
+ "sector": "Hotels and travel technology",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-11",
+ "close": "2026-12-15",
+ "listing": "2026-12-18",
+ "priceBand": "₹12 – ₹13",
+ "issueSizeCr": 3350,
+ "freshCr": 3350,
+ "ofsCr": 0,
+ "lotSize": 1153,
+ "researchedOn": "2026-12-08",
+ "summary": "PRISM (formerly Oravel Stays) runs the OYO hotel and homes platform and owns Motel 6 through G6 Hospitality, with over 83% of revenue coming from outside India, mainly the US and Europe. Revenue rose from ₹5,389 cr in FY24 to ₹9,358 cr in FY26, and profit after tax jumped 306% to ₹994 cr in FY26, though that includes a ₹678 cr deferred tax credit. About 75% of the ₹3,350 cr fresh issue goes to prepaying the Term Loan B of its Singapore subsidiary; borrowings more than doubled to ₹7,810 cr over FY24–FY26, and all shares of promoter RA Hospitality are pledged to a lender. At the upper band the post-issue P/E is about 23x on FY26 profit, below the median of the listed hotel and travel peers named in the RHP.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹5,388.8 cr (FY24) to ₹9,358.0 cr (FY26), a CAGR of about 31.8%.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew in each of the last 2 years: ₹5,389 cr, ₹6,253 cr, ₹9,358 cr (FY24–FY26).",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was about 1.13 at 30 June 2026 (borrowings ₹7,800.7 cr vs net worth ₹6,913.9 cr).",
+   "source": "https://www.ipoji.com/blog/oyo-ipo-prism-financial-analysis/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose 117% (₹3,603 cr to ₹7,810 cr) while revenue rose 74% over FY24–FY26.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹1,587.9 cr (FY23), ₹1,856.6 cr (FY24), ₹4,763.9 cr (FY25) and ₹6,146.6 cr (Dec 2025).",
+   "source": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹2,511.2 cr in FY26, about 2.5 times the ₹994.2 cr profit.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew 306% in FY26, to ₹994.2 cr from ₹244.8 cr, but includes a ₹677.6 cr deferred tax credit.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin moved from 4.3% (FY24) to 3.9% (FY25) and 10.6% (FY26).",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 15.17% in FY26, up from 5.18% in FY25.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pr4": {
+   "status": "na",
+   "finding": "ROCE was not found in public sources.",
+   "source": ""
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 23.1x (₹22,957 cr market cap vs ₹994 cr FY26 profit) vs a peer median of 56.3x (TBO Tek 66.0x, Indian Hotels 61.9x, ITC Hotels 50.7x, Lemon Tree 43.2x).",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Post-issue price to book is about 2.2x, but peer price to book figures were not found in public sources.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "pass",
+   "finding": "Preference shares issued on 20 May 2026 to CheckMyGuest sellers work out to about ₹13.74 per equity share, in line with the ₹13 upper band.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "The three promoters hold about 56.9% after the issue, down from 66.6% (fully diluted).",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "pg2": {
+   "status": "flag",
+   "finding": "All shares of promoter RA Hospitality Holdings are pledged to a lender for a promoter-group loan; PRISM's own shares are not pledged.",
+   "source": "https://priveq.in/blog/prism-oyo-ipo-drhp-decode-issue-share-count-and-valuation"
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Outstanding cases against the promoters total ₹1,689.5 cr.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹3,350 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.kotakneo.com/news/ipos/oyo-parent-prism-sets-ipo-price-band-rs-3350-crore-offer-opens-11-december/"
+  },
+  "is2": {
+   "status": "caution",
+   "finding": "The ₹3,350 cr issue is about 14.6% of the ₹22,957 cr valuation at the upper band.",
+   "source": "https://www.kotakneo.com/news/ipos/oyo-parent-prism-sets-ipo-price-band-rs-3350-crore-offer-opens-11-december/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "Nothing goes to new capacity or acquisitions; the proceeds only repay subsidiary debt and fund general corporate purposes.",
+   "source": "https://upstox.com/news/market-news/ipo/oyo-ipo-opens-dec-11-price-band-set-at-12-13-per-share-check-lot-size-and-key-dates/article-204560/"
+  },
+  "up2": {
+   "status": "flag",
+   "finding": "₹2,512.5 cr, or 75% of the issue, goes to Oravel Stays Singapore to prepay its Term Loan B.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "General corporate purposes take the balance, up to 25% of gross proceeds (about ₹837.5 cr).",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The debt being repaid is a US$830 mn Term Loan B from external lenders, not loans from promoters or group companies.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "lg1": {
+   "status": "flag",
+   "finding": "Cases against the company total ₹458.2 cr and against subsidiaries ₹3,877.0 cr, including a ₹3,500 cr damages suit the company denies, together about 63% of net worth.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "There are 5 criminal and 2 regulatory cases against the company, and a ₹168.8 cr CCI penalty is under appeal.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹710.7 cr at 30 June 2026, 10.28% of net worth.",
+   "source": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Founded in 2012, so about 14 years of operating history.",
+   "source": "https://www.business-standard.com/amp/markets/ipo/softbank-backed-prism-to-raise-3-350-crore-via-ipo-at-12-13-per-share-126120701228_1.html"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The auditor's opinion on the FY26 accounts is unmodified.",
+   "source": "https://priveq.in/blog/prism-oyo-ipo-drhp-decode-issue-share-count-and-valuation"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 31.8,
+  "pat_margin": 10.62,
+  "roe": 15.17,
+  "roce": null,
+  "de": 1.13,
+  "pe": 23.1,
+  "pb": 2.24
+ },
+ "patGrowth": 306.1,
+ "peers": [
+  {
+   "name": "TBO Tek",
+   "metrics": {
+    "roe": 6.53,
+    "pe": 65.97
+   }
+  },
+  {
+   "name": "Lemon Tree Hotels",
+   "metrics": {
+    "roe": 16.31,
+    "pe": 43.22
+   }
+  },
+  {
+   "name": "The Indian Hotels Company",
+   "metrics": {
+    "roe": 17.22,
+    "pe": 61.88
+   }
+  },
+  {
+   "name": "ITC Hotels",
+   "metrics": {
+    "roe": 7.4,
+    "pe": 50.67
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.genvest.ai/ipo/oyo-oravel-stays",
+   "title": "PRISM (OYO) IPO RHP analysis — Genvest"
+  },
+  {
+   "url": "https://www.kotakneo.com/news/ipos/oyo-parent-prism-sets-ipo-price-band-rs-3350-crore-offer-opens-11-december/",
+   "title": "OYO parent PRISM sets IPO price band — Kotak Neo"
+  },
+  {
+   "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-opens-dec-11-price-band-set-at-12-13-per-share-check-lot-size-and-key-dates/article-204560/",
+   "title": "OYO IPO opens Dec 11: price band, lot size and key dates — Upstox"
+  },
+  {
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/oyo-parent-prism-to-launch-ipo-on-dec-11-check-price-band-revised-issue-size-more-571526-2026-12-07",
+   "title": "OYO parent PRISM to launch IPO on Dec 11 — Business Today"
+  },
+  {
+   "url": "https://www.business-standard.com/amp/markets/ipo/softbank-backed-prism-to-raise-3-350-crore-via-ipo-at-12-13-per-share-126120701228_1.html",
+   "title": "SoftBank-backed PRISM to raise ₹3,350 crore via IPO — Business Standard"
+  },
+  {
+   "url": "https://www.ipoji.com/blog/oyo-ipo-prism-financial-analysis/",
+   "title": "OYO IPO: PRISM business, financials and risks — IPOji"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+   "title": "Oravel Stays (OYO) IPO financials — Chittorgarh"
+  },
+  {
+   "url": "https://priveq.in/blog/prism-oyo-ipo-drhp-decode-issue-share-count-and-valuation",
+   "title": "PRISM (OYO) IPO DRHP decode — Priveq"
+  }
+ ]
+}

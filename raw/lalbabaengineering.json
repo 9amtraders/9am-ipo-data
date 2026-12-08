@@ -1,0 +1,210 @@
+{
+ "name": "Lalbaba Engineering",
+ "board": "Mainboard",
+ "sector": "Seamless tubes, forgings and railway systems",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-10",
+ "close": "2026-12-14",
+ "listing": "2026-12-17",
+ "priceBand": "₹400 – ₹422",
+ "issueSizeCr": 967.0,
+ "freshCr": 680.0,
+ "ofsCr": 287.0,
+ "lotSize": 35,
+ "researchedOn": "2026-12-08",
+ "summary": "Lalbaba Engineering, incorporated in 2006, makes cold-finished seamless tubes and precision forgings and provides integrated railway systems from four plants in West Bengal and Maharashtra, with railways making up about 48% of FY26 revenue. Revenue grew from ₹600 cr in FY24 to ₹1,094 cr in FY26 and profit rose 68% in FY26 to ₹71.4 cr, with the net margin widening to 6.5%. Of the ₹680 cr fresh issue, ₹265 cr funds the Haldia tube capacity expansion and ₹250 cr repays bank debt, while promoters sell ₹287 cr at a weighted acquisition cost of ₹3–9 per share. At the upper band the post-issue P/E is about 70x, well above the median of the first four peers listed in the RHP, and one customer contributed about 26% of FY26 revenue.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹599.5 cr (FY24) to ₹1,093.7 cr (FY26), a CAGR of 35.1%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹599.5 cr, ₹771.6 cr, ₹1,093.7 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Borrowings of ₹369.2 cr vs net worth of ₹241.2 cr at March 2026, a debt to equity of about 1.53.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "fh4": {
+   "status": "caution",
+   "finding": "Borrowings rose 87.4% (₹197.0 cr to ₹369.2 cr) while revenue rose 82.4% over FY24–FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹140.9 cr, ₹181.6 cr, ₹241.2 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹52.7 cr in FY26, about 74% of the ₹71.4 cr profit.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew 68.1% in FY26, to ₹71.4 cr from ₹42.4 cr.",
+   "source": "https://www.businesstoday.in/markets/ipo-corner/story/lalbaba-engineerings-ipo-opens-on-december-10-check-price-band-issue-size-more-571574-2026-12-07"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin improved from 4.43% (FY24) to 5.49% (FY25) and 6.50% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 28.07% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/lalbaba-engineering-ipo/2660/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 24.79% in FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 70.1x (₹5,000.6 cr market cap vs ₹71.4 cr FY26 profit) vs a peer median of 41.3x (Texmaco 25.2x, Frontier Springs 29.7x, Jupiter Wagons 53.0x, Titagarh 82.3x).",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/lalbaba-engineering-ipo/2660/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue price to book of about 5.4x (₹5,000.6 cr market cap vs about ₹921 cr post-issue net worth) vs a peer median of 3.6x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/lalbaba-engineering-ipo/2660/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "pass",
+   "finding": "No equity shares were acquired by promoters or selling shareholders in the year before the RHP; the last transfers, at ₹15 per share, were in May–July 2025.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 80.66% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/lalbaba-engineering-ipo/2660/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Related-party transactions were ₹246.6 cr in FY26, 22.6% of revenue.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Six outstanding criminal proceedings against directors are disclosed (amounts nil disclosed); none are listed against promoters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The ₹287 cr offer for sale is 29.7% of the ₹967 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/lalbaba-engineering-ipo/2660/"
+  },
+  "is2": {
+   "status": "caution",
+   "finding": "The issue is about 19.3% of the ₹5,000.6 cr post-issue market cap; public holding after listing is 19.34%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/lalbaba-engineering-ipo/2660/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "Selling shareholders' weighted average cost is ₹2.90–₹9.12 per share, so the ₹422 upper band is over 45x their cost.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "₹265.03 cr, or 39.0% of the ₹680 cr fresh issue, funds the Haldia facility expansion.",
+   "source": "https://www.freepressjournal.in/business/lalbaba-engineering-set-to-launch-967-crore-ipo-at-400-422-per-share-subscription-opens-december-10"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹250 cr, or 36.8% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://www.freepressjournal.in/business/lalbaba-engineering-set-to-launch-967-crore-ipo-at-400-422-per-share-subscription-opens-december-10"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount is not disclosed in public sources (only capped at 25%).",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The loans to be repaid are from Axis Bank, Yes Bank, ICICI Bank and Bajaj Finance; no promoter or group loans are listed.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/lalbaba-ipo-debt-repayment-plan-rhp-cmxczfzxc000p6kmwp8cqjbyf"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Seven tax proceedings against the company total ₹6.82 cr, about 2.8% of the ₹241.2 cr net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "Six criminal proceedings against directors are disclosed with no amounts; none against the company or promoters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹3.18 cr at March 2026, about 1.3% of net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791355329958.PDF"
+  },
+  "rk1": {
+   "status": "flag",
+   "finding": "One customer contributed ₹288.1 cr, about 26.3% of FY26 revenue; the top 10 made up 53.6%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "rk2": {
+   "status": "pass",
+   "finding": "The largest supplier accounted for 28.63% of FY26 raw-material purchases.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in 2006, so about 20 years of operating history.",
+   "source": "https://groww.in/blog/lalbaba-engineering-ipo-opening-on-december-10-2026"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The auditor, Singhi & Co., gave an unmodified opinion on the restated financials.",
+   "source": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791355329958.PDF"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 35.07,
+  "pat_margin": 6.5,
+  "roe": 27.93,
+  "roce": 24.79,
+  "de": 1.53,
+  "pe": 70.1,
+  "pb": 5.43
+ },
+ "patGrowth": 68.1,
+ "peers": [
+  {"name": "Titagarh Rail Systems", "metrics": {"roe": 5.18, "pe": 82.29, "pb": 4.18}},
+  {"name": "Texmaco Rail & Engineering", "metrics": {"roe": 7.55, "pe": 25.17, "pb": 2.09}},
+  {"name": "Jupiter Wagons", "metrics": {"roe": 5.97, "pe": 52.95, "pb": 3.07}},
+  {"name": "Frontier Springs", "metrics": {"roe": 39.89, "pe": 29.66, "pb": 9.77}}
+ ],
+ "sources": [
+  {"url": "https://www.chittorgarh.com/ipo_faqs/lalbaba-engineering-ipo/2660/", "title": "Lalbaba Engineering IPO dates, lot size and shareholding — Chittorgarh"},
+  {"url": "https://www.chittorgarh.com/ipo-recommendation/lalbaba-engineering-ipo/2660/", "title": "Lalbaba Engineering IPO peer comparison — Chittorgarh"},
+  {"url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-lalbaba-engineering-ipo-rhp-cmxcyr2xp00096kmw3cg0fjmg", "title": "Lalbaba Engineering IPO RHP analysis — Multibagg"},
+  {"url": "https://www.multibagg.ai/market-pulse/articles/ipo/lalbaba-ipo-debt-repayment-plan-rhp-cmxczfzxc000p6kmwp8cqjbyf", "title": "Lalbaba debt repayment plan from the RHP — Multibagg"},
+  {"url": "https://www.businesstoday.in/markets/ipo-corner/story/lalbaba-engineerings-ipo-opens-on-december-10-check-price-band-issue-size-more-571574-2026-12-07", "title": "Lalbaba Engineering IPO opens on December 10 — Business Today"},
+  {"url": "https://groww.in/blog/lalbaba-engineering-ipo-opening-on-december-10-2026", "title": "Lalbaba Engineering IPO key details — Groww"},
+  {"url": "https://www.freepressjournal.in/business/lalbaba-engineering-set-to-launch-967-crore-ipo-at-400-422-per-share-subscription-opens-december-10", "title": "Lalbaba Engineering ₹967 crore IPO — Free Press Journal"},
+  {"url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791355329958.PDF", "title": "Lalbaba Engineering DRHP addendum with FY26 restated financials — SEBI"},
+  {"url": "https://www.ipomarket.in/ipo/upcoming", "title": "Upcoming IPOs — ipomarket.in"}
+ ]
+}

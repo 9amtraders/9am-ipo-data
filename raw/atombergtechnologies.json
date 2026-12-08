@@ -1,0 +1,220 @@
+{
+ "name": "Atomberg Technologies",
+ "board": "Mainboard",
+ "sector": "Consumer electrical appliances",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-11",
+ "close": "2026-12-15",
+ "listing": "2026-12-18",
+ "priceBand": "",
+ "issueSizeCr": null,
+ "freshCr": 425,
+ "ofsCr": null,
+ "lotSize": null,
+ "researchedOn": "2026-12-08",
+ "summary": "Atomberg Technologies, founded in 2012, sells energy-efficient BLDC ceiling fans and other home and kitchen appliances, with home appliances making up about 82% of revenue in the six months to September 2026. Revenue from operations grew from ₹797 cr in FY24 to ₹1,294 cr in FY26, but the company lost money every full year (₹148.9 cr loss in FY26), and its small H1 FY27 profit of ₹15.9 cr came from ₹93 cr of one-off exceptional income. The issue is a ₹425 cr fresh issue plus an offer for sale of 7.12 crore shares by investors; promoters hold only 27.55% before the issue, part of it pledged, and the RHP reports about ₹394 cr of unprovided indirect-tax claims, more than the company's net worth. The RHP names no listed peers, and P/E cannot be computed because the company is loss-making.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹797.0 cr (FY24) to ₹1,293.8 cr (FY26), a CAGR of about 27.4%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹797.0 cr, ₹959.5 cr, ₹1,293.8 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was about 1.32 at September 2026 (borrowings ₹358.1 cr vs net worth ₹271.5 cr).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose 61.4% (₹159.6 cr to ₹257.5 cr) while revenue rose 62.3% over FY24–FY26, though borrowings climbed further to ₹358.1 cr by September 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "fh5": {
+   "status": "flag",
+   "finding": "Net worth fell from ₹201.4 cr (FY24) to ₹107.9 cr (FY25) before rising to ₹222.0 cr (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Cash flow from operations was negative at -₹248.4 cr in FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Loss-making: the net loss widened from ₹117.4 cr in FY25 to ₹148.9 cr in FY26.",
+   "source": "https://indianstartupnews.com/news/from-ceiling-fans-to-dalal-street-atomberg-to-launch-ipo-on-december-11-to-raise-rs-425-crore-12873542"
+  },
+  "pr2": {
+   "status": "flag",
+   "finding": "Loss-making in all three years, with PAT margins of -24.98% (FY24), -12.24% (FY25) and -11.51% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pr3": {
+   "status": "flag",
+   "finding": "Return on net worth was -67.05% in FY26 (5.86% for the six months to September 2026, helped by exceptional income).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pr4": {
+   "status": "na",
+   "finding": "ROCE was not found in public sources.",
+   "source": ""
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "The RHP identifies no listed peers, so no peer margin comparison was found.",
+   "source": ""
+  },
+  "va1": {
+   "status": "na",
+   "finding": "P/E cannot be computed because the company is loss-making, and the RHP names no listed peers.",
+   "source": ""
+  },
+  "va2": {
+   "status": "na",
+   "finding": "No listed peers are named in the RHP, and the price band was not confirmed by two sources.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "No listed peers are named in the RHP, so no market cap to sales comparison was found.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "Secondary transfers of 22.7 lakh shares took place at a weighted average of ₹98.72, but the upper band was not confirmed, so no comparison could be made.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "flag",
+   "finding": "Promoters hold 27.55% before the issue and are not selling; the fresh issue dilutes this further, so it stays below 35%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pg2": {
+   "status": "flag",
+   "finding": "1.92 crore promoter shares, 13.48% of the promoter holding, are pledged.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pg3": {
+   "status": "pass",
+   "finding": "FY26 related-party sales were ₹1.28 cr and purchases ₹0.80 cr, well under 1% of revenue.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "na",
+   "finding": "The offer for sale is 7.12 crore shares, but its rupee value depends on a price band that was not confirmed.",
+   "source": ""
+  },
+  "is2": {
+   "status": "na",
+   "finding": "The issue size and post-issue market cap depend on a price band that was not confirmed.",
+   "source": ""
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The largest seller, A91 Emerging Fund, has an average cost of ₹9.07 a share, but the upper band was not confirmed, so no multiple could be computed.",
+   "source": ""
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "₹100 cr, or 23.5% of the ₹425 cr fresh issue, goes to R&D; ₹130 cr goes to brand and performance marketing.",
+   "source": "https://indianstartupnews.com/news/from-ceiling-fans-to-dalal-street-atomberg-to-launch-ipo-on-december-11-to-raise-rs-425-crore-12873542"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹90 cr, or 21.2% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://indianstartupnews.com/news/from-ceiling-fans-to-dalal-street-atomberg-to-launch-ipo-on-december-11-to-raise-rs-425-crore-12873542"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount was not specified in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whether any repaid loans are from promoters or group companies.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "flag",
+   "finding": "Six indirect-tax claims of ₹393.8 cr against the company, mainly Tamil Nadu GST notices of ₹376.8 cr, are about 145% of the ₹271.5 cr net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases against the company, promoters or directors was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "flag",
+   "finding": "Unprovided contingent indirect-tax liability of ₹393.8 cr is about 145% of the ₹271.5 cr net worth at September 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Revenue from the top 10 customers was not found; two e-commerce platforms together made up 24.36% of H1 FY27 revenue.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "pass",
+   "finding": "The top 10 of 464 suppliers made up 22.39% of expenses, though water purifiers come from a single vendor.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Founded in 2012, so about 14 years of operating history.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 27.4,
+  "pat_margin": -11.51,
+  "roe": -67.05,
+  "roce": null,
+  "de": 1.32,
+  "pe": null,
+  "pb": null
+ },
+ "patGrowth": null,
+ "peers": [],
+ "sources": [
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-atomberg-technologies-ipo-rhp-cmxcwnvaz000jnxmj0wqg4fxi",
+   "title": "Atomberg Technologies IPO RHP analysis — Multibagg"
+  },
+  {
+   "url": "https://indianstartupnews.com/news/from-ceiling-fans-to-dalal-street-atomberg-to-launch-ipo-on-december-11-to-raise-rs-425-crore-12873542",
+   "title": "Atomberg to launch IPO on December 11 — Indian Startup News"
+  },
+  {
+   "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-to-hit-primary-market-on-dec-11-check-key-dates/article-204573/",
+   "title": "Atomberg Technologies IPO key dates — Upstox"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/home-appliances-maker-atomberg-trims-ipo-size-ahead-of-launch/story",
+   "title": "Atomberg trims IPO size ahead of launch — NewsBytes"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2566/atomberg-technologies-ltd/",
+   "title": "Atomberg Technologies IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.bajajbroking.in/ipo/atomberg-technologies-limited-ipo",
+   "title": "Atomberg Technologies IPO — Bajaj Broking"
+  }
+ ]
+}

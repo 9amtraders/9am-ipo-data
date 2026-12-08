@@ -1,0 +1,249 @@
+{
+ "name": "Social Worth Technologies",
+ "board": "Mainboard",
+ "sector": "Digital lending (NBFC)",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-10",
+ "close": "2026-12-14",
+ "listing": "2026-12-17",
+ "priceBand": "₹170 – ₹179",
+ "issueSizeCr": 1418.81,
+ "freshCr": 750.42,
+ "ofsCr": 668.39,
+ "lotSize": 83,
+ "researchedOn": "2026-12-08",
+ "summary": "Social Worth Technologies runs the Fibe digital lending platform from Pune, offering unsecured personal loans and purpose-driven financing such as education, healthcare and consumption loans, mainly through its lending subsidiary EarlySalary Services. Revenue from operations grew from ₹772 cr in FY24 to ₹1,585 cr in FY26, and profit after tax rose 126% in FY26 to ₹257 cr, but operating cash flow was negative ₹1,719 cr as the loan book expanded on borrowings, which grew faster than revenue. The ₹1,419 cr issue is ₹750 cr fresh and ₹668 cr offer for sale, and the company has no identifiable promoter. At the upper band the post-issue P/E on FY26 profit is about 26.4x, below the median of the four listed peers used here.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹771.9 cr (FY24) to ₹1,584.6 cr (FY26), a CAGR of about 43.3%.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹772 cr, ₹1,209 cr, ₹1,585 cr (FY24–FY26).",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.63 at March 2026 (borrowings ₹3,553 cr vs net worth ₹2,186 cr).",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose 148% (₹1,434 cr to ₹3,553 cr) while total income rose 105% over FY24–FY26.",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹1,038 cr, ₹1,706 cr, ₹2,186 cr (FY24–FY26).",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹1,719 cr in FY26 as the loan book grew.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew 126.4% in FY26, from ₹113.7 cr to ₹257.5 cr.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin on revenue from operations moved from 13.1% (FY24) to 9.4% (FY25) and 16.2% (FY26).",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "pr3": {
+   "status": "caution",
+   "finding": "Return on net worth was 14.95% in FY26, up from 8.29% in FY25.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "pr4": {
+   "status": "na",
+   "finding": "ROCE was not found in public sources.",
+   "source": ""
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 26.4x (₹6,801 cr market cap vs FY26 PAT ₹257.5 cr) vs a median of 29.5x for Moneyview 34.3x, OnEMI 15.3x, Poonawalla Fincorp 73.2x and SBI Cards 24.7x.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 2.3x (₹6,801 cr market cap vs ₹2,936 cr post-issue net worth) vs a peer median of about 3.0x computed from peer P/E, EPS and NAV.",
+   "source": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "Prices of any share issues or transfers in the 12 months before the IPO were not found; the May 2026 399:1 bonus issue was not priced.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "flag",
+   "finding": "The company has no identifiable promoter; promoter holding is 0% before and after the issue.",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged shares was found; the company has no identifiable promoter.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against directors was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The offer for sale is ₹668.4 cr, or 47.1% of the ₹1,418.8 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/social-worth-technologies-ipo/3164/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 20.9% of the ₹6,800.8 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/social-worth-technologies-ipo/3164/"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "Selling shareholders' average acquisition cost was not found in public sources.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹562.6 cr, about 75% of the ₹750.4 cr fresh issue, goes into subsidiary EarlySalary Services to expand its capital base for onward lending.",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the fresh issue is earmarked for repaying debt.",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount was not stated in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "No proceeds are used to repay loans; the objects are the subsidiary investment and general corporate purposes.",
+   "source": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No details of criminal or regulatory cases were found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier or funding-partner dependence figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated on 24 October 2015, so just over 11 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2494/social-worth-technologies-ltd/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 43.3,
+  "pat_margin": 16.2,
+  "roe": 14.95,
+  "roce": null,
+  "de": 1.63,
+  "pe": 26.4,
+  "pb": 2.32
+ },
+ "patGrowth": 126.4,
+ "peers": [
+  {
+   "name": "Moneyview",
+   "metrics": {
+    "roe": 11.71,
+    "pe": 34.29,
+    "pb": 2.83
+   }
+  },
+  {
+   "name": "OnEMI Technology Solutions",
+   "metrics": {
+    "roe": 23.97,
+    "pe": 15.34,
+    "pb": 2.46
+   }
+  },
+  {
+   "name": "Poonawalla Fincorp",
+   "metrics": {
+    "roe": 5.85,
+    "pe": 73.16,
+    "pb": 3.19
+   }
+  },
+  {
+   "name": "SBI Cards and Payment Services",
+   "metrics": {
+    "roe": 14.69,
+    "pe": 24.7,
+    "pb": 3.12
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.kotakneo.com/ipo/social-worth-technologies-ipo/",
+   "title": "Social Worth Technologies IPO details and financials — Kotak Neo"
+  },
+  {
+   "url": "https://ipowatch.in/social-worth-technologies-ipo-details/",
+   "title": "Social Worth Technologies IPO details, KPIs and peers — IPO Watch"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/social-worth-technologies-ipo/3164/",
+   "title": "Social Worth Technologies IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2494/social-worth-technologies-ltd/",
+   "title": "Social Worth Technologies IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.ipomarket.in/ipo/social-worth-technologies-ipo",
+   "title": "Social Worth Technologies IPO dates and price band — IPO Market"
+  }
+ ]
+}

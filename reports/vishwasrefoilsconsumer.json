@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1600,
  "summary": "Vishwas Refoils & Consumer, a Rajkot business that started as a proprietorship in 1996 and was incorporated as a company in March 2023, buys refined edible oils and processes, packs and sells them under the \"Vishwas\" brand, and makes filtered mustard oil; Gujarat brought in 93.7% of FY26 revenue. Revenue jumped from ₹79.8 cr in FY24 to ₹310.3 cr in FY26 and profit after tax rose 84.7% to ₹5.06 cr in FY26, but the net margin is thin at 1.6% and operating cash flow was only ₹0.50 cr. The ₹25.78 cr issue is all fresh money, with ₹19.30 cr going to a new edible oil refining facility; debt to equity was 0.72 before the issue. At the upper band the post-issue P/E is about 17.0x, slightly above the 15.5x median of the two listed peers, and the price to book of about 2.1x is above theirs.",
- "score": 53,
+ "score": 57,
  "checksScore": 66,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 38,
-   "detail": "Subscribed 3.69x retail, 1.05x QIB, 10.31x NII, 4.45x overall (bidding still open)."
+   "score": 44,
+   "detail": "Subscribed 8.82x retail, 3.57x QIB, 19.01x NII, 9.65x overall."
   },
   {
    "name": "Profit growth (RHP)",

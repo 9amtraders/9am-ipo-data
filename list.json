@@ -1,61 +1,6 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "ipos": [
-  {
-   "name": "Watrana Rentals",
-   "aka": [
-    "Watrana",
-    "Watrana Rental"
-   ],
-   "board": "SME",
-   "open": "2026-11-19",
-   "close": "2026-11-23",
-   "listing": "2026-11-27",
-   "band": "₹232 – ₹245",
-   "registrar": "maashitla",
-   "allotment": "2026-11-25",
-   "sub": {
-    "qib": 161.11,
-    "nii": 233.67,
-    "retail": 108.71,
-    "total": 150.48,
-    "asOf": "2026-11-23 17:54",
-    "final": true,
-    "retailShares": 1629600,
-    "minAppShares": 1200,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/watrana-rentals-ipo/2503/"
-   }
-  },
-  {
-   "name": "Mahanadi Coalfields",
-   "aka": [
-    "MCL",
-    "Mahanadi Coal Fields",
-    "MCL IPO",
-    "Mahanadi Coalfield",
-    "Coal India MCL"
-   ],
-   "board": "Mainboard",
-   "open": "2026-11-19",
-   "close": "2026-11-23",
-   "listing": "2026-11-27",
-   "band": "₹129 – ₹136",
-   "registrar": "kfin",
-   "allotment": "2026-11-25",
-   "sub": {
-    "qib": 4.95,
-    "nii": 0.66,
-    "retail": 0.46,
-    "total": 1.52,
-    "asOf": "2026-11-23 17:05",
-    "final": true,
-    "retailShares": 196896300,
-    "minAppShares": 110,
-    "retailApps": null,
-    "source": "https://www.ipoguru.in/news/mahanadi-coalfields-ipo-final-subscription"
-   }
-  },
   {
    "name": "Shree Siddhivinayak Greentech Industries",
    "aka": [
@@ -280,16 +225,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-08",
    "sub": {
-    "qib": 1.05,
-    "nii": 10.31,
-    "retail": 3.69,
-    "total": 4.45,
-    "asOf": "2026-12-07 10:34",
-    "final": false,
+    "qib": 3.57,
+    "nii": 19.01,
+    "retail": 8.82,
+    "total": 9.65,
+    "asOf": "2026-12-07 19:06",
+    "final": true,
     "retailShares": 956800,
     "minAppShares": 3200,
     "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/vishwas-refoils-consumer-ipo/3230/"
+    "source": "https://ipogyani.com/ipo/vishwas-refoils-consumer-ipo/subscription"
    }
   },
   {
@@ -309,16 +254,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-08",
    "sub": {
-    "qib": 13.96,
-    "nii": 43.11,
-    "retail": 4.86,
-    "total": 15.61,
-    "asOf": "2026-12-07 13:23",
-    "final": false,
+    "qib": 237.95,
+    "nii": 66.15,
+    "retail": 8.28,
+    "total": 85.95,
+    "asOf": "2026-12-07 22:30",
+    "final": true,
     "retailShares": 15033485,
     "minAppShares": 22,
     "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/encube-ethicals-ipo"
+    "source": "https://www.multibagg.ai/market-pulse/articles/encube-ipo-qib-demand-cmxdio48m00042rqmo0k7iwly"
    }
   },
   {
@@ -338,16 +283,16 @@
    "registrar": "kfin",
    "allotment": "2026-12-09",
    "sub": {
-    "qib": null,
-    "nii": 0.16,
-    "retail": 0.53,
-    "total": 0.14,
-    "asOf": "2026-12-07 10:58",
+    "qib": 0.01,
+    "nii": 0.29,
+    "retail": 0.76,
+    "total": 0.22,
+    "asOf": "2026-12-07 22:00",
     "final": false,
-    "retailShares": 2352225,
+    "retailShares": 2417059,
     "minAppShares": 31,
     "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/integris-medtech-ipo/2774/"
+    "source": "https://www.ipoguru.in/ipo-subscription/integris-medtech-ipo"
    }
   },
   {
@@ -367,16 +312,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-09",
    "sub": {
-    "qib": 0,
-    "nii": 0.39,
-    "retail": 1.35,
-    "total": 0.36,
-    "asOf": "2026-12-07 14:00",
+    "qib": 0.0,
+    "nii": 0.66,
+    "retail": 1.82,
+    "total": 0.52,
+    "asOf": "2026-12-07 22:00",
     "final": false,
-    "retailShares": 853582,
+    "retailShares": 896890,
     "minAppShares": 23,
     "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/tmc-transformers-ipo"
+    "source": "https://www.ipoguru.in/ipo-subscription/tmc-transformers-india-ipo"
    }
   },
   {
@@ -399,16 +344,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-09",
    "sub": {
-    "qib": 0.24,
-    "nii": 0.01,
-    "retail": 0.09,
-    "total": 0.15,
-    "asOf": "2026-12-04 18:56",
+    "qib": 0.39,
+    "nii": 0.02,
+    "retail": 0.24,
+    "total": 0.26,
+    "asOf": "2026-12-07 22:00",
     "final": false,
-    "retailShares": null,
+    "retailShares": 3786580,
     "minAppShares": 85,
     "retailApps": null,
-    "source": "https://groww.in/ipo/travelstack-tech-ipo"
+    "source": "https://www.ipoguru.in/ipo-subscription/travelstack-tech-ipo"
    }
   },
   {
@@ -428,15 +373,15 @@
    "allotment": "2026-12-09",
    "sub": {
     "qib": null,
-    "nii": 0.02,
-    "retail": 0.45,
-    "total": 0.23,
-    "asOf": "2026-12-07 11:00",
+    "nii": 0.17,
+    "retail": 0.7,
+    "total": 0.44,
+    "asOf": "2026-12-07 22:00",
     "final": false,
     "retailShares": 691200,
     "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/"
+    "retailApps": 202,
+    "source": "https://www.ipoguru.in/ipo-subscription/shree-balajee-tapes-packaging-sme-ipo"
    }
   },
   {
@@ -484,16 +429,16 @@
    "registrar": "kfin",
    "allotment": "2026-12-10",
    "sub": {
-    "qib": 0.36,
-    "nii": 0.11,
-    "retail": 0.18,
-    "total": 0.21,
-    "asOf": "2026-12-07 11:18",
+    "qib": 0.72,
+    "nii": 1.06,
+    "retail": 0.49,
+    "total": 0.68,
+    "asOf": "2026-12-07 22:00",
     "final": false,
     "retailShares": 6475000,
     "minAppShares": 98,
     "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/gujarat-victory-forging-ipo/2975/"
+    "source": "https://www.ipoguru.in/ipo-subscription/gujarat-victory-forging-ipo"
    }
   },
   {
@@ -512,15 +457,15 @@
    "allotment": "2026-12-10",
    "sub": {
     "qib": null,
-    "nii": 0,
-    "retail": 0.02,
-    "total": 0.01,
-    "asOf": "2026-12-07 11:05",
+    "nii": 0.01,
+    "retail": 0.09,
+    "total": 0.05,
+    "asOf": "2026-12-07 17:54",
     "final": false,
-    "retailShares": null,
-    "minAppShares": null,
+    "retailShares": 3088000,
+    "minAppShares": 3200,
     "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/yogiraj-powertech-ipo"
+    "source": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/"
    }
   },
   {
@@ -543,10 +488,10 @@
     "total": 0.31,
     "asOf": "2026-12-07 11:05",
     "final": false,
-    "retailShares": null,
-    "minAppShares": null,
-    "retailApps": null,
-    "source": "https://www.ipoguru.in/ipo-subscription/cloud-interiors-ipo"
+    "retailShares": 4584000,
+    "minAppShares": 4000,
+    "retailApps": 6,
+    "source": "https://www.ipoguru.in/ipo-subscription/cloud-interiors-sme-ipo"
    }
   },
   {
@@ -664,6 +609,70 @@
    "allotment": "2026-12-14"
   },
   {
+   "name": "Lalbaba Engineering",
+   "aka": [
+    "Lalbaba",
+    "Lal Baba Engineering",
+    "Lalbaba Engineering IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "band": "₹400 – ₹422",
+   "registrar": "mufg",
+   "allotment": "2026-12-15"
+  },
+  {
+   "name": "Social Worth Technologies",
+   "aka": [
+    "Social Worth",
+    "EarlySalary",
+    "Fibe",
+    "Social Worth Technologies IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "band": "₹170 – ₹179",
+   "registrar": "mufg",
+   "allotment": "2026-12-15"
+  },
+  {
+   "name": "PRISM",
+   "aka": [
+    "OYO",
+    "Oravel Stays",
+    "OYO Rooms",
+    "Prism OYO",
+    "OYO IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "band": "₹12 – ₹13",
+   "registrar": "mufg",
+   "allotment": "2026-12-16"
+  },
+  {
+   "name": "Atomberg Technologies",
+   "aka": [
+    "Atomberg",
+    "Atom Berg",
+    "Atomberg Fans",
+    "Atomberg Technologies IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "band": "",
+   "registrar": "mufg",
+   "allotment": "2026-12-16"
+  },
+  {
    "name": "Casagrand Premier Builder",
    "aka": [
     "Casagrand",
@@ -681,19 +690,6 @@
    "name": "Acko",
    "aka": [
     "Acko General Insurance"
-   ],
-   "board": "Mainboard",
-   "open": null,
-   "close": null,
-   "listing": null,
-   "band": ""
-  },
-  {
-   "name": "OYO",
-   "aka": [
-    "Oravel Stays",
-    "PRISM",
-    "OYO Rooms"
    ],
    "board": "Mainboard",
    "open": null,
@@ -839,33 +835,6 @@
     "HCCB",
     "Hindustan Coca Cola Beverages",
     "Coca Cola IPO"
-   ],
-   "board": "Mainboard",
-   "open": null,
-   "close": null,
-   "listing": null,
-   "band": ""
-  },
-  {
-   "name": "Lalbaba Engineering",
-   "aka": [
-    "Lalbaba",
-    "Lal Baba Engineering",
-    "Lalbaba Engineering IPO"
-   ],
-   "board": "Mainboard",
-   "open": null,
-   "close": null,
-   "listing": null,
-   "band": ""
-  },
-  {
-   "name": "Social Worth Technologies",
-   "aka": [
-    "Social Worth",
-    "EarlySalary",
-    "Fibe",
-    "Social Worth Technologies IPO"
    ],
    "board": "Mainboard",
    "open": null,
