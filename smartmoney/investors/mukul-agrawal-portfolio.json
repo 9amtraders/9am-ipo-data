@@ -80,8 +80,8 @@
    "qty": 729729,
    "buy": 1370.0,
    "date": "6 Nov 2026",
-   "now": 1400.4,
-   "now_date": "4 Dec 2026, NSE close",
+   "now": 1403.7,
+   "now_date": "7 Dec 2026, NSE close",
    "sym": "ALIVUS"
   },
   {
@@ -381,5 +381,5 @@
    "t": "BULK"
   }
  ],
- "deals_updated": "5 Dec 2026"
+ "deals_updated": "8 Dec 2026"
 }
