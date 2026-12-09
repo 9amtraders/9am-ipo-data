@@ -13,14 +13,14 @@
  "ofsCr": 512.6,
  "lotSize": 31,
  "summary": "Integris Medtech makes cardiovascular devices such as drug-eluting stents and sells clinical diagnostics and scientific laboratory products, with plants in India, Germany and the Netherlands and most revenue from outside India. Per the RHP, revenue from operations grew from ₹1,553 cr in FY24 to ₹2,579 cr in FY26 and profit rose from ₹70.7 cr to ₹291.7 cr, but ₹169.5 cr of FY26 profit was a one-off gain from deemed disposal of investments, leaving adjusted profit of ₹122.1 cr and an ROE of 12.63%. At the ₹473 upper band the company is valued at ₹5,724 cr, about 19.6x reported FY26 profit (about 46.9x adjusted profit) against a peer median of 43.8x, and 1.29x post-issue book. ₹509.85 cr, about 85% of the ₹600 cr fresh issue, repays subsidiaries' borrowings, and promoter Evercure Holdings sells ₹512.6 cr of shares, 46% of the ₹1,112.6 cr issue.",
- "score": 20,
+ "score": 30,
  "checksScore": 61,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.76x retail, 0.01x QIB, 0.29x NII, 0.22x overall (bidding still open)."
+   "score": 20,
+   "detail": "Subscribed 2x retail, 1.52x QIB, 2.85x NII, 1.97x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
   "pass": 15,
   "caution": 5,

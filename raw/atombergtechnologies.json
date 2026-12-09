@@ -6,11 +6,11 @@
  "open": "2026-12-11",
  "close": "2026-12-15",
  "listing": "2026-12-18",
- "priceBand": "",
- "issueSizeCr": null,
+ "priceBand": "₹120 – ₹127",
+ "issueSizeCr": 1329.57,
  "freshCr": 425,
- "ofsCr": null,
- "lotSize": null,
+ "ofsCr": 904.57,
+ "lotSize": 118,
  "researchedOn": "2026-12-08",
  "summary": "Atomberg Technologies, founded in 2012, sells energy-efficient BLDC ceiling fans and other home and kitchen appliances, with home appliances making up about 82% of revenue in the six months to September 2026. Revenue from operations grew from ₹797 cr in FY24 to ₹1,294 cr in FY26, but the company lost money every full year (₹148.9 cr loss in FY26), and its small H1 FY27 profit of ₹15.9 cr came from ₹93 cr of one-off exceptional income. The issue is a ₹425 cr fresh issue plus an offer for sale of 7.12 crore shares by investors; promoters hold only 27.55% before the issue, part of it pledged, and the RHP reports about ₹394 cr of unprovided indirect-tax claims, more than the company's net worth. The RHP names no listed peers, and P/E cannot be computed because the company is loss-making.",
  "checks": {
@@ -215,6 +215,10 @@
   {
    "url": "https://www.bajajbroking.in/ipo/atomberg-technologies-limited-ipo",
    "title": "Atomberg Technologies IPO — Bajaj Broking"
+  },
+  {
+   "url": "https://groww.in/blog/atomberg-technologies-ipo-opening-on-december-11-2026-price-band-issue-size-and-key-details",
+   "title": "Atomberg Technologies IPO price band and issue size — Groww"
   }
  ]
 }

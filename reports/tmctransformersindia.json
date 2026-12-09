@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 23,
  "summary": "TMC Transformers (India), based in Vadodara, Gujarat, designs and makes power and distribution transformers (oil-filled up to 220 kV, dry-type and compact substations) for railways, metro, renewable, utility and industrial customers, with railways making up 42% of revenue. Revenue rose from ₹247.5 cr in FY24 to ₹417.2 cr in FY26 and profit more than doubled in FY26 to ₹95.7 cr, though operating cash flow turned negative and borrowings jumped to ₹117.4 cr; the June 2026 quarter showed a ₹6.3 cr loss after a ₹40.5 cr exceptional item. The ₹550 cr issue is entirely fresh, with ₹243.3 cr for a new EHV transformer plant at Halol and ₹165.9 cr for working capital. At the upper band the post-issue P/E is about 53x, above the roughly 36x median of the listed peers named in the offer document, and the top 10 customers account for about 75% of revenue.",
- "score": 18,
+ "score": 30,
  "checksScore": 64,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 1.82x retail, 0x QIB, 0.66x NII, 0.52x overall (bidding still open)."
+   "score": 34,
+   "detail": "Subscribed 5.35x retail, 1.98x QIB, 5.33x NII, 3.5x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the issue is not fully subscribed so far.",
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
   "pass": 17,
   "caution": 7,

@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 2400,
  "summary": "Shree Balajee Tapes & Packaging makes BOPP tapes, paper tubes, cores and cones, HM-HDPE bags and box strapping at plants in Assam and Rajasthan, and sells mainly in North-East India, with Assam about 81% of FY26 revenue. Revenue from operations rose 20.8% to ₹14.01 cr in FY26 and profit more than doubled to ₹2.80 cr on a 19.95% margin, but operating cash flow was only ₹0.73 cr and borrowings climbed to ₹6.59 cr by September 2026. The ₹16.54 cr issue is entirely fresh, with ₹9.35 cr for capex, and top 10 customers made up about 59% of FY26 revenue. At ₹114 the post-issue P/E is about 22.3x on FY26 profit, below the two listed peers named, Srivasavi Adhesive Tapes (31.3x) and Sonal Adhesives (57.8x).",
- "score": 25,
+ "score": 57,
  "checksScore": 70,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.7x retail, 0.17x NII, 0.44x overall (bidding still open)."
+   "score": 29,
+   "detail": "Subscribed 4.59x retail, 0.6x NII, 2.61x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": null,
  "counts": {
   "pass": 19,
   "caution": 3,

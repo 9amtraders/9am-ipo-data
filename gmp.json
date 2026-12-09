@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -884,7 +884,12 @@
       "https://www.ipoguru.in/ipo-grey-market-premium-latest-ipo-gmp-kostak-rates"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-08",
+    "open": 200.0,
+    "source": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
+   }
   },
   "matangirubber": {
    "name": "Matangi Rubber",
@@ -933,7 +938,12 @@
       "https://ipogyani.com/ipo/matangi-rubber-ipo/gmp"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-08",
+    "open": 172.0,
+    "source": "https://www.dailyexcelsior.com/matangi-rubber-shares-make-flat-market-debut-hit-5-pc-upper-circuit-after-listing/"
+   }
   },
   "monomarkengineeringindia": {
    "name": "Monomark Engineering (India)",
@@ -1128,6 +1138,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 1,
+     "high": 1,
+     "sources": [
+      "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
+     ]
     }
    ]
   },
@@ -1185,6 +1203,14 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 224,
+     "high": 224,
+     "sources": [
+      "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
      ]
     }
    ],
@@ -1254,6 +1280,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 5,
+     "high": 5,
+     "sources": [
+      "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/"
+     ]
     }
    ],
    "issuePrice": 642
@@ -1304,6 +1338,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 4,
+     "high": 4,
+     "sources": [
+      "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/"
+     ]
     }
    ]
   },
@@ -1343,6 +1385,14 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/ipo/travelstack-tech-ipo/2065/"
      ]
     }
    ]
@@ -1384,6 +1434,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 3,
+     "high": 3,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
     }
    ]
   },
@@ -1415,6 +1473,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 5.5,
+     "high": 5.5,
+     "sources": [
+      "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo-gmp/2237/"
+     ]
     }
    ]
   },
@@ -1437,6 +1503,14 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 5,
+     "high": 5,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
     }
    ]
@@ -1469,6 +1543,15 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 24.5,
+     "high": 24.5,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo",
+      "https://ipogyani.com/ipo/mehta-hitech-industries-ipo/gmp"
+     ]
     }
    ]
   },
@@ -1500,6 +1583,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 5,
+     "high": 5,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
     }
    ]
   },
@@ -1523,6 +1614,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 2,
+     "high": 2,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
     }
    ]
   },
@@ -1545,6 +1644,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 5,
+     "high": 5,
+     "sources": [
+      "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/"
+     ]
     }
    ]
   },
@@ -1558,6 +1665,14 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 14,
+     "high": 14,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
     }
    ]
@@ -1573,6 +1688,14 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://ipometrics.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
     }
    ]
   },
@@ -1585,6 +1708,14 @@
      "high": 29,
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 50.5,
+     "high": 50.5,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
     }
    ]
@@ -1599,6 +1730,14 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 7,
+     "high": 7,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
     }
    ]
   },
@@ -1611,6 +1750,79 @@
      "high": 0.65,
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "low": 0.3,
+     "high": 0.3,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
+    }
+   ]
+  },
+  "shreebalajeetapespackaging": {
+   "name": "Shree Balajee Tapes & Packaging",
+   "readings": [
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
+     ]
+    }
+   ]
+  },
+  "adityacreativeornaments": {
+   "name": "Aditya Creative Ornaments",
+   "readings": [
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
+     ]
+    }
+   ]
+  },
+  "sobofilmsholdings": {
+   "name": "Sobo Films Holdings",
+   "readings": [
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
+    }
+   ]
+  },
+  "atombergtechnologies": {
+   "name": "Atomberg Technologies",
+   "readings": [
+    {
+     "date": "2026-12-09",
+     "low": 26.5,
+     "high": 26.5,
+     "sources": [
+      "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
+     ]
+    }
+   ]
+  },
+  "govindahnutrition": {
+   "name": "Govindah Nutrition",
+   "readings": [
+    {
+     "date": "2026-12-09",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
     }
    ]

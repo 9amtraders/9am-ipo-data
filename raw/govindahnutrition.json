@@ -1,0 +1,265 @@
+{
+ "name": "Govindah Nutrition",
+ "board": "SME",
+ "sector": "Dairy products",
+ "exchange": "BSE SME",
+ "open": "2026-12-11",
+ "close": "2026-12-15",
+ "listing": "2026-12-18",
+ "priceBand": "₹169 – ₹178",
+ "issueSizeCr": 72.08,
+ "freshCr": 72.08,
+ "ofsCr": 0,
+ "lotSize": 800,
+ "researchedOn": "2026-12-09",
+ "summary": "Govindah Nutrition, based in Indore, processes and sells packaged milk, curd, chaach, ghee and paneer under the \"Govin\" brand from a plant at Shajapur, Madhya Pradesh; milk is over 97% of revenue and all sourcing and sales are in Madhya Pradesh. Revenue grew from ₹139.15 cr in FY24 to ₹224.62 cr in FY26 and profit rose 52.6% in FY26 to ₹12.22 cr, but operating cash flow was negative in each of FY24–FY26 (minus ₹13.91 cr in FY26) and debt to equity was about 1.37. The ₹72.08 cr issue is all fresh shares; ₹33 cr goes to working capital, ₹14.60 cr to repaying borrowings and ₹4.62 cr to milk procurement and chilling equipment. At the upper band the post-issue P/E is about 22.3x on FY26 earnings, below the median of the listed dairy peers named in the offer document.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹139.15 cr (FY24) to ₹224.62 cr (FY26), a CAGR of about 27.1%.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹139.15 cr, ₹176.61 cr, ₹224.62 cr (FY24–FY26).",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was about 1.37 in FY26 (borrowings ₹52.68 cr), down from 1.77 in FY25.",
+   "source": "https://www.ipoplatform.com/ipo/review/govindah-nutrition-ipo/4357"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose about 20.5% (₹43.70 cr to ₹52.68 cr) while revenue rose about 61.4% over FY24–FY26.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹8.91 cr (FY24), ₹26.61 cr (FY25) and about ₹38.4 cr (FY26, NAV ₹34.20 per share).",
+   "source": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹13.91 cr in FY26 against ₹12.22 cr profit, and negative in FY24 and FY25 too.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 52.6% in FY26, to ₹12.22 cr from ₹8.01 cr.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin rose from about 2.4% (FY24) to 4.5% (FY25) and 5.4% (FY26).",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 37.58% in FY26, down from 45.08% in FY25.",
+   "source": "https://www.kotakneo.com/ipo/govindah-nutrition-ltd-ipo/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 21.02% in FY26.",
+   "source": "https://www.ipoplatform.com/ipo/review/govindah-nutrition-ipo/4357"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins of the listed peers were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 22.3x on FY26 earnings vs a peer median of 25.6x (Dodla 21.9x, Heritage 22.7x, Parag 28.5x, Hatsun 67.1x).",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/govindah-nutrition-ipo/2744/"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 2.5x (₹272.17 cr market cap vs about ₹110.5 cr post-issue net worth) vs a peer median of about 3.3x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/govindah-nutrition-ipo/2744/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Market cap to sales is about 1.2x, but peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 64.85% after the issue, down from 88.22%.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transactions are mentioned, but no amounts were found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹72.08 cr issue is fresh; there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The ₹72.08 cr issue is about 26.5% of the ₹272.17 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "Only ₹4.62 cr, about 6.4% of the issue, funds milk procurement and chilling equipment; ₹33 cr goes to working capital.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹14.60 cr, about 20.3% of the issue, goes to repaying borrowings.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount is not stated in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose borrowings are being repaid; the promoter had lent the company about ₹4.90 cr unsecured.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹6.33 lakh at 30 September 2025 (a GST demand and TDS defaults), well under 1% of net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/govindah-nutrition-promoter-lending-reliance-drhp-cmxecat7l000fycs0vuzuq708"
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Revenue from top customers was not found; the risks named are all-Madhya Pradesh operations and milk being over 97% of revenue.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "There are no long-term contracts with farmers or suppliers, but no supplier shares were found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "Incorporated in November 2017, so about 9 years of operating history.",
+   "source": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 27.1,
+  "pat_margin": 5.44,
+  "roe": 37.58,
+  "roce": 21.02,
+  "de": 1.37,
+  "pe": 22.27,
+  "pb": 2.46
+ },
+ "patGrowth": 52.6,
+ "peers": [
+  {
+   "name": "Dodla Dairy",
+   "metrics": {
+    "roe": 17.34,
+    "pe": 21.91,
+    "pb": 3.49
+   }
+  },
+  {
+   "name": "Hatsun Agro Product",
+   "metrics": {
+    "roe": 19.45,
+    "pe": 67.14,
+    "pb": 12.3
+   }
+  },
+  {
+   "name": "Heritage Foods",
+   "metrics": {
+    "roe": 14.47,
+    "pe": 22.69,
+    "pb": 3.1
+   }
+  },
+  {
+   "name": "Parag Milk Foods",
+   "metrics": {
+    "roe": 11.84,
+    "pe": 28.52,
+    "pb": 3.13
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/govindah-nutrition-ipo/2744/",
+   "title": "Govindah Nutrition IPO dates and FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
+   "title": "Govindah Nutrition IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/govindah-nutrition-ipo/2744/",
+   "title": "Govindah Nutrition IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/govindah-nutrition-ipo-review/",
+   "title": "Govindah Nutrition IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/govindah-nutrition-ltd-ipo/",
+   "title": "Govindah Nutrition IPO — Kotak Neo"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/review/govindah-nutrition-ipo/4357",
+   "title": "Govindah Nutrition IPO review — IPO Platform"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2490/govindah-nutrition-ltd/",
+   "title": "Govindah Nutrition Ltd. IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/govindah-nutrition-sme-ipo",
+   "title": "Govindah Nutrition SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/govindah-nutrition-promoter-lending-reliance-drhp-cmxecat7l000fycs0vuzuq708",
+   "title": "Govindah Nutrition promoter lending (DRHP) — Multibagg"
+  }
+ ]
+}
