@@ -13,14 +13,14 @@
  "ofsCr": null,
  "lotSize": null,
  "summary": "InCred Holdings is the holding company of InCred Financial Services, an RBI-registered middle-layer NBFC that makes personal, student, secured business and MSME loans and lends to financial institutions; the subsidiary provides nearly all revenue and AUM was about ₹15,881 cr at March 2026. Total income grew from ₹1,296 cr in FY24 to ₹2,573 cr in FY26, but profit rose only 11.4% in FY26 to ₹415.7 cr, the profit margin has fallen two years running and ROE was 10.2%. The issue is a ₹750 cr fresh issue, all to raise the subsidiary's Tier-I capital, plus an offer for sale of 5.72 crore shares led by KKR; promoters hold only 20.97% before the issue and debt to equity was 2.52 at March 2026. The price band has not been announced, so valuation and issue-size checks are not yet possible; the financials come from the restated figures shown with the RHP on Chittorgarh, while peer metrics come from ",
- "score": 16,
+ "score": 0,
  "checksScore": 37,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 6,
+   "detail": "Subscribed 0.05x retail, 1.71x QIB, 0.05x NII, 0.36x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 6,
   "caution": 3,

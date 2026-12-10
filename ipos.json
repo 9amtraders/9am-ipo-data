@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "ipos": [
   {
    "name": "Foodlink F&B Holdings (India)",
@@ -452,25 +452,25 @@
    "listing": "2026-12-14",
    "band": "₹66 – ₹70",
    "hasReport": true,
-   "score": 17,
+   "score": 34,
    "registrar": "mufg",
    "allotment": "2026-12-10",
    "sub": {
     "qib": 3.52,
-    "nii": 5.34,
-    "retail": 0.49,
-    "total": 2.4,
+    "nii": 17.84,
+    "retail": 5.68,
+    "total": 7.68,
     "retailShares": 1924000,
     "minAppShares": 4000,
     "retailApps": null,
-    "asOf": "2026-12-08 17:20",
-    "final": false,
-    "source": "https://hdfcsky.com/news/shreyas-fabtech-ipo-subscription-status-day-2"
+    "asOf": "2026-12-09 17:00",
+    "final": true,
+    "source": "https://www.kotakneo.com/news/ipos/shreyas-fabtech-ipo-allotment-status-check-online/"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 17.6,
+    "oneIn": 6,
+    "basis": "estimate"
    }
   },
   {
@@ -488,24 +488,24 @@
    "listing": "2026-12-14",
    "band": "₹142 – ₹152",
    "hasReport": true,
-   "score": 26,
+   "score": 31,
    "registrar": "kfin",
    "allotment": "2026-12-10",
    "sub": {
-    "qib": 0.74,
-    "nii": 2.41,
-    "retail": 1.04,
-    "total": 1.25,
+    "qib": 1.45,
+    "nii": 5.9,
+    "retail": 2.61,
+    "total": 2.98,
     "retailShares": 6475000,
     "minAppShares": 98,
     "retailApps": null,
-    "asOf": "2026-12-08 17:40",
-    "final": false,
-    "source": "https://univest.in/blogs/gujarat-victory-forging-initial-public-offering-day-3-subscription-9-december-2026"
+    "asOf": "2026-12-09 17:09",
+    "final": true,
+    "source": "https://hdfcsky.com/news/gujarat-victory-forging-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 96.2,
-    "oneIn": 1,
+    "chance": 38.3,
+    "oneIn": 3,
     "basis": "estimate"
    }
   },
@@ -522,25 +522,25 @@
    "listing": "2026-12-14",
    "band": "₹81",
    "hasReport": true,
-   "score": 23,
+   "score": 30,
    "registrar": "integrated",
    "allotment": "2026-12-10",
    "sub": {
     "qib": null,
-    "nii": 0.1,
-    "retail": 0.71,
-    "total": 0.4,
+    "nii": 0.56,
+    "retail": 2.93,
+    "total": 1.75,
     "retailShares": 3088000,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-08 17:19",
-    "final": false,
-    "source": "https://hdfcsky.com/news/yogiraj-powertech-ipo-subscription-status-day-2"
+    "asOf": "2026-12-09 17:55",
+    "final": true,
+    "source": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 34.1,
+    "oneIn": 3,
+    "basis": "estimate"
    }
   },
   {
@@ -555,25 +555,25 @@
    "listing": "2026-12-14",
    "band": "₹64 – ₹66",
    "hasReport": true,
-   "score": 25,
+   "score": 53,
    "registrar": "bigshare",
    "allotment": "2026-12-10",
    "sub": {
-    "qib": 9.74,
-    "nii": 9.01,
-    "retail": 0.1,
-    "total": 2.42,
+    "qib": 11.65,
+    "nii": 77.01,
+    "retail": 2.4,
+    "total": 21.14,
     "retailShares": 4584000,
     "minAppShares": 4000,
     "retailApps": null,
-    "asOf": "2026-12-08 17:03",
-    "final": false,
-    "source": "https://hdfcsky.com/news/cloud-interiors-ipo-subscription-status-day-2"
+    "asOf": "2026-12-09 17:14",
+    "final": true,
+    "source": "https://hdfcsky.com/news/cloud-interiors-ipo-subscription-status-day-3-issue-subscribed-21-14-times"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 41.7,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
@@ -590,25 +590,25 @@
    "listing": "2026-12-15",
    "band": "₹225 – ₹240",
    "hasReport": true,
-   "score": 17,
+   "score": 31,
    "registrar": "kfin",
    "allotment": "2026-12-11",
    "sub": {
-    "qib": 1.0,
-    "nii": 1.16,
-    "retail": 0.93,
-    "total": 1.0,
+    "qib": 1.58,
+    "nii": 13.67,
+    "retail": 5.04,
+    "total": 5.81,
     "retailShares": 2196600,
     "minAppShares": 60,
     "retailApps": null,
-    "asOf": "2026-12-08 15:40",
+    "asOf": "2026-12-09 17:05",
     "final": false,
-    "source": "https://univest.in/blogs/mehta-hitech-industries-initial-public-offering-day-2-subscription-9-december-2026"
+    "source": "https://www.chittorgarh.com/ipo_subscription/mehta-hitech-ipo/2833/"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 19.8,
+    "oneIn": 5,
+    "basis": "estimate"
    }
   },
   {
@@ -628,16 +628,16 @@
    "registrar": "kfin",
    "allotment": "2026-12-11",
    "sub": {
-    "qib": 0.51,
-    "nii": 0.01,
-    "retail": 0.04,
-    "total": 0.16,
-    "retailShares": 15371622,
+    "qib": 0.54,
+    "nii": 0.03,
+    "retail": 0.1,
+    "total": 0.21,
+    "retailShares": 15371621,
     "minAppShares": 67,
     "retailApps": null,
-    "asOf": "2026-12-08 17:40",
+    "asOf": "2026-12-09 17:00",
     "final": false,
-    "source": "https://univest.in/blogs/milestone-gears-initial-public-offering-day-2-subscription-9-december-2026"
+    "source": "https://www.kotakneo.com/news/ipos/milestone-gears-ipo-allotment-status-check-online/"
    },
    "allot": {
     "chance": 100.0,
@@ -658,21 +658,21 @@
    "close": "2026-12-10",
    "listing": "2026-12-15",
    "band": "₹40 – ₹42",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 25,
    "registrar": "purva",
    "allotment": "2026-12-11",
    "sub": {
     "qib": 0.0,
-    "nii": 0.16,
-    "retail": 0.12,
-    "total": 0.09,
+    "nii": 2.21,
+    "retail": 0.3,
+    "total": 0.63,
     "retailShares": 2112000,
     "minAppShares": 6000,
     "retailApps": null,
-    "asOf": "2026-12-08 17:05",
+    "asOf": "2026-12-09 17:00",
     "final": false,
-    "source": "https://hdfcsky.com/news/mother-agri-food-ipo-subscription-status-day-1"
+    "source": "https://www.kotakneo.com/news/ipos/mother-agri-food-ipo-allotment-status-check-online/"
    },
    "allot": {
     "chance": 100.0,
@@ -693,10 +693,27 @@
    "close": "2026-12-11",
    "listing": "2026-12-16",
    "band": "₹101 – ₹106",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 20,
    "registrar": "integrated",
-   "allotment": "2026-12-14"
+   "allotment": "2026-12-14",
+   "sub": {
+    "qib": 0.83,
+    "nii": 0.8,
+    "retail": 0.31,
+    "total": 0.49,
+    "retailShares": 2760000,
+    "minAppShares": 2400,
+    "retailApps": 353,
+    "asOf": "2026-12-09 17:10",
+    "final": false,
+    "source": "https://www.ipoguru.in/ipo-subscription/aditya-creative-ornaments-sme-ipo"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "InCred Holdings",
@@ -714,9 +731,26 @@
    "listing": "2026-12-16",
    "band": "₹123 – ₹130",
    "hasReport": true,
-   "score": 16,
+   "score": 0,
    "registrar": "mufg",
-   "allotment": "2026-12-14"
+   "allotment": "2026-12-14",
+   "sub": {
+    "qib": 1.71,
+    "nii": 0.05,
+    "retail": 0.05,
+    "total": 0.36,
+    "retailShares": 39955174,
+    "minAppShares": 115,
+    "retailApps": null,
+    "asOf": "2026-12-09 17:05",
+    "final": false,
+    "source": "https://www.chittorgarh.com/ipo_subscription/incred-holdings-ipo/2797/"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Veritas Finance",
@@ -733,9 +767,26 @@
    "listing": "2026-12-16",
    "band": "₹333 – ₹351",
    "hasReport": true,
-   "score": 19,
+   "score": 0,
    "registrar": "kfin",
-   "allotment": "2026-12-14"
+   "allotment": "2026-12-14",
+   "sub": {
+    "qib": 0.13,
+    "nii": 0.01,
+    "retail": 0.03,
+    "total": 0.05,
+    "retailShares": 11801996,
+    "minAppShares": 42,
+    "retailApps": null,
+    "asOf": "2026-12-09 17:05",
+    "final": false,
+    "source": "https://www.chittorgarh.com/ipo_subscription/veritas-finance-ipo/2006/"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Sobo Films Holdings",
@@ -750,10 +801,27 @@
    "close": "2026-12-11",
    "listing": "2026-12-16",
    "band": "₹81",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 0,
    "registrar": "bigshare",
-   "allotment": "2026-12-14"
+   "allotment": "2026-12-14",
+   "sub": {
+    "qib": null,
+    "nii": 0.0,
+    "retail": 0.01,
+    "total": 0.0,
+    "retailShares": 1632000,
+    "minAppShares": 3200,
+    "retailApps": 5,
+    "asOf": "2026-12-09 19:30",
+    "final": false,
+    "source": "https://www.ipoguru.in/ipo-subscription/sobo-films-holdings-sme-ipo"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Lalbaba Engineering",
@@ -844,6 +912,24 @@
    "score": 55,
    "registrar": "bigshare",
    "allotment": "2026-12-16"
+  },
+  {
+   "name": "Carlsberg India",
+   "aka": [
+    "Carlsberg",
+    "Carlsberg India IPO",
+    "South Asian Breweries",
+    "Carlsburg India"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-14",
+   "close": "2026-12-16",
+   "listing": "2026-12-21",
+   "band": "",
+   "hasReport": true,
+   "score": 20,
+   "registrar": "mufg",
+   "allotment": "2026-12-17"
   },
   {
    "name": "Casagrand Premier Builder",
@@ -1034,22 +1120,6 @@
     "HCCB",
     "Hindustan Coca Cola Beverages",
     "Coca Cola IPO"
-   ],
-   "board": "Mainboard",
-   "open": null,
-   "close": null,
-   "listing": null,
-   "band": "",
-   "hasReport": false,
-   "score": null
-  },
-  {
-   "name": "Carlsberg India",
-   "aka": [
-    "Carlsberg",
-    "Carlsberg India IPO",
-    "South Asian Breweries",
-    "Carlsburg India"
    ],
    "board": "Mainboard",
    "open": null,

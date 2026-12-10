@@ -1,0 +1,253 @@
+{
+ "name": "Mother Agri Food",
+ "board": "SME",
+ "sector": "Agri commodity processing",
+ "exchange": "BSE SME",
+ "open": "2026-12-08",
+ "close": "2026-12-10",
+ "listing": "2026-12-15",
+ "priceBand": "₹40 – ₹42",
+ "issueSizeCr": 26.57,
+ "freshCr": 26.57,
+ "ofsCr": 0,
+ "lotSize": 3000,
+ "researchedOn": "2026-12-10",
+ "summary": "Mother Agri Food procures, cleans, grades and processes agricultural commodities such as wheat, groundnut, cumin, sesame and pulses for business customers from a single plant at Dhoraji, Rajkot in Gujarat, and all of its FY24–FY26 sales came from Gujarat. Revenue grew from ₹87.8 cr in FY24 to ₹154.2 cr in FY26 and profit rose 21.1% in FY26 to ₹7.1 cr, but the net margin is thin at about 4.6%. The whole ₹26.57 cr issue is fresh money, with ₹12.40 cr for a groundnut oil mill and related capex and ₹8.83 cr for working capital. At the upper band the post-issue P/E is about 12.4x on FY26 profit, a little below the median of the listed peers named in the offer document, while the top 10 customers made up 70.5% of FY26 revenue.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Total income rose from ₹87.81 cr (FY24) to ₹154.23 cr (FY26), a CAGR of about 32.5%.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹87.8 cr, ₹127.7 cr, ₹154.2 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.68 at March 2026 and 0.65 at June 2026.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose 60% (₹10.01 cr to ₹16.01 cr) while revenue rose 76% over FY24–FY26.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹10.42 cr, ₹16.43 cr, ₹23.55 cr (FY24–FY26), and ₹25.78 cr at June 2026.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "fh6": {
+   "status": "na",
+   "finding": "FY26 operating cash flow was not found; the DRHP showed ₹3.03 cr used in operations in FY25.",
+   "source": ""
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew 21.1% in FY26, from ₹5.87 cr to ₹7.11 cr.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "pr2": {
+   "status": "caution",
+   "finding": "Net margin slipped from 5.13% (FY24) to 4.59% (FY25) and 4.61% (FY26), down about 0.5 points.",
+   "source": "https://www.angelone.in/ipo/mother-agri-food-ipo"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 30.19% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 46.02% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins of the listed peers were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 12.4x (₹88.43 cr market cap vs ₹7.11 cr FY26 profit) vs a peer median of 13.5x (Kaveri Seed 12.8x, Rukmani Devi Garg 13.5x, Bombay Super Hybrid 34.9x).",
+   "source": "https://www.angelone.in/ipo/mother-agri-food-ipo"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 1.7x (₹88.43 cr vs about ₹52.4 cr post-issue net worth) vs a peer median of about 3.5x from DRHP-date price and NAV.",
+   "source": "https://www.ipoplatform.com/ipo/peer-comparison/mother-agri-food-ipo/4539"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of pre-IPO share issues or transfers were found in public sources.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 69.95% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Purchases from related firm Vasu Enterprise were ₹25.67 cr, or 29.99% of purchases, in FY24.",
+   "source": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "A pending matter of about ₹2.6 lakh against the promoters and directors is disclosed; the ₹30 lakh criminal case was filed by them.",
+   "source": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹26.57 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/mother-agri-food-ipo/2814/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 30.0% of the ₹88.43 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/mother-agri-food-ipo/2814/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/mother-agri-food-ipo/2814/"
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹12.40 cr (46.7% of the issue) goes to capex, mainly a groundnut oil mill, industrial shed and solar plant.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "None of the proceeds go to repaying debt.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount is not stated in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "No proceeds go to repaying any loans, including from promoters or group entities.",
+   "source": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "The only case against the company is a tax proceeding of ₹0.16 lakh, negligible against ₹23.55 cr net worth.",
+   "source": "https://www.ipomarket.in/ipo/mother-agri-food-sme-ipo"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "A small tax proceeding (₹0.16 lakh) against the company and a ₹2.6–2.7 lakh matter against promoters are pending.",
+   "source": "https://www.ipomarket.in/ipo/mother-agri-food-sme-ipo"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "Top 10 customers made up 70.48% of FY26 revenue and 83.32% in the June 2026 quarter.",
+   "source": "https://www.angelone.in/ipo/mother-agri-food-ipo"
+  },
+  "rk2": {
+   "status": "caution",
+   "finding": "The top supplier was 36.20% of purchases in the June 2025 quarter (DRHP).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/mother-agri-project-execution-risk-drhp-cmx7d8g5x00036hpgaflda8ga"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The business began in 2013 as Archana Enterprises and the Dhoraji unit started in 2015, so over 10 years of history.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/mother-agri-food-ipo-cmx7ap97600026gp6jte3a3xb"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 32.5,
+  "pat_margin": 4.61,
+  "roe": 30.19,
+  "roce": 46.02,
+  "de": 0.68,
+  "pe": 12.44,
+  "pb": 1.69
+ },
+ "patGrowth": 21.1,
+ "peers": [
+  {
+   "name": "Kaveri Seed Company",
+   "metrics": {
+    "roe": 16.86,
+    "pe": 12.79,
+    "pb": 3.47
+   }
+  },
+  {
+   "name": "Bombay Super Hybrid Seeds",
+   "metrics": {
+    "roe": 20.35,
+    "pe": 34.93,
+    "pb": 10.47
+   }
+  },
+  {
+   "name": "Rukmani Devi Garg Agro Impex",
+   "metrics": {
+    "roe": 14.13,
+    "pe": 13.54,
+    "pb": 1.73
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
+   "title": "Mother Agri Food IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/mother-agri-food-ipo/2814/",
+   "title": "Mother Agri Food IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/mother-agri-food-ipo",
+   "title": "Mother Agri Food IPO — Angel One"
+  },
+  {
+   "url": "https://www.ipomarket.in/ipo/mother-agri-food-sme-ipo",
+   "title": "Mother Agri Food SME IPO — IPO Market"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo",
+   "title": "Mother Agri Food SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/peer-comparison/mother-agri-food-ipo/4539",
+   "title": "Mother Agri Food IPO peer comparison — IPO Platform"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/mother-agri-food-ipo-cmx7ap97600026gp6jte3a3xb",
+   "title": "Mother Agri Food IPO opens December 8 — Multibagg"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/mother-agri-project-execution-risk-drhp-cmx7d8g5x00036hpgaflda8ga",
+   "title": "Mother Agri project and cash flow risks (DRHP) — Multibagg"
+  }
+ ]
+}

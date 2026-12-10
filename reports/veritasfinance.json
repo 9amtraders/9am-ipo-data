@@ -13,14 +13,14 @@
  "ofsCr": 283.57,
  "lotSize": 42,
  "summary": "Veritas Finance is a Chennai-based, non-deposit-taking NBFC (RBI middle layer) that lends to small businesses and individuals in rural and semi-urban India through business, affordable home, used commercial vehicle and working capital loans; AUM was about ₹9,134 cr at March 2026, and five southern and eastern states make up 91% of it. Total income grew from ₹1,117 cr in FY24 to ₹1,849 cr in FY26, but profit rose only 12% in FY26 to ₹330.4 cr, the profit margin fell from 21.9% to 17.9% over the period, ROE was 11.25% and debt to equity was 2.36. The ₹1,184 cr issue is a ₹900 cr fresh issue to add capital for onward lending plus a ₹284 cr offer for sale; the company has no identifiable promoter. At the upper band the post-issue P/E is about 16.7x, above the median of the four listed peers named first in the RHP, while price to book is about 1.37x, below their median.",
- "score": 19,
+ "score": 0,
  "checksScore": 48,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.03x retail, 0.13x QIB, 0.01x NII, 0.05x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 11,
   "caution": 2,

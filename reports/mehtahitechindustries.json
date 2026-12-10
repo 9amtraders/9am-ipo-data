@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 60,
  "summary": "Mehta Hitech Industries, incorporated in 2000 in Ahmedabad, makes fibre and CO2 laser machines, CNC routers and digital printers in Gujarat and sells them mainly in India through direct sales. On RHP figures, revenue from operations grew from ₹195.0 cr in FY24 to ₹329.2 cr in FY26, but profit after tax fell 35.4% in FY26 to ₹12.0 cr as the PAT margin dropped to 3.6%, well below listed peers MacPower CNC and Jyoti CNC, and operating cash flow was only ₹2.8 cr. The whole ₹153.5 cr issue is fresh, with ₹75 cr for a new plant at Sanand GIDC, ₹30 cr for working capital and the rest for general corporate purposes and issue expenses. At the upper band the post-issue P/E is about 48.2x on FY26 profit, below the 66.1x average of the RHP's listed peers.",
- "score": 17,
+ "score": 31,
  "checksScore": 80,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 0.93x retail, 1x QIB, 1.16x NII, 1x overall (bidding still open)."
+   "score": 38,
+   "detail": "Subscribed 5.04x retail, 1.58x QIB, 13.67x NII, 5.81x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "3 red flags took 15 points off.",
  "counts": {
   "pass": 24,
   "caution": 4,

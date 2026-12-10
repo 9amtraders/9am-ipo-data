@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 2000,
  "summary": "Shreyas Fabtech makes fabricated and press parts, hot-dip galvanised assemblies, aluminium parts, weighbridges and solar mounts at two units in Nashik, Maharashtra, and earned about 64% of FY25 revenue from exports, mainly to the US. Profit rose 42% in FY26 to ₹13.09 cr on a 19.5% net margin, but total income fell about 13% to ₹67.04 cr after more than doubling in FY25, and borrowings grew far faster than revenue. Top 10 customers made up 98% of FY25 revenue, the company was incorporated only in 2022, and most of the ₹40.40 cr fresh issue goes to working capital. At the upper band the post-issue P/E is about 10.8x, below the 24.8x of the one listed peer named, Sambhv Steel Tubes.",
- "score": 17,
+ "score": 34,
  "checksScore": 59,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 0.49x retail, 3.52x QIB, 5.34x NII, 2.4x overall (bidding still open)."
+   "score": 44,
+   "detail": "Subscribed 5.68x retail, 3.52x QIB, 17.84x NII, 7.68x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
   "pass": 15,
   "caution": 1,

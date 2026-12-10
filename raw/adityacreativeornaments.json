@@ -1,0 +1,261 @@
+{
+ "name": "Aditya Creative Ornaments",
+ "board": "SME",
+ "sector": "Gold jewellery manufacturing",
+ "exchange": "NSE SME",
+ "open": "2026-12-09",
+ "close": "2026-12-11",
+ "listing": "2026-12-16",
+ "priceBand": "₹101 – ₹106",
+ "issueSizeCr": 55.08,
+ "freshCr": 55.08,
+ "ofsCr": 0,
+ "lotSize": 1200,
+ "researchedOn": "2026-12-10",
+ "summary": "Aditya Creative Ornaments, based in Rajkot, designs and makes lightweight and ultra-light gold jewellery in 14K to 22K purities for business customers, with an annual capacity of 265 kg; the business began as a partnership in 2013 and became a company in 2024. Revenue grew from ₹58.00 cr in FY24 to ₹156.51 cr in FY26 and profit rose 58.3% in FY26 to ₹12.66 cr, but the net margin fell from 11.3% to 8.1%, operating cash flow was negative ₹17.63 cr in FY26 and borrowings rose from ₹3.27 cr to ₹32.30 cr over FY24–FY26. The ₹55.08 cr issue is all fresh shares; ₹31.15 cr goes to working capital and only about ₹7.5 cr to machinery, branches and design software, while the top ten customers gave 75.55% of FY26 revenue and the largest one 25.17%. At the upper band the post-issue P/E is about 15.1x on FY26 earnings, slightly below the median of the listed peers named in the offer document.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹58.00 cr (FY24) to ₹156.51 cr (FY26), a CAGR of about 64.3%.",
+   "source": "https://www.ipomarket.in/ipo/aditya-creative-ornaments-sme-ipo"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹58.00 cr, ₹70.57 cr, ₹156.51 cr (FY24–FY26).",
+   "source": "https://www.ipomarket.in/ipo/aditya-creative-ornaments-sme-ipo"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.07 in FY26 (borrowings ₹32.30 cr vs net worth ₹30.23 cr).",
+   "source": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose nearly tenfold (₹3.27 cr to ₹32.30 cr) while total income rose about 170% over FY24–FY26.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹5.41 cr, ₹17.57 cr, ₹30.23 cr (FY24–FY26).",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹17.63 cr in FY26 against ₹12.66 cr profit, and negative ₹3.92 cr in FY25.",
+   "source": "https://www.ipomarket.in/ipo/aditya-creative-ornaments-sme-ipo"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 58.3% in FY26, to ₹12.66 cr from ₹8.00 cr.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin rose from about 4.4% (FY24) to 8.1% (FY26) over three years, though it fell from 11.34% in FY25.",
+   "source": "https://univest.in/blogs/aditya-creative-ornaments-initial-public-offering-review"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 41.89% in FY26, on a small equity base.",
+   "source": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 28.81% in FY26, down from 37.07% in FY25.",
+   "source": "https://univest.in/blogs/aditya-creative-ornaments-initial-public-offering-review"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins of the listed peers named in the offer document were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 15.1x vs a peer median of 15.8x (Shanti Gold 12.0x, RBZ 9.9x, Sky Gold 43.1x, Utssav CZ 19.6x).",
+   "source": "https://www.ipoplatform.com/ipo/peer-comparison/aditya-creative-ornaments-ipo/4789"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 2.2x (₹190.55 cr market cap vs about ₹85.3 cr post-issue net worth) vs a peer median of about 4.5x.",
+   "source": "https://www.ipoplatform.com/ipo/peer-comparison/aditya-creative-ornaments-ipo/4789"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures from the offer document were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "A 4:5 bonus issue was allotted in January 2026; no priced share issues or transfers in the last 12 months were found.",
+   "source": "https://www.indiaipo.in/ipo-blogs/aditya-creative-ornaments-ipo"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 69.26% after the issue, down from 97.41%.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found; promoters have given personal guarantees and unsecured loans to the company.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹55.08 cr issue is fresh; there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 28.9% of the ₹190.55 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "Only about ₹7.50 cr (13.6%) goes to machinery (₹4.78 cr), branches and design studio (₹2.10 cr) and design software (₹0.62 cr).",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the issue is earmarked for repaying debt; ₹31.15 cr goes to working capital.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "up3": {
+   "status": "pass",
+   "finding": "General corporate purposes are capped at 15% of gross proceeds or ₹10 cr, whichever is lower.",
+   "source": "https://www.indiaipo.in/ipo-blogs/aditya-creative-ornaments-ipo"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "None of the proceeds repay loans; the objects are working capital, capex and general corporate purposes.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Tax proceedings of ₹2.10 cr against the company and ₹0.50 cr against its subsidiary, about 8.6% of FY26 net worth.",
+   "source": "https://www.stockezee.com/ipo/aditya-creative-ornaments-sme-ipo"
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "flag",
+   "finding": "The largest customer gave 25.17% and the top ten 75.55% of FY26 revenue (91.19% in H1 FY27), without long-term contracts.",
+   "source": "https://www.stockezee.com/ipo/aditya-creative-ornaments-sme-ipo"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "The largest supplier's share was not found; the top ten suppliers were 76.10% of FY26 purchases.",
+   "source": "https://www.indiaipo.in/ipo-blogs/aditya-creative-ornaments-ipo"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The business began in 2013 as the partnership firm Aditya Ornaments, about 13 years ago; the company was formed in October 2024.",
+   "source": "https://www.ipoplatform.com/ipo/review/aditya-creative-ornaments-ipo/4789"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 64.3,
+  "pat_margin": 8.09,
+  "roe": 41.89,
+  "roce": 28.81,
+  "de": 1.07,
+  "pe": 15.05,
+  "pb": 2.23
+ },
+ "patGrowth": 58.3,
+ "peers": [
+  {
+   "name": "Shanti Gold International",
+   "metrics": {
+    "roe": 23.42,
+    "pe": 11.97,
+    "pb": 3.06
+   }
+  },
+  {
+   "name": "RBZ Jewellers",
+   "metrics": {
+    "roe": 18.28,
+    "pe": 9.89,
+    "pb": 1.81
+   }
+  },
+  {
+   "name": "Sky Gold",
+   "metrics": {
+    "roe": 23.37,
+    "pe": 43.11,
+    "pb": 10.01
+   }
+  },
+  {
+   "name": "Utssav CZ Gold Jewels",
+   "metrics": {
+    "roe": 29.84,
+    "pe": 19.57,
+    "pb": 5.87
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/",
+   "title": "Aditya Creative Ornaments IPO — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.ipomarket.in/ipo/aditya-creative-ornaments-sme-ipo",
+   "title": "Aditya Creative Ornaments SME IPO — IPO Market"
+  },
+  {
+   "url": "https://www.stockezee.com/ipo/aditya-creative-ornaments-sme-ipo",
+   "title": "Aditya Creative Ornaments SME IPO — Stockezee"
+  },
+  {
+   "url": "https://www.indiaipo.in/ipo-blogs/aditya-creative-ornaments-ipo",
+   "title": "Aditya Creative Ornaments IPO — IndiaIPO"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+   "title": "Aditya Creative Ornaments IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://univest.in/blogs/aditya-creative-ornaments-initial-public-offering-review",
+   "title": "Aditya Creative Ornaments IPO review — Univest"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/review/aditya-creative-ornaments-ipo/4789",
+   "title": "Aditya Creative Ornaments IPO review — IPO Platform"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/peer-comparison/aditya-creative-ornaments-ipo/4789",
+   "title": "Aditya Creative Ornaments IPO peer comparison — IPO Platform"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "name": "Sobo Films Holdings",
+ "board": "SME",
+ "sector": "Media content production",
+ "exchange": "BSE SME",
+ "open": "2026-12-09",
+ "close": "2026-12-11",
+ "listing": "2026-12-16",
+ "priceBand": "₹81",
+ "issueSizeCr": 27.8,
+ "freshCr": 27.8,
+ "ofsCr": 0,
+ "lotSize": 1600,
+ "researchedOn": "2026-12-10",
+ "summary": "Sobo Films Holding, a Mumbai-based company incorporated in 2012, produces TV, OTT and digital content on commissioned and IP-retained models; its titles include Raisinghani vs Raisinghani for Sony LIV. Revenue from operations rose from ₹17.88 cr in FY24 to ₹68.30 cr in FY25 before falling to ₹22.07 cr in FY26, and profit fell 53.2% in FY26 to ₹2.00 cr, with operating cash flow of minus ₹10.51 cr. The ₹27.80 cr fixed-price issue is all fresh shares, with ₹20 cr for working capital and ₹4 cr for general corporate purposes; promoters keep 70.01%. At ₹81 the post-issue P/E is about 46.3x FY26 earnings, far above the two listed peers named in the offer document (7.8x and 10.2x).",
+ "checks": {
+  "fh1": {
+   "status": "caution",
+   "finding": "Revenue from operations went from ₹17.88 cr (FY24) to ₹22.07 cr (FY26), a CAGR of about 11.1%.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "fh2": {
+   "status": "flag",
+   "finding": "Revenue fell about 68% in the latest year, from ₹68.30 cr (FY25) to ₹22.07 cr (FY26).",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was about 0.65 in FY26 (borrowings ₹10.18 cr vs net worth ₹15.77 cr).",
+   "source": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 59% (₹6.41 cr to ₹10.18 cr) in FY26 while revenue fell about 68%.",
+   "source": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹8.27 cr (FY23), ₹10.20 cr (FY24) and ₹14.41 cr (FY25) standalone, then ₹15.77 cr consolidated in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹10.51 cr in FY26 against ₹2.00 cr profit.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell about 53.2% in FY26, to ₹2.00 cr from ₹4.27 cr.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "pr2": {
+   "status": "flag",
+   "finding": "Net margin fell from 10.44% (FY24) to 9.15% (FY26), a drop of about 1.3 percentage points.",
+   "source": "https://insights.dsij.in/dsijarticledetail/raisinghani-vs-raisinghani-producer-sobo-films-holding-ipo-opens-on-december-9-check-details-60813"
+  },
+  "pr3": {
+   "status": "caution",
+   "finding": "Return on net worth was 12.72% in FY26, down from 31.02% in FY25.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "pr4": {
+   "status": "na",
+   "finding": "FY26 ROCE was not found in public sources; the 42.23% quoted is the older FY25 figure.",
+   "source": ""
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 46.3x (₹92.68 cr market cap vs ₹2.00 cr FY26 profit) vs a peer median of about 9.0x (Baweja Studios 7.8x, Picture Post 10.17x).",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue price to book of about 2.1x (₹92.68 cr vs about ₹43.6 cr post-issue net worth) vs about 0.4x and 0.3x for the peers, derived from their P/E, EPS and NAV.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of pre-IPO share issues or transfers were found in public sources.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 70.01% after the issue, down from 100%.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Related-party transactions are listed among the risk factors; amounts are not published.",
+   "source": "https://aliceblueonline.com/news/sobo-films-holding-ltd-ipo-review-issue-price,-dates,-lot-size,-financials-and-risks"
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹27.80 cr issue is fresh; there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 30% of the ₹92.68 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "Nothing funds capex or expansion; ₹20 cr goes to working capital and ₹4 cr to general corporate purposes.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No proceeds are set aside for repaying debt.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "up3": {
+   "status": "pass",
+   "finding": "General corporate purposes take ₹4 cr, or about 14.4% of the ₹27.80 cr issue.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "No proceeds repay any loans, so none go to promoter entities.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "High customer concentration, with top clients a large share of revenue, is called out as a risk; exact shares are not published.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in January 2012, so nearly 15 years of operating history.",
+   "source": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 11.1,
+  "pat_margin": 9.15,
+  "roe": 12.72,
+  "roce": null,
+  "de": 0.65,
+  "pe": 46.3,
+  "pb": 2.13
+ },
+ "patGrowth": -53.2,
+ "peers": [
+  {
+   "name": "Baweja Studios",
+   "metrics": {
+    "roe": 5.52,
+    "pe": 7.8,
+    "pb": 0.43
+   }
+  },
+  {
+   "name": "Picture Post",
+   "metrics": {
+    "roe": 2.86,
+    "pe": 10.17,
+    "pb": 0.3
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/",
+   "title": "SOBO Films Holding IPO — Kotak Neo"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo",
+   "title": "Sobo Films Holdings IPO — IPOji"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/sobo-films-holdings-ipo-review/",
+   "title": "Sobo Films Holdings IPO review — Chanakya Nipothi"
+  },
+  {
+   "url": "https://insights.dsij.in/dsijarticledetail/raisinghani-vs-raisinghani-producer-sobo-films-holding-ipo-opens-on-december-9-check-details-60813",
+   "title": "Sobo Films Holding IPO opens on December 9 — DSIJ"
+  },
+  {
+   "url": "https://aliceblueonline.com/news/sobo-films-holding-ltd-ipo-review-issue-price,-dates,-lot-size,-financials-and-risks",
+   "title": "SOBO Films Holding IPO review — Alice Blue"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
+   "title": "Sobo Films Holdings IPO details — Chittorgarh"
+  }
+ ]
+}

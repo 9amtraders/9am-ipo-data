@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 3200,
  "summary": "Yogiraj Powertech, incorporated in 2010 and based in Navi Mumbai, carries out turnkey electrical, mechanical and automation EPC projects and O&M contracts, mainly for government and municipal bodies in Maharashtra and Goa. Revenue grew slowly, from ₹86.5 cr in FY24 to ₹96.5 cr in FY26, but profit rose 41% in FY26 to ₹11.41 cr. However, the six months to September 2026 brought only ₹3.11 cr of profit on ₹31.6 cr revenue. Top 5 customers made up 77% of FY25 revenue, contingent liabilities are large against net worth, and debt to equity is 1.21. The ₹52.73 cr fixed-price issue is all fresh money and mostly funds working capital. At ₹81 the post-issue P/E is about 15.7x on FY26 profit (28.7x on annualised half-year profit), against a 27.0x median for the two listed peers named.",
- "score": 23,
+ "score": 30,
  "checksScore": 63,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.71x retail, 0.1x NII, 0.4x overall (bidding still open)."
+   "score": 14,
+   "detail": "Subscribed 2.93x retail, 0.56x NII, 1.75x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "3 red flags took 15 points off.",
  "counts": {
   "pass": 16,
   "caution": 4,

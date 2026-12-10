@@ -1,0 +1,496 @@
+{
+ "id": "carlsbergindia",
+ "name": "Carlsberg India",
+ "board": "Mainboard",
+ "sector": "Beer / alcoholic beverages",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-14",
+ "close": "2026-12-16",
+ "listing": "2026-12-21",
+ "band": "",
+ "issueSizeCr": 6500.0,
+ "freshCr": 0.0,
+ "ofsCr": 6500.0,
+ "lotSize": null,
+ "summary": "Carlsberg India brews and sells Tuborg, Carlsberg and 1664 Blanc beer from 7 owned breweries and 8 co-manufacturers, reaching about 80,000 outlets, with Tuborg Strong alone making up about 70% of gross sales. Revenue from operations (including excise) fell 2.2% to ₹8,709 cr in FY26, but net revenue after excise rose to ₹3,892 cr and profit grew 22% to ₹534.5 cr at a 13.7% net margin and 24.9% RoNW, with almost no debt. The issue is a pure offer for sale of 8.64 crore shares (15%) by promoter South Asian Breweries, whose average cost is ₹34.81 a share, so the company receives no money. The price band had not been announced in the sources checked, so valuation against the RHP peers (United Breweries, United Spirits, Radico Khaitan, Allied Blenders; P/E median about 71.6x) could not be computed.",
+ "score": 20,
+ "checksScore": 57,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 70,
+   "detail": "Profit after tax grew 22.1% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 30,
+   "detail": "Peer P/E figures not found; scored from the P/E check."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 57,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 14,
+  "caution": 6,
+  "flag": 7,
+  "na": 6
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 38,
+   "detail": "2 of 6 checks passed · 3 flags · 1 not found"
+  },
+  {
+   "name": "Profitability",
+   "score": 100,
+   "detail": "5 of 5 checks passed"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 27,
+   "detail": "0 of 3 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 75,
+   "detail": "3 of 4 checks passed · 1 flag"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 67,
+   "detail": "1 of 3 checks passed"
+  },
+  {
+   "name": "Risk factors",
+   "score": 50,
+   "detail": "1 of 4 checks passed · 1 flag"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Revenue from operations went from ₹7,942.5 cr (FY24) to ₹8,708.8 cr (FY26), a CAGR of about 4.7%; net revenue after excise grew faster, ₹2,961.9 cr to ₹3,892.0 cr.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Revenue from operations fell 2.2% in FY26, to ₹8,708.8 cr from ₹8,906.5 cr.",
+   "source": "https://investmentguruindia.com/newsdetail/tuborg-maker-carlsberg-india-s-fy26-revenue-slips-2-2-pc-ahead-of-ipo628334"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings were ₹0.96 cr in FY26 against net worth of ₹2,149.3 cr, a debt to equity near zero.",
+   "source": "https://ipowatch.in/carlsberg-india-ipo-details/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings fell from ₹24.51 cr (FY24) to ₹0.96 cr (FY26) while revenue rose about 10%.",
+   "source": "https://ipowatch.in/carlsberg-india-ipo-details/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Net worth fell in FY26 to ₹2,149.3 cr from ₹2,261.4 cr in FY25 (₹1,823.5 cr in FY24).",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "na",
+   "finding": "Cash flow from operations was not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax rose 22.1% in FY26, to ₹534.5 cr from ₹437.9 cr.",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 10.84% (FY24) to 12.74% (FY25) and 13.73% (FY26).",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "RoNW was 24.87% in FY26.",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 32.79% in FY26, up from 26.30% in FY25.",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin of 13.73% vs a peer median of about 7.8% (United Breweries 4.47%, United Spirits 14.74%, Radico 9.99%, Allied Blenders 5.61%).",
+   "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced in the sources checked, so post-issue P/E can't be computed; peer median P/E is about 71.6x.",
+   "source": ""
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced, so post-issue price to book can't be computed.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band was not announced, so market cap to sales can't be computed.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "No share issue or transfer was reported in the 18 months before filing.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters hold 85% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "caution",
+   "finding": "Reliance on Carlsberg Group entities for brand licences and yeast supply is called out as a risk; the share of revenue is not published.",
+   "source": "https://zerodha.com/ipo/463795/carlsberg-india"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "A tax proceeding of ₹218.3 cr involving the promoter selling shareholder is pending.",
+   "source": "https://taxguru.in/?p=1096467"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "The entire issue is an offer for sale of 8.64 crore shares by South Asian Breweries; there is no fresh issue.",
+   "source": "https://www.newsbytesapp.com/news/business/carlsberg-india-to-launch-6-700cr-ipo-next-week/story"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "caution",
+   "finding": "The offer is 15% of the post-issue share capital (promoters keep 85%).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The seller's average cost is ₹34.81 a share, but the price band is not yet announced, so the multiple of cost cannot be worked out.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "There is no fresh issue, so none of the proceeds go to the company for capex or expansion.",
+   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds go to debt repayment because the issue is entirely an offer for sale.",
+   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds go to general corporate purposes; the company receives nothing from the offer.",
+   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The company receives no proceeds, so none repay loans from promoters or group companies.",
+   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Quantified tax, criminal and regulatory matters total about ₹178 cr, about 8% of ₹2,309 cr net worth (June 2026).",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "There are 4 criminal cases and 12 regulatory actions against the company; amounts are not quantified.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "Contingent liabilities were ₹584.7 cr at 30 June 2026, about 25% of ₹2,309 cr net worth (Genvest's own sum is ₹222.5 cr).",
+   "source": "https://taxguru.in/?p=1096467"
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Top 10 customers made up 57.5% of FY26 gross sales, up from 47.0% in FY24.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "Dependence on Carlsberg Group entities for brand licences and yeast supply is called out as a key risk.",
+   "source": "https://zerodha.com/ipo/463795/carlsberg-india"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The company has sold beer in India for about 20 years.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Accounts were restated for a prior-period GST error, and auditors noted a ROC direction to compound deemed-deposit defaults for FY18–FY20.",
+   "source": "https://www.genvest.ai/ipo/carlsberg-india"
+  }
+ ],
+ "peers": [
+  "United Breweries",
+  "United Spirits",
+  "Radico Khaitan",
+  "Allied Blenders and Distillers"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   4.7,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   13.73,
+   [
+    4.47,
+    14.74,
+    9.99,
+    5.61
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   24.87,
+   [
+    9.14,
+    20.53,
+    18.23,
+    13.24
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   32.79,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.0,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   null,
+   [
+    73.1,
+    52.01,
+    92.14,
+    70.14
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   null,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.angelone.in/ipo/carlsberg-india-ipo",
+   "title": "Carlsberg India IPO details and peer comparison — Angel One"
+  },
+  {
+   "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
+   "title": "Carlsberg India IPO dates, financials and KPIs — IPO Watch"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/",
+   "title": "Carlsberg India IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.genvest.ai/ipo/carlsberg-india",
+   "title": "Carlsberg India UDRHP analysis — Genvest"
+  },
+  {
+   "url": "https://taxguru.in/?p=1096467",
+   "title": "Carlsberg India UDRHP-I filed — TaxGuru"
+  },
+  {
+   "url": "https://zerodha.com/ipo/463795/carlsberg-india",
+   "title": "Carlsberg India IPO — Zerodha"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/carlsberg-india-to-launch-6-700cr-ipo-next-week/story",
+   "title": "Carlsberg India to launch ₹6,700 cr IPO next week — NewsBytes"
+  },
+  {
+   "url": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo",
+   "title": "Carlsberg India files updated DRHP — Groww"
+  },
+  {
+   "url": "https://investmentguruindia.com/newsdetail/tuborg-maker-carlsberg-india-s-fy26-revenue-slips-2-2-pc-ahead-of-ipo628334",
+   "title": "Carlsberg India FY26 revenue slips 2.2% — Investment Guru India"
+  },
+  {
+   "url": "https://www.indmoney.com/blog/ipo/carlsberg-india-updated-drhp-profitability-vs-kingfisher",
+   "title": "Carlsberg India updated DRHP profitability — INDmoney"
+  }
+ ],
+ "generatedAt": "2026-12-10T08:00:00+05:30"
+}
