@@ -1,0 +1,38 @@
+# One-off: pulls 10 years of NSE bulk/block deals made by named fund houses, insurers and
+# pension funds into smartmoney/dii/ledger.csv.gz, looks up every stock's splits/bonuses,
+# and grades each house. Run it once from the Actions tab (Run workflow). Safe to re-run:
+# deals already in the ledger are skipped. The daily update lives in smart-money.yml.
+name: DII Radar seed (one-off)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: smart-money
+  cancel-in-progress: false
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Seed the DII ledger
+        run: |
+          pip install -q curl_cffi || true
+          python scripts/dii_radar.py --seed
+      - name: Commit
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name  "9am-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add smartmoney/dii
+          git diff --cached --quiet || git commit -m "DII radar seed $(date -u +%F)"
+          git pull --rebase
+          git push
