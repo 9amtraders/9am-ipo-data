@@ -39,7 +39,9 @@ RECENT_DAYS = 45
 SEED_FROM = dt.date(2016, 12, 1)
 NSE_HOME = "https://www.nseindia.com/reports/fii-dii"
 FLOW_API = "https://www.nseindia.com/api/fiidiiTradeReact"
-HIST_API = "https://www.nseindia.com/api/historical/{kind}?from={f:%d-%m-%Y}&to={t:%d-%m-%Y}"
+HIST_APIS = ["https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType={opt}&from={f:%d-%m-%Y}&to={t:%d-%m-%Y}",
+             "https://www.nseindia.com/api/historical/{kind}?from={f:%d-%m-%Y}&to={t:%d-%m-%Y}"]
+DEALS_HOME = "https://www.nseindia.com/report-detail/display-bulk-and-block-deals"
 CA_API = "https://www.nseindia.com/api/corporates-corporateActions?index=equities&symbol={s}"
 CA_PER_RUN = 250            # split/bonus look-ups per evening (all of them on --seed)
 CA_MAX_AGE = 30             # days before a stock's split/bonus record is looked up again
@@ -128,15 +130,19 @@ def hid(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 
 # ---------- NSE session (cookie from a normal page first) ----------
 _OP = None
-def nse(url, tries=3):
+_SHOWN = set()
+def nse(url, tries=3, home=NSE_HOME):
     global _OP
     if _OP is None:
         _OP = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-        H.fetch(NSE_HOME, tries=2, opener=_OP)
+        H.fetch(home, tries=2, opener=_OP)
     raw = H.fetch(url, tries=tries, opener=_OP)
     if raw is None: return None
     try: return json.loads(raw.decode("utf-8-sig", "replace"))
     except ValueError:
+        key = url.split("?")[0]
+        if key not in _SHOWN:
+            _SHOWN.add(key); print(f"  not JSON from {key}: {raw[:160]!r}")
         _OP = None   # cookie went stale: start a fresh session next call
         return None
 
@@ -230,20 +236,30 @@ def add(rows, seen, x):
 
 def seed(rows, seen):
     """Walk NSE's historical bulk/block API month by month back to SEED_FROM."""
-    end = dt.datetime.now(IST).date(); n = 0
-    for kind, label in (("bulk-deals", "BULK"), ("block-deals", "BLOCK")):
-        t = end
+    global _OP
+    end = dt.datetime.now(IST).date(); n = 0; api = None
+    for kind, opt, label in (("bulk-deals", "bulk_deals", "BULK"), ("block-deals", "block_deals", "BLOCK")):
+        t = end; fails = 0
         while t >= SEED_FROM:
             f = max(SEED_FROM, t - dt.timedelta(days=29))
-            js = nse(HIST_API.format(kind=kind, f=f, t=t))
-            got = (js or {}).get("data", []) if isinstance(js, dict) else []
+            js = None
+            for u in ([api] if api else HIST_APIS):
+                js = nse(u.format(kind=kind, opt=opt, f=f, t=t), home=DEALS_HOME)
+                if js is not None: api = u; break
+            got = (js or {}).get("data", []) if isinstance(js, dict) else (js if isinstance(js, list) else [])
             for x in got:
-                d = pdate(x.get("BD_DT_DATE") or x.get("date")); side = str(x.get("BD_BUY_SELL") or x.get("buySell") or "").upper()
-                q, p = num(x.get("BD_QTY_TRD") or x.get("qty")), num(x.get("BD_TP_WATP") or x.get("watp"))
+                g = lambda *ks: next((x[k] for k in ks if x.get(k) not in (None, "")), "")
+                d = pdate(g("BD_DT_DATE", "date", "mTIMESTAMP")); side = str(g("BD_BUY_SELL", "buySell")).upper()
+                q, p = num(g("BD_QTY_TRD", "qty", "quantity")), num(g("BD_TP_WATP", "watp", "price"))
                 if not (d and side[:1] in "BS" and q and p): continue
-                n += add(rows, seen, dict(d=d, s=x.get("BD_SYMBOL") or x.get("symbol"), n=(x.get("BD_SCRIP_NAME") or x.get("name") or "").strip(),
-                                          c=x.get("BD_CLIENT_NAME") or x.get("clientName") or "", b=1 if side.startswith("B") else 0, q=q, p=p, t=label))
+                n += add(rows, seen, dict(d=d, s=g("BD_SYMBOL", "symbol"), n=str(g("BD_SCRIP_NAME", "name")).strip(),
+                                          c=g("BD_CLIENT_NAME", "clientName") or "", b=1 if side.startswith("B") else 0, q=q, p=p, t=label))
             print(f"  seed {label} {f}..{t}: {len(got)} deals read" + ("" if js is not None else "  (NSE refused)"))
+            if js is None:
+                fails += 1; _OP = None; time.sleep(8)
+                if fails >= 6: print("  NSE keeps refusing: stopping the seed here (re-run later)"); return
+                continue          # retry the same month with a fresh session
+            fails = 0
             t = f - dt.timedelta(days=1); time.sleep(1.2)
     print(f"seed: {n} fund-house deals added")
 
