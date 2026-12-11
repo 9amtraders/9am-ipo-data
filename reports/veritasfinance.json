@@ -19,8 +19,8 @@
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.03x retail, 0.13x QIB, 0.01x NII, 0.05x overall (bidding still open)."
+   "score": 6,
+   "detail": "Subscribed 0.06x retail, 1x QIB, 0.04x NII, 0.32x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",

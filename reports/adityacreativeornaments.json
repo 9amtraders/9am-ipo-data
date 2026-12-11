@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1200,
  "summary": "Aditya Creative Ornaments, based in Rajkot, designs and makes lightweight and ultra-light gold jewellery in 14K to 22K purities for business customers, with an annual capacity of 265 kg; the business began as a partnership in 2013 and became a company in 2024. Revenue grew from ₹58.00 cr in FY24 to ₹156.51 cr in FY26 and profit rose 58.3% in FY26 to ₹12.66 cr, but the net margin fell from 11.3% to 8.1%, operating cash flow was negative ₹17.63 cr in FY26 and borrowings rose from ₹3.27 cr to ₹32.30 cr over FY24–FY26. The ₹55.08 cr issue is all fresh shares; ₹31.15 cr goes to working capital and only about ₹7.5 cr to machinery, branches and design software, while the top ten customers gave 75.55% of FY26 revenue and the largest one 25.17%. At the upper band the post-issue P/E is about 15.1x on FY26 earnings, slightly below the median of the listed peers named in the offer document.",
- "score": 20,
+ "score": 24,
  "checksScore": 65,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.31x retail, 0.83x QIB, 0.8x NII, 0.49x overall (bidding still open)."
+   "score": 6,
+   "detail": "Subscribed 0.4x retail, 2.03x QIB, 0.96x NII, 0.7x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",

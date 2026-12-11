@@ -13,14 +13,14 @@
  "ofsCr": 668.39,
  "lotSize": 83,
  "summary": "Social Worth Technologies runs the Fibe digital lending platform from Pune, offering unsecured personal loans and purpose-driven financing such as education, healthcare and consumption loans, mainly through its lending subsidiary EarlySalary Services. Revenue from operations grew from ₹772 cr in FY24 to ₹1,585 cr in FY26, and profit after tax rose 126% in FY26 to ₹257 cr, but operating cash flow was negative ₹1,719 cr as the loan book expanded on borrowings, which grew faster than revenue. The ₹1,419 cr issue is ₹750 cr fresh and ₹668 cr offer for sale, and the company has no identifiable promoter. At the upper band the post-issue P/E on FY26 profit is about 26.4x, below the median of the four listed peers used here.",
- "score": 47,
+ "score": 25,
  "checksScore": 53,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 6,
+   "detail": "Subscribed 0.04x retail, 1.05x QIB, 0.01x NII, 0.32x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off.",
+ "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 12,
   "caution": 3,

@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 3000,
  "summary": "Mother Agri Food procures, cleans, grades and processes agricultural commodities such as wheat, groundnut, cumin, sesame and pulses for business customers from a single plant at Dhoraji, Rajkot in Gujarat, and all of its FY24–FY26 sales came from Gujarat. Revenue grew from ₹87.8 cr in FY24 to ₹154.2 cr in FY26 and profit rose 21.1% in FY26 to ₹7.1 cr, but the net margin is thin at about 4.6%. The whole ₹26.57 cr issue is fresh money, with ₹12.40 cr for a groundnut oil mill and related capex and ₹8.83 cr for working capital. At the upper band the post-issue P/E is about 12.4x on FY26 profit, a little below the median of the listed peers named in the offer document, while the top 10 customers made up 70.5% of FY26 revenue.",
- "score": 25,
+ "score": 48,
  "checksScore": 71,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 4,
-   "detail": "Subscribed 0.3x retail, 0x QIB, 2.21x NII, 0.63x overall (bidding still open)."
+   "score": 34,
+   "detail": "Subscribed 3.45x retail, 1.8x QIB, 7.16x NII, 3.79x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "1 red flag took 5 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "1 red flag took 5 points off.",
  "counts": {
   "pass": 19,
   "caution": 5,

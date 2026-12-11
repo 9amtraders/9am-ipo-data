@@ -1,0 +1,456 @@
+{
+ "id": "alpsdigitaldevices",
+ "name": "Alps Digital Devices",
+ "board": "SME",
+ "sector": "Mobile and electronics distribution",
+ "exchange": "NSE Emerge",
+ "open": "2026-12-15",
+ "close": "2026-12-17",
+ "listing": "2026-12-22",
+ "band": "₹112 – ₹118",
+ "issueSizeCr": 56.75,
+ "freshCr": 56.75,
+ "ofsCr": 0.0,
+ "lotSize": 1200,
+ "summary": "Alps Digital Devices Limited is an Ernakulam, Kerala based B2B distributor and stockist of smartphones, computers, tablets and accessories for general-trade retailers in Kerala, Tamil Nadu and Puducherry, incorporated in 2014 and selling the products of one unnamed principal manufacturer. Revenue rose from Rs 587.05 cr in FY24 to Rs 1,159.36 cr in FY26 and PAT from Rs 6.59 cr to Rs 16.53 cr, with net worth up to Rs 36.16 cr. Key concerns are negative FY26 operating cash flow (Rs -18.27 cr), borrowings up about 165% from FY24 to Rs 42.13 cr, and supplier concentration (two suppliers at 99.96% of H1 FY27 purchases). At the Rs 118 upper band the post-issue P/E is about 12.7x FY26 EPS, versus 33.4x for the one named listed peer.",
+ "score": 43,
+ "checksScore": 70,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 112.7% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 100,
+   "detail": "P/E 12.71x vs peer median 33.4x, 62% below."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 70,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 21,
+  "caution": 1,
+  "flag": 5,
+  "na": 6
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 67,
+   "detail": "4 of 6 checks passed · 2 flags"
+  },
+  {
+   "name": "Profitability",
+   "score": 100,
+   "detail": "5 of 5 checks passed"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 100,
+   "detail": "3 of 3 checks passed"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 75,
+   "detail": "3 of 4 checks passed · 1 flag"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 60,
+   "detail": "1 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Risk factors",
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue from operations grew from Rs 587.05 cr (FY24) to Rs 1,159.36 cr (FY26), a 2-year CAGR of about 40.5% (RHP reports 40.53%).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose in FY25 (Rs 684.76 cr vs Rs 587.05 cr) and again in FY26 (Rs 1,159.36 cr).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Latest pre-issue debt to equity is 0.51x (borrowings Rs 27.96 cr / net worth Rs 54.77 cr at 30 Sep 2026); FY26 was 1.17x.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings rose from Rs 15.87 cr (FY24) to Rs 42.13 cr (FY26), about +165%, versus revenue growth of about +97.5%; borrowings were Rs 27.96 cr at 30 Sep 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every period: Rs 10.87 cr (FY24), Rs 19.63 cr (FY25), Rs 36.16 cr (FY26), Rs 54.77 cr (30 Sep 2026).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow in the latest full year FY26 was negative at Rs -18.27 cr; the H1 FY27 stub was Rs +15.25 cr (not annualised).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 PAT Rs 16.53 cr vs FY25 Rs 7.77 cr, growth of about 112.7%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 1.12% (FY24) to 1.13% (FY25) to 1.43% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 ROE is 45.73% (company KPI at 31 Mar 2026; one article gives 59.28%).",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 ROCE is 31.11% (company KPI at 31 Mar 2026).",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 PAT margin 1.43% vs the one named listed peer HP Telecom India at 1.07% (EBITDA margin 2.00% vs 1.71%).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue P/E at Rs 118 is 12.71x on FY26 EPS of Rs 9.28, versus the peer P/E of 33.42x (HP Telecom India).",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/alps-digital-devices-ipo-review/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Post-issue P/B and peer P/B are not stated on any page read.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Post-issue market cap Rs 210.15 cr is 0.18x FY26 revenue, but peer market cap and revenue multiple were not found.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The only share issue in the 12 months before the IPO was a 12:1 bonus on 14 Apr 2026 at nil consideration; no priced issue or transfer was found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoter and promoter group holding is 100% pre-issue and 72.99% post-issue.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No share pledge is mentioned on any page; promoters give personal guarantees on bank facilities, which is not a share pledge.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Related-party sales to Aldous Glare Trade and Exports were Rs 92.17 cr in FY26, 7.95% of revenue; small promoter lease rentals also disclosed.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "Three tax proceedings involving promoter George Thomas (Rs 36.14 lakh in total) are outstanding; no criminal proceedings against promoters or directors are reported.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "OFS is Rs 0 cr (0%); the issue is entirely fresh.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "Issue size Rs 56.75 cr is about 27.0% of post-issue market cap Rs 210.15 cr at Rs 118.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/alps-digital-devices-ipo-review/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "No offer for sale, so no selling shareholder cost is relevant.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "No fresh-issue proceeds are earmarked for capex, expansion, R&D or acquisitions (0%); the Rs 43.50 cr object is working capital.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No debt repayment object is listed; the only stated object is working capital of Rs 43.50 cr.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The RHP caps general corporate purposes at the lower of 15% of gross proceeds or Rs 10 cr; the exact amount is not disclosed.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "No proceeds are earmarked to repay promoter or group loans; promoter loans were repaid by FY26 and none were outstanding at 30 Sep 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Outstanding litigation totals about Rs 1.38 cr, about 3.8% of FY26 net worth of Rs 36.16 cr.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "No criminal proceeding is outstanding against the company, promoters or directors, but an NCLT application on delayed adoption of audited financial statements is pending.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "The contingent liabilities amount was not found; a buyer-financing guarantee is described without a total.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Top 10 customers were 26.21% of H1 FY27 revenue and the top 5 were 19.35%, with no single customer above 25%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "Supplier 1 is 50.42% and Supplier 2 is 49.54% of H1 FY27 purchases (together 99.96%).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "Incorporated in 2014, about 12 years ago.",
+   "source": "https://ipowatch.in/alps-digital-devices-ipo-details/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "The audit opinion was not found in public sources; an NCLT application on delayed audited financials is mentioned.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "HP Telecom India"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   40.5,
+   [
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   1.43,
+   [
+    1.07
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   45.73,
+   [
+    25.25
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   31.11,
+   [
+    43.46
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.51,
+   [
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   12.71,
+   [
+    33.42
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   null,
+   [
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://ipowatch.in/alps-digital-devices-ipo-details/",
+   "title": "Alps Digital Devices IPO Details (IPO Watch)"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/alps-digital-devices-ipo-review/",
+   "title": "Alps Digital Devices IPO Review (Chanakya)"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-alps-digital-devices-ipo-rhp-cmxh9qgc20001eomg8pj78hhb",
+   "title": "Alps Digital Devices IPO RHP Analysis (Multibagg AI)"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/alps-digital-devices-ipo-cmxh9hgfy0000eomgyqlxrf33",
+   "title": "Alps Digital Devices IPO: Rs 56.75 Crore SME Fresh Issue (Multibagg AI)"
+  },
+  {
+   "url": "https://univest.in/blogs/alps-digital-devices-initial-public-offering-review",
+   "title": "Alps Digital Devices IPO Review (Univest)"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/financial-report/alps-digital-devices-ipo/4887",
+   "title": "Alps Digital Devices IPO Financial Report (IPOPlatform)"
+  }
+ ],
+ "generatedAt": "2026-12-11T08:00:00+05:30"
+}

@@ -1,0 +1,245 @@
+{
+ "name": "Dasra Healthcare",
+ "board": "SME",
+ "sector": "Hospital operator",
+ "exchange": "NSE Emerge",
+ "open": "2026-12-15",
+ "close": "2026-12-17",
+ "listing": "2026-12-22",
+ "priceBand": "₹184 – ₹194",
+ "issueSizeCr": 72.75,
+ "freshCr": 72.75,
+ "ofsCr": 0,
+ "lotSize": 600,
+ "researchedOn": "2026-12-11",
+ "summary": "Dasra Healthcare (incorporated March 2024) runs the 150-bed Krishna Hospital in Bhilwara, Rajasthan, which it took over as a going concern on 31 Mar 2024. Restated revenue rose from ₹18.6 cr in FY23 to ₹46.1 cr in FY24 and ₹51.1 cr in FY25, while FY25 profit grew only 6.3% to ₹11.3 cr at a net margin of about 22%; FY26 full-year accounts were not found in public sources. Debt to equity was 1.06 at 30 Sep 2026, and ₹21 cr of the ₹72.75 cr fresh issue goes to repaying bank loans, with ₹18 cr for capex and renovation. At the upper band the post-issue P/E is about 19.6x, below the listed-peer median, but the price to book of 3.4x is above it.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹13.14 cr (FY22) to ₹51.09 cr (FY25), a 3-year CAGR of about 57.2%.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹18.6 cr (FY23) to ₹46.12 cr (FY24) and ₹51.09 cr (FY25).",
+   "source": "https://ipocorner.in/company/dasra-healthcare-limited/"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.06 at 30 Sep 2026 (1.16 at 31 Mar 2026).",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose about 83% (₹13.12 cr to ₹24.00 cr) over FY22–FY25 while revenue rose about 289%.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹1.80 cr (FY23), ₹2.93 cr (FY24), ₹20.37 cr (FY25).",
+   "source": "https://ipocorner.in/company/dasra-healthcare-limited/"
+  },
+  "fh6": {
+   "status": "na",
+   "finding": "Operating cash flow figures were not found in public sources.",
+   "source": ""
+  },
+  "pr1": {
+   "status": "caution",
+   "finding": "Profit after tax grew 6.3% in FY25, from ₹10.62 cr to ₹11.29 cr.",
+   "source": "https://ipocorner.in/company/dasra-healthcare-limited/"
+  },
+  "pr2": {
+   "status": "caution",
+   "finding": "Net margin rose from 11.09% (FY23) to 23.03% (FY24), then slipped 0.93 points to 22.10% (FY25).",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 42.77% for the year to 31 Mar 2026 (19.30% for the half-year to 30 Sep 2026).",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 82% in FY24, the latest year for which it was found.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 19.6x vs a peer median of 33.3x (Asarfi 18.8x, Sangani 33.3x, Aashka 69.1x).",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Price to book of 3.38x on the 30 Sep 2026 NAV vs a peer median of 2.23x (Asarfi 3.26x, Sangani 2.15x, Aashka 2.23x), about 52% above.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/dasra-healthcare-ipo/2185/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of pre-IPO share issues or transfers were found in public sources.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 67.19% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹72.75 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 32.8% of the ₹221.72 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "Capex (₹10.90 cr) and hospital renovation (₹7.15 cr) total ₹18.05 cr, about 24.8% of the fresh issue.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹21.00 cr, about 28.9% of the fresh issue, goes to repaying bank loans.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount was not stated in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The only repayment object is ₹21.00 cr of bank loans; no promoter or group loans are repaid.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation figures were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liability figures were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found; the business depends on a single hospital in one town.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "flag",
+   "finding": "The company was incorporated in March 2024 and took over Krishna Hospital as a going concern on 31 Mar 2024, under 3 years ago.",
+   "source": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 57.2,
+  "pat_margin": 22.1,
+  "roe": 42.77,
+  "roce": 82,
+  "de": 1.06,
+  "pe": 19.64,
+  "pb": 3.38
+ },
+ "patGrowth": 6.3,
+ "peers": [
+  {
+   "name": "Asarfi Hospital",
+   "metrics": {
+    "pe": 18.8,
+    "pb": 3.26,
+    "roe": 17.33
+   }
+  },
+  {
+   "name": "Sangani Hospitals",
+   "metrics": {
+    "pe": 33.33,
+    "pb": 2.15,
+    "roe": 6.23
+   }
+  },
+  {
+   "name": "Aashka Hospitals",
+   "metrics": {
+    "pe": 69.08,
+    "pb": 2.23,
+    "roe": 3.23
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
+   "title": "Dasra Healthcare IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/dasra-healthcare-ipo/2185/",
+   "title": "Dasra Healthcare IPO review and peers — Chittorgarh"
+  },
+  {
+   "url": "https://univest.in/blogs/dasra-healthcare-initial-public-offering-review",
+   "title": "Dasra Healthcare IPO review — Univest"
+  },
+  {
+   "url": "https://www.investorgain.com/ipo/dasra-healthcare-ipo/1680/",
+   "title": "Dasra Healthcare SME IPO details — InvestorGain"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907",
+   "title": "Dasra Healthcare IPO financial report — IPOPlatform"
+  },
+  {
+   "url": "https://ipocorner.in/company/dasra-healthcare-limited/",
+   "title": "Dasra Healthcare Limited — IPO Corner"
+  }
+ ]
+}

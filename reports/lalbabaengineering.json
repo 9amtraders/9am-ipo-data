@@ -13,14 +13,14 @@
  "ofsCr": 287.0,
  "lotSize": 35,
  "summary": "Lalbaba Engineering, incorporated in 2006, makes cold-finished seamless tubes and precision forgings and provides integrated railway systems from four plants in West Bengal and Maharashtra, with railways making up about 48% of FY26 revenue. Revenue grew from ₹600 cr in FY24 to ₹1,094 cr in FY26 and profit rose 68% in FY26 to ₹71.4 cr, with the net margin widening to 6.5%. Of the ₹680 cr fresh issue, ₹265 cr funds the Haldia tube capacity expansion and ₹250 cr repays bank debt, while promoters sell ₹287 cr at a weighted acquisition cost of ₹3–9 per share. At the upper band the post-issue P/E is about 70x, well above the median of the first four peers listed in the RHP, and one customer contributed about 26% of FY26 revenue.",
- "score": 37,
+ "score": 11,
  "checksScore": 63,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.51x retail, 0.06x QIB, 0.65x NII, 0.41x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 17,
   "caution": 7,

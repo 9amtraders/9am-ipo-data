@@ -1,0 +1,240 @@
+{
+ "name": "Meta Tech Ventures",
+ "board": "SME",
+ "sector": "Edtech and messaging SaaS",
+ "exchange": "BSE SME",
+ "open": "2026-12-15",
+ "close": "2026-12-17",
+ "listing": "2026-12-22",
+ "priceBand": "₹77",
+ "issueSizeCr": 16.18,
+ "freshCr": 12.95,
+ "ofsCr": 3.23,
+ "lotSize": 1600,
+ "researchedOn": "2026-12-11",
+ "summary": "Varanasi-based Meta Tech Ventures Ltd (incorporated 7 Dec 2018) runs the Study At Home online courses business and the LeminAi business-messaging SaaS platform, launched in 2024. Restated revenue rose from Rs 542.26 lakh in FY24 to Rs 1,487.26 lakh in FY26, and PAT from Rs 10.17 lakh to Rs 416.17 lakh, with no borrowings in any period. LeminAi was 55.89% of FY26 revenue and 74.39% in the quarter to 30 Jun 2026, while top-3 suppliers were 61.39% of FY26 purchases and 91.22% in that quarter. The prospectus plans 73.42% of gross fresh proceeds for office and studio capex that is not bank-appraised and has no placed orders.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue CAGR FY24 to FY26 is 65.6% (Rs 542.26 lakh to Rs 1,487.26 lakh, computed).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue rose in FY25 (Rs 1,010.47 lakh, about +86%) and FY26 (Rs 1,487.26 lakh, about +47%).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Total borrowings are Nil in FY24, FY25 and FY26, so debt-to-equity is 0.00.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings stayed Nil in every period while revenue grew at a 65.6% CAGR, so borrowings grew more slowly.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: Rs 555.60 lakh (FY24), Rs 678.31 lakh (FY25), Rs 1,085.58 lakh (FY26).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "FY26 cash flow from operations of Rs 583.68 lakh is positive and about 140% of PAT of Rs 416.17 lakh.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "FY26 PAT Rs 416.17 lakh vs Rs 122.71 lakh in FY25, growth about 239.1% (computed).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin on total income rose from 1.80% (FY24) to 11.86% (FY25) to 27.55% (FY26).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "FY26 ROE (shown as RoNW) is 38.34%.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "FY26 RoCE is 53.26%.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer EBITDA or PAT margins are not stated on any page read.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E at Rs 77 is 14.72x; the only peer with a P/E is Route Mobile at 20.83x (Veranda Learning is loss-making, NA), so the issuer is about 29% below.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue P/B at Rs 77 is 2.43x (computed on the post-issue NAV of Rs 31.63), against a peer median of 1.135x (Route Mobile 2.12, Veranda 0.15, median of two), about 114% above.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market caps and revenue multiples are not on any page read; the issuer's post-issue mcap of Rs 61.24 cr over FY26 revenue of Rs 14.87 cr is about 4.1x (computed), with no peer comparator.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "The only share issue in the 12 months before the IPO was a 200:1 bonus on 27 Mar 2026 at nil consideration; no priced issue or transfer was found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Post-issue promoter holding is 65.45% (52,05,785 of 79,53,604 shares), down from 89.68% pre-issue.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "Pledges are not mentioned on any page read.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "pass",
+   "finding": "FY26 related-party payments (directors' remuneration Rs 22.80 lakh, rent Rs 9.00 lakh, CFO/CS salary Rs 5.63 lakh) total Rs 37.43 lakh, about 2.5% of FY26 revenue (computed); the company reports no sales or purchases with related parties.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "pg4": {
+   "status": "caution",
+   "finding": "The ROC Kanpur penalty (Rs 1.00 lakh on the company and Rs 0.25 lakh on each of three directors, paid 5 Feb 2026) is settled; the only promoter-linked proceeding is a pending income-tax notice to Raj Kumar Agrawal (Rs 7,409 adjustment, AY 2018-19).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "OFS is 4,19,200 of 21,00,800 shares, or 19.95% of the issue.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "Issue size of Rs 16.18 cr is 26.4% of post-issue mcap of Rs 61.24 cr (computed).",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The selling shareholder's (Megha Agrawal) acquisition cost is not on any page read.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "Capex is Rs 950.64 lakh, 73.42% of gross fresh proceeds of Rs 1,294.83 lakh.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "Objects include no debt repayment; the objects are capex (73.42%) and general corporate purposes (14.17%) of gross fresh proceeds, so debt repayment is 0%.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "up3": {
+   "status": "pass",
+   "finding": "General corporate purposes are Rs 183.52 lakh, 14.17% of gross fresh proceeds.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "No object repays promoter or group loans, and the company reports no loans from related parties.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Outstanding litigation is Nil for the company and Rs 0.07 lakh (one direct-tax case) for promoters and directors, under 0.01% of FY26 net worth of Rs 1,085.58 lakh.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "The company has no criminal, civil, regulatory or tax cases; the promoter and director items are a pending income-tax case (Rs 0.07 lakh) and the paid ROC penalty (Rs 1.00 lakh on the company), both minor.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities are Nil in every period, against FY26 net worth of Rs 1,085.58 lakh.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "Top-10 customers were 35.05% of FY26 revenue and the largest was 9.16%; in the Q1 FY27 stub, top-10 was 49.84% (close to 50%) and largest was 18.04%.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "rk2": {
+   "status": "caution",
+   "finding": "Largest supplier was 26.21% of FY26 purchases, but 36.07% in the Q1 FY27 stub (above 30%); top-3 suppliers were 61.39% in FY26 and 91.22% in the stub, with no long-term contracts.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "Incorporated 7 Dec 2018 and Study At Home began in 2018, so the business is about 8 years old at 11 Dec 2026.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks are not on any page read, and no auditor is named.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 65.6,
+  "pat_margin": 27.55,
+  "roe": 38.34,
+  "roce": 53.26,
+  "de": 0,
+  "pe": 14.72,
+  "pb": 2.43
+ },
+ "patGrowth": 239.1,
+ "peers": [
+  {
+   "name": "Route Mobile",
+   "metrics": {
+    "pe": 20.83,
+    "pb": 2.12,
+    "roe": 10.17
+   }
+  },
+  {
+   "name": "Veranda Learning Solutions",
+   "metrics": {
+    "pb": 0.15,
+    "roe": -0.08
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.transiqueadvisors.com/ipo-benchmarking/meta-tech-ventures-ipo/",
+   "title": "Transique Corporate Advisors: Meta Tech Ventures IPO fact sheet"
+  },
+  {
+   "url": "https://www.indiaipo.in/ipo-blogs/meta-tech-ventures-ipo",
+   "title": "INDIA IPO: Meta Tech Ventures IPO GMP, Date, Price Band & Review"
+  },
+  {
+   "url": "https://univest.in/blogs/meta-tech-ventures-initial-public-offering-review",
+   "title": "Univest: Meta Tech Ventures IPO Review"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/meta-tech-ventures-ipo/",
+   "title": "Kotak Neo: Meta Tech Ventures IPO"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/review/meta-tech-ventures-ipo/4753",
+   "title": "IPOPlatform: Meta Tech Ventures IPO Review"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/financial-report/meta-tech-ventures-ipo/4753",
+   "title": "IPOPlatform: Meta Tech Ventures IPO Financial Report"
+  },
+  {
+   "url": "https://www.multibagg.ai/ipo/meta-tech-ventures-ltd-MBIPO931",
+   "title": "Multibagg AI: Meta Tech Ventures Ltd. IPO"
+  }
+ ]
+}
