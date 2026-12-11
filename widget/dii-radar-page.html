@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DII Radar — Which Fund Houses Actually Beat the Market | 9AM Traders Academy</title>
+<meta name="claude:search" content="DII Radar for Indian stocks. Live DII data today plus every bulk and block deal by a named mutual fund house, insurer or pension fund — SBI MF, HDFC MF, ICICI Prudential, Nippon, Kotak, LIC, SBI Life — graded Tier 1 to Tier 5 on whether their buys beat the Nifty 500. Tap a fund house for its history, tap a stock for which fund houses bought it.">
+<meta name="description" content="DII data today + which mutual fund bought which stock. Every bulk/block deal by SBI MF, HDFC MF, ICICI Pru, Nippon, LIC & more, each fund house graded Tier 1–5 on its win rate vs Nifty 500. Free tool by 9AM Traders Academy.">
+<meta name="keywords" content="DII data today, DII buying today, which mutual fund bought, mutual fund buying stocks, mutual fund bulk deals, LIC buying stocks, fund house block deals, domestic institutional investors, FII DII data">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="DII Radar — Which Fund Houses Actually Beat the Market">
+<meta property="og:description" content="DII data today + every fund-house bulk/block deal, graded Tier 1–5 on win rate vs Nifty 500. Free tool by 9AM Traders Academy.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --navy:#0a1a3f; --navy2:#0f2350; --navy3:#16305f;
+  --red:#e23744; --red-soft:rgba(226,55,68,.16);
+  --green:#1ec98a; --green-soft:rgba(30,201,138,.15);
+  --amber:#f5b301; --text:#eef3ff; --muted:#9cafd6; --line:rgba(255,255,255,.09);
+  --t1:#19c37d; --t2:#8be04e; --t3:#f5b301; --t4:#ff5d6c; --t5:#5b6f9c;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(1200px 600px at 80% -10%, rgba(30,201,138,.12) 0, transparent 60%),linear-gradient(180deg,#081634 0%, #0a1a3f 40%, #081430 100%);
+  background-color:#0a1a3f; color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; line-height:1.45;
+  padding:0 14px env(safe-area-inset-bottom) 14px; max-width:720px; margin:0 auto;}
+h1,h2,h3{margin:0;line-height:1.15}
+.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.card{background:linear-gradient(180deg,var(--navy2),var(--navy));border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;text-transform:uppercase}
+.live{background:var(--green-soft);color:#6fe7bd;border:1px solid rgba(30,201,138,.35)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;animation:pulse 1.6s infinite}
+.wait{background:var(--navy3);color:var(--muted)}
+@keyframes pulse{50%{opacity:.25}}
+.up{color:var(--green)} .down{color:var(--red)}
+button{font-family:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.logowrap{margin:16px 0 6px}
+.logochip{background:#fff;border-radius:16px;padding:14px 16px;display:flex;justify-content:center;box-shadow:var(--shadow)}
+.logochip img{width:100%;max-width:360px;height:auto;display:block}
+
+.head{padding:18px 16px;margin-top:10px}
+.kicker{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.updated{font-size:11px;color:var(--muted);letter-spacing:.03em;font-weight:700;text-transform:uppercase}
+.title{font-size:36px;font-weight:900;letter-spacing:-.02em}
+.title .r{background:linear-gradient(90deg,#1ec98a,#8be04e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:15px;margin-top:8px;max-width:52ch}
+.flowbar{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.flowbar .f{flex:1;min-width:140px;background:var(--navy);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.flowbar .f .l{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:800}
+.flowbar .f .v{font-size:19px;font-weight:900;margin-top:3px}
+.flowbar .f .s{font-size:11px;color:var(--muted);font-weight:600;margin-top:2px}
+
+.layers{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.layer{font-size:11px;font-weight:800;padding:5px 9px;border-radius:8px;background:var(--navy);border:1px solid var(--line);color:var(--muted)}
+.layer b{color:var(--text)}
+.layer.on b{color:#6fe7bd}
+
+.search{margin-top:12px;position:relative}
+.search input{width:100%;background:var(--navy);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 46px;color:var(--text);font-size:15px}
+.search input::placeholder{color:var(--muted)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);opacity:.6}
+
+.tiers{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.tierrow{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--navy2);border:1px solid var(--line);border-radius:14px;width:100%;text-align:left;color:var(--text)}
+.tierrow[aria-pressed="true"]{border-color:rgba(255,255,255,.3);background:var(--navy3)}
+.tbadge{font-size:11px;font-weight:900;letter-spacing:.03em;padding:6px 12px;border-radius:999px;color:#06121a;white-space:nowrap}
+.tierrow .lbl{flex:1;font-weight:700;font-size:14px}
+.tierrow .lbl small{display:block;color:var(--muted);font-weight:600;font-size:11.5px;margin-top:1px}
+.tierrow .cnt{font-weight:900;font-size:18px;color:var(--muted)}
+.early{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(245,179,1,.1);border:1px solid rgba(245,179,1,.3);color:#ffd877;font-size:12.5px;font-weight:600}
+
+.feedhead{display:flex;justify-content:space-between;align-items:baseline;margin:20px 2px 10px}
+.feedhead h2{font-size:16px;font-weight:800}
+.feedhead span{font-size:12px;color:var(--muted);font-weight:700}
+.feed{display:flex;flex-direction:column;gap:12px}
+.deal{padding:14px 15px}
+.deal .r1{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.deal .co{font-weight:900;font-size:16px}
+.deal .co small{display:block;color:var(--muted);font-weight:600;font-size:12px;margin-top:2px}
+.deal .tb{font-size:10.5px;font-weight:900;padding:5px 10px;border-radius:999px;color:#06121a;white-space:nowrap}
+.deal .r2{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.act{font-size:12.5px;font-weight:900;padding:6px 12px;border-radius:10px}
+.act.add{background:var(--green-soft);color:#6fe7bd}
+.act.exit{background:var(--red-soft);color:#ff8a93}
+.stk{background:none;border:0;color:var(--text);font-weight:900;text-decoration:underline dotted;text-underline-offset:3px;padding:0;font-size:12.5px}
+.meta{font-size:11.5px;color:var(--muted);margin-top:8px;font-weight:600}
+.src{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:var(--navy3);color:var(--muted);margin-right:6px}
+.win{margin-left:auto;text-align:right}
+.win b{font-size:17px;font-weight:900}
+.win small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.expand{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px;display:none}
+.expand.on{display:block}
+.hsum{font-size:12px;color:var(--muted);margin-bottom:8px}
+.hsum b{color:var(--text)}
+.hist{font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.hist:last-child{border-bottom:0}
+.hist b{color:var(--text);font-weight:700}
+.tap{font-size:11.5px;color:var(--muted);margin-top:10px;font-weight:700;background:none;border:0;padding:0;text-align:left}
+.empty{padding:26px 16px;text-align:center;color:var(--muted);font-size:14px}
+.more{width:100%;margin-top:12px;background:var(--navy2);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:13px;font-weight:800;font-size:14px}
+
+.spots{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+.spot{padding:15px 16px}
+.spot .h{font-size:11px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+.spot .b{font-weight:900;font-size:17px}
+.spot .b small{display:block;color:var(--muted);font-weight:600;font-size:13px;margin-top:4px}
+@media(min-width:560px){.spots{grid-template-columns:1fr 1fr}}
+
+.crowd{padding:16px;margin-top:16px}
+.crowd h2{font-size:15px;font-weight:800;margin-bottom:4px}
+.crowd p{font-size:12px;color:var(--muted);margin:0 0 10px}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);width:100%;background:none;border-left:0;border-right:0;border-top:0;color:var(--text);text-align:left}
+.crow:last-child{border-bottom:0}
+.crow b{font-size:14.5px}
+.crow small{display:block;color:var(--muted);font-size:11.5px;font-weight:600}
+.crow .n{font-weight:900;font-size:15px;white-space:nowrap}
+
+.sheet{position:fixed;inset:0;background:rgba(3,8,22,.7);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.sheet.on{display:flex}
+.sheet .in{width:100%;max-width:720px;max-height:80vh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.sheet h3{font-size:18px;font-weight:900}
+.sheet .x{float:right;background:var(--navy3);border:0;color:var(--text);border-radius:10px;padding:6px 12px;font-weight:800}
+
+.share{padding:18px 16px 20px;margin-top:16px;text-align:center}
+.share h2{font-size:15px;font-weight:800;margin-bottom:6px}
+.share p{font-size:12.5px;color:var(--muted);margin:0 0 14px}
+.copybtn{width:100%;background:var(--red);color:#fff;border:0;border-radius:12px;padding:14px;font-size:15px;font-weight:800}
+.copied{color:var(--green);font-size:12.5px;font-weight:800;margin-top:10px;height:16px}
+
+.explain{padding:18px 16px 20px;margin-top:12px;margin-bottom:24px}
+.explain h2{font-size:16px;font-weight:800;margin-bottom:10px}
+.explain h3{font-size:14px;font-weight:800;margin:16px 0 4px}
+.explain p{font-size:13.5px;color:var(--muted);margin:0 0 10px}
+.explain b{color:var(--text)}
+.srcnote{font-size:11.5px;color:var(--muted);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.cta{display:block;margin-top:16px;text-align:center;background:var(--green);color:#042;border-radius:12px;padding:14px;font-weight:900;text-decoration:none;font-size:15px}
+</style>
+</head>
+<body>
+
+<!-- 9amtraders.com version: the site header already shows the logo -->
+
+<header class="head card">
+  <div class="kicker">
+    <span class="pill wait" id="badge">Loading…</span>
+    <span class="updated" id="updated"></span>
+  </div>
+  <h1 class="title">DII <span class="r">Radar</span></h1>
+  <p class="sub">Every bulk &amp; block deal by a named fund house, insurer or pension fund — matched to that house's record. Tap a fund house for its history, tap a stock for who's buying.</p>
+  <div class="flowbar" id="flowbar"></div>
+  <div class="layers">
+    <span class="layer on"><b>Daily</b> · DII net + bulk/block deals</span>
+    <span class="layer"><b>Monthly</b> · MF portfolios — coming</span>
+    <span class="layer"><b>Quarterly</b> · shareholding — coming</span>
+  </div>
+</header>
+
+<div class="search">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#9cafd6" stroke-width="2"/><path d="M21 21l-4-4" stroke="#9cafd6" stroke-width="2" stroke-linecap="round"/></svg>
+  <input id="q" type="text" placeholder="Search a fund house or a stock…" autocomplete="off">
+</div>
+
+<div class="tiers" id="tiers"></div>
+<div id="early"></div>
+
+<div class="feedhead"><h2>Latest fund-house moves</h2><span id="count"></span></div>
+<div class="feed" id="feed"><div class="card empty">Loading the latest deals…</div></div>
+<button class="more" id="more" hidden>Show more moves</button>
+
+<div class="spots" id="spots"></div>
+
+<section class="crowd card" id="crowdBox" hidden>
+  <h2>🔥 Stocks most fund houses bought</h2>
+  <p>Last 45 days of bulk/block deals · tap for the list of buyers</p>
+  <div id="crowd"></div>
+</section>
+
+<section class="share card">
+  <h2>Share today's DII standout</h2>
+  <p>DII flow + the best-graded fund house buying — ready to paste.</p>
+  <button class="copybtn" id="copyBtn">📋 Copy for WhatsApp</button>
+  <div class="copied" id="copiedMsg"></div>
+</section>
+
+<section class="explain card">
+  <h2>How fund houses are tiered</h2>
+  <p><b>DIIs (Domestic Institutional Investors)</b> are Indian mutual funds, insurers and pension funds. "DIIs bought ₹X crore today" hides who did the buying — and every fund house has a different hit rate.</p>
+  <h3>Where the names come from</h3>
+  <p>When a trade is big enough to be a <b>bulk deal</b> (over 0.5% of a company's shares) or a <b>block deal</b> (₹10 crore+ in the block window), NSE and BSE publish the buyer's name the same evening. That is how we know it was SBI MF or LIC. Smaller day-to-day buying is not named, so a quiet day here does not mean DIIs did nothing.</p>
+  <h3>The tiers</h3>
+  <p>Each buy is checked against the <b>Nifty 500</b> from the deal date until the fund house sold that stock in a later bulk/block deal — or until today if it still holds. <b style="color:var(--t1)">Tier 1</b> — beat the index overall and on at least 60% of buys. <b style="color:var(--t2)">Tier 2</b> — beat the index overall, but hit-and-miss. <b style="color:var(--t3)">Tier 3</b> — made money, lagged the index. <b style="color:var(--t4)">Tier 4</b> — lost money. <b style="color:var(--t5)">Tier 5</b> — too few priced buys (under 3 stocks or ₹25 crore) to grade.</p>
+  <p class="srcnote" id="srcnote">Data: NSE &amp; BSE bulk/block deals and NSE provisional FII/DII figures, updated every weekday evening. Prices adjusted for splits and bonuses. For education only — not investment advice.</p>
+  <a class="cta" href="https://9amtraders.com" target="_blank" rel="noopener">Learn to follow the smart money → 9AM Traders Academy</a>
+</section>
+
+<div class="sheet" id="sheet"><div class="in card" id="sheetIn"></div></div>
+
+<script>
+(function(){
+  "use strict";
+  var SRC=["https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/smartmoney/dii/radar.json",
+           "https://cdn.jsdelivr.net/gh/9amtraders/9am-ipo-data@main/smartmoney/dii/radar.json"];
+  var TC={1:"var(--t1)",2:"var(--t2)",3:"var(--t3)",4:"var(--t4)",5:"var(--t5)"};
+  var D=null, HOUSE={}, activeTier=0, shown=25;
+  var $=function(id){return document.getElementById(id);};
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function fd(d,y){if(!d)return"";var p=d.split("-");return (+p[2])+" "+MON[+p[1]-1]+(y?" "+p[0]:"");}
+  function cr(v,sign){if(v==null||isNaN(v))return"—";var a=Math.abs(v),t=a>=100?Math.round(a).toLocaleString("en-IN"):a.toLocaleString("en-IN",{maximumFractionDigits:1});return (sign?(v>=0?"+":"−"):"")+"₹"+t+" cr";}
+  function pct(v){if(v==null)return"—";return (v>=0?"+":"−")+Math.abs(v).toFixed(1)+"%";}
+  function srcLabel(t){t=String(t||"");return (t.indexOf("BSE")===0?"BSE ":"NSE ")+(t.indexOf("BLOCK")>-1?"block deal":"bulk deal");}
+
+  function load(i){
+    if(i>=SRC.length){ $("badge").textContent="Data unavailable"; $("feed").innerHTML='<div class="card empty">Couldn\'t load today\'s data. Please refresh in a minute.</div>'; return; }
+    fetch(SRC[i]+"?v="+Math.floor(Date.now()/600000),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();})
+      .then(init).catch(function(){load(i+1);});
+  }
+
+  function init(d){
+    D=d; (d.houses||[]).forEach(function(h){HOUSE[h.nm]=h;});
+    var b=$("badge"); b.className="pill live"; b.innerHTML="<i></i> Live data";
+    $("updated").textContent="Updated "+fd((d.updated||"").slice(0,10),true)+" · moves to "+fd(d.lastDeal,true);
+    renderFlows(); renderTiers(); renderEarly(); renderFeed(); renderSpots(); renderCrowd();
+  }
+
+  function renderFlows(){
+    var f=D.flows, el=$("flowbar");
+    if(!f){ el.innerHTML='<div class="f"><div class="l">DII net today</div><div class="v mono" style="color:var(--muted)">After 7:45 PM</div><div class="s">NSE posts provisional figures each evening</div></div>'; return; }
+    var dn=f.dii[2], st=f.streak.dii, m=f.mtd, mName=MON[+m.month.slice(5,7)-1];
+    var stTxt=st.days+" session"+(st.days>1?"s":"")+(st.full?"":"+");
+    var mtdSub=m.days+" session"+(m.days>1?"s":"")+(m.from.slice(8)>"05"?" · tracked from "+fd(m.from):"");
+    el.innerHTML=
+      '<div class="f"><div class="l">DII net · '+fd(f.d)+'</div><div class="v mono '+(dn>=0?"up":"down")+'">'+cr(dn,true)+'</div><div class="s">FII '+cr(f.fii[2],true)+'</div></div>'
+     +'<div class="f"><div class="l">'+(st.side==="buy"?"Buying":"Selling")+' streak</div><div class="v mono '+(st.side==="buy"?"up":"down")+'">'+stTxt+'</div><div class="s">DIIs net '+(st.side==="buy"?"buyers":"sellers")+' in a row</div></div>'
+     +'<div class="f"><div class="l">'+mName+' so far</div><div class="v mono '+(m.dii>=0?"up":"down")+'">'+cr(m.dii,true)+'</div><div class="s">'+mtdSub+'</div></div>';
+  }
+
+  function renderTiers(){
+    var el=$("tiers"); el.innerHTML="";
+    [1,2,3,4,5].forEach(function(k){
+      var t=D.tiers[k]; if(!t)return;
+      var b=document.createElement("button"); b.className="tierrow"; b.setAttribute("aria-pressed",activeTier===k);
+      b.innerHTML='<span class="tbadge" style="background:'+TC[k]+'">TIER '+k+'</span><span class="lbl">'+esc(t[1])+'<small>'+esc(t[2])+'</small></span><span class="cnt mono">'+t[3]+'</span>';
+      b.onclick=function(){activeTier=activeTier===k?0:k; shown=25; renderTiers(); renderFeed();};
+      el.appendChild(b);
+    });
+  }
+
+  function renderEarly(){
+    if(!D.since) return;
+    var yrs=(Date.now()-new Date(D.since).getTime())/3.15e10;
+    if(yrs<3) $("early").innerHTML='<div class="early">⏳ Grades currently use deals since '+fd(D.since,true)+' only — the full 10-year history is loading. Treat tiers as provisional until then.</div>';
+  }
+
+  function histHTML(h){
+    var H=HOUSE[h]; if(!H) return "";
+    var s='<div class="hsum"><b>'+esc(H.nm)+'</b> · '+esc(H.k)+' · '+H.n+' priced buys in '+H.st+' stocks since '+fd(H.first,true)
+      +(H.exc!=null?' · avg '+pct(H.exc)+' vs Nifty 500':'')+'</div>';
+    return s+(H.h||[]).map(function(c){
+      var r=c[4]==null?"not priced":(c[2]?(c[6]==="held"?"since: ":"until sold: "):"since exit: ")+pct(c[4]);
+      var cls=c[5]==null?"":(c[5]?"up":"down");
+      return '<div class="hist"><span><b>'+fd(c[0],true)+'</b> · '+(c[2]?"Bought ":"Sold ")+esc(c[1])+' · '+cr(c[3])+'</span><span class="'+cls+'">'+r+'</span></div>';
+    }).join("");
+  }
+
+  function renderFeed(){
+    var q=($("q").value||"").trim().toLowerCase();
+    var list=(D.recent||[]).filter(function(d){
+      if(activeTier && d.tr!==activeTier) return false;
+      if(q && !(d.nm.toLowerCase().indexOf(q)>-1 || d.s.toLowerCase().indexOf(q)>-1 || String(d.n).toLowerCase().indexOf(q)>-1)) return false;
+      return true;
+    });
+    $("count").textContent=list.length+" move"+(list.length!==1?"s":"")+" · 45 days";
+    var feed=$("feed");
+    if(!list.length){ feed.innerHTML='<div class="card empty">No fund-house bulk/block deals match that filter in the last 45 days.</div>'; $("more").hidden=true; return; }
+    feed.innerHTML="";
+    list.slice(0,shown).forEach(function(d){
+      var el=document.createElement("div"); el.className="deal card";
+      var H=HOUSE[d.nm]||{};
+      var winTxt=(d.tr===5||d.hit==null)?"<b class='mono'>—</b><small>not graded</small>":"<b class='mono'>"+d.hit+"%</b><small>beat index</small>";
+      el.innerHTML='<div class="r1"><div class="co">'+esc(d.nm)+'<small>'+esc(H.k||"")+(H.n?' · '+H.n+' graded buys':'')+'</small></div>'
+        +'<span class="tb" style="background:'+TC[d.tr]+'">TIER '+d.tr+'</span></div>'
+        +'<div class="r2"><span class="act '+(d.b?"add":"exit")+'">'+(d.b?"BOUGHT":"SOLD")+' · '+cr(d.v)+'</span>'
+        +'<button class="stk" data-s="'+esc(d.s)+'">'+esc(d.s)+'</button>'
+        +'<span class="win">'+winTxt+'</span></div>'
+        +'<div class="meta"><span class="src">'+srcLabel(d.t)+'</span>'+fd(d.d,true)+' @ ₹'+d.p.toLocaleString("en-IN")
+        +(d.ch!=null?' · now ₹'+d.now.toLocaleString("en-IN")+' (<span class="'+(d.ch>=0?"up":"down")+'">'+pct(d.ch)+'</span>)':'')+'</div>'
+        +'<button class="tap">▸ Tap for '+esc(d.nm)+'\'s past calls &amp; outcomes</button><div class="expand"></div>';
+      var tap=el.querySelector(".tap"), exp=el.querySelector(".expand");
+      tap.onclick=function(){ if(!exp.innerHTML) exp.innerHTML=histHTML(d.nm); var on=exp.classList.toggle("on"); tap.innerHTML=on?"▾ Hide history":"▸ Tap for "+esc(d.nm)+"'s past calls &amp; outcomes"; };
+      el.querySelector(".stk").onclick=function(){ openStock(d.s); };
+      feed.appendChild(el);
+    });
+    $("more").hidden=list.length<=shown;
+  }
+  $("more").onclick=function(){shown+=25; renderFeed();};
+  $("q").addEventListener("input",function(){shown=25; renderFeed();});
+
+  function openStock(s){
+    var moves=(D.recent||[]).filter(function(m){return m.s===s;});
+    var nm=moves.length?moves[0].n:s;
+    var html='<button class="x" id="sx">Close</button><h3>'+esc(s)+'</h3><div class="hsum" style="margin-top:4px">'+esc(nm)+' · fund-house deals in the last 45 days</div>';
+    html+=moves.map(function(m){return '<div class="hist"><span><b>'+esc(m.nm)+'</b> <span style="color:'+TC[m.tr]+'">T'+m.tr+'</span> · '+fd(m.d)+'</span><span class="'+(m.b?"up":"down")+'">'+(m.b?"Bought ":"Sold ")+cr(m.v)+'</span></div>';}).join("")||'<div class="empty">No fund-house deals in this stock lately.</div>';
+    $("sheetIn").innerHTML=html; $("sheet").classList.add("on");
+    $("sx").onclick=closeSheet;
+  }
+  function closeSheet(){$("sheet").classList.remove("on");}
+  $("sheet").onclick=function(e){if(e.target.id==="sheet")closeSheet();};
+
+  function renderSpots(){
+    var t=D.spot&&D.spot.top, c=D.spot&&D.spot.crowd, h="";
+    if(t) h+='<div class="spot card"><div class="h">⭐ Best-graded fund house buying</div><div class="b">'+esc(t.nm)
+      +' <span class="pill" style="background:'+TC[t.tr]+';color:#06121a">T'+t.tr+(t.hit!=null?' · '+t.hit+'% beat index':'')+'</span>'
+      +'<small>Bought '+cr(t.v)+' of '+esc(t.s)+' on '+fd(t.d)+(t.ch!=null?' — '+pct(t.ch)+' since':'')+'</small></div></div>';
+    if(c) h+='<div class="spot card"><div class="h">🔥 Most-bought by fund houses</div><div class="b">'+esc(c[1])
+      +'<small>'+c[2]+' fund houses bought '+cr(c[3])+' in bulk/block deals (45 days)</small></div></div>';
+    $("spots").innerHTML=h;
+  }
+
+  function renderCrowd(){
+    var L=(D.crowd||[]).filter(function(c){return c[2]>=2;}).slice(0,8);
+    if(!L.length) return;
+    $("crowdBox").hidden=false;
+    $("crowd").innerHTML=L.map(function(c){return '<button class="crow" data-s="'+esc(c[0])+'"><span><b>'+esc(c[0])+'</b><small>'+esc(c[1])+'</small></span><span class="n up">'+c[2]+' houses · '+cr(c[3])+'</span></button>';}).join("");
+    Array.prototype.forEach.call(document.querySelectorAll(".crow"),function(b){b.onclick=function(){openStock(b.getAttribute("data-s"));};});
+  }
+
+  var copyBtn=$("copyBtn"), msg=$("copiedMsg");
+  function shareText(){
+    if(!D) return "📡 DII Radar by 9AM Traders Academy\nhttps://9amtraders.com";
+    var f=D.flows, t=D.spot&&D.spot.top, c=D.spot&&D.spot.crowd, s="📡 DII Radar — "+fd(D.lastDeal,true)+"\n\n";
+    if(f) s+="🏦 DII net "+cr(f.dii[2],true)+" ("+fd(f.d)+") · FII "+cr(f.fii[2],true)+"\n"+(f.streak.dii.side==="buy"?"💪 DIIs net buyers ":"⚠️ DIIs net sellers ")+f.streak.dii.days+" sessions straight\n\n";
+    if(t) s+="⭐ "+t.nm+" — Tier "+t.tr+(t.hit!=null?" ("+t.hit+"% beat index)":"")+" bought "+cr(t.v)+" "+t.s+" 🟢\n\n";
+    if(c) s+="🔥 Most-bought by fund houses: "+c[1]+" — "+c[2]+" houses in\n\n";
+    return s+"via 9AM Traders Academy\nhttps://9amtraders.com";
+  }
+  copyBtn.onclick=function(){
+    var text=shareText();
+    try{ navigator.clipboard.writeText(text).then(function(){ msg.textContent="✓ Copied — paste it anywhere"; setTimeout(function(){msg.textContent="";},2600); }).catch(function(){ msg.textContent="Press and hold to copy"; }); }
+    catch(e){ msg.textContent="Press and hold to copy"; }
+  };
+
+  load(0);
+})();
+</script>
+</body>
+</html>
