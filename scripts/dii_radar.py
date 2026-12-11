@@ -315,7 +315,24 @@ TIERS = {
 }
 
 
+def probe():
+    """Print what NSE's history API returns, to see its row cap and paging."""
+    end = dt.datetime.now(IST).date()
+    for days in (0, 3, 29):
+        u = HIST_APIS[0].format(opt="bulk_deals", f=end - dt.timedelta(days=days + 3), t=end - dt.timedelta(days=3))
+        js = nse(u, home=DEALS_HOME)
+        if isinstance(js, dict):
+            print(days, "keys:", list(js.keys()), {k: (len(v) if isinstance(v, list) else v) for k, v in js.items() if k != "data" or True and not isinstance(v, list)},
+                  "rows:", len(js.get("data", [])), "dates:", sorted({x.get("BD_DT_DATE") for x in js.get("data", [])})[:6])
+            if js.get("data"): print("   sample:", json.dumps(js["data"][0])[:300])
+        else: print(days, type(js), str(js)[:200])
+    for extra in ("&page=2", "&pageNo=2", "&csv=true"):
+        raw = H.fetch(HIST_APIS[0].format(opt="bulk_deals", f=end - dt.timedelta(days=32), t=end - dt.timedelta(days=3)) + extra, tries=1, opener=_OP)
+        print(extra, raw[:200] if raw else raw)
+
+
 def main():
+    if "--probe" in sys.argv: return probe()
     today = dt.datetime.now(IST).date()
     offline, seeding = "--offline" in sys.argv, "--seed" in sys.argv
     DD.mkdir(parents=True, exist_ok=True)

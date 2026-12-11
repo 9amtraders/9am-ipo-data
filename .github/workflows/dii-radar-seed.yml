@@ -5,7 +5,11 @@
 name: DII Radar seed (one-off)
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "Arguments for dii_radar.py"
+        default: "--seed"
 
 permissions:
   contents: write
@@ -26,7 +30,7 @@ jobs:
       - name: Seed the DII ledger
         run: |
           pip install -q curl_cffi || true
-          python scripts/dii_radar.py --seed
+          python scripts/dii_radar.py ${{ inputs.args || '--seed' }}
       - name: Commit
         if: ${{ !cancelled() }}
         run: |
