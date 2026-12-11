@@ -234,34 +234,44 @@ def add(rows, seen, x):
     return True
 
 
-def seed(rows, seen):
-    """Walk NSE's historical bulk/block API month by month back to SEED_FROM."""
+def hist_csv(opt, f, t):
+    """NSE's bulk/block history as its CSV download (the JSON form stops at 70 rows)."""
     global _OP
-    end = dt.datetime.now(IST).date(); n = 0; api = None
-    for kind, opt, label in (("bulk-deals", "bulk_deals", "BULK"), ("block-deals", "block_deals", "BLOCK")):
+    if _OP is None: nse(NSE_HOME, home=DEALS_HOME)
+    raw = H.fetch(HIST_APIS[0].format(opt=opt, f=f, t=t) + "&csv=true", tries=3, opener=_OP)
+    if not raw: return None
+    txt = raw.decode("utf-8-sig", "replace")
+    if "<html" in txt[:300].lower() or "," not in txt[:200]: return None
+    out = []
+    for r in csv.DictReader(io.StringIO(txt)):
+        r = {(k or "").strip().lower(): (v or "").strip() for k, v in r.items()}
+        g = lambda *w: next((v for k, v in r.items() if all(x in k for x in w)), "")
+        out.append(dict(d=pdate(g("date")), s=g("symbol"), n=g("security"), c=g("client"), side=g("buy").upper(),
+                        q=num(g("quantity")), p=num(g("price"))))
+    return out
+
+
+def seed(rows, seen):
+    """Walk NSE's bulk/block history month by month back to SEED_FROM."""
+    global _OP
+    end = dt.datetime.now(IST).date(); n = 0; total = 0
+    for opt, label in (("bulk_deals", "BULK"), ("block_deals", "BLOCK")):
         t = end; fails = 0
         while t >= SEED_FROM:
             f = max(SEED_FROM, t - dt.timedelta(days=29))
-            js = None
-            for u in ([api] if api else HIST_APIS):
-                js = nse(u.format(kind=kind, opt=opt, f=f, t=t), home=DEALS_HOME)
-                if js is not None: api = u; break
-            got = (js or {}).get("data", []) if isinstance(js, dict) else (js if isinstance(js, list) else [])
-            for x in got:
-                g = lambda *ks: next((x[k] for k in ks if x.get(k) not in (None, "")), "")
-                d = pdate(g("BD_DT_DATE", "date", "mTIMESTAMP")); side = str(g("BD_BUY_SELL", "buySell")).upper()
-                q, p = num(g("BD_QTY_TRD", "qty", "quantity")), num(g("BD_TP_WATP", "watp", "price"))
-                if not (d and side[:1] in "BS" and q and p): continue
-                n += add(rows, seen, dict(d=d, s=g("BD_SYMBOL", "symbol"), n=str(g("BD_SCRIP_NAME", "name")).strip(),
-                                          c=g("BD_CLIENT_NAME", "clientName") or "", b=1 if side.startswith("B") else 0, q=q, p=p, t=label))
-            print(f"  seed {label} {f}..{t}: {len(got)} deals read" + ("" if js is not None else "  (NSE refused)"))
-            if js is None:
+            got = hist_csv(opt, f, t)
+            if got is None:
                 fails += 1; _OP = None; time.sleep(8)
-                if fails >= 6: print("  NSE keeps refusing: stopping the seed here (re-run later)"); return
-                continue          # retry the same month with a fresh session
-            fails = 0
+                print(f"  seed {label} {f}..{t}: NSE refused (try {fails})")
+                if fails >= 6: print("  NSE keeps refusing: stopping the seed here (re-run later)"); break
+                continue
+            fails = 0; total += len(got)
+            for x in got:
+                if not (x["d"] and x["side"][:1] in "BS" and x["q"] and x["p"]): continue
+                n += add(rows, seen, dict(d=x["d"], s=x["s"], n=x["n"], c=x["c"], b=1 if x["side"].startswith("B") else 0, q=x["q"], p=x["p"], t=label))
+            print(f"  seed {label} {f}..{t}: {len(got)} deals, {len({x['d'] for x in got})} days")
             t = f - dt.timedelta(days=1); time.sleep(1.2)
-    print(f"seed: {n} fund-house deals added")
+    print(f"seed: {total} deals read, {n} fund-house deals added")
 
 
 # ---------- prices in today's share terms ----------
