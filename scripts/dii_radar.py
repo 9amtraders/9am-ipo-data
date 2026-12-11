@@ -379,8 +379,14 @@ def main():
         elif wret > 0: tier = 3
         else: tier = 4
         C.sort(key=lambda c: c["d"], reverse=True)
-        hist = [[c["d"], c["s"], c["b"], round(c["v"], 1), None if c["ret"] is None else round(100 * c["ret"], 1),
-                 None if c["exc"] is None else (c["exc"] > 0 if c["b"] else c["exc"] < 0), c["how"]] for c in C[:12]]
+        merged = {}   # several schemes of one house, same stock, same day, same side -> one line
+        for c in C:
+            k = (c["d"], c["s"], c["b"])
+            if k in merged: merged[k][3] += c["v"]
+            elif len(merged) < 12:
+                merged[k] = [c["d"], c["s"], c["b"], c["v"], None if c["ret"] is None else round(100 * c["ret"], 1),
+                             None if c["exc"] is None else (c["exc"] > 0 if c["b"] else c["exc"] < 0), c["how"]]
+        hist = [x[:3] + [round(x[3], 1)] + x[4:] for x in merged.values()]
         houses.append(dict(id=hid(h), nm=h, k=KIND.get(h, ""), tr=tier, hit=hit, n=len(buys), st=len(stocks), inv=round(inv),
                            ret=None if wret is None else round(100 * wret, 1), exc=None if wexc is None else round(100 * wexc, 1),
                            deals=len(C), first=min(c["d"] for c in C), h=hist))
@@ -392,14 +398,23 @@ def main():
     cut = (dt.date.fromisoformat(last) - dt.timedelta(days=RECENT_DAYS)).isoformat()
     recent = []
     agg = defaultdict(lambda: dict(v=0.0, sell=0.0, hs=set(), n=""))
+    rk = {}
     for r in sorted((r for r in rows if r["d"] >= cut), key=lambda r: (r["d"], r["q"] * r["p"]), reverse=True):
-        x = HT.get(r["h"], {}); c = now(r["s"]); p = adj(r)
-        recent.append(dict(d=r["d"], s=r["s"], n=r["n"], id=hid(r["h"]), nm=r["h"], tr=x.get("tr", 5), hit=x.get("hit"),
-                           b=r["b"], v=round(r["q"] * r["p"] / CR, 1), p=round(r["p"], 2), now=c,
-                           ch=None if not (c and p) else round(100 * (c / p - 1), 1), t=r["t"]))
+        x = HT.get(r["h"], {}); c = now(r["s"]); p = adj(r); v = r["q"] * r["p"] / CR
+        k = (r["d"], r["s"], r["h"], r["b"])
+        if k in rk:   # merge schemes of one house: add value, keep value-weighted price
+            m = rk[k]; m["p"] = round((m["p"] * m["_v"] + r["p"] * v) / (m["_v"] + v), 2); m["_v"] += v; m["v"] = round(m["_v"], 1)
+            if "BLOCK" in r["t"]: m["t"] = r["t"]
+        else:
+            rk[k] = dict(d=r["d"], s=r["s"], n=r["n"], id=hid(r["h"]), nm=r["h"], tr=x.get("tr", 5), hit=x.get("hit"),
+                         b=r["b"], v=round(v, 1), _v=v, p=round(r["p"], 2), now=c, _f=p / r["p"] if r["p"] else 1, t=r["t"])
+            recent.append(rk[k])
         a = agg[r["s"]]; a["n"] = r["n"]
         if r["b"]: a["v"] += r["q"] * r["p"] / CR; a["hs"].add(r["h"])
         else: a["sell"] += r["q"] * r["p"] / CR
+    for m in recent:
+        f = m.pop("_f"); m.pop("_v")
+        m["ch"] = None if not m["now"] else round(100 * (m["now"] / (m["p"] * f) - 1), 1)
     crowd = sorted(([s, a["n"], len(a["hs"]), round(a["v"], 1), round(a["v"] - a["sell"], 1), sorted(a["hs"])]
                     for s, a in agg.items() if a["hs"]), key=lambda z: (-z[2], -z[3]))[:12]
     top = next((m for m in recent if m["b"] == 1 and m["tr"] == 1), None) or next((m for m in recent if m["b"] == 1 and m["tr"] == 2), None)
