@@ -1,0 +1,253 @@
+{
+ "name": "Sillverton Industries",
+ "board": "Mainboard",
+ "sector": "Paper",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-16",
+ "close": "2026-12-18",
+ "listing": "2026-12-23",
+ "priceBand": "₹68 – ₹72",
+ "issueSizeCr": 425.0,
+ "freshCr": 255.8,
+ "ofsCr": 169.2,
+ "lotSize": 208,
+ "researchedOn": "2026-12-14",
+ "summary": "Sillverton Industries makes eco-friendly specialty paper (writing and printing, kraft, cupstock and other grades) at a single plant in Muzaffarnagar, Uttar Pradesh, and sells mainly through dealers in UP, Delhi and Haryana. Revenue from operations grew from ₹880 cr in FY24 to ₹1,036 cr in FY26, but profit slipped 2.2% in FY26 to ₹101.6 cr and operating cash flow was only ₹33.1 cr as borrowings rose from ₹186 cr to ₹501 cr to fund a captive power plant and other capex. Of the ₹425 cr issue, ₹169.2 cr is an offer for sale by promoter-family holders whose average cost is under ₹1.50 a share, and most of the fresh money repays bridge loans and other borrowings. At the upper band the post-issue P/E is about 19.9x on FY26 profit, close to the listed peers' median, while the price to book of about 2.6x is well above theirs.",
+ "checks": {
+  "fh1": {
+   "status": "caution",
+   "finding": "Revenue from operations rose from ₹879.6 cr (FY24) to ₹1,036.2 cr (FY26), a CAGR of about 8.5%.",
+   "source": "https://trendlyne.com/ipo/detail/2033/sillverton-industries-ltd"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹879.6 cr, ₹998.4 cr, ₹1,036.2 cr (FY24–FY26).",
+   "source": "https://trendlyne.com/ipo/detail/2033/sillverton-industries-ltd"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.93 in FY26 (borrowings ₹500.7 cr vs net worth ₹536.9 cr).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose 169% (₹186.2 cr to ₹500.7 cr) while total income rose only 18% over FY24–FY26.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹331.4 cr, ₹435.1 cr, ₹536.9 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "fh6": {
+   "status": "caution",
+   "finding": "Operating cash flow was ₹33.1 cr in FY26, about a third of the ₹101.6 cr profit.",
+   "source": "https://trendlyne.com/ipo/detail/2033/sillverton-industries-ltd"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell 2.2% in FY26, from ₹103.8 cr to ₹101.6 cr.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "pr2": {
+   "status": "caution",
+   "finding": "Net margin slipped from 10.08% (FY24) to 9.80% (FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 18.92% in FY26, down from 26.74% in FY24.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 15.28% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "caution",
+   "finding": "Post-issue P/E of about 19.9x on FY26 profit vs a peer median of 19.8x (JK Paper 23.7x, Kuantum Papers 13.1x, Seshasayee 15.9x, West Coast Paper 27.7x).",
+   "source": "https://www.ipoji.com/ipo/sillverton-industries-ipo"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue price to book of about 2.6x (₹2,023 cr market cap vs ₹793 cr post-issue net worth) vs a peer median of 0.9x.",
+   "source": "https://www.ipoji.com/ipo/sillverton-industries-ipo"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "pass",
+   "finding": "No shares were transacted in the last 12 or 18 months before the issue.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 79.07% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Dependence on group company Garg Duplex and Paper Mills for leased machinery, land and approvals is called out as a risk.",
+   "source": "https://aliceblueonline.com/news/sillverton-industries-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "An outstanding UP Pollution Control Board criminal complaint names the company and its promoter directors.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The offer for sale is ₹169.2 cr, or 39.8% of the ₹425 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 21.0% of the ₹2,023 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "Selling shareholders' average cost is ₹0.28–₹1.42 a share, so ₹72 is over 50 times their cost.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹132.9 cr (52% of the fresh issue) goes to the captive power plant, CBG plant, rewinder/sheeter capacity and warehouses, largely by repaying bridge loans that funded them.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹60 cr, or 23.5% of the fresh issue, goes to repaying borrowings (excluding the capex bridge loans).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount is not stated in public sources.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Proceedings against the company total ₹0.18 cr and against its subsidiary ₹4.75 cr, under 1% of the ₹537 cr net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "A UPPCB criminal complaint is outstanding against the company and promoter directors, alongside 2 regulatory proceedings against the company.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liability amounts were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "Dependence on the dealer network and top ten customers is called out as a risk; exact shares are not published.",
+   "source": "https://aliceblueonline.com/news/sillverton-industries-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier shares of purchases were not found; the RHP notes no long-term agreements with its top ten suppliers.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in 1995, so over 30 years of operating history.",
+   "source": "https://www.ipoji.com/ipo/sillverton-industries-ipo"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 8.5,
+  "pat_margin": 9.8,
+  "roe": 18.92,
+  "roce": 15.28,
+  "de": 0.93,
+  "pe": 19.9,
+  "pb": 2.55
+ },
+ "patGrowth": -2.2,
+ "peers": [
+  {
+   "name": "JK Paper",
+   "metrics": {
+    "roe": 4.92,
+    "pe": 23.74,
+    "pb": 1.14
+   }
+  },
+  {
+   "name": "Kuantum Papers",
+   "metrics": {
+    "roe": 3.42,
+    "pe": 13.14,
+    "pb": 0.45
+   }
+  },
+  {
+   "name": "Seshasayee Paper and Boards",
+   "metrics": {
+    "roe": 4.04,
+    "pe": 15.89,
+    "pb": 0.67
+   }
+  },
+  {
+   "name": "West Coast Paper Mills",
+   "metrics": {
+    "roe": 4.32,
+    "pe": 27.67,
+    "pb": 1.15
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/sillverton-industries-ipo/2499/",
+   "title": "Sillverton Industries IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/sillverton-industries-ipo",
+   "title": "Sillverton Industries IPO and peer comparison — IPOji"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2033/sillverton-industries-ltd",
+   "title": "Sillverton Industries IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf",
+   "title": "Sillverton Industries abridged prospectus — SEBI"
+  },
+  {
+   "url": "https://aliceblueonline.com/news/sillverton-industries-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks",
+   "title": "Sillverton Industries IPO review — Alice Blue"
+  },
+  {
+   "url": "https://groww.in/blog/silverton-industries-ipo-to-open-on-december-16-2026-check-price-band-issue-size-and-key-details",
+   "title": "Sillverton Industries IPO dates and issue details — Groww"
+  }
+ ]
+}

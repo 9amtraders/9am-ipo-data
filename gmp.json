@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -1319,7 +1319,12 @@
      ]
     }
    ],
-   "issuePrice": 642
+   "issuePrice": 642,
+   "listing": {
+    "date": "2026-12-11",
+    "open": 700.0,
+    "source": "https://www.angelone.in/news/ipos/tmc-transformers-india-share-price-stock-lists-at-700-00-with-a-9-03-premium-on-nse"
+   }
   },
   "integrismedtech": {
    "name": "Integris Medtech",
@@ -1384,7 +1389,13 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-11",
+    "open": 480.0,
+    "source": "https://groww.in/blog/integris-medtech-shares-list-at-1-point-5-percent-premium-on-nse"
+   },
+   "issuePrice": 473
   },
   "travelstacktech": {
    "name": "Travelstack Tech",
@@ -1432,7 +1443,13 @@
       "https://www.investorgain.com/ipo/travelstack-tech-ipo/2065/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-11",
+    "open": 173.9,
+    "source": "https://groww.in/blog/travelstack-tech-shares-list-at-0-point-63-percent-discount-on-nse"
+   },
+   "issuePrice": 175
   },
   "shreyasfabtech": {
    "name": "Shreyas Fabtech",
@@ -1488,7 +1505,13 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-14",
+    "open": 79.95,
+    "source": "https://hdfcsky.com/news/shreyas-fabtech-shares-rise-14-21-percent-on-nse-sme-debut"
+   },
+   "issuePrice": 70
   },
   "gujaratvictoryforging": {
    "name": "Gujarat Victory Forging",
@@ -1535,7 +1558,13 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-14",
+    "open": 152.0,
+    "source": "https://upstox.com/news/market-news/ipo/gujarat-victory-forgings-shares-list-at-par-with-the-ipo-issue-price-of-152-on-nse/article-204968/"
+   },
+   "issuePrice": 152
   },
   "cloudinteriors": {
    "name": "Cloud Interiors",
@@ -1566,7 +1595,13 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-14",
+    "open": 63.0,
+    "source": "https://hdfcsky.com/news/cloud-interiors-shares-fall-4-55-percent-on-debut"
+   },
+   "issuePrice": 66
   },
   "mehtahitechindustries": {
    "name": "Mehta Hitech Industries",
@@ -1614,8 +1649,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.multibagg.ai/ipo/ipo-grey-market-premium-listing-gmp-latest"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 24,
+     "high": 26,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 240
   },
   "milestonegears": {
    "name": "Milestone Gears",
@@ -1662,8 +1708,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.multibagg.ai/ipo/ipo-grey-market-premium-listing-gmp-latest"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 8,
+     "high": 8,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 222
   },
   "incredholdings": {
    "name": "InCred Holdings",
@@ -1701,8 +1758,19 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 0.5,
+     "high": 0.6,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 130
   },
   "veritasfinance": {
    "name": "Veritas Finance",
@@ -1739,8 +1807,19 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 351
   },
   "yogirajpowertech": {
    "name": "Yogiraj Powertech",
@@ -1770,7 +1849,13 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-14",
+    "open": 81.0,
+    "source": "https://hdfcsky.com/news/yogiraj-powertech-shares-list-flat-on-nse-sme-debut"
+   },
+   "issuePrice": 81
   },
   "motheragrifood": {
    "name": "Mother Agri Food",
@@ -1791,8 +1876,18 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 42
   },
   "lalbabaengineering": {
    "name": "Lalbaba Engineering",
@@ -1820,8 +1915,19 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 82,
+     "high": 90,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 422
   },
   "socialworthtechnologies": {
    "name": "Social Worth Technologies",
@@ -1850,8 +1956,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.ipoguru.in/ipo-gmp/social-worth-technologies-ipo"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 2.25,
+     "high": 6,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 179
   },
   "prism": {
    "name": "PRISM",
@@ -1879,8 +1996,19 @@
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 0.4,
+     "high": 0.5,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 13
   },
   "shreebalajeetapespackaging": {
    "name": "Shree Balajee Tapes & Packaging",
@@ -1893,7 +2021,13 @@
       "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-11",
+    "open": 114.0,
+    "source": "https://blinkx.in/stocks/shree-balajee-tapes-packaging-ltd/nse-sme-shree-balajee-tapes-and-packaging-gets-off-to-a-flying-start-11-12-2026"
+   },
+   "issuePrice": 114
   },
   "adityacreativeornaments": {
    "name": "Aditya Creative Ornaments",
@@ -1914,8 +2048,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.multibagg.ai/ipo/ipo-grey-market-premium-listing-gmp-latest"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 0.5,
+     "high": 1.5,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 106
   },
   "sobofilmsholdings": {
    "name": "Sobo Films Holdings",
@@ -1936,8 +2081,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.multibagg.ai/ipo/ipo-grey-market-premium-listing-gmp-latest"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 1,
+     "high": 1,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 81
   },
   "atombergtechnologies": {
    "name": "Atomberg Technologies",
@@ -1958,8 +2114,19 @@
       "https://www.investorgain.com/report/ipo-gmp-live/331/",
       "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 55,
+     "high": 65,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
     }
-   ]
+   ],
+   "issuePrice": 127
   },
   "govindahnutrition": {
    "name": "Govindah Nutrition",
@@ -1970,6 +2137,131 @@
      "high": 0,
      "sources": [
       "https://www.investorgain.com/report/ipo-gmp-live/331/?filter=ipo"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "low": 24,
+     "high": 34,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ],
+   "issuePrice": 178
+  },
+  "carlsbergindia": {
+   "name": "Carlsberg India",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 115,
+     "high": 120,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ]
+  },
+  "dasrahealthcare": {
+   "name": "Dasra Healthcare",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ],
+   "issuePrice": 194
+  },
+  "alpsdigitaldevices": {
+   "name": "Alps Digital Devices",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ],
+   "issuePrice": 118
+  },
+  "metatechventures": {
+   "name": "Meta Tech Ventures",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ],
+   "issuePrice": 77
+  },
+  "paptechcorp": {
+   "name": "Paptech Corp",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ]
+  },
+  "sillvertonindustries": {
+   "name": "Sillverton Industries",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 5,
+     "high": 7,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ]
+  },
+  "svatantramicrofin": {
+   "name": "Svatantra Microfin",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 7,
+     "high": 9,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    }
+   ]
+  },
+  "applcontainers": {
+   "name": "Appl Containers",
+   "readings": [
+    {
+     "date": "2026-12-14",
+     "low": 17,
+     "high": 18,
+     "sources": [
+      "https://www.investorgain.com/report/live-ipo-gmp/331/",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipoguru.in/live-ipo-gmp"
      ]
     }
    ]

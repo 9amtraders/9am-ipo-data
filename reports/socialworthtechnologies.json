@@ -19,8 +19,8 @@
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 6,
-   "detail": "Subscribed 0.04x retail, 1.05x QIB, 0.01x NII, 0.32x overall (bidding still open)."
+   "score": 10,
+   "detail": "Subscribed 0.58x retail, 7.37x QIB, 2.09x NII, 2.79x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed.",
  "counts": {
   "pass": 12,
   "caution": 3,

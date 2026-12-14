@@ -1,0 +1,233 @@
+{
+ "name": "Appl Containers",
+ "board": "Mainboard",
+ "sector": "Container manufacturing",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-17",
+ "close": "2026-12-21",
+ "listing": "2026-12-24",
+ "priceBand": "₹774 – ₹819",
+ "issueSizeCr": 306.72,
+ "freshCr": 100.74,
+ "ofsCr": 205.98,
+ "lotSize": 18,
+ "researchedOn": "2026-12-14",
+ "summary": "Appl Containers makes ISO and specialised shipping containers (coil, lashing bin, battery storage) at a plant in Bhavnagar, Gujarat with capacity of up to 15,000 containers a year, and in August 2025 acquired Aawadkrupa Plastomech, a maker of plastic extrusion and rope-making machinery. Restated consolidated revenue fell from ₹325.8 cr in FY25 to ₹117.6 cr in FY26 and profit fell about 70% to ₹15.7 cr, though the balance sheet is light with debt to equity of 0.26. About two-thirds of the ₹306.7 cr issue is an offer for sale by the Viradiya promoter family, whose average acquisition cost is ₹11.93–₹43.70 a share, and the fresh money goes mainly to working capital and debt repayment. At the upper band the post-issue P/E is about 77.8x, well above the RHP peers Kalyani Cast-Tech (40.9x) and Jupiter Wagons (48.6x), and one customer has supplied up to 82% of revenue in recent periods.",
+ "checks": {
+  "fh1": {
+   "status": "flag",
+   "finding": "Consolidated revenue fell from ₹243.9 cr (FY24) to ₹117.6 cr (FY26), a CAGR of about -30.6%.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "fh2": {
+   "status": "flag",
+   "finding": "Revenue fell in the latest year, from ₹325.8 cr in FY25 to ₹117.6 cr in FY26.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.26 at March 2026 (0.23 at June 2026).",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Total borrowings fell from ₹36.0 cr (FY24) to ₹24.2 cr (FY26) while revenue also fell.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: -₹27.4 cr, ₹24.5 cr, ₹93.5 cr (FY24–FY26).",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹14.3 cr in FY26, about 91% of the ₹15.7 cr profit.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell about 69.7% in FY26, from ₹51.9 cr to ₹15.7 cr.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin was 10.70% (FY24), 15.78% (FY25) and 12.98% (FY26), higher than three years earlier but down from FY25.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 16.84% in FY26 (RoE 26.67% as defined in the RHP).",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 17.77% in FY26, down from 162.17% in FY25.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 77.8x (₹1,225 cr market cap vs ₹15.7 cr FY26 profit) vs a peer median of 44.8x (Kalyani Cast-Tech 40.9x, Jupiter Wagons 48.6x).",
+   "source": "https://ipowatch.in/appl-containers-ipo-details/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue price to book of about 6.3x (₹1,225 cr market cap vs ₹194 cr post-issue net worth) vs a peer median of 4.1x.",
+   "source": "https://www.ipoji.com/ipo/appl-containers-ipo"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "pass",
+   "finding": "The RHP reports no share acquisitions in the last one year; the 18-month weighted average acquisition cost is ₹47.20.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 71.40% after the issue, down from 96.12%.",
+   "source": "https://ipowatch.in/appl-containers-ipo-details/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "pass",
+   "finding": "The RHP lists no criminal, tax or statutory proceedings against the promoters.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "is1": {
+   "status": "flag",
+   "finding": "The offer for sale is ₹205.98 cr, or 67.2% of the ₹306.72 cr issue.",
+   "source": "https://ipowatch.in/appl-containers-ipo-details/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 25.0% of the ₹1,225 cr post-issue market cap.",
+   "source": "https://www.ipoji.com/ipo/appl-containers-ipo"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "Selling promoters' average cost is ₹11.93–₹43.70 a share, so the ₹819 upper band is about 19x to 69x their cost.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "None of the fresh issue is earmarked for capex, expansion, R&D or acquisitions; ₹55 cr (54.6%) goes to working capital.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹16 cr, or 15.9% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "The general corporate purposes amount is not fixed, but it is capped at 25% of the fresh issue, and about ₹29.7 cr (29.5%) is left after the stated objects and before issue expenses.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Nothing is outstanding against the company itself; cases against the subsidiary total ₹0.97 cr, about 1% of net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "The subsidiary faces 1 criminal case and 3 tax cases, and the Registrar of Companies penalised it and its directors for ultra vires activities.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "flag",
+   "finding": "The top customer was 81.89% of revenue in FY25 and 60.55% in Q1 FY27; the top 10 customers were 69.87% in FY26.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "No single-supplier share was published; the top 10 suppliers were 56.04% of FY26 purchases.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "Incorporated in October 2021, so about 5 years of operating history.",
+   "source": "https://ipowatch.in/appl-containers-ipo-details/"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The statutory auditors made no qualifications for the periods covered.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": -30.6,
+  "pat_margin": 12.98,
+  "roe": 16.84,
+  "roce": 17.77,
+  "de": 0.26,
+  "pe": 77.8,
+  "pb": 6.31
+ },
+ "patGrowth": -69.7,
+ "peers": [
+  {
+   "name": "Kalyani Cast-Tech",
+   "metrics": {
+    "roe": 20.91,
+    "pe": 40.94,
+    "pb": 4.83
+   }
+  },
+  {
+   "name": "Jupiter Wagons",
+   "metrics": {
+    "roe": 5.74,
+    "pe": 48.64,
+    "pb": 3.4
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf",
+   "title": "APPL Containers RHP abridged prospectus — SEBI"
+  },
+  {
+   "url": "https://ipowatch.in/appl-containers-ipo-details/",
+   "title": "Appl Containers IPO details — IPO Watch"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/appl-containers-ipo",
+   "title": "Appl Containers IPO — IPOji"
+  },
+  {
+   "url": "https://aliceblueonline.com/news/appl-containers-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks",
+   "title": "APPL Containers IPO review — Alice Blue"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+   "title": "Appl Containers IPO details — Chittorgarh"
+  }
+ ]
+}

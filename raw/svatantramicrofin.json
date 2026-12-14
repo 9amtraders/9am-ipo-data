@@ -1,0 +1,253 @@
+{
+ "name": "Svatantra Microfin",
+ "board": "Mainboard",
+ "sector": "NBFC-MFI / Microfinance",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-16",
+ "close": "2026-12-18",
+ "listing": "2026-12-23",
+ "priceBand": "₹104 – ₹110",
+ "issueSizeCr": 2116.21,
+ "freshCr": 1366.21,
+ "ofsCr": 750.0,
+ "lotSize": 136,
+ "researchedOn": "2026-12-14",
+ "summary": "Svatantra Microfin, promoted by Ananyashree Birla, is an NBFC-MFI that gives joint-liability microfinance loans mainly to women in rural and semi-urban India, with a housing finance subsidiary; AUM was about ₹25,933 cr at September 2026, about 88% of it unsecured microfinance, and five states hold nearly 68% of AUM. Total income grew from ₹2,465 cr in FY24 to ₹4,189 cr in FY26 and profit rose 45.8% in FY26 to ₹649.4 cr, but debt to equity was 3.93 and operating cash flow was -₹5,393 cr in FY26 as the loan book expanded. The ₹2,116 cr issue is a ₹1,366 cr fresh issue to add Tier I capital for onward lending plus a ₹750 cr offer for sale by Advent affiliate Violicina and Multiples funds. At the upper band the post-issue P/E is about 15.7x on FY26 profit, close to the 15.5x median of the three listed peers in the RHP, while price to book of about 1.67x is above their 1.28x median.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Total income rose from ₹2,465.2 cr (FY24) to ₹4,188.8 cr (FY26), a CAGR of about 30.4%.",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Total income grew every year: ₹2,465 cr, ₹3,494 cr, ₹4,189 cr (FY24–FY26).",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "fh3": {
+   "status": "flag",
+   "finding": "Debt to equity was 3.93 at March 2026 (borrowings ₹18,613.3 cr vs net worth ₹4,738.0 cr).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose about 44% (₹12,917 cr to ₹18,613 cr) while total income rose about 70% over FY24–FY26.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹2,369.8 cr, ₹3,569.7 cr, ₹4,738.0 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative at -₹5,392.6 cr in FY26, as the loan book grew fast.",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 45.8% in FY26, to ₹649.4 cr from ₹445.4 cr.",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT as a share of total income went from 14.0% (FY24) to 12.7% (FY25) and 15.5% (FY26).",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 15.63% in FY26, up from 15.00% in FY25 but below 18.12% in FY24.",
+   "source": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/"
+  },
+  "pr4": {
+   "status": "na",
+   "finding": "ROCE was not found in public sources.",
+   "source": ""
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer profit margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "caution",
+   "finding": "Post-issue P/E of about 15.7x (₹10,200 cr market cap / ₹649.4 cr FY26 PAT) is about 2% above the 15.45x median of CreditAccess Grameen 20.07x, Muthoot Microfin 15.45x and Satin Creditcare 8.04x.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/svatantra-microfin-ipo/3220/"
+  },
+  "va2": {
+   "status": "flag",
+   "finding": "Post-issue price to book of about 1.67x (₹10,200 cr market cap vs ₹6,104 cr March 2026 net worth plus the ₹1,366 cr fresh issue) is about 30% above the 1.28x peer median.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/svatantra-microfin-ipo/3220/"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No share issues or transfers in the 12 months before the IPO were found in public sources.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 52.32% after the issue, down from 60.23%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters or directors was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The offer for sale is ₹750 cr, about 35.4% of the ₹2,116.21 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 20.7% of the ₹10,200 cr post-issue market cap at the upper band.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The selling shareholders' (Violicina and Multiples funds) average acquisition costs were not found.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "The fresh issue proceeds go to augmenting the Tier I capital base for onward lending.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "None of the fresh issue is earmarked for repaying debt.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The amount set aside for general corporate purposes was not found.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The only stated object is adding Tier I capital for lending; no repayment of promoter or group loans is listed.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Total litigation amounts were not found; one reported civil suit over trademark infringement seeks ₹2 cr in damages.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found; it is a small-ticket microlender, though five states hold nearly 68% of AUM.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Lender concentration figures were not found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in February 2012, so about 14 years of operating history.",
+   "source": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 30.4,
+  "pat_margin": 15.5,
+  "roe": 15.63,
+  "roce": null,
+  "de": 3.93,
+  "pe": 15.71,
+  "pb": 1.67
+ },
+ "patGrowth": 45.8,
+ "peers": [
+  {
+   "name": "CreditAccess Grameen",
+   "metrics": {
+    "roe": 10.58,
+    "pe": 20.07,
+    "pb": 3.21
+   }
+  },
+  {
+   "name": "Muthoot Microfin",
+   "metrics": {
+    "roe": 6.21,
+    "pe": 15.45,
+    "pb": 1.28
+   }
+  },
+  {
+   "name": "Satin Creditcare Network",
+   "metrics": {
+    "roe": 12.29,
+    "pe": 8.04,
+    "pb": 0.86
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/svatantra-microfin-ipo/3220/",
+   "title": "Svatantra Microfin IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/svatantra-microfin-ipo/3220/",
+   "title": "Svatantra Microfin IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+   "title": "Svatantra Microfin IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/svatantra-microfin-ipo/",
+   "title": "Svatantra Microfin IPO details — Kotak Neo"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/svatantra-microfin-ipo",
+   "title": "Svatantra Microfin IPO — Angel One"
+  },
+  {
+   "url": "https://www.5paisa.com/blog/svatantra-microfin-cuts-offer-sale-rs750-crore-and-sets-rs104-rs110-ipo-band",
+   "title": "Svatantra Microfin cuts OFS to ₹750 cr, sets ₹104–₹110 band — 5paisa"
+  },
+  {
+   "url": "https://investmentguruindia.com/newsdetail/svatantra-microfin-flags-1-160-pc-jump-in-operating-cash-outflow-high-unsecured-loan-exposure-other-risks-in-ipo-papers167313",
+   "title": "Svatantra Microfin flags operating cash outflow and other risks — Investment Guru India"
+  },
+  {
+   "url": "https://wsnext.trendlyne.com/ipo/detail/2555/svatantra-microfin-ltd/",
+   "title": "Svatantra Microfin IPO — Trendlyne"
+  }
+ ]
+}

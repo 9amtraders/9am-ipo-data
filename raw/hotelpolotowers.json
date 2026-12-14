@@ -1,0 +1,261 @@
+{
+ "name": "Hotel Polo Towers",
+ "board": "Mainboard",
+ "sector": "Hotels and resorts",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-17",
+ "close": "2026-12-21",
+ "listing": "2026-12-24",
+ "priceBand": "₹255 – ₹268",
+ "issueSizeCr": 418.0,
+ "freshCr": 250.0,
+ "ofsCr": 168.0,
+ "lotSize": 55,
+ "researchedOn": "2026-12-14",
+ "summary": "Hotel Polo Towers, incorporated in 1986, owns and runs upscale and midscale hotels and resorts in Northeast, East and North India under the Polo and Max brands, with nine operating properties and 425 keys as of August 2025. Revenue from operations grew from ₹89.9 cr in FY24 to ₹131.3 cr in FY26, but profit after tax slipped 1.9% in FY26 to ₹21.7 cr. The ₹418 cr issue is ₹250 cr fresh and ₹168 cr offer for sale by the promoters, and about 45% of the fresh issue goes to new and upgraded properties. At the upper band the post-issue P/E is about 83x on FY26 profit, about 30% above the median of the listed peers named in the RHP.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹89.9 cr (FY24) to ₹131.3 cr (FY26), a CAGR of about 20.8%.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹89.9 cr, ₹118.0 cr, ₹131.3 cr (FY24–FY26).",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.55 in FY26 (borrowings ₹71.2 cr vs net worth ₹129.8 cr).",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings rose 25% (₹56.8 cr to ₹71.2 cr) while revenue rose 46% over FY24–FY26.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹103.2 cr, ₹113.0 cr, ₹129.8 cr (FY24–FY26).",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "fh6": {
+   "status": "na",
+   "finding": "FY26 operating cash flow was not found in public sources (FY25 was ₹59.6 cr).",
+   "source": ""
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell 1.9% in FY26, to ₹21.67 cr from ₹22.09 cr.",
+   "source": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin rose from 13.3% (FY24) to 16.5% (FY26), though it dipped from 18.7% in FY25.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 16.6% in FY26.",
+   "source": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 15.0% in FY26, down from 15.9% in FY25.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 83.1x (₹1,801 cr market cap vs ₹21.67 cr FY26 profit) vs a peer median of 63.9x (EIH 34.0x, Indian Hotels 58.4x, Lemon Tree 69.4x, ITC Hotels 79.2x).",
+   "source": "https://www.ipoplatform.com/ipo/peer-comparison/hotel-polo-towers-ipo/4431"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 4.7x (₹1,801 cr market cap vs ₹380 cr post-issue net worth) vs a peer median of about 6.5x, worked out from the peers' RHP P/E, EPS and NAV.",
+   "source": "https://www.ipoplatform.com/ipo/peer-comparison/hotel-polo-towers-ipo/4431"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of pre-IPO share issues or transfers were found in public sources.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 76.79% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/hotel-polo-towers-ipo/2649/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The offer for sale is ₹168 cr, or 40.2% of the ₹418 cr issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/hotel-polo-towers-ipo/2649/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 23.2% of the ₹1,801 cr post-issue market cap.",
+   "source": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The promoter sellers' average acquisition cost was not found in public sources.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹113.0 cr, or 45.2% of the fresh issue, funds new and upgraded properties and subsidiary capex.",
+   "source": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹41.4 cr, or 16.6% of the fresh issue, repays borrowings of the company and its subsidiary HPT Orchid Resort.",
+   "source": "https://ipowatch.in/hotel-polo-towers-ipo-details/"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "General corporate purposes are combined with unidentified acquisitions and no separate amount is published.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't say whose loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated on February 7, 1986, so about 40 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2246/hotel-polo-towers-ltd"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 20.8,
+  "pat_margin": 16.51,
+  "roe": 16.69,
+  "roce": 15.0,
+  "de": 0.55,
+  "pe": 83.1,
+  "pb": 4.74
+ },
+ "patGrowth": -1.9,
+ "peers": [
+  {
+   "name": "The Indian Hotels Company",
+   "metrics": {
+    "roe": 16.42,
+    "pe": 58.36,
+    "pb": 8.97
+   }
+  },
+  {
+   "name": "ITC Hotels",
+   "metrics": {
+    "roe": 5.94,
+    "pe": 79.16,
+    "pb": 4.68
+   }
+  },
+  {
+   "name": "EIH",
+   "metrics": {
+    "roe": 16.23,
+    "pe": 34.0,
+    "pb": 5.3
+   }
+  },
+  {
+   "name": "Lemon Tree Hotels",
+   "metrics": {
+    "roe": 13.59,
+    "pe": 69.41,
+    "pb": 7.62
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/hotel-polo-towers-ipo/2649/",
+   "title": "Hotel Polo Towers IPO FAQs — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
+   "title": "Hotel Polo Towers IPO details (DRHP-era) — Chittorgarh"
+  },
+  {
+   "url": "https://www.business-standard.com/markets/ipo/hotel-polo-towers-ltd-ipo-96062",
+   "title": "Hotel Polo Towers IPO — Business Standard"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
+   "title": "Hotel Polo Towers IPO — IPOJi"
+  },
+  {
+   "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
+   "title": "Hotel Polo Towers IPO details — IPO Watch"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/financial-report/hotel-polo-towers-ipo/4431",
+   "title": "Hotel Polo Towers IPO financial report — IPO Platform"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/peer-comparison/hotel-polo-towers-ipo/4431",
+   "title": "Hotel Polo Towers IPO peer comparison — IPO Platform"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2246/hotel-polo-towers-ltd",
+   "title": "Hotel Polo Towers IPO — Trendlyne"
+  }
+ ]
+}

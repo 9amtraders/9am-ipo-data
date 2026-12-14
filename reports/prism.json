@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1153,
  "summary": "PRISM (formerly Oravel Stays) runs the OYO hotel and homes platform and owns Motel 6 through G6 Hospitality, with over 83% of revenue coming from outside India, mainly the US and Europe. Revenue rose from ₹5,389 cr in FY24 to ₹9,358 cr in FY26, and profit after tax jumped 306% to ₹994 cr in FY26, though that includes a ₹678 cr deferred tax credit. About 75% of the ₹3,350 cr fresh issue goes to prepaying the Term Loan B of its Singapore subsidiary; borrowings more than doubled to ₹7,810 cr over FY24–FY26, and all shares of promoter RA Hospitality are pledged to a lender. At the upper band the post-issue P/E is about 23x on FY26 profit, below the median of the listed hotel and travel peers named in the RHP.",
- "score": 35,
+ "score": 15,
  "checksScore": 60,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 10,
+   "detail": "Subscribed 1.27x retail, 0.72x QIB, 0.34x NII, 0.72x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the issue is not fully subscribed so far.",
  "counts": {
   "pass": 16,
   "caution": 4,

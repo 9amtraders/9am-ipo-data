@@ -3,16 +3,16 @@
  "board": "Mainboard",
  "sector": "Beer / alcoholic beverages",
  "exchange": "NSE, BSE",
- "open": "2026-12-14",
- "close": "2026-12-16",
- "listing": "2026-12-21",
- "priceBand": "",
- "issueSizeCr": 6500,
+ "open": "2026-12-17",
+ "close": "2026-12-21",
+ "listing": "2026-12-24",
+ "priceBand": "₹404 – ₹425",
+ "issueSizeCr": 3672.8,
  "freshCr": 0,
- "ofsCr": 6500,
- "lotSize": null,
- "researchedOn": "2026-12-10",
- "summary": "Carlsberg India brews and sells Tuborg, Carlsberg and 1664 Blanc beer from 7 owned breweries and 8 co-manufacturers, reaching about 80,000 outlets, with Tuborg Strong alone making up about 70% of gross sales. Revenue from operations (including excise) fell 2.2% to ₹8,709 cr in FY26, but net revenue after excise rose to ₹3,892 cr and profit grew 22% to ₹534.5 cr at a 13.7% net margin and 24.9% RoNW, with almost no debt. The issue is a pure offer for sale of 8.64 crore shares (15%) by promoter South Asian Breweries, whose average cost is ₹34.81 a share, so the company receives no money. The price band had not been announced in the sources checked, so valuation against the RHP peers (United Breweries, United Spirits, Radico Khaitan, Allied Blenders; P/E median about 71.6x) could not be computed.",
+ "ofsCr": 3672.8,
+ "lotSize": 35,
+ "researchedOn": "2026-12-14",
+ "summary": "Carlsberg India brews and sells Tuborg, Carlsberg and 1664 Blanc beer from 7 owned breweries and 8 co-manufacturers, with Tuborg Strong alone making up about 70% of gross sales. Revenue from operations (including excise) fell 2.2% to ₹8,709 cr in FY26, but profit grew 22% to ₹534.5 cr at a 13.7% net margin and 24.9% RoNW, with almost no debt. The ₹3,672.8 cr issue (band ₹404–₹425) is a pure offer for sale of 8.64 crore shares (15%) by promoter South Asian Breweries, whose average cost of ₹34.81 is about 12x the upper band, so the company receives no money. At ₹425 the post-issue P/E is 45.8x on FY26 earnings, below the listed-peer median of about 71.6x, while price to book of 11.4x is slightly above the peer median.",
  "checks": {
   "fh1": {
    "status": "flag",
@@ -70,28 +70,28 @@
    "source": "https://www.angelone.in/ipo/carlsberg-india-ipo"
   },
   "va1": {
-   "status": "na",
-   "finding": "The price band was not announced in the sources checked, so post-issue P/E can't be computed; peer median P/E is about 71.6x.",
-   "source": ""
+   "status": "pass",
+   "finding": "Post-issue P/E at the ₹425 upper band is 45.8x on FY26 EPS of ₹9.28, below the peer median of about 71.6x (United Breweries 73.1x, United Spirits 52.0x, Radico 92.1x, Allied Blenders 70.1x).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "va2": {
-   "status": "na",
-   "finding": "The price band was not announced, so post-issue price to book can't be computed.",
-   "source": ""
+   "status": "caution",
+   "finding": "Price to book at the upper band is 11.39x, about 6% above the peer median of about 10.7x (price / NAV implied by peer P/E, EPS and NAV: United Breweries 6.7x, United Spirits 10.2x, Radico 16.8x, Allied 11.3x).",
+   "source": "https://www.ipoji.com/ipo/carlsberg-india-ipo"
   },
   "va3": {
-   "status": "na",
-   "finding": "The price band was not announced, so market cap to sales can't be computed.",
-   "source": ""
+   "status": "pass",
+   "finding": "Market cap of ₹24,485 cr is about 2.8x FY26 revenue of ₹8,708.8 cr, below the peer median of about 5.8x (P/E × PAT margin: United Breweries 3.3x, United Spirits 7.7x, Radico 9.2x, Allied 3.9x).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "va4": {
    "status": "pass",
-   "finding": "No share issue or transfer was reported in the 18 months before filing.",
+   "finding": "No share issue or transfer was reported in the 18 months before filing, so there is no recent price below the ₹425 upper band.",
    "source": "https://www.genvest.ai/ipo/carlsberg-india"
   },
   "pg1": {
    "status": "pass",
-   "finding": "Promoters hold 85% after the issue, down from 100%.",
+   "finding": "Promoter holding falls from 100% to 85% after the issue.",
    "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "pg2": {
@@ -111,38 +111,38 @@
   },
   "is1": {
    "status": "flag",
-   "finding": "The entire issue is an offer for sale of 8.64 crore shares by South Asian Breweries; there is no fresh issue.",
-   "source": "https://www.newsbytesapp.com/news/business/carlsberg-india-to-launch-6-700cr-ipo-next-week/story"
+   "finding": "The entire ₹3,672.8 cr issue is an offer for sale of 8,64,18,887 shares by South Asian Breweries; there is no fresh issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "is2": {
    "status": "caution",
-   "finding": "The offer is 15% of the post-issue share capital (promoters keep 85%).",
+   "finding": "The ₹3,672.8 cr issue is 15.0% of the ₹24,485 cr post-issue market cap at the upper band.",
    "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "is3": {
-   "status": "na",
-   "finding": "The seller's average cost is ₹34.81 a share, but the price band is not yet announced, so the multiple of cost cannot be worked out.",
+   "status": "flag",
+   "finding": "The ₹425 upper band is about 12.2x the selling shareholder's average cost of ₹34.81 a share.",
    "source": "https://www.genvest.ai/ipo/carlsberg-india"
   },
   "up1": {
    "status": "flag",
-   "finding": "There is no fresh issue, so none of the proceeds go to the company for capex or expansion.",
-   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+   "finding": "The issue is 100% offer for sale, so none of the ₹3,672.8 cr goes to the company for capex or expansion.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "up2": {
    "status": "pass",
    "finding": "No proceeds go to debt repayment because the issue is entirely an offer for sale.",
-   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "up3": {
    "status": "pass",
    "finding": "No proceeds go to general corporate purposes; the company receives nothing from the offer.",
-   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "up4": {
    "status": "pass",
    "finding": "The company receives no proceeds, so none repay loans from promoters or group companies.",
-   "source": "https://groww.in/blog/carlsberg-india-files-updated-drhp-with-sebi-for-ipo"
+   "source": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/"
   },
   "lg1": {
    "status": "pass",
@@ -186,8 +186,8 @@
   "roe": 24.87,
   "roce": 32.79,
   "de": 0.0,
-  "pe": null,
-  "pb": null
+  "pe": 45.8,
+  "pb": 11.39
  },
  "patGrowth": 22.1,
  "peers": [
@@ -235,7 +235,7 @@
   },
   {
    "url": "https://www.chittorgarh.com/ipo_faqs/carlsberg-india-ipo/3190/",
-   "title": "Carlsberg India IPO FAQs — Chittorgarh"
+   "title": "Carlsberg India IPO dates, price band, lot, issue size and valuation — Chittorgarh"
   },
   {
    "url": "https://www.genvest.ai/ipo/carlsberg-india",
@@ -264,6 +264,10 @@
   {
    "url": "https://www.indmoney.com/blog/ipo/carlsberg-india-updated-drhp-profitability-vs-kingfisher",
    "title": "Carlsberg India updated DRHP profitability — INDmoney"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
+   "title": "Carlsberg India IPO price band, financials and P/B — IPOji"
   }
  ]
 }
