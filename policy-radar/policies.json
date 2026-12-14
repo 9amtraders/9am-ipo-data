@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "policies": [
+  {
+   "id": "raw-sugar-dutyfree-2026",
+   "date": "2026-12-12",
+   "title": "Duty-free raw sugar imports allowed with no quantity cap until July 2027",
+   "what": "DGFT opened a registration-certificate route for duty-free raw sugar imports with no volume ceiling until 31 Jul 2027, alongside the 10 lakh tonne tariff quota whose deadline was pushed to 31 Mar 2027. Imported raw sugar must be refined and sold in India, which adds supply competition for domestic mills.",
+   "authority": "DGFT (Commerce Ministry); Finance Ministry for the tariff quota",
+   "category": "Import curb",
+   "stage": "Notified",
+   "impact": "Watch",
+   "sectors": "Sugar",
+   "stocks": "Balrampur Chini Mills, EID Parry, Dalmia Bharat Sugar, Shree Renuka Sugars, Triveni Engineering",
+   "also_watch": "Bannari Amman Sugars, Uttam Sugar Mills, Avadh Sugar & Energy",
+   "source_name": "Kotak Neo — duty-free raw sugar imports without quantity cap",
+   "source_url": "https://www.kotakneo.com/news/market-news/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-through-dgft-registration-certificates/",
+   "added": "2026-12-14",
+   "verified": true,
+   "reaction_dir": "Mixed",
+   "reaction": "In morning trade on 14 Dec 2026 Balrampur Chini, EID Parry, Dalmia Bharat Sugar and Shree Renuka traded higher while Triveni Engineering and Avadh Sugar slipped; no percentage moves were reported.",
+   "reaction_url": "https://www.chinimandi.com/sugar-stocks-trade-mixed-on-bse-as-government-allows-duty-free-raw-sugar-imports-without-volume-cap/"
+  },
+  {
+   "id": "alu-foil-sunset-2026",
+   "date": "2026-12-11",
+   "title": "Duty on Chinese and Southeast Asian aluminium foil extended for 5 years",
+   "what": "On 11 Dec 2026, just before the old duty lapsed, the Finance Ministry continued anti-dumping duty of $93.53–976.99 per tonne on aluminium foil of 80 micron and below from China, Thailand, Malaysia and Indonesia for five more years (Notification 34/2026-Customs (ADD)).",
+   "authority": "Finance Ministry (CBIC) — Notification 34/2026-Customs (ADD), on DGTR findings",
+   "category": "Trade remedy",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Aluminium downstream",
+   "stocks": "",
+   "also_watch": "Hindalco",
+   "source_name": "CAclubindia — Customs Notification No. 34/2026-Customs (ADD)",
+   "source_url": "https://www.caclubindia.com/notice_circulars/customs-notification-no-34-2026-customs-add-anti-dumping-duty-on-aluminium-foil-continued-for-5-years-11795.asp",
+   "verified": true
+  },
   {
    "id": "qco-appliances-120-2026",
    "date": "2026-12-03",
@@ -301,23 +337,6 @@
    "also_watch": "Aurobindo Pharma",
    "source_name": "NewKerala (IANS) — India opens probes into seven Chinese products",
    "source_url": "https://www.newkerala.com/news/a/india-opens-anti-dumping-probes-into-seven-chinese-products-956.htm"
-  },
-  {
-   "id": "alu-foil-sunset-2026",
-   "date": "2026-09-24",
-   "expected_by": "2026-12-15",
-   "title": "DGTR recommends 5-year extension of duty on aluminium foil imports",
-   "what": "Recommended $93.53–976.99 per tonne on foil of 80 micron and below from China, Thailand, Malaysia and Indonesia. The existing duty runs until 15 Dec 2026.",
-   "authority": "DGTR → Finance Ministry",
-   "category": "Trade remedy",
-   "stage": "Recommended",
-   "impact": "Watch",
-   "next_step": "Finance Ministry notification before the current duty lapses",
-   "sectors": "Aluminium downstream",
-   "stocks": "",
-   "also_watch": "Hindalco",
-   "source_name": "The Pioneer — DGTR backs 5-year duty on aluminium foil",
-   "source_url": "https://dailypioneer.com/news/slug-lite/dgtr-backs-5-year-anti-dumping-duty-on-aluminium-foil-imports?year=2026"
   },
   {
    "id": "dac-110k-cr-2026",
