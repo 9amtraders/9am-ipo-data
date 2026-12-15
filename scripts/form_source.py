@@ -1,16 +1,40 @@
 #!/usr/bin/env python3
-"""Sets the site's clock to India time, then reads it back."""
-import json, os, subprocess, time
-a = os.environ["WP_USER"] + ":" + os.environ["WP_APP_PASSWORD"]; u = os.environ["WP_URL"].rstrip("/")
-def call(p, *x): return subprocess.run(["curl", "-4", "-s", "-m", "25", "--connect-timeout", "10", "--retry", "2", "--retry-max-time", "60", "--retry-all-errors", "-u", a, *x, u + p], capture_output=True, text=True).stdout
-def tz():
-    r = call(f"/wp-json/wp/v2/settings?c={time.time()}")
-    try: return json.loads(r).get("timezone")
-    except Exception: return "ERR " + r[:200]
-print("CAP before", repr(tz()))
-r = call("/wp-json/wp/v2/settings", "-X", "POST", "-H", "Content-Type: application/json", "-d", '{"timezone":"Asia/Kolkata"}')
-print("CAP save", r[:200] if '"timezone"' not in r else "ok")
-print("CAP after", repr(tz()))
-print("CAP root", call(f"/wp-json/?_fields=gmt_offset,timezone_string&c={time.time()}")[:200])
-for p in ("/", "/contact-9am-traders-academy/", "/bulk-deals/", "/free-stock-market-tools/"):
-    print("CAP page", p, call(p, "-L", "-o", "/dev/null", "-w", "%{http_code}")); time.sleep(2)
+"""Sends ONE clearly labelled test enquiry through the live contact form (asked for by the owner)."""
+import re, time
+from playwright.sync_api import sync_playwright
+U = "https://9amtraders.com/contact-9am-traders-academy/"
+with sync_playwright() as pw:
+    b = pw.chromium.launch(args=["--disable-ipv6"]); d = {k: v for k, v in pw.devices["iPhone 13"].items() if k != "default_browser_type"}
+    p = b.new_context(**d).new_page()
+    def res(r):
+        if r.request.method == "POST" and re.search("n9a/v1/wa|contact-form-7", r.url):
+            try: t = r.text()[:400]
+            except Exception as e: t = str(e)[:80]
+            q = r.request.post_data or "" if "n9a" in r.url else ""
+            print("CAP reply", r.url[-60:], r.status, t, "| sent:", q[:500])
+    p.on("response", res)
+    for i in range(4):
+        try: p.goto(U, wait_until="domcontentloaded", timeout=45000); break
+        except Exception as e: print("CAP retry", str(e)[:80]); p.wait_for_timeout(6000)
+    p.wait_for_timeout(4000); f = p.locator("form.wpcf7-form").first
+    print("CAP codes", f.locator("[name=your-code] option").all_text_contents()[:40])
+    f.locator("[name=your-name]").fill("Claude Test"); f.locator("[name=your-email]").fill("info@9amtraders.com")
+    c = f.locator("[name=your-code]"); o = [x for x in c.locator("option").evaluate_all("a=>a.map(e=>e.value)") if "+44" in x]
+    if o: c.select_option(o[0]); ph = "7700900123"
+    else: ph = "+447700900123"
+    f.locator("[name=your-phone]").fill(ph); f.locator("[name=your-city]").fill("Delhi")
+    f.locator("[name=your-course]").select_option(index=1)
+    f.locator("[name=your-mode]").first.evaluate("e=>e.click()")
+    k = f.locator("[name=your-consent]")
+    if not k.is_checked(): k.evaluate("e=>e.click()")
+    p.wait_for_timeout(6000); s = f.locator("[type=submit]").first
+    print("CAP button enabled", s.is_enabled(), "valid", f.evaluate("e=>e.checkValidity()"), "phone", ph, "code", o)
+    t = time.time(); print("CAP sent at UTC", time.strftime("%H:%M:%S", time.gmtime()))
+    try: s.click(timeout=10000)
+    except Exception as e: print("CAP click blocked", str(e)[:900]); s.evaluate("e=>e.click()")
+    try:
+        p.wait_for_function("['sent','failed','invalid','spam','aborted'].some(c=>document.querySelector('form.wpcf7-form').classList.contains(c))", timeout=60000); print("CAP form took %.1fs" % (time.time() - t))
+    except Exception as e: print("CAP no final state", str(e)[:100], p.url)
+    p.wait_for_timeout(5000)
+    try: print("CAP end", f.get_attribute("class"), "|", f.locator(".wpcf7-response-output").text_content()[:200])
+    except Exception as e: print("CAP end", p.url, str(e)[:100])
