@@ -1,0 +1,17 @@
+# Read-only text search over published pages. Run by hand.
+name: Site search
+on:
+  workflow_dispatch:
+    inputs: {pattern: {description: "regular expression", required: true}}
+permissions: {contents: read}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/site_search.py
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          PATTERN: ${{ inputs.pattern }}
