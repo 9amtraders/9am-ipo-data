@@ -1,0 +1,24 @@
+# Builds the FII vs DII, Promoter, Government and Consensus radars from public filings. Runs after the Smart Money Tracker.
+name: Four radars
+on:
+  workflow_run: {workflows: ["Smart Money Tracker"], types: [completed]}
+  workflow_dispatch:
+    inputs: {seed: {description: "read 10 years of filings (once)", type: boolean, default: false}}
+permissions: {contents: write}
+concurrency: {group: radars, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q curl_cffi && python scripts/radars.py ${{ inputs.seed && '--seed' || '' }}
+      - name: Commit data
+        run: |
+          git config user.name "9am-bot"; git config user.email "actions@users.noreply.github.com"
+          git add smartmoney/radars
+          git diff --cached --quiet || git commit -qm "Four radars $(TZ=Asia/Kolkata date +%F)"
+          git pull -q --rebase && git push -q
