@@ -2,12 +2,20 @@
 name: Public text check
 on:
   workflow_dispatch:
-    inputs: {slugs: {required: true}, pattern: {required: true}}
+    inputs: {slugs: {required: true}, pattern: {required: false, default: ""}}
 permissions: {contents: read}
 jobs:
   look:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/public_text.py
+      - if: ${{ inputs.pattern == '' }}
+        run: python3 scripts/served_script.py
+        env:
+          SLUGS: ${{ inputs.slugs }}
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - if: ${{ inputs.pattern != '' }}
+        run: python3 scripts/public_text.py
         env: {SLUGS: "${{ inputs.slugs }}", PATTERN: "${{ inputs.pattern }}"}
