@@ -1,0 +1,10 @@
+# Read-only probe of NSE feeds. Run by hand.
+name: NSE probe
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q curl_cffi && python3 scripts/nse_probe.py
