@@ -97,7 +97,7 @@ def closes_on(d):
 # ------------------------------------------------ promoter trades
 PL = load("promoter_ledger.json.gz", []); seen = {(r[0], r[1], r[3], r[4], r[5]) for r in PL}; n0 = len(PL)
 def addp(d, s, n, w, buy, q, v, post):
-    w = re.sub(r"\s+", " ", html.unescape(str(w or ""))).strip(); k = (d, s, w, int(buy), int(q or 0)); n = html.unescape(n)
+    w = re.sub(r"\s+", " ", html.unescape(str(w or ""))).strip(); k = (d, s, w, int(buy), int(q or 0)); n = html.unescape(n or s or "")
     if d and d >= "2016-06" and s and q and q > 0 and k not in seen and d <= iso(TODAY): seen.add(k); PL.append([d, s, n, w, int(buy), int(q), round((v or 0) / CR, 4), post])
 MARKET = re.compile(r"(?i)market (purchase|sale)|block|bulk|open market|offer for sale|\bofs\b"); MODES = Counter()
 isprom = lambda c: str(c or "").lower().startswith("promoter")
