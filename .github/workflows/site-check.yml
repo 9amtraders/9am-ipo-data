@@ -9,3 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/site_check.py
         env: {WP_URL: "https://9amtraders.com"}
+      - run: pip install -q playwright && playwright install --with-deps chromium >/dev/null
+      - run: python3 scripts/live_check.py

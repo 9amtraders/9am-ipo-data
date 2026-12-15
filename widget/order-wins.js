@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var DATA_URL="https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/orders/orders.json";
-var root=document.getElementById("ow9");root.classList.add("anim"),$=function(id){return document.getElementById(id)};
+var root=document.getElementById("ow9");root.classList.add("anim");var $=function(id){return document.getElementById(id)};
 var DPR=Math.min(window.devicePixelRatio||1,2);
 var ST={per:1,ct:"ALL",th:"ALL",size:"0",q:"",val:false,sort:"v",dir:-1,page:0};
 var DB=null,V=null;
