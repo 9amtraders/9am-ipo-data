@@ -132,7 +132,7 @@ with ThreadPoolExecutor(5) as ex:
                 po = num(v.get("SecuritiesHeldPostAcquistionOrDisposalPercentageOfShareholding"))
                 addp(v.get("DateOfAllotmentAdviceOrAcquisitionOfSharesOrSaleOfSharesSpecifyToDate"), x["symbol"], x["companyName"], v.get("NameOfThePerson"), ty == "Buy",
                      num(v.get("SecuritiesAcquiredOrDisposedNumberOfSecurity")), num(v.get("SecuritiesAcquiredOrDisposedValueOfSecurity")), round(po * 100, 2) if po is not None else None)
-st["apps"] = sorted(apps)[-9000:]; PL = [[r[0], r[1], html.unescape(r[2]), html.unescape(r[3])] + r[4:] for r in PL if r[0] >= "2016-06"]; PL.sort(key=lambda r: (r[0], r[1])); print("modes", MODES.most_common(26)); print("promoter ledger", len(PL), "new", len(PL) - n0, "filings read", len(todo), "unreadable", bad)
+st["apps"] = sorted(apps)[-9000:]; PL = [[r[0], r[1], html.unescape(r[2] or r[1]), html.unescape(r[3] or "")] + r[4:] for r in PL if r[0] >= "2016-06"]; PL.sort(key=lambda r: (r[0], r[1])); print("modes", MODES.most_common(26)); save("promoter_ledger.json.gz", PL); save("state.json.gz", st); print("promoter ledger", len(PL), "new", len(PL) - n0, "filings read", len(todo), "unreadable", bad)
 
 # ------------------------------------------------ government and LIC stake changes
 GL = load("government_ledger.json.gz", []); gs = {tuple(r[:2] + r[3:5] + [r[6]]) for r in GL}; g0 = len(GL)
@@ -142,7 +142,7 @@ for a, b in (months(FROM, TODAY) if SEED else [(TODAY - dt.timedelta(days=20), T
         t = x.get("acqSaleType"); d = day((x.get("acquirerDate") or "").split(" to ")[-1]) or day(x["timestamp"])
         if not who or t not in ("Sale", "Acquisition") or not d: continue
         if d > iso(TODAY) or d < "2016": d = day(x["timestamp"])
-        post = num(x.get("totAftShare")); r = [d, x["symbol"], x["company"], who, int(t == "Acquisition"), num(x.get("totAcqShare") if t == "Acquisition" else x.get("totSaleShare")), post, x.get("acquisitionMode") or "", x.get("attachement") or ""]
+        post = num(x.get("totAftShare")); r = [d, x["symbol"], html.unescape(x.get("company") or x["symbol"]), who, int(t == "Acquisition"), num(x.get("totAcqShare") if t == "Acquisition" else x.get("totSaleShare")), post, x.get("acquisitionMode") or "", x.get("attachement") or ""]
         k = tuple(r[:2] + r[3:5] + [r[6]])
         if k not in gs: gs.add(k); GL.append(r)
     if SEED: time.sleep(.6)
@@ -305,7 +305,7 @@ for d, s, n, k, c, b, v, p in ND:
 for r in json.loads((SM / "dii/radar.json").read_text())["recent"]:
     if r["d"] >= wc: hit(r["s"], r["n"], "DII", r["v"] if r["b"] else -r["v"], r["nm"])
 for r in json.loads((SM / "hni/radar.json").read_text())["recent"]:
-    if r["d"] >= wc and not r.get("tx") and not r.get("i") and not owner(r["s"], r["n"], r["nm"]): hit(r["s"], r["n"], "HNI", r["v"] if r["b"] else -r["v"], r["nm"])
+    if r["d"] >= wc and not r.get("tx") and not r.get("i") and "nrsgvcc" not in r["nm"].lower() and not owner(r["s"], r["n"], r["nm"]): hit(r["s"], r["n"], "HNI", r["v"] if r["b"] else -r["v"], r["nm"])
 for r in PL:
     if r[0] >= wc and r[1] in now and "PRESIDENT OF INDIA" not in r[3].upper(): hit(r[1], r[2], "Promoter", (1 if r[4] else -1) * fixv(r[1], r[0][:7], r[5], r[6]), H.nice(r[3]))
 gset = {}
