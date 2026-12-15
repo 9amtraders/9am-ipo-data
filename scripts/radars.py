@@ -74,7 +74,11 @@ def fac(s, d):
 
 # ------------------------------------------------ prices
 PD, bh = H.latest_bhav(TODAY); now = {s: c for s, (c, _) in bh.items()}
+for _ in range(4):
+    if len(now) > 1000: break
+    time.sleep(45); PD, bh = H.latest_bhav(TODAY); now = {s: c for s, (c, _) in bh.items()}
 print("prices", PD, len(now))
+if len(now) <= 1000: sys.exit("NSE's price file could not be read; nothing was changed, the pages keep their last good numbers")
 idx = [(r["d"], float(r["c"])) for r in csv.DictReader(open(SM / "hni" / "nifty500.csv"))]; ID = [d for d, _ in idx]
 iat = lambda d: idx[max(0, bisect.bisect_right(ID, d) - 1)][1]
 def closes_on(d):

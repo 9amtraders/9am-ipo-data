@@ -104,7 +104,7 @@ jobs:
           html = open("build/smart-money-page.html", encoding="utf-8").read()
           json.dump({"content": "<!-- wp:html -->\n" + html + "\n<!-- /wp:html -->"}, open("payload.json", "w"))
           PY
-          code=$(curl -sS -o resp.json -w "%{http_code}" -X POST \
+          code=$(curl -sS -4 --connect-timeout 20 -m 120 --retry 6 --retry-all-errors --retry-delay 20 -o resp.json -w "%{http_code}" -X POST \
             -u "$WP_USER:$WP_APP_PASSWORD" \
             -H "Content-Type: application/json" \
             -H "User-Agent: 9am-ipo-data-publisher" \

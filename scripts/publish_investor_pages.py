@@ -11,7 +11,7 @@ Pages whose content has not changed are skipped.
 
 Needs: WP_URL, WP_USER, WP_APP_PASSWORD (repository secrets). Exits quietly if they are missing.
 """
-import base64, json, os, sys, urllib.request, urllib.error, urllib.parse
+import base64, json, os, socket, sys, time, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,15 +21,26 @@ AUTH = "Basic " + base64.b64encode(f"{USER}:{PWD}".encode()).decode()
 API = URL.rstrip("/") + "/wp-json/wp/v2/pages"
 
 
+_gai = socket.getaddrinfo
+socket.getaddrinfo = lambda h, p, f=0, *a, **k: _gai(h, p, socket.AF_INET, *a, **k)   # GitHub runners have no IPv6
+
+
 def call(method, url, body=None):
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Authorization": AUTH, "Content-Type": "application/json", "User-Agent": "9am-ipo-data-publisher"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.loads(r.read() or b"null")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"HTTP {e.code} on {method} {url}: {e.read()[:300]!r}") from None
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read() or b"null")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 502, 503, 504) and attempt < 4:
+                time.sleep(20 * (attempt + 1)); continue
+            raise RuntimeError(f"HTTP {e.code} on {method} {url}: {e.read()[:300]!r}") from None
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:   # the host drops some connections
+            if attempt == 4:
+                raise RuntimeError(f"no connection to the site for {method} {url}: {e}") from None
+            time.sleep(20 * (attempt + 1))
 
 
 def find(slug):

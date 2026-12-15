@@ -75,7 +75,7 @@ jobs:
           html = open(f"build/gold-thermometer-{lang}.html", encoding="utf-8").read()
           json.dump({"content": "<!-- wp:html -->\n" + html + "\n<!-- /wp:html -->"}, open("payload.json", "w"))
           PY
-            code=$(curl -sS -o resp.json -w "%{http_code}" -X POST -u "$WP_USER:$WP_APP_PASSWORD" \
+            code=$(curl -sS -4 --connect-timeout 20 -m 120 --retry 6 --retry-all-errors --retry-delay 20 -o resp.json -w "%{http_code}" -X POST -u "$WP_USER:$WP_APP_PASSWORD" \
               -H "Content-Type: application/json" -H "User-Agent: 9am-gold-thermometer" \
               --data @payload.json "${WP_URL%/}/wp-json/wp/v2/pages/$id")
             if [ "$code" = "200" ]; then

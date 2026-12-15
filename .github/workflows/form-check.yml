@@ -1,4 +1,4 @@
-# Read-only look at the contact form. Never submits it. Run by hand.
+# Times the contact form with a blank (rejected) submission and reads its setup. Run by hand.
 name: Form check
 on: {workflow_dispatch: {}}
 permissions: {contents: read}
@@ -9,3 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/form_source.py
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
