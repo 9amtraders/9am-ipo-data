@@ -16,3 +16,5 @@ jobs:
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           SLUGS: ${{ inputs.slugs }}
         run: python3 scripts/site_inspect.py
+      - uses: actions/upload-artifact@v4
+        with: {name: site-backup, path: build/site-backup, retention-days: 90}
