@@ -19,7 +19,7 @@ CONSENSUS = """<meta name="robots" content="noindex, follow">
 <li><a style="color:#ffd27a" href="https://9amtraders.com/dii-radar/">DII Radar: what fund houses and insurers are buying</a></li>
 <li><a style="color:#ffd27a" href="https://9amtraders.com/nse-bulk-and-block-deals-tracker/">Bulk and block deals tracker</a></li>
 </ul></div>"""
-NOINDEX = {"_thinkrank_robots_meta_enabled": 1, "_thinkrank_robots_meta": '["noindex"]'}
+NOINDEX = PLUGIN_DEFAULT = {"_thinkrank_robots_meta_enabled": 0, "_thinkrank_robots_meta": "[]"}   # the tag in the page does the work
 bad = 0
 
 
@@ -60,7 +60,25 @@ def consensus():
 
 
 def moved():
-    call("POST", f"{ROOT}posts/1031", {"meta": NOINDEX}); return "noindex"
+    # ThinkRank ignores the setting sent through the API, so the tag goes in the page itself (Google obeys the stricter tag)
+    raw = get("posts", 1031)["content"]["raw"]
+    tag = '<meta name="robots" content="noindex, follow">'
+    if tag not in raw:
+        if raw.count("<!-- wp:html -->") != 1:
+            raise RuntimeError("page layout changed")
+        raw = raw.replace("<!-- wp:html -->", "<!-- wp:html -->\n" + tag)
+    call("POST", f"{ROOT}posts/1031", {"content": raw, "meta": PLUGIN_DEFAULT}); return "noindex tag added"
+
+
+def elementor_cache():
+    """Same as Elementor > Tools > Clear Files & Data: pages are rebuilt from their saved content on the next visit."""
+    call("DELETE", ROOT.replace("wp/v2/", "elementor/v1/cache")); return "cleared"
+
+
+def plugin_default():
+    for i in (901006, 901009, 901000, 900997):
+        call("POST", f"{ROOT}pages/{i}", {"meta": PLUGIN_DEFAULT})
+    return "reset"
 
 
 def swap(i, pairs):
@@ -85,4 +103,5 @@ step("why the market moved", moved)
 step("ipo analyzer disclaimer", swap(1119, [("[SEBI registration status and number]. ", "")]))
 step("courses page: Scout classes", swap(702, [(">10 classes<", ">12 classes<"), (" 10 classes<", " 12 classes<"),
                                                ("A 10-class live", "A 12-class live"), ("10 live classes", "12 live classes")]))
+step("seo plugin fields", plugin_default); step("elementor cache", elementor_cache)
 sys.exit(bad)
