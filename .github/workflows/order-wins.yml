@@ -13,6 +13,10 @@
 name: Order Wins Tracker
 
 on:
+  # GitHub often starts scheduled jobs many hours late, so also run right after the morning IPO update
+  workflow_run:
+    workflows: ["Publish IPO GMP page"]
+    types: [completed]
   schedule:
     - cron: "30 4-14/2 * * 1-5"   # every 2 hours, 10:00 AM to 8:00 PM IST, Mon-Fri
   push:

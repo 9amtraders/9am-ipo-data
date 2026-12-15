@@ -3,6 +3,10 @@
 name: Bubble Phase Meter
 
 on:
+  # GitHub often starts scheduled jobs many hours late, so also run right after the morning IPO update
+  workflow_run:
+    workflows: ["Publish IPO GMP page"]
+    types: [completed]
   schedule:
     - cron: "30 13 * * 1-5"   # 7:00 PM IST, Mon-Fri (bhavcopy is out by ~6 PM)
   workflow_dispatch: {}        # "Run workflow" button for manual runs

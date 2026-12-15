@@ -1,0 +1,31 @@
+# Keeps the plain-HTML part of the IPO Calendar, gold & silver and DII Radar pages fresh in WordPress.
+# See scripts/update_pages.py. It edits existing pages only.
+name: Update pages
+on:
+  push:
+    branches: [main]
+    paths: [ipos.json, widget/dii-radar-page.html, scripts/update_pages.py]
+  workflow_run:
+    workflows: ["Gold Thermometer"]
+    types: [completed]
+  schedule:
+    - cron: "37 12 * * *"
+  workflow_dispatch:
+    inputs:
+      one_time_fixes: {description: "run scripts/site_fixes_2026_12_15.py", type: boolean, default: false}
+permissions: {contents: read}
+concurrency: {group: update-pages, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WP_URL: ${{ secrets.WP_URL }}
+      WP_USER: ${{ secrets.WP_USER }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: python3 scripts/update_pages.py calendar gold dii
+      - if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' && inputs.one_time_fixes }}
+        run: python3 scripts/site_fixes_2026_12_15.py

@@ -301,6 +301,73 @@ def client_of(text):
     return c[:80]
 
 
+# Not a client: rule-book text, the company's own subsidiary, form labels, "a domestic entity" and the like
+BAD_CLIENT = re.compile(
+    r"(?i)\b(sebi|schedule|part [a-c]\b|para [a-c]\b|master circular|circular no|regulations?|lodr|disclosures?|intimation|annexure|"
+    r"securities and exchange board|stock exchange|subsidiary company|nature of (the )?order|terms and conditions|"
+    r"whether|undersigned|aforesaid|captioned|reference|our earlier|effect from|immediate effect|regard to)\b"
+    r"|^(the |an? |our |one of )?(domestic|reputed|renowned|esteemed|existing|new (order|customer|client)|various|leading|largest|private (?:entity|company|client)|prominent|(?:international|overseas) (?:entity|customer|client|order)|customer|client|entity|gst|value|order|rs\\b|company registered)\b"
+    r"|(not disclosed|cannot disclose|confidential|press release|the company\\b|po date|bank guarantee|clause|penalty|enforcement|secured by|has been|have been|order\\(s\\)$)"
+    r"|(unable to disclose|is engaged in|maintained with)|^(the |from )?(a |the )?(indian |infrastructure )?company\\b|^from an?\\b|^part$"
+    r"|^(operation|supply|execution|design|construction)\b|^\W*\w{0,3}\W*$")
+RX_AWARDER = re.compile(
+    r"(?i)name of (?:the )?(?:entity|entities|client|customer|party|authority)[^:;?]{0,60}?(?:award|plac|issu|giv)[^:;?]{0,60}?[:;?\-–]?\s*"
+    r"(?:\(?s\)?)?(?:/?\s*contract\(?s?\)?)?\s*[:;?\-–]?\s*(?-i:(?:M/s\.?\s*)?([A-Z][\w&.,'()\-/ ]{2,90}?))"
+    r"(?=\s+(?:\(?[b2]\)|[b2][).]|significant|nature of|whether)|[;|]|$)")
+
+
+# A name found by searching the filing must look like an organisation, so products and addresses are not used
+ORG = re.compile(
+    r"(?i)\b(limited|ltd|llp|llc|l\.l\.c|inc|plc|gmbh|pvt|corporation|corp|compan(y|ies)|co\.|group|bank|railways?|authority|"
+    r"department|ministry|directorate|government|navy|army|air force|nigam|board|municipal\w*|university|institute|commission\w*|"
+    r"works|enterprises?|industries|metro|council|police|pwd|agency|society|trust|grse|bhel|ntpc|nhai|ongc|iocl|bpcl|hpcl|gail|sail|"
+    r"nhpc|sjvn|bel|hal|drdo|isro|rvnl|ircon|nbcc)\b")
+
+
+def tidy_client(c):
+    c = re.sub(r"(?i)^(?:m/s\.?|messrs\.?)\s*", "", str(c or "").strip(" ,.-'"))
+    if BAD_CLIENT.search(c):
+        return ""
+    c = re.sub(r"(?i)\s+(?:of value|approx|valued|reft?\b|dated|vide|on \d).*$", "", c).strip(" ,.-'")
+    c = re.sub(r"\s+(?:o ?rde ?r ?\(s ?\)/contract\(s\)|order\(s\)/contract\(s\)|/?contract\(s\)|for execution of .*|of order value.*|\w?\d{4,}nos.*|[a-e2-9])$", "", c, flags=re.I).strip(" ,.-'")
+    c = c.replace("''", "'")
+    if c.count("(") != c.count(")"):
+        c = re.sub(r"\s*\([^()]*$", "", c).replace(")", "") if c.count("(") > c.count(")") else c.replace(")", "")
+    return "" if len(c) < 3 or BAD_CLIENT.search(c) else c[:80]
+
+
+def best_client(cl, *texts, own=""):
+    """The client if it looks like a real name; else the next plausible name in the filing; else blank (never a guess)."""
+    mine = re.sub(r"(?i)\W|limited|ltd|the", "", own)[:12].lower()
+    c = tidy_client(cl)
+    if c:
+        return c
+    for text in texts:
+        text = " ".join(str(text or "").split())
+        m = RX_AWARDER.search(text)
+        c = tidy_client(m.group(1)) if m else ""
+        if c and ORG.search(c) and not (mine and mine in re.sub(r"\W", "", c).lower()):
+            return c
+        # only names straight after "order ... from/by", so addresses and letterheads are not picked up
+        for m in re.finditer(r"(?i)\b(?:orders?|contracts?|award|loa|loi)\b[^.;:]{0,60}?\b(?:from|by)\s+(?=(?-i:(?:M/s\.?\s*)?(?:the )?[A-Z]))", text):
+            c = client_of("from " + text[m.end():m.end() + 160])
+            c = tidy_client(c)
+            if c and len(c.split()) > 1 and ORG.search(c) and not (mine and mine in re.sub(r"\W", "", c).lower()):
+                return c
+    return ""
+
+
+# Orders passed BY a court, tax office or registrar are not business won
+LEGAL = re.compile(r"(?i)\b(cestat|adjudicat\w+ orders?|registrar of companies|civil court|city civil|summary suit|high court|nclt|nclat|"
+                   r"epfo|provident fund (commissioner|office)|assistant commissioner|deputy commissioner|joint commissioner|"
+                   r"section \d+ of the (cgst|gst|igst|income)|cgst act|income[- ]tax act|tax demand|demand order|appellate tribunal)\b")
+
+
+def legal_order(text, value_text=""):
+    return bool(LEGAL.search(text or "")) and not re.search(
+        r"(?i)\b(work orders?|purchase orders?|letters? of (award|intent|acceptance)|loa|loi|bagged|l-?1 bidder)\b", text or "")
+
+
 def client_type(client, text, cur, name=""):
     if name:
         text = re.sub(re.escape(name), " ", text or "", flags=re.I)
@@ -466,6 +533,17 @@ def main():
         if nid not in known:
             added += 1
         known[nid] = o
+
+    # clean up client names (also fixes ones saved by earlier versions) and drop court/tax orders
+    for nid, o in list(known.items()):
+        src = (o.get("m", ""), o.get("h", ""), o.get("pt", ""))
+        if legal_order(" ".join((o.get("h", ""), o.get("m", ""), o.get("pt", "")))):
+            known.pop(nid)
+            continue
+        cl = best_client(o.get("cl", ""), *src, own=o.get("n", ""))
+        if cl != o.get("cl", ""):
+            o["cl"] = cl
+            o["ct"] = client_type(cl, " ".join(src)[:1700], o.get("cur", "INR"), o.get("n", ""))
 
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     orders = [o for o in known.values() if o["d"] >= cutoff]

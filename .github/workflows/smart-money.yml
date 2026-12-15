@@ -17,6 +17,10 @@
 name: Smart Money Tracker
 
 on:
+  # GitHub often starts scheduled jobs many hours late, so also run right after the morning IPO update
+  workflow_run:
+    workflows: ["Publish IPO GMP page"]
+    types: [completed]
   schedule:
     - cron: "15 14 * * 1-5"   # 7:45 PM IST, Mon-Fri (NSE posts bulk/block deals in the evening)
   push:
