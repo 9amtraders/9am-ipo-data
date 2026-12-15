@@ -121,7 +121,7 @@ def xml(x):
 bad = 0
 with ThreadPoolExecutor(5) as ex:
     for x, t in ex.map(xml, todo):
-        if not t: bad += 1; continue
+        if not t: bad += 1; print("  unreadable", x["symbol"], x["broadcastDateTime"], x["xmlFileName"][-70:]) if bad < 6 else None; continue
         apps.add(x["appId"] + x["xmlFileName"][-12:]); by = defaultdict(dict)
         for tag, ctx, val in re.findall(r"<in-bse-co:(\w+) contextRef=\"(Disclosure\d+)\"[^>]*>([^<]*)<", t): by[ctx][tag] = val.strip()
         for v in by.values():
@@ -249,7 +249,7 @@ ww = lambda c: {w for w in H.words(c) if w not in ORGW}
 def owner(s, n, c):
     """True if this client is the company's own promoter (or a family member or group firm), so it is not counted as an outside investor."""
     c = H.clean(c); w = ww(c)
-    return c in OWN[s] or bool(w & {z for z in ww(n) if len(z) >= 5}) or any(len(w & ww(o)) >= (1 if len(ww(o)) == 1 or len(w) == 1 else 2) for o in OWN[s]) or bool(re.search(r"\bBCP TOPCO\b", c))
+    return c in OWN[s] or bool(w & {z for z in ww(n) if len(z) >= 5}) or any(len(w & ww(o)) >= (1 if len(ww(o)) == 1 or len(w) == 1 else 2) for o in OWN[s]) or bool(re.search(r"\bBCP\b.*\bTOPCO\b", c))
 ND = [(x["d"], x["s"], x.get("n") or x["s"], k, x["c"], x["b"], x["q"] * x["p"] / CR, x["p"]) for x in dj["deals"] for k in [side(x["c"])] if k and (k == "DII" or not owner(x["s"], x.get("n") or "", x["c"]))]
 bt = defaultdict(lambda: {"FII": 0.0, "DII": 0.0, "n": "", "d": "", "f": defaultdict(float), "pv": 0.0, "v": 0.0})
 for d, s, n, k, c, b, v, p in ND:
@@ -308,6 +308,11 @@ for r in json.loads((SM / "hni/radar.json").read_text())["recent"]:
     if r["d"] >= wc and not r.get("tx") and not r.get("i") and "nrsgvcc" not in r["nm"].lower() and not owner(r["s"], r["n"], r["nm"]): hit(r["s"], r["n"], "HNI", r["v"] if r["b"] else -r["v"], r["nm"])
 for r in PL:
     if r[0] >= wc and r[1] in now and "PRESIDENT OF INDIA" not in r[3].upper(): hit(r[1], r[2], "Promoter", (1 if r[4] else -1) * fixv(r[1], r[0][:7], r[5], r[6]), H.nice(r[3]))
+# owners' bulk/block deals whose insider filing is missing or unreadable
+filed = {(r[1], r[4]) for r in PL if r[0] >= wc}
+for x in dj["deals"]:
+    if x["d"] >= wc and (x["s"], int(x["b"])) not in filed and side(x["c"]) != "DII" and owner(x["s"], x.get("n") or "", x["c"]):
+        hit(x["s"], x.get("n") or x["s"], "Promoter", (1 if x["b"] else -1) * x["q"] * x["p"] / CR, H.nice(H.clean(x["c"]))); print("owner deal without a filing", x["d"], x["s"], x["c"], x["b"])
 gset = {}
 for r in gv:
     if r["d"] >= wc: gset[r["s"]] = (r["n"], 1 if r["b"] else -1, f"stake {'up' if r['b'] else 'down'} to {r['post']}%")
