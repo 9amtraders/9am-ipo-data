@@ -1,0 +1,17 @@
+# Read-only response times. Run by hand.
+name: Speed check
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          curl -s -m 10 https://api.ipify.org | sed 's/^/SPEED runner /'; echo
+          getent ahosts 9amtraders.com | awk '{print "SPEED ip",$1}' | sort -u
+          for u in robots.txt "" contact-9am-traders-academy/ "contact-9am-traders-academy/?chk=$RANDOM" wp-json/ about/ contact-9am-traders-academy/; do
+            curl -s -o /tmp/o -D /tmp/h -m 45 -A "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1" -w "SPEED /$u code=%{http_code} connect=%{time_connect} firstbyte=%{time_starttransfer} total=%{time_total} size=%{size_download}\n" "https://9amtraders.com/$u" || true
+            grep -iE '^(x-litespeed-cache|server|retry-after|cf-cache|x-hcdn|age|platform)' /tmp/h | tr -d '\r' | sed 's/^/SPEED    /'; sleep 6
+          done
+          curl -s -o /dev/null -m 20 -w "SPEED control example.com total=%{time_total}\n" https://example.com
