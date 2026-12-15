@@ -2,10 +2,10 @@
 """Times the contact form with a BLANK submission, which Contact Form 7 rejects before any email or lead. Also lists the form's email setup."""
 import json, re, subprocess, time, os
 F = "https://9amtraders.com/wp-json/contact-form-7/v1/contact-forms/894/feedback"
-for i in range(3):
+for i in range(4):
     a = ["curl", "-4", "-s", "-m", "60", "-A", "Mozilla/5.0 (iPhone) 9am-site-check", "-w", "\nFORMT code=%{http_code} connect=%{time_connect} total=%{time_total}"]
     for k, v in {"_wpcf7": "894", "_wpcf7_version": "6.2.6", "_wpcf7_locale": "en_US", "_wpcf7_unit_tag": "wpcf7-f894-p332-o1", "_wpcf7_container_post": "332", "your-name": "", "your-email": "", "your-phone": "", "your-city": "", "your-course": ""}.items(): a += ["-F", f"{k}={v}"]
-    print("FORMT", re.sub(r"\s+", " ", subprocess.run(a + [F], capture_output=True, text=True).stdout)[:500]); time.sleep(5)
+    print("FORMT", re.sub(r"\s+", " ", subprocess.run(a + [F], capture_output=True, text=True).stdout)[-110:]); time.sleep(5)
 from publish_investor_pages import API, call
 R = API.split("/wp/v2/")[0]
 try:
