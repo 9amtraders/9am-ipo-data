@@ -8,5 +8,4 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q playwright && playwright install --with-deps chromium >/dev/null
-      - run: python3 scripts/form_check.py
+      - run: python3 scripts/form_source.py
