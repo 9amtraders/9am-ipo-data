@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """Sends ONE clearly labelled test enquiry through the live contact form (asked for by the owner)."""
-import re, time
+import base64, json, os, re, sys, time, urllib.request
 from playwright.sync_api import sync_playwright
 U = "https://9amtraders.com/contact-9am-traders-academy/"
+import subprocess
+o = subprocess.run(["curl", "-4", "-s", "-m", "30", "--retry", "3", "--retry-all-errors", "-u", os.environ["WP_USER"] + ":" + os.environ["WP_APP_PASSWORD"], os.environ["WP_URL"].rstrip("/") + "/wp-json/wp/v2/plugins/9am-app/9am-app"], capture_output=True, text=True).stdout
+try: v = json.loads(o); print("CAP app version", v.get("version"), v.get("status"))
+except Exception: sys.exit("CAP version unreadable " + o[:200])
+if v.get("version") != "4.6.1" or v.get("status") != "active": sys.exit("CAP not installed, nothing sent")
 with sync_playwright() as pw:
     b = pw.chromium.launch(args=["--disable-ipv6"]); d = {k: v for k, v in pw.devices["iPhone 13"].items() if k != "default_browser_type"}
     p = b.new_context(**d).new_page()
@@ -18,10 +23,10 @@ with sync_playwright() as pw:
         except Exception as e: print("CAP retry", str(e)[:80]); p.wait_for_timeout(6000)
     p.wait_for_timeout(4000); f = p.locator("form.wpcf7-form").first
     print("CAP codes", f.locator("[name=your-code] option").all_text_contents()[:40])
-    f.locator("[name=your-name]").fill("Claude Test"); f.locator("[name=your-email]").fill("info@9amtraders.com")
+    f.locator("[name=your-name]").fill("Claude Test Two"); f.locator("[name=your-email]").fill("info@9amtraders.com")
     c = f.locator("[name=your-code]"); o = [x for x in c.locator("option").evaluate_all("a=>a.map(e=>e.value)") if "+44" in x]
-    if o: c.select_option(o[0]); ph = "7700900123"
-    else: ph = "+447700900123"
+    if o: c.select_option(o[0]); ph = "7700900456"
+    else: ph = "+447700900456"
     f.locator("[name=your-phone]").fill(ph); f.locator("[name=your-city]").fill("Delhi")
     f.locator("[name=your-course]").select_option(index=1)
     f.locator("[name=your-mode]").first.evaluate("e=>e.click()")
