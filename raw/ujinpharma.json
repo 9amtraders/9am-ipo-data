@@ -1,0 +1,253 @@
+{
+ "name": "Ujin Pharma",
+ "board": "Mainboard",
+ "sector": "Chemical distribution",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-17",
+ "close": "2026-12-21",
+ "listing": "2026-12-24",
+ "priceBand": "₹145 – ₹153",
+ "issueSizeCr": 293.02,
+ "freshCr": 181.6,
+ "ofsCr": 111.42,
+ "lotSize": 90,
+ "researchedOn": "2026-12-15",
+ "summary": "Ujin Pharma is a Mumbai-based importer and distributor of solvents, specialty chemicals, acids, monomers, pharma raw materials and nutraceuticals, with warehouses at Bhiwandi and Kandla and a chemical-processing subsidiary, Shiv Shakti Oxalate; the business began as a partnership in 2005. Revenue grew from ₹1,491 cr in FY24 to ₹2,194 cr in FY26 and profit more than tripled in FY26 to ₹45.2 cr, but the net margin is thin at about 2% and operating cash flow was negative ₹25.2 cr in FY26 as inventory built up. Borrowings nearly doubled over FY24–FY26 to ₹289 cr, contingent liabilities (mostly letters of credit) of ₹210 cr exceed net worth, and about 38% of the ₹293 cr issue is an offer for sale by promoters whose average cost is ₹0.77 a share. At the upper band the post-issue P/E is about 25.9x, below the median of the listed peers named in the RHP.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹1,490.9 cr (FY24) to ₹2,194.3 cr (FY26), a CAGR of about 21.3%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹1,491 cr, ₹1,629 cr, ₹2,194 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.63 in FY26 and about 1.46–1.58 at June 2026 (borrowings ₹299.4 cr vs net worth ₹204.6 cr).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose 96% (₹147.2 cr to ₹288.8 cr) while revenue rose 47% over FY24–FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹108.6 cr, ₹132.3 cr, ₹177.5 cr (FY24–FY26), and ₹204.6 cr at June 2026.",
+   "source": "https://www.ipoji.com/ipo/ujin-pharma-ipo"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹25.15 cr in FY26 against a ₹45.16 cr profit, as inventory rose ₹153 cr.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/ujin-pharma-fy26-cash-outflow-rhp-cmxkfmh4o0009lvnu271fk546"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 216% in FY26, from ₹14.29 cr to ₹45.16 cr.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin went from 1.07% (FY24) to 0.87% (FY25) and 2.04% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 29.16% in FY26, up from 11.87% in FY25.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 19.05% in FY26.",
+   "source": "https://www.ipoji.com/ipo/ujin-pharma-ipo"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 25.9x (₹1,172 cr market cap vs ₹45.2 cr FY26 profit) vs a peer median of 37.3x (Shiv Texchem 2.4x, Balaji Amines 35.3x, Deepak Nitrite 39.4x, Alkyl Amines 45.9x).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "va2": {
+   "status": "caution",
+   "finding": "Post-issue price to book of about 3.03x (₹1,172 cr vs ₹386 cr June 2026 net worth plus fresh issue) vs a peer median of 3.02x.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "flag",
+   "finding": "Bloomfield AIF's ₹30 cr of CCPS were converted into 97,05,883 shares on 19 Oct 2026, about ₹30.9 a share, 80% below the upper band.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 61.24% after the issue, down from 83.72%.",
+   "source": "https://trendlyne.com/ipo/detail/2489/ujin-pharma-ltd/"
+  },
+  "pg2": {
+   "status": "pass",
+   "finding": "The RHP reports no promoter shares pledged or encumbered.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pg3": {
+   "status": "pass",
+   "finding": "FY26 related-party purchases and sales were each under ₹2 cr, well below 1% of ₹2,194 cr revenue.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Promoters face 2 pending civil proceedings and 1 direct-tax case (₹30,165), plus eviction proceedings involving Jinesh Sheth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The offer for sale of 72.82 lakh shares (₹111.4 cr) is about 38% of the ₹293 cr issue.",
+   "source": "https://trendlyne.com/ipo/detail/2489/ujin-pharma-ltd/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The ₹293 cr issue is about 25% of the ₹1,172 cr post-issue market cap.",
+   "source": "https://trendlyne.com/ipo/detail/2489/ujin-pharma-ltd/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "The selling promoters' average cost is ₹0.77 a share, so the upper band is about 199x their cost.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹83.4 cr (about 46% of the ₹181.6 cr fresh issue) goes into Altra Agro-Chem and Altra Pharma-Chem to make them subsidiaries.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹32 cr, or about 17.6% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The general corporate purposes amount was not found; it is only capped at 25% of gross proceeds.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "Public sources don't name the lenders whose loans are being repaid.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "Tax proceedings against the company total ₹11.08 cr, about 5.4% of ₹204.6 cr net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "No criminal proceedings against the company; promoters and a director face minor tax and civil matters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "lg3": {
+   "status": "flag",
+   "finding": "Contingent liabilities were ₹210.2 cr at June 2026 (₹198.7 cr letters of credit and buyer's credit), about 103% of net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "Top 10 customers made 30.28% of FY26 product sales, and no customer was above 10%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "rk2": {
+   "status": "pass",
+   "finding": "The largest supplier was 7.85% of FY26 purchases; the top 10 were 41.06%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The business began as the partnership firm Ujin Pharma Chem on 5 May 2005, over 20 years ago.",
+   "source": "https://www.angelone.in/ipo/ujin-pharma-ipo"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 21.3,
+  "pat_margin": 2.04,
+  "roe": 29.16,
+  "roce": 19.05,
+  "de": 1.63,
+  "pe": 25.9,
+  "pb": 3.03
+ },
+ "patGrowth": 216.0,
+ "peers": [
+  {
+   "name": "Shiv Texchem",
+   "metrics": {
+    "roe": 20.93,
+    "pe": 2.41,
+    "pb": 0.67
+   }
+  },
+  {
+   "name": "Deepak Nitrite",
+   "metrics": {
+    "roe": 9.81,
+    "pe": 39.37,
+    "pb": 3.29
+   }
+  },
+  {
+   "name": "Balaji Amines",
+   "metrics": {
+    "roe": 8.76,
+    "pe": 35.32,
+    "pb": 2.74
+   }
+  },
+  {
+   "name": "Alkyl Amines",
+   "metrics": {
+    "roe": 12.26,
+    "pe": 45.93,
+    "pb": 5.39
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-ujin-pharma-ipo-rhp-cmxkf8v240000lvnubxm0ybic",
+   "title": "Ujin Pharma IPO RHP analysis — Multibagg"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/ujin-pharma-fy26-cash-outflow-rhp-cmxkfmh4o0009lvnu271fk546",
+   "title": "Ujin Pharma FY26 cash outflow — Multibagg"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2489/ujin-pharma-ltd/",
+   "title": "Ujin Pharma IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
+   "title": "Ujin Pharma IPO — IPOji"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/ujin-pharma-ipo",
+   "title": "Ujin Pharma IPO details — Angel One"
+  },
+  {
+   "url": "https://www.sujatawde.com/2026/12/ujin-pharma-limiteds-initial-public.html",
+   "title": "Ujin Pharma IPO opens December 17, price band announced"
+  }
+ ]
+}

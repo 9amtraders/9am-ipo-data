@@ -1,0 +1,468 @@
+{
+ "id": "anjalilabtech",
+ "name": "Anjali Labtech",
+ "board": "Mainboard",
+ "sector": "Lab-grown diamonds and MPCVD machines",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-18",
+ "close": "2026-12-22",
+ "listing": "2026-12-28",
+ "band": "Not announced",
+ "issueSizeCr": 1225.0,
+ "freshCr": 925.0,
+ "ofsCr": 300.0,
+ "lotSize": null,
+ "summary": "Anjali Labtech is a Surat-based, vertically integrated lab-grown diamond company that builds MPCVD diamond-growing machines, grows and polishes diamonds and makes lab-grown diamond jewellery from seven facilities. Revenue rose from ₹223 cr in FY24 to ₹616 cr in FY26 and profit after tax grew 36.9% in FY26 to ₹201 cr, with a return on equity of about 48%, although the profit margin fell from 39.5% in FY24 to 32.2% in FY26. Of the ₹1,225 cr issue, ₹925 cr is fresh money, mostly for new MPCVD machines, and ₹300 cr is an offer for sale by promoter-group members who got their shares at nil cost. The promoters face one criminal and five tax matters, and the company is a co-defendant in a ₹118.6 cr claim in the UAE; valuation can't be judged yet because the price band has not been announced.",
+ "score": 36,
+ "checksScore": 52,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 85,
+   "detail": "Profit after tax grew 36.9% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 30,
+   "detail": "Peer P/E figures not found; scored from the P/E check."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 52,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 12,
+  "caution": 5,
+  "flag": 4,
+  "na": 12
+ },
+ "totalChecks": 33,
+ "confidence": "low",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 83,
+   "detail": "5 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 80,
+   "detail": "4 of 5 checks passed · 1 flag"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 22,
+   "detail": "0 of 4 checks passed · 1 flag · 3 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 43,
+   "detail": "1 of 3 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 65,
+   "detail": "2 of 4 checks passed · 2 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 43,
+   "detail": "0 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Risk factors",
+   "score": 45,
+   "detail": "0 of 4 checks passed · 1 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹223.19 cr (FY24) to ₹615.51 cr (FY26), a CAGR of about 66.1%.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹223.2 cr, ₹472.5 cr, ₹615.5 cr (FY24–FY26).",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was 0.27 in FY26 (borrowings ₹137.8 cr vs net worth ₹519.0 cr).",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings rose about 627% (₹18.95 cr to ₹137.83 cr) while revenue rose about 176% over FY24–FY26.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹172.3 cr, ₹318.6 cr, ₹519.0 cr (FY24–FY26).",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Operating cash flow was ₹306.95 cr in FY26, above the ₹200.92 cr profit.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax grew 36.9% in FY26, from ₹146.79 cr to ₹200.92 cr.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "flag",
+   "finding": "PAT margin fell from 39.52% (FY24) to 30.68% (FY25) and 32.18% (FY26), down about 7.3 percentage points.",
+   "source": "https://www.angelone.in/ipo/anjali-labtech-ipo"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on equity was 47.99% in FY26.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 46.23% in FY26, down from 58.04% in FY25 and 80.93% in FY24.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin of 32.18% vs 16.70% for Goldiam International, the only listed peer named.",
+   "source": "https://www.angelone.in/ipo/anjali-labtech-ipo"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band is not announced, so the post-issue P/E can't be worked out; peer Goldiam International trades at 21.18x.",
+   "source": ""
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band is not announced, so the post-issue price to book can't be worked out.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The price band is not announced, so the post-issue market cap to sales can't be worked out.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The weighted average acquisition price for the last year is shown as Nil; details of any issues or transfers were not found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Promoters and the promoter group hold 99.53% before the issue; the post-issue holding is not yet stated.",
+   "source": ""
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "One criminal and five tax matters involving ₹9.5 cr are pending against the promoters, and the tax department ran a search under Section 132.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The ₹300 cr offer for sale is 24.5% of the ₹1,225 cr issue.",
+   "source": "https://www.angelone.in/ipo/anjali-labtech-ipo"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The price band is not announced, so the post-issue market cap is not known.",
+   "source": ""
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "All three selling shareholders from the promoter group acquired their shares at nil cost.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹524.56 cr, or 56.7% of the ₹925 cr fresh issue, funds new MPCVD diamond-growing machines.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹75 cr, or 8.1% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "General corporate purposes are not yet quantified; they are capped at 25% and, with issue costs, can be at most ₹250 cr of the fresh issue.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "Public sources don't say whose loans are being repaid.",
+   "source": ""
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "The company is a co-defendant in a ₹118.6 cr claim in the UAE, about 23% of its ₹519 cr net worth.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "There are no criminal cases against the company, but one criminal case against the promoters and one regulatory matter against a subsidiary are pending.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "The top 10 customers made up 59.37% of FY26 revenue.",
+   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Reliance on a small group of suppliers with no long-term contracts is a stated risk, but no purchase shares were found.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Incorporated on 15 May 2021, so about 5.6 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2648/anjali-labtech-ltd/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "Audit opinions are unqualified, but the auditors made CARO observations for FY24–FY26, which are listed as a risk.",
+   "source": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+  }
+ ],
+ "peers": [
+  "Goldiam International"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   66.07,
+   [
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   32.18,
+   [
+    16.7
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   47.99,
+   [
+    18.4
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   46.23,
+   [
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.27,
+   [
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   null,
+   [
+    21.18
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   null,
+   [
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://chanakyanipothi.com/anjali-labtech-ipo-review/",
+   "title": "Anjali Labtech IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf",
+   "title": "Anjali Labtech draft abridged prospectus — SEBI"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/anjali-labtech-ipo",
+   "title": "Anjali Labtech IPO details and peers — Angel One"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2648/anjali-labtech-ltd/",
+   "title": "Anjali Labtech IPO — Trendlyne"
+  },
+  {
+   "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
+   "title": "Anjali Labtech IPO dates and details — IPO Watch"
+  },
+  {
+   "url": "https://www.ipoguru.in/news/anjali-labtech-ipo-opens-18-december-1225-crore",
+   "title": "Anjali Labtech IPO opens 18 December — IPO Guru"
+  },
+  {
+   "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/",
+   "title": "Upcoming IPOs this week, price band not yet announced — Upstox"
+  },
+  {
+   "url": "https://www.ipomarket.in/news/anjali-labtech-ipo-2026-udrhp-date-price-financials-review",
+   "title": "Anjali Labtech IPO UDRHP review — IPO Market"
+  },
+  {
+   "url": "https://univest.in/blogs/anjali-labtech-initial-public-offering-review",
+   "title": "Anjali Labtech IPO review — Univest"
+  }
+ ],
+ "generatedAt": "2026-12-15T08:00:00+05:30"
+}

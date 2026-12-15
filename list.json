@@ -1,151 +1,6 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "ipos": [
-  {
-   "name": "Airpro Technology India",
-   "aka": [
-    "Airpro Technology",
-    "Airpro",
-    "Air Pro Technology",
-    "Airpro Tech",
-    "Airpro Technology IPO"
-   ],
-   "board": "SME",
-   "open": "2026-11-27",
-   "close": "2026-12-01",
-   "listing": "2026-12-04",
-   "band": "₹99",
-   "registrar": "mufg",
-   "allotment": "2026-12-02",
-   "sub": {
-    "qib": null,
-    "nii": 1.19,
-    "retail": 2.42,
-    "total": 1.8,
-    "asOf": "2026-12-01 17:04",
-    "final": true,
-    "retailShares": 1708800,
-    "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/airpro-technology-india-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Matangi Rubber",
-   "aka": [
-    "Matangi Rubbers",
-    "Matangee Rubber",
-    "Matangi Rubber IPO",
-    "Matangi"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-01",
-   "close": "2026-12-03",
-   "listing": "2026-12-08",
-   "band": "₹163 – ₹172",
-   "registrar": "bigshare",
-   "allotment": "2026-12-04",
-   "sub": {
-    "qib": 166.19,
-    "nii": 527.15,
-    "retail": 115.63,
-    "total": 218.26,
-    "asOf": "2026-12-03 17:54",
-    "final": true,
-    "retailShares": 2546943,
-    "minAppShares": 87,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/"
-   }
-  },
-  {
-   "name": "A J Packaging",
-   "aka": [
-    "AJ Packaging",
-    "A.J. Packaging",
-    "A J Packagings",
-    "AJ Packing",
-    "A J Packaging IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-01",
-   "close": "2026-12-03",
-   "listing": "2026-12-08",
-   "band": "₹175 – ₹180",
-   "registrar": "mufg",
-   "allotment": "2026-12-04",
-   "sub": {
-    "qib": 21.15,
-    "nii": 40.25,
-    "retail": 27.72,
-    "total": 28.56,
-    "asOf": "2026-12-03 17:55",
-    "final": true,
-    "retailShares": 1011200,
-    "minAppShares": 1600,
-    "retailApps": 17521,
-    "source": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
-   }
-  },
-  {
-   "name": "Monomark Engineering (India)",
-   "aka": [
-    "Monomark Engineering",
-    "Monomark Engg",
-    "Mono Mark Engineering",
-    "Monomark India",
-    "Monomark"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "listing": "2026-12-09",
-   "band": "₹60 – ₹65",
-   "registrar": "bigshare",
-   "allotment": "2026-12-07",
-   "sub": {
-    "qib": 133.27,
-    "nii": 270.71,
-    "retail": 87.35,
-    "total": 139.82,
-    "asOf": "2026-12-04 19:54",
-    "final": true,
-    "retailShares": 9454500,
-    "minAppShares": 225,
-    "retailApps": null,
-    "source": "https://www.ipoplatform.com/ipo/subscription/monomark-engineering-india-ipo/4649"
-   }
-  },
-  {
-   "name": "Swara Baby Products",
-   "aka": [
-    "Swara Baby",
-    "Swara Baby Products IPO",
-    "Swara Hygiene",
-    "FirstCry Swara",
-    "Swara Babies",
-    "Swara Baby Product"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "listing": "2026-12-09",
-   "band": "₹105 – ₹111",
-   "registrar": "mufg",
-   "allotment": "2026-12-07",
-   "sub": {
-    "qib": 1.69,
-    "nii": 0.33,
-    "retail": 0.3,
-    "total": 0.7,
-    "asOf": "2026-12-04 17:54",
-    "final": true,
-    "retailShares": 25185811,
-    "minAppShares": 135,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/swara-baby-products-ipo/3186/"
-   }
-  },
   {
    "name": "Vishwas Refoils & Consumer",
    "aka": [
@@ -646,15 +501,15 @@
    "allotment": "2026-12-15",
    "sub": {
     "qib": 148.87,
-    "nii": 70.75,
-    "retail": 16.83,
-    "total": 66.11,
-    "asOf": "2026-12-14 16:54",
-    "final": false,
+    "nii": 70.77,
+    "retail": 16.92,
+    "total": 66.16,
+    "asOf": "2026-12-14 17:00",
+    "final": true,
     "retailShares": 8020140,
     "minAppShares": 35,
-    "retailApps": 3413418,
-    "source": "https://www.chittorgarh.com/ipo_subscription/lalbaba-engineering-ipo/2660/"
+    "retailApps": 3425183,
+    "source": "https://www.ipoji.com/ipo-subscription/lalbaba-engineering-ipo"
    }
   },
   {
@@ -730,13 +585,13 @@
    "registrar": "mufg",
    "allotment": "2026-12-16",
    "sub": {
-    "qib": null,
+    "qib": 1.06,
     "nii": 35.37,
     "retail": 28.79,
-    "total": null,
+    "total": 15.41,
     "asOf": "2026-12-14 16:12",
     "final": false,
-    "retailShares": 10435124,
+    "retailShares": 10435892,
     "minAppShares": 118,
     "retailApps": 1966462,
     "source": "https://www.ipoguru.in/ipo-subscription/atomberg-technologies-ipo"

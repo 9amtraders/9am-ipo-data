@@ -13,14 +13,14 @@
  "ofsCr": 904.57,
  "lotSize": 118,
  "summary": "Atomberg Technologies, founded in 2012, sells energy-efficient BLDC ceiling fans and other home and kitchen appliances, with home appliances making up about 82% of revenue in the six months to September 2026. Revenue from operations grew from ₹797 cr in FY24 to ₹1,294 cr in FY26, but the company lost money every full year (₹148.9 cr loss in FY26), and its small H1 FY27 profit of ₹15.9 cr came from ₹93 cr of one-off exceptional income. The issue is a ₹425 cr fresh issue plus an offer for sale of 7.12 crore shares by investors; promoters hold only 27.55% before the issue, part of it pledged, and the RHP reports about ₹394 cr of unprovided indirect-tax claims, more than the company's net worth. The RHP names no listed peers, and P/E cannot be computed because the company is loss-making.",
- "score": 7,
+ "score": 0,
  "checksScore": 36,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 75,
-   "detail": "Subscribed 28.79x retail, 35.37x NII (bidding still open)."
+   "score": 58,
+   "detail": "Subscribed 28.79x retail, 1.06x QIB, 35.37x NII, 15.41x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
