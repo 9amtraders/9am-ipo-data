@@ -1,15 +1,42 @@
 #!/usr/bin/env python3
-"""Reads the WhatsApp enquiry popup's code and asks its server address for a pass only (no name or phone is sent, so no lead is made)."""
-import json, re, subprocess, time
-UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1"
-def curl(*a): return subprocess.run(["curl", "-4", "-sL", "-m", "40", "--retry", "3", "--retry-all-errors", "--compressed", "-A", UA, *a], capture_output=True, text=True).stdout
-h = curl("https://9amtraders.com/contact-9am-traders-academy/"); H2 = curl(f"https://9amtraders.com/contact-9am-traders-academy/?chk={int(time.time())}")
-for name, x in (("cached", h), ("fresh", H2)):
-    for m in re.finditer(r"<script(?![^>]*src=)([^>]*)>(.*?)</script>", x, re.S):
-        s = m[2]
-        if "Continue to WhatsApp" in s or "joinin" in s:
-            print("POP", name, "attrs", m[1][:150], "len", len(s))
-            if name == "cached": print("POP code", re.sub(r"\s+", " ", re.sub(r"data:image[^\"']+", "DATA", s))[:6500])
-            urls = set(re.findall(r"https?:(?:\\?/){2}9amtraders\.com[^\"'\s]*", s)) ; print("POP urls", list(urls)[:10])
-            for u in {u.replace("\\/", "/") for u in urls if "wp-json" in u or "admin-ajax" in u or "rest_route" in u}:
-                for ev in ("pass",): print("POP reply", u, ev, curl("-i", "-X", "POST", "-H", "Content-Type: application/json", "-H", "Origin: https://9amtraders.com", "-H", "Referer: https://9amtraders.com/contact-9am-traders-academy/", "-d", json.dumps({"ev": ev}), u).replace("\r", "")[:1500].replace("\n", " ; "))
+"""Fills the live contact form in a real browser but stops the enquiry before it leaves, so no lead or email is made. Shows what would be sent."""
+import re
+from playwright.sync_api import sync_playwright
+U = "https://9amtraders.com/contact-9am-traders-academy/"
+with sync_playwright() as pw:
+    b = pw.chromium.launch(args=["--disable-ipv6"])
+    for dev in ("iPhone 13", "Desktop Chrome"):
+        d = {k: v for k, v in pw.devices[dev].items() if k != "default_browser_type"}
+        c = b.new_context(**d); p = c.new_page(); n = {"pass": 0}
+        p.on("pageerror", lambda x: print("CAP pageerror", str(x)[:200]))
+        p.on("console", lambda m: print("CAP console", m.text[:200]) if m.type == "error" else None)
+        def wa(r):
+            q = r.request.post_data or ""
+            print("CAP to-app", q[:700])
+            if re.search(r"(^|&)(name|phone)=", q): r.fulfill(json={"ok": True})
+            else: r.continue_()
+        def cf(r):
+            if r.request.method == "POST":
+                print("CAP cf7", r.request.url[:140], "BLOCKED"); r.fulfill(json={"contact_form_id": 894, "status": "mail_sent", "message": "x", "invalid_fields": [], "into": "#wpcf7-f894-p332-o1"})
+            else: r.continue_()
+        p.route(re.compile("n9a/v1/wa"), wa); p.route(re.compile("contact-form-7/v1|wp-json.*feedback"), cf)
+        c.route(re.compile(r"wa\.me|whatsapp\.com"), lambda r: r.fulfill(body="WA"))
+        p.route(re.compile(r"contact-9am-traders-academy"), lambda r: (print("CAP page POST BLOCKED"), r.abort()) if r.request.method == "POST" else r.continue_())
+        for i in range(4):
+            try: p.goto(U, wait_until="domcontentloaded", timeout=60000); break
+            except Exception as e: print("CAP retry", str(e)[:80]); p.wait_for_timeout(8000)
+        p.wait_for_timeout(4000)
+        if dev == "iPhone 13":
+            s = p.evaluate("[...document.scripts].map(x=>x.textContent).filter(x=>x.includes('Continue to WhatsApp'))[0]||''")
+            print("CAP code", re.sub(r"\s+", " ", s[6800:]))
+        print("CAP forms", p.evaluate("[...document.forms].map(f=>f.className+'|'+[...f.elements].map(e=>e.tagName+':'+e.type+':'+e.name+':vis'+!!e.offsetParent+':'+((e.labels&&e.labels[0]||{}).textContent||'').trim().slice(0,40)).join(', '))"))
+        f = p.locator("form.wpcf7-form").first; f.scroll_into_view_if_needed()
+        f.locator("[name=your-name]").fill("Ravi Sharma"); f.locator("[name=your-email]").fill("ravi@example.com")
+        f.locator("[name=your-phone]").fill("9812345670"); f.locator("[name=your-city]").fill("Delhi")
+        for nm in ("your-mode", "your-course"):
+            e = f.locator(f"[name^={nm}]")
+            if e.first.evaluate("e=>e.tagName") == "SELECT": e.first.select_option(index=1)
+            else: e.first.evaluate("e=>(e.labels&&e.labels[0]||e).click()")
+        p.wait_for_timeout(5000); print("CAP submitting", dev)
+        f.locator("[type=submit]").first.click(); p.wait_for_timeout(9000)
+        print("CAP end", p.url, "|", (p.locator(".wpcf7-response-output").first.text_content() or "")[:120]); c.close()
