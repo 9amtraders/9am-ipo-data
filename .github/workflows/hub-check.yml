@@ -1,6 +1,8 @@
 # Read-only check of every tool on /free-stock-market-tools/. Run by hand.
 name: Tools page check
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs: {only: {description: "comma-separated slugs (blank = all)", required: false, default: ""}}
 permissions: {contents: read}
 jobs:
   check:
@@ -10,3 +12,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q playwright && playwright install --with-deps chromium >/dev/null
       - run: python3 scripts/hub_check.py
+        env: {ONLY: "${{ inputs.only }}"}

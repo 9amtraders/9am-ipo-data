@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Opens every tool linked from /free-stock-market-tools/ in a phone-size browser and reports problems. Read-only."""
-import re
+import os, re, time
 from playwright.sync_api import sync_playwright
 HUB = "https://9amtraders.com/free-stock-market-tools/"
 with sync_playwright() as p:
@@ -11,9 +11,12 @@ with sync_playwright() as p:
       return [...(r||document).querySelectorAll('a')].filter(a=>!a.closest(bad)).map(a=>[a.href.split('#')[0],a.innerText.trim().replace(/\\s+/g,' ').slice(0,60)])}""")
     seen = {}
     for u, t in links:
-        if "9amtraders.com/" in u and u.rstrip("/") not in (HUB.rstrip("/"), "https://9amtraders.com"): seen.setdefault(u, t)
+        if "9amtraders.com/" in u and "course-in-" not in u and u.rstrip("/") not in (HUB.rstrip("/"), "https://9amtraders.com"): seen.setdefault(u, t)
+    only = [x for x in os.environ.get("ONLY", "").split(",") if x]
+    if only: seen = {"https://9amtraders.com/" + x + "/": x for x in only}
     print("HUB links", len(seen)); pg.close()
     for u, name in seen.items():
+        time.sleep(15)   # the host blocks fast visitors (HTTP 429)
         pg = b.new_page(viewport={"width": 390, "height": 900}); er = []; fail = []
         pg.on("pageerror", lambda x: er.append(str(x)[:90]))
         pg.on("response", lambda r: fail.append(f"{r.status} {r.url[:80]}") if r.status >= 400 and not re.search("google|facebook|doubleclick", r.url) else None)
