@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "policies": [
   {
    "id": "raw-sugar-dutyfree-2026",
@@ -53,6 +53,24 @@
    "source_name": "Angel One — BIS certification mandatory for 120 appliance categories",
    "source_url": "https://www.angelone.in/news/economy/government-makes-bis-certification-mandatory-for-120-household-and-commercial-electrical-appliances-categories",
    "added": "2026-12-11",
+   "verified": true
+  },
+  {
+   "id": "qco-aluminium-17-2026",
+   "date": "2026-12-03",
+   "effective": "2026-12-03",
+   "title": "BIS mark made compulsory for 17 aluminium product categories",
+   "what": "A revised Aluminium Quality Control Order (S.O. 6559(E), 3 Dec 2026) requires BIS certification for 17 aluminium products, from pharma foil and corrugated sheets to EC-grade rod and forgings. Seven take effect immediately; bars, rods, sheets, plates and utensils follow from 1 Mar 2027 and wire/forgings from 1 Dec 2027, making uncertified imports harder to sell in India.",
+   "authority": "DPIIT (Commerce Ministry); enforced by BIS",
+   "category": "Quality Control Order",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Aluminium, Metals",
+   "stocks": "Hindalco, NALCO, Vedanta",
+   "also_watch": "",
+   "source_name": "AL Circle — BIS certification mandatory for 17 aluminium product categories",
+   "source_url": "https://www.alcircle.com/news/india-makes-bis-certification-mandatory-for-17-categories-of-aluminium-products-as-imports-rise-21-122228",
+   "added": "2026-12-15",
    "verified": true
   },
   {
