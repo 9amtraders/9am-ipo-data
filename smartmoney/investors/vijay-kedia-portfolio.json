@@ -72,6 +72,17 @@
  "pl": [
   {
    "type": "paper",
+   "stock": "Bajaj Healthcare Limited",
+   "sym": "BAJAJHCARE",
+   "qty": 800000,
+   "buy": 393.86,
+   "date": "15 Dec 2026",
+   "now": 414.05,
+   "now_date": "15 Dec 2026, NSE close",
+   "auto": true
+  },
+  {
+   "type": "paper",
    "stock": "Zaggle Prepaid",
    "qty": 2000000,
    "buy": 164.72,
@@ -354,6 +365,46 @@
   "ANKIT VIJAY KEDIA"
  ],
  "auto_deals": [
+  {
+   "d": "2026-12-15",
+   "s": "BAJAJHCARE",
+   "n": "Bajaj Healthcare Limited",
+   "c": "VIJAY KISHANLAL KEDIA",
+   "b": 1,
+   "q": 800000,
+   "p": 393.86,
+   "t": "BULK"
+  },
+  {
+   "d": "2026-12-15",
+   "s": "TAC",
+   "n": "TAC Infosec Limited",
+   "c": "ANKIT VIJAY KEDIA",
+   "b": 0,
+   "q": 490000,
+   "p": 316.03,
+   "t": "BULK"
+  },
+  {
+   "d": "2026-12-15",
+   "s": "BAJAJHCARE",
+   "n": "Bajaj Healthcare Limited",
+   "c": "KEDIA SECURITIES PRIVATE LIMITED",
+   "b": 1,
+   "q": 179318,
+   "p": 390.24,
+   "t": "BULK"
+  },
+  {
+   "d": "2026-12-15",
+   "s": "TAC",
+   "n": "TAC Infosec Limited",
+   "c": "VIJAY KISHANLAL KEDIA",
+   "b": 0,
+   "q": 167000,
+   "p": 329.5,
+   "t": "BULK"
+  },
   {
    "d": "2026-12-14",
    "s": "TAC",
