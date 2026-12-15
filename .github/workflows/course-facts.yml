@@ -1,0 +1,14 @@
+# One-time correction of course facts. Run by hand.
+name: Course facts fix
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/course_facts_fix.py
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
