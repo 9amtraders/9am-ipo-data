@@ -4,7 +4,12 @@ import base64, json, os, re, sys, time, urllib.request
 from playwright.sync_api import sync_playwright
 U = "https://9amtraders.com/contact-9am-traders-academy/"
 import subprocess
-o = subprocess.run(["curl", "-4", "-s", "-m", "30", "--retry", "3", "--retry-all-errors", "-u", os.environ["WP_USER"] + ":" + os.environ["WP_APP_PASSWORD"], os.environ["WP_URL"].rstrip("/") + "/wp-json/wp/v2/plugins/9am-app/9am-app"], capture_output=True, text=True).stdout
+for i in range(6):
+    q = subprocess.run(["curl", "-4", "-sS", "-m", "30", "-w", "\n%{http_code}", "-u", os.environ["WP_USER"] + ":" + os.environ["WP_APP_PASSWORD"], os.environ["WP_URL"].rstrip("/") + "/wp-json/wp/v2/plugins/9am-app/9am-app"], capture_output=True, text=True)
+    o, _, code = q.stdout.rpartition("\n"); print("CAP try", i, code, q.stderr[:150].strip())
+    if code == "200": break
+    time.sleep(15)
+print("CAP home", subprocess.run(["curl", "-4", "-sSL", "-m", "30", "-o", "/dev/null", "-w", "%{http_code}", "https://9amtraders.com/"], capture_output=True, text=True).stdout)
 try: v = json.loads(o); print("CAP app version", v.get("version"), v.get("status"))
 except Exception: sys.exit("CAP version unreadable " + o[:200])
 if v.get("version") != "4.6.1" or v.get("status") != "active": sys.exit("CAP not installed, nothing sent")
