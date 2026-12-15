@@ -25,7 +25,7 @@ with sync_playwright() as p:
             t = pg.inner_text("body"); h1 = [x.strip().replace("\n", " ")[:70] for x in pg.locator("h1").all_inner_texts()]
             flags = re.findall(r"[^\n]*(?:[Ll]oading[^\n]{0,20}…|[Ss]ample data|Demo preview|\bNaN\b|undefined|Design preview|not available|could ?n.t load|[Ff]ailed to|upload)[^\n]*", t)
             dates = re.findall(r"[^\n]{0,30}\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* ?(?:20\d\d|\d\d)?[^\n]{0,15}|[^\n]{0,20}20\d\d-\d\d-\d\d[^\n]{0,10}", t)
-            print("TOOL", u[23:75], "|", r.status, "|", h1, "| err", er[:3], "| http", fail[:3], "| flags", [x.strip()[:110] for x in flags][:4], "| dates", [x.strip() for x in dates][:4])
+            print("TOOL", u[23:75], "|", r.status, "|", h1, "| err", er[:3], "| http", fail[:3], "| flags", [x.strip()[:110] for x in flags][:4], "| dates", [x.strip() for x in dates][:4], "| frames", [re.sub(r"\s+", " ", (f.evaluate("document.body?document.body.innerText:''") or ""))[:60] for f in pg.frames[1:] if "tradingview" in f.url][:4])
         except Exception as e:
             print("TOOL", u[23:75], "FAILED", str(e)[:120])
         pg.close()
