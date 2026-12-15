@@ -9,8 +9,8 @@ Run:  python scripts/radars.py          daily, after hni_radar.py and dii_radar.
       python scripts/radars.py --seed   once: 10 years of filings
 Nothing is estimated: a figure missing from the filings is left out. Educational data only.
 """
-import bisect, csv, gzip, io, json, re, sys, time, zipfile, datetime as dt
-from collections import defaultdict
+import bisect, csv, gzip, html, io, json, re, sys, time, zipfile, datetime as dt
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from statistics import median
@@ -97,19 +97,22 @@ def closes_on(d):
 # ------------------------------------------------ promoter trades
 PL = load("promoter_ledger.json.gz", []); seen = {(r[0], r[1], r[3], r[4], r[5]) for r in PL}; n0 = len(PL)
 def addp(d, s, n, w, buy, q, v, post):
-    w = re.sub(r"\s+", " ", str(w or "")).strip(); k = (d, s, w, int(buy), int(q or 0))
-    if d and s and q and q > 0 and k not in seen and d <= iso(TODAY): seen.add(k); PL.append([d, s, n, w, int(buy), int(q), round((v or 0) / CR, 4), post])
+    w = re.sub(r"\s+", " ", html.unescape(str(w or ""))).strip(); k = (d, s, w, int(buy), int(q or 0)); n = html.unescape(n)
+    if d and d >= "2016-06" and s and q and q > 0 and k not in seen and d <= iso(TODAY): seen.add(k); PL.append([d, s, n, w, int(buy), int(q), round((v or 0) / CR, 4), post])
+MARKET = re.compile(r"(?i)market (purchase|sale)|block|bulk|open market|offer for sale|\bofs\b"); MODES = Counter()
 isprom = lambda c: str(c or "").lower().startswith("promoter")
-if SEED and not any(r[0] < "2026" for r in PL):
+if SEED:
     for a, b in months(FROM, dt.date(2026, 5, 31)):
         for x in nse(f"corporates-pit?index=equities&from_date={f_(a)}&to_date={f_(b)}") or []:
-            if isprom(x["personCategory"]) and x["secType"] == "Equity Shares" and x["acqMode"] in ("Market Purchase", "Market Sale") and x["tdpTransactionType"] in ("Buy", "Sell"):
-                addp(day(x["acqtoDt"]) or day(x["date"]), x["symbol"], x["company"], x["acqName"], x["acqMode"] == "Market Purchase", num(x["secAcq"]), num(x["secVal"]), num(x["afterAcqSharesPer"]))
+            if isprom(x["personCategory"]): MODES[x["acqMode"], x["tdpTransactionType"]] += 1
+            if isprom(x["personCategory"]) and x["secType"] == "Equity Shares" and MARKET.search(x["acqMode"] or "") and x["tdpTransactionType"] in ("Buy", "Sell"):
+                a_ = day(x["acqtoDt"]); f0 = day(x["date"]); a_ = a_ if a_ and f0 and abs((P(a_) - P(f0)).days) < 400 else f0
+                addp(a_, x["symbol"], x["company"], x["acqName"], x["tdpTransactionType"] == "Buy", num(x["secAcq"]), num(x["secVal"]), num(x["afterAcqSharesPer"]))
         time.sleep(.8)
     print("promoter trades from the old feed", len(PL))
 apps = set(st["apps"]); start = dt.date(2026, 4, 15) if SEED else TODAY - dt.timedelta(days=10); todo = []
 for a, b in months(start, TODAY) if SEED else [(start, TODAY)]:
-    todo += [x for x in nse(f"corporates-pit-gg?index=equities&from_date={f_(max(a, start))}&to_date={f_(b)}") or [] if x["appId"] + x["xmlFileName"][-12:] not in apps and "7 (2)" in x["regulation"]]
+    todo += [x for x in nse(f"corporates-pit-gg?index=equities&from_date={f_(max(a, start))}&to_date={f_(b)}") or [] if (SEED or x["appId"] + x["xmlFileName"][-12:] not in apps) and "7 (2)" in x["regulation"]]
 def xml(x):
     for i in range(3):
         try: r = cffi.get(x["xmlFileName"], impersonate="chrome124", timeout=30); assert r.status_code == 200; return x, r.text
@@ -123,11 +126,13 @@ with ThreadPoolExecutor(5) as ex:
         for tag, ctx, val in re.findall(r"<in-bse-co:(\w+) contextRef=\"(Disclosure\d+)\"[^>]*>([^<]*)<", t): by[ctx][tag] = val.strip()
         for v in by.values():
             m = v.get("ModeOfAcquisitionOrDisposal")
-            if isprom(v.get("CategoryOfPerson")) and v.get("TypeOfInstrument", "").startswith("Equity") and m in ("Market Purchase", "Market Sale"):
+            ty = v.get("SecuritiesAcquiredOrDisposedTransactionType")
+            if isprom(v.get("CategoryOfPerson")): MODES["new", m, ty] += 1
+            if isprom(v.get("CategoryOfPerson")) and v.get("TypeOfInstrument", "").startswith("Equity") and MARKET.search(m or "") and ty in ("Buy", "Sell"):
                 po = num(v.get("SecuritiesHeldPostAcquistionOrDisposalPercentageOfShareholding"))
-                addp(v.get("DateOfAllotmentAdviceOrAcquisitionOfSharesOrSaleOfSharesSpecifyToDate"), x["symbol"], x["companyName"], v.get("NameOfThePerson"), m == "Market Purchase",
+                addp(v.get("DateOfAllotmentAdviceOrAcquisitionOfSharesOrSaleOfSharesSpecifyToDate"), x["symbol"], x["companyName"], v.get("NameOfThePerson"), ty == "Buy",
                      num(v.get("SecuritiesAcquiredOrDisposedNumberOfSecurity")), num(v.get("SecuritiesAcquiredOrDisposedValueOfSecurity")), round(po * 100, 2) if po is not None else None)
-st["apps"] = sorted(apps)[-9000:]; PL.sort(key=lambda r: (r[0], r[1])); print("promoter ledger", len(PL), "new", len(PL) - n0, "filings read", len(todo), "unreadable", bad)
+st["apps"] = sorted(apps)[-9000:]; PL = [[r[0], r[1], html.unescape(r[2]), html.unescape(r[3])] + r[4:] for r in PL if r[0] >= "2016-06"]; PL.sort(key=lambda r: (r[0], r[1])); print("modes", MODES.most_common(26)); print("promoter ledger", len(PL), "new", len(PL) - n0, "filings read", len(todo), "unreadable", bad)
 
 # ------------------------------------------------ government and LIC stake changes
 GL = load("government_ledger.json.gz", []); gs = {tuple(r[:2] + r[3:5] + [r[6]]) for r in GL}; g0 = len(GL)
@@ -190,7 +195,7 @@ for (s, b), L in R.items():
     q = sum(r[5] for r in L); v = sum(fixv(s, r[0][:7], r[5], r[6]) for r in L); pr = defaultdict(float)
     for r in L: pr[H.nice(r[3])] += r[5]
     avg = v * CR / q * fac(s, min(r[0] for r in L)); t, hit, nb, ret = GR[s]
-    mv.append({"s": s, "n": nice(L[0][2]), "b": b, "d": max(r[0] for r in L), "d0": min(r[0] for r in L), "v": round(v, 2), "q": q, "p": round(avg, 2), "now": now[s], "ch": round(100 * (now[s] / avg - 1), 1),
+    mv.append({"s": s, "n": nice(L[0][2]), "b": b, "d": max(r[0] for r in L), "d0": min(r[0] for r in L), "v": round(v, 2), "q": q, "p": round(avg, 2), "now": now[s], "ch": (lambda z: z if abs(z) < 100 else None)(round(100 * (now[s] / avg - 1), 1)),
                "who": [k for k, _ in sorted(pr.items(), key=lambda z: -z[1])][:5], "np": len(pr), "tr": t, "hit": hit, "nb": nb, "ret": ret, "days": len({r[0] for r in L}),
                "h": [x[:5] for x in sorted(co[s], reverse=True)[:14]]})
 mv.sort(key=lambda x: -x["v"])
@@ -228,16 +233,24 @@ sel = cffi.get("https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection
 for u in re.findall(r'value="~?(/StaticReports/[^"]+\.html?)"', sel)[:24 if SEED else 2]:
     m = re.search(r"_([A-Za-z]{3})[a-z]*(\d\d)(\d{4})", u); k = day(f"{m[2]}-{m[1].title()}-{m[3]}") if m else None
     if not k or k in st["sect"]: continue
-    o = {x[1]: [num(x[50]), num(x[74])] for x in rows("https://www.fpi.nsdl.co.in/web" + u) if len(x) == 98 and x[0].isdigit() and num(x[50]) is not None}
+    o = {html.unescape(x[1]): [num(x[50]), num(x[74])] for x in rows("https://www.fpi.nsdl.co.in/web" + u) if len(x) == 98 and x[0].isdigit() and num(x[50]) is not None}
     if len(o) > 15: st["sect"][k] = o
-sk = sorted(st["sect"]); dj = json.loads((SM / "deals.json").read_text())
+st["sect"] = {k: {html.unescape(n): v for n, v in o.items()} for k, o in st["sect"].items()}; sk = sorted(st["sect"]); dj = json.loads((SM / "deals.json").read_text())
 js = (ROOT / "widget/smart-money.js").read_text(); rx = {k: re.compile(re.search(r"\n " + k + r":/(.*?)/,?\n", js)[1]) for k in ("fii", "hft", "star")}
 def side(c):
     c = c.upper()
     if D.house_of(c): return "DII"
     if rx["hft"].search(c) or rx["star"].search(c): return None
     return "FII" if rx["fii"].search(c) else None
-ND = [(x["d"], x["s"], x.get("n") or x["s"], k, x["c"], x["b"], x["q"] * x["p"] / CR, x["p"]) for x in dj["deals"] for k in [side(x["c"])] if k]
+OWN = defaultdict(set)
+for r in PL: OWN[r[1]].add(H.clean(r[3]))
+ORGW = set("INVESTMENT INVESTMENTS HOLDING HOLDINGS CAPITAL MAURITIUS SINGAPORE FUND FUNDS TRUST PRIVATE PARTNERS GLOBAL ASIA INTERNATIONAL COMPANY LLP GROUP VENTURES FINANCE SERVICES ENTERPRISE INDUSTRIAL SECURITIES EQUITY OPPORTUNITIES MASTER MARKETS MARKET EMERGING FINANCIAL SMALLCAP WORLD BANK CORPORATION TECHNOLOGIES STEEL POWER CEMENT HEALTHCARE PHARMA HOTELS FOODS ENERGY GENERAL NATIONAL FIRST STAR ROYAL".split())
+ww = lambda c: {w for w in H.words(c) if w not in ORGW}
+def owner(s, n, c):
+    """True if this client is the company's own promoter (or a family member or group firm), so it is not counted as an outside investor."""
+    c = H.clean(c); w = ww(c)
+    return c in OWN[s] or bool(w & {z for z in ww(n) if len(z) >= 5}) or any(len(w & ww(o)) >= (1 if len(ww(o)) == 1 or len(w) == 1 else 2) for o in OWN[s]) or bool(re.search(r"\bBCP TOPCO\b", c))
+ND = [(x["d"], x["s"], x.get("n") or x["s"], k, x["c"], x["b"], x["q"] * x["p"] / CR, x["p"]) for x in dj["deals"] for k in [side(x["c"])] if k and (k == "DII" or not owner(x["s"], x.get("n") or "", x["c"]))]
 bt = defaultdict(lambda: {"FII": 0.0, "DII": 0.0, "n": "", "d": "", "f": defaultdict(float), "pv": 0.0, "v": 0.0})
 for d, s, n, k, c, b, v, p in ND:
     x = bt[s]; x[k] += v if b else -v; x["n"] = n; x["d"] = max(x["d"], d); x["f"][(k, H.nice(H.clean(c)))] += v if b else -v; x["pv"] += v * p * fac(s, d); x["v"] += v
@@ -292,9 +305,9 @@ for d, s, n, k, c, b, v, p in ND:
 for r in json.loads((SM / "dii/radar.json").read_text())["recent"]:
     if r["d"] >= wc: hit(r["s"], r["n"], "DII", r["v"] if r["b"] else -r["v"], r["nm"])
 for r in json.loads((SM / "hni/radar.json").read_text())["recent"]:
-    if r["d"] >= wc and not r.get("tx") and not r.get("i"): hit(r["s"], r["n"], "HNI", r["v"] if r["b"] else -r["v"], r["nm"])
+    if r["d"] >= wc and not r.get("tx") and not r.get("i") and not owner(r["s"], r["n"], r["nm"]): hit(r["s"], r["n"], "HNI", r["v"] if r["b"] else -r["v"], r["nm"])
 for r in PL:
-    if r[0] >= wc and r[1] in now: hit(r[1], r[2], "Promoter", (1 if r[4] else -1) * fixv(r[1], r[0][:7], r[5], r[6]), H.nice(r[3]))
+    if r[0] >= wc and r[1] in now and "PRESIDENT OF INDIA" not in r[3].upper(): hit(r[1], r[2], "Promoter", (1 if r[4] else -1) * fixv(r[1], r[0][:7], r[5], r[6]), H.nice(r[3]))
 gset = {}
 for r in gv:
     if r["d"] >= wc: gset[r["s"]] = (r["n"], 1 if r["b"] else -1, f"stake {'up' if r['b'] else 'down'} to {r['post']}%")

@@ -22,3 +22,10 @@ jobs:
           git add smartmoney/radars
           git diff --cached --quiet || git commit -qm "Four radars $(TZ=Asia/Kolkata date +%F)"
           git pull -q --rebase && git push -q
+      - name: Render and publish the pages
+        if: ${{ !inputs.seed }}
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: python scripts/render_radars.py --publish
