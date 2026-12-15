@@ -6,6 +6,7 @@ from publish_investor_pages import API, call
 ROOT = API[:-5]
 RANGE = [("30 to 35", "28 to 35")]
 BETA = [
+ ("RECORDINGS</b>Revise every class", "100% LIVE</b>Ask your doubts in class"),
  ("Live classes + recordings", "100% live classes"), ("Recordings</dd>", "Live support</dd>"), ("to revise any class</dt>", "when you get stuck</dt>"),
  ("Classes are live, every session is recorded for revision, and mentors review your work throughout.", "Every class is live, and mentors review your work throughout."),
  ("especially in derivatives and company analysis, and adds recordings so you can revise at your own pace.", "especially in derivatives and company analysis."),
@@ -32,7 +33,7 @@ ONLINE = [(", with class recordings to revise.", "."), (" The 6-month Beta cours
 HOME = [("28 core classes", "28 to 35 core classes"), ("28 two-hour classes, about 56 hours", "28 to 35 two-hour classes, about 56 to 70 hours"), ("about 56 hours", "about 56 to 70 hours")]
 JOBS = [("pages", 716, BETA), ("pages", 702, COURSES), ("pages", 743, FUND), ("pages", 900141, ONLINE + RANGE), ("pages", 8, HOME), ("pages", 900350, RANGE)]
 JOBS += [("pages", i, RANGE) for i in range(900000, 900029)]
-LEFT = re.compile(r"(?i)live (?:\+|and) recorded|with recordings|recordings (?:of|are available|let|to revise)|(?:every|session is|class is) recorded|recorded sessions|rewatch|30 to 35")
+LEFT = re.compile(r"(?i)live (?:\+|and) recorded|with recordings|recordings (?:of|are available|let|to revise)|(?:every|session is|class is) recorded|recorded sessions|rewatch|30 to 35|RECORDINGS</b>")
 bad = 0
 for kind, i, pairs in JOBS:
     try:
