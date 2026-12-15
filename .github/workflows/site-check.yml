@@ -1,0 +1,11 @@
+# Read-only check of the public pages. Run by hand from the Actions tab.
+name: Site check
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/site_check.py
+        env: {WP_URL: "https://9amtraders.com"}
