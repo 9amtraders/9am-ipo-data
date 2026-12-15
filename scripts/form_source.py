@@ -1,22 +1,15 @@
 #!/usr/bin/env python3
-"""Times the contact form with a BLANK submission, which Contact Form 7 rejects before any email or lead. Also lists the form's email setup."""
-import json, re, subprocess, time, os
-F = "https://9amtraders.com/wp-json/contact-form-7/v1/contact-forms/894/feedback"
-for i in range(4):
-    a = ["curl", "-4", "-s", "-m", "60", "-A", "Mozilla/5.0 (iPhone) 9am-site-check", "-w", "\nFORMT code=%{http_code} connect=%{time_connect} total=%{time_total}"]
-    for k, v in {"_wpcf7": "894", "_wpcf7_version": "6.2.6", "_wpcf7_locale": "en_US", "_wpcf7_unit_tag": "wpcf7-f894-p332-o1", "_wpcf7_container_post": "332", "your-name": "", "your-email": "", "your-phone": "", "your-city": "", "your-course": ""}.items(): a += ["-F", f"{k}={v}"]
-    print("FORMT", re.sub(r"\s+", " ", subprocess.run(a + [F], capture_output=True, text=True).stdout)[-110:]); time.sleep(5)
-o = subprocess.run(a[:-0 or None] + [F], capture_output=True, text=True).stdout
-print("FORMT required", re.findall(r'"field":"([^"]+)"', o), "status", re.findall(r'"status":"([^"]+)"', o))
-h = subprocess.run(["curl", "-4", "-sL", "-m", "40", "--retry", "3", "--retry-all-errors", "--compressed", "-A", "Mozilla/5.0 (iPhone) 9am-site-check", "-w", "\nCODE %{http_code}", "https://9amtraders.com/contact-9am-traders-academy/?chk=" + str(int(time.time()))], capture_output=True, text=True).stdout
-print("FORMT page", h[-9:].strip(), "form present", 'name="_wpcf7" value="894"' in h, "php error", bool(re.search("critical error|Fatal error|Parse error|Warning:", h)), "snippet text leaked", "n9_fast" in h)
-from publish_investor_pages import API, call
-R = API.split("/wp/v2/")[0]
-try:
-    f = call("GET", R + "/contact-form-7/v1/contact-forms/894"); p = f["properties"]
-    hide = lambda s: re.sub(r"[\w.+-]+@(?!9amtraders)[\w.-]+", "<email>", str(s))
-    for k in ("mail", "mail_2"): print("FORMT", k, {a: (hide(p[k].get(a))[:160] if a != "body" else len(p[k].get("body") or "")) for a in ("active", "subject", "sender", "recipient", "additional_headers", "attachments", "body")})
-    print("FORMT settings", hide(p.get("additional_settings"))[:300])
-except Exception as e: print("FORMT form props", str(e)[:200])
-try: print("FORMT plugins", [(x["plugin"], x["version"]) for x in call("GET", R + "/wp/v2/plugins") if x["status"] == "active"])
-except Exception as e: print("FORMT plugins", str(e)[:200])
+"""Reads the WhatsApp enquiry popup's code and asks its server address for a pass only (no name or phone is sent, so no lead is made)."""
+import json, re, subprocess, time
+UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1"
+def curl(*a): return subprocess.run(["curl", "-4", "-sL", "-m", "40", "--retry", "3", "--retry-all-errors", "--compressed", "-A", UA, *a], capture_output=True, text=True).stdout
+h = curl("https://9amtraders.com/contact-9am-traders-academy/"); H2 = curl(f"https://9amtraders.com/contact-9am-traders-academy/?chk={int(time.time())}")
+for name, x in (("cached", h), ("fresh", H2)):
+    for m in re.finditer(r"<script(?![^>]*src=)([^>]*)>(.*?)</script>", x, re.S):
+        s = m[2]
+        if "Continue to WhatsApp" in s or "joinin" in s:
+            print("POP", name, "attrs", m[1][:150], "len", len(s))
+            if name == "cached": print("POP code", re.sub(r"\s+", " ", re.sub(r"data:image[^\"']+", "DATA", s))[:6500])
+            urls = set(re.findall(r"https?:(?:\\?/){2}9amtraders\.com[^\"'\s]*", s)) ; print("POP urls", list(urls)[:10])
+            for u in {u.replace("\\/", "/") for u in urls if "wp-json" in u or "admin-ajax" in u or "rest_route" in u}:
+                for ev in ("pass",): print("POP reply", u, ev, curl("-i", "-X", "POST", "-H", "Content-Type: application/json", "-H", "Origin: https://9amtraders.com", "-H", "Referer: https://9amtraders.com/contact-9am-traders-academy/", "-d", json.dumps({"ev": ev}), u).replace("\r", "")[:1500].replace("\n", " ; "))
