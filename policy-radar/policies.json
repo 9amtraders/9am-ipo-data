@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "policies": [
+  {
+   "id": "india-us-interim-trade-2026",
+   "date": "2026-12-14",
+   "title": "India–US interim trade deal: 17% US tariff proposed on eligible Indian goods",
+   "what": "India and the US said on 14 Dec 2026 that interim trade talks are substantially concluded, with a proposed 17% US tariff on eligible Indian goods (against 18–20% for rivals such as Bangladesh and Vietnam) and over 1,850 product categories exempt from it. It is not in force: the text still has to be finalised, approved by India's Cabinet and signed, and the US tariff proposal goes to public hearings from 25 Jan 2027.",
+   "authority": "Commerce Ministry (India) / US Trade Representative",
+   "category": "Foreign duty",
+   "stage": "Proposed",
+   "impact": "Watch",
+   "sectors": "Textiles, Seafood, Gems and jewellery, Auto components",
+   "stocks": "Apex Frozen Foods, Avanti Feeds, Gokaldas Exports, Pearl Global, Goldiam International, Raymond Lifestyle, Vaibhav Global",
+   "also_watch": "",
+   "source_name": "Open Magazine — what changes under the India-US trade deal",
+   "source_url": "https://openthemagazine.com/business/explained-what-changes-for-farmers-exporters-and-consumers-under-the-india-us-trade-deal",
+   "added": "2026-12-16",
+   "verified": true,
+   "next_step": "Legal vetting of the text, Cabinet approval, then formal signing",
+   "reaction_dir": "Up",
+   "reaction": "In early trade on 15 Dec 2026 Apex Frozen Foods rose as much as 15% and Avanti Feeds 8.5%, while Gokaldas Exports and Pearl Global gained 4–7%. These are opening-session moves, not closing figures.",
+   "reaction_url": "https://www.business-standard.com/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
+  },
   {
    "id": "raw-sugar-dutyfree-2026",
    "date": "2026-12-12",
