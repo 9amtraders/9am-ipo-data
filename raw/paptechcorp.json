@@ -1,0 +1,235 @@
+{
+ "name": "Paptech Corp",
+ "board": "SME",
+ "sector": "Paper processing and trading",
+ "exchange": "BSE SME",
+ "open": "2026-12-15",
+ "close": "2026-12-17",
+ "listing": "2026-12-22",
+ "priceBand": "₹95 – ₹100",
+ "issueSizeCr": 39.96,
+ "freshCr": 39.96,
+ "ofsCr": 0,
+ "lotSize": 1200,
+ "researchedOn": "2026-12-16",
+ "summary": "Paptech Corp cuts paper reels into sheets and trades paper reels and sheets, mainly for small and medium packaging businesses, from units at Bhiwandi and Ahmedabad. Revenue rose from ₹72 cr in FY24 to ₹209 cr in FY26 and profit doubled in FY26 to ₹7.1 cr, but the net margin is thin at 3.4%. Debt to equity was 2.62 in FY26 and operating cash flow was negative in both FY25 and FY26. The whole ₹39.96 cr issue is fresh money, with about 40% for repaying bank loans and 39% for working capital; at the upper band the post-issue P/E is about 19.8x, above both listed peers.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹72.28 cr (FY24) to ₹208.54 cr (FY26), a CAGR of about 69.9%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹72.3 cr, ₹147.1 cr, ₹208.5 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "fh3": {
+   "status": "flag",
+   "finding": "Debt to equity was 2.62 in FY26 and 2.93 at June 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 374% (₹8.60 cr to ₹40.75 cr) while revenue rose about 189% over FY24–FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: -₹0.06 cr, ₹8.42 cr, ₹15.54 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was -₹3.39 cr in FY26, after -₹26.51 cr in FY25.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 104% in FY26, from ₹3.49 cr to ₹7.12 cr.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin improved from 1.13% (FY24) to 2.37% (FY25) and 3.41% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 45.81% in FY26, helped by the small equity base.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 21.80% in FY26, up from 13.99% in FY25.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 19.8x on FY26 profit vs 2.86x for Aten Papers & Foam and 11.83x for Shreenath Paper Products.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/paptech-corp-ipo/3250/"
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Peer price to book figures were not found; Paptech is at about 2.5x post-issue net worth.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "Only a 100:1 bonus issue in August 2026 was found; no priced issue or transfer is reported.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters and the promoter group hold 71.65% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "pg2": {
+   "status": "pass",
+   "finding": "No pledge of promoter shares is disclosed.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Related-party sales and purchases were about 4% of June 2026 quarter revenue, but ₹21.8 cr of related-party loans were outstanding and are listed as a risk.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Five direct-tax proceedings involving ₹1.21 cr are pending against the promoters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹39.96 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 28.3% of the ₹140.96 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/paptech-corp-ipo-review/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "No money is set aside for new capacity; the named uses are debt repayment (₹16 cr) and working capital (₹15.5 cr).",
+   "source": "https://zerodha.com/ipo/465028/paptech-corp"
+  },
+  "up2": {
+   "status": "caution",
+   "finding": "₹16 cr, or 40.04% of the issue, goes to repaying borrowings.",
+   "source": "https://zerodha.com/ipo/465028/paptech-corp"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "General corporate purposes and issue expenses together take ₹8.46 cr, or 21.17% of the issue.",
+   "source": "https://zerodha.com/ipo/465028/paptech-corp"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The loans to be repaid are ICICI Bank and Saraswat Bank facilities, not loans from promoters or related parties.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "No criminal, regulatory, civil or tax proceedings are disclosed against the company.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "No criminal or regulatory cases are disclosed, but five direct-tax matters (₹1.21 cr) are pending against the promoters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "There were no contingent liabilities at 31 March 2026.",
+   "source": "https://aliceblueonline.com/news/paptech-corp-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks"
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "The top 10 customers made up 33.18% of FY26 sales and the largest 7.35%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "rk2": {
+   "status": "caution",
+   "finding": "The largest supplier made up 30.60% of purchases and the top 10 suppliers 93.72%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8"
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "The business began as a partnership in 2020, so it has about 6 years of operating history.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/paptech-corp-ipo-review/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 69.9,
+  "pat_margin": 3.41,
+  "roe": 45.81,
+  "roce": 21.8,
+  "de": 2.62,
+  "pe": 19.8,
+  "pb": 2.54
+ },
+ "patGrowth": 104.0,
+ "peers": [
+  {
+   "name": "Aten Papers & Foam",
+   "metrics": {
+    "pe": 2.86,
+    "roe": 14.9
+   }
+  },
+  {
+   "name": "Shreenath Paper Products",
+   "metrics": {
+    "pe": 11.83,
+    "roe": 6.3
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
+   "title": "Paptech Corp IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/paptech-corp-ipo/3250/",
+   "title": "Paptech Corp IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-paptech-corp-ipo-rhp-cmxilq2fx0001uokytlksjce8",
+   "title": "Paptech Corp RHP analysis — Multibagg"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/paptech-corp-ipo-review/",
+   "title": "Paptech Corp IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://aliceblueonline.com/news/paptech-corp-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks",
+   "title": "Paptech Corp IPO review — Alice Blue"
+  },
+  {
+   "url": "https://zerodha.com/ipo/465028/paptech-corp",
+   "title": "Paptech Corp IPO — Zerodha"
+  }
+ ]
+}

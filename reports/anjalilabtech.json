@@ -7,13 +7,13 @@
  "open": "2026-12-18",
  "close": "2026-12-22",
  "listing": "2026-12-28",
- "band": "Not announced",
- "issueSizeCr": 1225.0,
+ "band": "₹512 – ₹539",
+ "issueSizeCr": 1100.0,
  "freshCr": 925.0,
- "ofsCr": 300.0,
- "lotSize": null,
- "summary": "Anjali Labtech is a Surat-based, vertically integrated lab-grown diamond company that builds MPCVD diamond-growing machines, grows and polishes diamonds and makes lab-grown diamond jewellery from seven facilities. Revenue rose from ₹223 cr in FY24 to ₹616 cr in FY26 and profit after tax grew 36.9% in FY26 to ₹201 cr, with a return on equity of about 48%, although the profit margin fell from 39.5% in FY24 to 32.2% in FY26. Of the ₹1,225 cr issue, ₹925 cr is fresh money, mostly for new MPCVD machines, and ₹300 cr is an offer for sale by promoter-group members who got their shares at nil cost. The promoters face one criminal and five tax matters, and the company is a co-defendant in a ₹118.6 cr claim in the UAE; valuation can't be judged yet because the price band has not been announced.",
- "score": 36,
+ "ofsCr": 175.0,
+ "lotSize": 27,
+ "summary": "Anjali Labtech is a Surat-based, vertically integrated lab-grown diamond company that builds MPCVD diamond-growing machines, grows and polishes diamonds and makes lab-grown diamond jewellery from seven facilities. Revenue rose from ₹223 cr in FY24 to ₹616 cr in FY26 and profit after tax grew 36.9% in FY26 to ₹201 cr, with a return on equity of about 48%, although the profit margin fell from 39.5% in FY24 to 32.2% in FY26. Of the ₹1,100 cr issue, ₹925 cr is fresh money, mostly for new MPCVD machines, and ₹175 cr is an offer for sale by promoter-group members who got their shares at nil cost. At the upper band the post-issue P/E is about 44.8x on FY26 profit, roughly double that of Goldiam International, the only listed peer named; one customer made up 31.9% of FY26 revenue, and the company is a co-defendant in a ₹118.6 cr claim in the UAE.",
+ "score": 21,
  "checksScore": 52,
  "drivers": [
   {
@@ -31,8 +31,8 @@
   {
    "name": "P/E vs listed peers",
    "weight": 5,
-   "score": 30,
-   "detail": "Peer P/E figures not found; scored from the P/E check."
+   "score": 15,
+   "detail": "P/E 44.8x vs peer median 21.2x, 112% above."
   },
   {
    "name": "All 33 checks",
@@ -41,15 +41,15 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
  "counts": {
-  "pass": 12,
+  "pass": 13,
   "caution": 5,
-  "flag": 4,
-  "na": 12
+  "flag": 7,
+  "na": 8
  },
  "totalChecks": 33,
- "confidence": "low",
+ "confidence": "normal",
  "categories": [
   {
    "name": "Financial health",
@@ -63,18 +63,18 @@
   },
   {
    "name": "Valuation vs peers",
-   "score": 30,
-   "detail": "Not found in public sources, scored as neutral"
+   "score": 15,
+   "detail": "0 of 4 checks passed · 2 flags · 2 not found"
   },
   {
    "name": "Promoter & governance",
-   "score": 22,
-   "detail": "0 of 4 checks passed · 1 flag · 3 not found"
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
   },
   {
    "name": "Issue structure",
-   "score": 43,
-   "detail": "1 of 3 checks passed · 1 flag · 1 not found"
+   "score": 50,
+   "detail": "1 of 3 checks passed · 1 flag"
   },
   {
    "name": "Use of proceeds",
@@ -88,8 +88,8 @@
   },
   {
    "name": "Risk factors",
-   "score": 45,
-   "detail": "0 of 4 checks passed · 1 not found"
+   "score": 32,
+   "detail": "0 of 4 checks passed · 1 flag · 1 not found"
   }
  ],
  "checks": [
@@ -185,24 +185,24 @@
    "id": "va1",
    "name": "P/E vs listed peers",
    "category": "Valuation vs peers",
-   "status": "na",
-   "finding": "The price band is not announced, so the post-issue P/E can't be worked out; peer Goldiam International trades at 21.18x.",
-   "source": ""
+   "status": "flag",
+   "finding": "Post-issue P/E of about 44.8x on FY26 profit (₹9,010 cr market cap) vs 21.2x for Goldiam International, the only listed peer named.",
+   "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/"
   },
   {
    "id": "va2",
    "name": "Price to book vs listed peers",
    "category": "Valuation vs peers",
-   "status": "na",
-   "finding": "The price band is not announced, so the post-issue price to book can't be worked out.",
-   "source": ""
+   "status": "flag",
+   "finding": "Post-issue price to book of about 6.2x (FY26 net worth plus the fresh issue) vs 2.9x for Goldiam International.",
+   "source": "https://www.ipoji.com/ipo/anjali-labtech-ipo"
   },
   {
    "id": "va3",
    "name": "Market cap to sales vs listed peers",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "The price band is not announced, so the post-issue market cap to sales can't be worked out.",
+   "finding": "Goldiam International's market cap was not found, so the comparison can't be made; Anjali is at about 14.6x FY26 revenue.",
    "source": ""
   },
   {
@@ -217,9 +217,9 @@
    "id": "pg1",
    "name": "Promoter holding after the issue",
    "category": "Promoter & governance",
-   "status": "na",
-   "finding": "Promoters and the promoter group hold 99.53% before the issue; the post-issue holding is not yet stated.",
-   "source": ""
+   "status": "pass",
+   "finding": "Promoters and the promoter group hold 87.37% after the issue, down from 99.53%.",
+   "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/"
   },
   {
    "id": "pg2",
@@ -250,16 +250,16 @@
    "name": "Offer for sale share of the issue",
    "category": "Issue structure",
    "status": "pass",
-   "finding": "The ₹300 cr offer for sale is 24.5% of the ₹1,225 cr issue.",
-   "source": "https://www.angelone.in/ipo/anjali-labtech-ipo"
+   "finding": "The offer for sale of ₹175 cr is 15.9% of the ₹1,100 cr issue; it was ₹300 cr in the draft papers.",
+   "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/"
   },
   {
    "id": "is2",
    "name": "Free float after listing",
    "category": "Issue structure",
-   "status": "na",
-   "finding": "The price band is not announced, so the post-issue market cap is not known.",
-   "source": ""
+   "status": "caution",
+   "finding": "The issue is about 12.2% of the ₹9,010 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/"
   },
   {
    "id": "is3",
@@ -274,8 +274,8 @@
    "name": "Money for growth",
    "category": "Use of proceeds",
    "status": "pass",
-   "finding": "₹524.56 cr, or 56.7% of the ₹925 cr fresh issue, funds new MPCVD diamond-growing machines.",
-   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+   "finding": "₹514.97 cr, or 55.7% of the ₹925 cr fresh issue, funds new MPCVD diamond-growing machines.",
+   "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/"
   },
   {
    "id": "up2",
@@ -290,7 +290,7 @@
    "name": "General corporate purposes",
    "category": "Use of proceeds",
    "status": "na",
-   "finding": "General corporate purposes are not yet quantified; they are capped at 25% and, with issue costs, can be at most ₹250 cr of the fresh issue.",
+   "finding": "The amount for general corporate purposes was not found in public sources.",
    "source": ""
   },
   {
@@ -329,9 +329,9 @@
    "id": "rk1",
    "name": "Customer concentration",
    "category": "Risk factors",
-   "status": "caution",
-   "finding": "The top 10 customers made up 59.37% of FY26 revenue.",
-   "source": "https://chanakyanipothi.com/anjali-labtech-ipo-review/"
+   "status": "flag",
+   "finding": "The largest customer made up 31.90% of FY26 revenue and the top 10 made up 59.37%.",
+   "source": "https://www.ipoguru.in/ipo/anjali-labtech-ipo"
   },
   {
    "id": "rk2",
@@ -411,7 +411,7 @@
    "P/E (post-issue, upper band)",
    "x",
    "low",
-   null,
+   44.8,
    [
     21.18
    ]
@@ -420,9 +420,9 @@
    "Price to book (post-issue)",
    "x",
    "low",
-   null,
+   6.24,
    [
-    null
+    2.92
    ]
   ]
  ],
@@ -452,17 +452,25 @@
    "title": "Anjali Labtech IPO opens 18 December — IPO Guru"
   },
   {
-   "url": "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-14-week-svatantra-microfin-appl-containers-sillverton-6-other-issues-to-open-16-listings-scheduled/article-204905/",
-   "title": "Upcoming IPOs this week, price band not yet announced — Upstox"
-  },
-  {
    "url": "https://www.ipomarket.in/news/anjali-labtech-ipo-2026-udrhp-date-price-financials-review",
    "title": "Anjali Labtech IPO UDRHP review — IPO Market"
   },
   {
    "url": "https://univest.in/blogs/anjali-labtech-initial-public-offering-review",
    "title": "Anjali Labtech IPO review — Univest"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+   "title": "Anjali Labtech IPO details, price band and valuation — Chittorgarh"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
+   "title": "Anjali Labtech IPO — IPO Ji"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/anjali-labtech-ipo",
+   "title": "Anjali Labtech IPO — IPO Guru"
   }
  ],
- "generatedAt": "2026-12-15T08:00:00+05:30"
+ "generatedAt": "2026-12-16T08:00:00+05:30"
 }

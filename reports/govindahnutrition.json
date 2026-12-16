@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 800,
  "summary": "Govindah Nutrition, based in Indore, processes and sells packaged milk, curd, chaach, ghee and paneer under the \"Govin\" brand from a plant at Shajapur, Madhya Pradesh; milk is over 97% of revenue and all sourcing and sales are in Madhya Pradesh. Revenue grew from ₹139.15 cr in FY24 to ₹224.62 cr in FY26 and profit rose 52.6% in FY26 to ₹12.22 cr, but operating cash flow was negative in each of FY24–FY26 (minus ₹13.91 cr in FY26) and debt to equity was about 1.37. The ₹72.08 cr issue is all fresh shares; ₹33 cr goes to working capital, ₹14.60 cr to repaying borrowings and ₹4.62 cr to milk procurement and chilling equipment. At the upper band the post-issue P/E is about 22.3x on FY26 earnings, below the median of the listed dairy peers named in the offer document.",
- "score": 25,
+ "score": 43,
  "checksScore": 64,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 0.39x retail, 2.88x QIB, 1.34x NII, 0.66x overall (bidding still open)."
+   "score": 26,
+   "detail": "Subscribed 2.18x retail, 3.88x QIB, 2.12x NII, 2.18x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "2 red flags took 10 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "2 red flags took 10 points off.",
  "counts": {
   "pass": 16,
   "caution": 2,

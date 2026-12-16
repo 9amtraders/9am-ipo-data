@@ -1,0 +1,236 @@
+{
+ "name": "Apar Advertisers",
+ "board": "SME",
+ "sector": "Outdoor advertising",
+ "exchange": "BSE SME",
+ "open": "2026-12-18",
+ "close": "2026-12-22",
+ "listing": "2026-12-28",
+ "priceBand": "₹71 – ₹75",
+ "issueSizeCr": 18.74,
+ "freshCr": 18.74,
+ "ofsCr": 0,
+ "lotSize": 1600,
+ "researchedOn": "2026-12-16",
+ "summary": "Apar Advertisers is a Mumbai-based outdoor advertising company that sells space on hoardings, railway and bus media, kiosks, malls and digital screens, mostly on leased sites. Revenue grew from ₹42.5 cr in FY24 to ₹61.3 cr in FY26 and profit rose about 92% in FY26 to ₹7.0 cr, with almost no debt. The whole ₹18.74 cr issue is fresh money, with ₹10.2 cr for converting existing billboards to digital. At the upper band the post-issue P/E is about 10.1x on FY26 profit, below the listed outdoor-advertising peers; details of litigation, customer concentration and related-party dealings were not found.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹42.53 cr (FY24) to ₹61.25 cr (FY26), a CAGR of about 20.0%.",
+   "source": "https://www.kotakneo.com/ipo/apar-advertisers-ipo/"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹42.5 cr, ₹52.4 cr, ₹61.3 cr (FY24–FY26).",
+   "source": "https://www.kotakneo.com/ipo/apar-advertisers-ipo/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.02 in FY26 and 0.06 at June 2026.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings fell from ₹2.22 cr (FY24) to ₹0.31 cr (FY26) while revenue grew.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹5.65 cr, ₹9.32 cr, ₹16.42 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹3.61 cr in FY26, about 51% of profit.",
+   "source": "https://www.kotakneo.com/ipo/apar-advertisers-ipo/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew about 92% in FY26, from ₹3.67 cr to ₹7.04 cr.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin improved from about 6.5% (FY24) to 7.0% (FY25) and 11.5% (FY26).",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 43.03% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 55.18% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "pr5": {
+   "status": "caution",
+   "finding": "Net margin of 11.5% vs a peer median of about 13.1% (Signpost India 12.2%, Simca 13.1%, Bright Outdoor 15.7%).",
+   "source": "https://www.kotakneo.com/ipo/apar-advertisers-ipo/"
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 10.1x on FY26 profit vs a peer median of 31.4x (Signpost India 14.9x, Bright Outdoor 31.4x, Simca 35.1x).",
+   "source": "https://trendlyne.com/ipo/detail/2522/apar-advertisers-ltd/"
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Peer price to book figures were not found; Apar is at about 2.0x post-issue net worth.",
+   "source": ""
+  },
+  "va3": {
+   "status": "pass",
+   "finding": "Post-issue market cap is about 1.2x FY26 revenue vs a peer median of about 4.6x (Signpost India, Bright Outdoor, Simca).",
+   "source": "https://trendlyne.com/ipo/detail/2522/apar-advertisers-ltd/"
+  },
+  "va4": {
+   "status": "na",
+   "finding": "No details of share issues or transfers in the last 12 months were found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 73.72% after the issue, down from 100%.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction figures were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No details of regulatory action against promoters were found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹18.74 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 26.3% of the ₹71.32 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹10.20 cr, or 54.4% of the issue, funds the conversion of billboards to digital.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "No part of the issue is set aside for repaying debt.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "Unidentified acquisitions and general corporate purposes together take ₹3.71 cr, or 19.8% of the issue; the split is not published.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "None of the stated uses repays loans, so no money goes to promoter entities.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/"
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Outstanding legal proceedings are mentioned as a risk, but no amounts were found.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "The type of the outstanding legal proceedings was not found in public sources.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "na",
+   "finding": "Customer concentration figures were not found in public sources.",
+   "source": ""
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "Supplier shares were not found; reliance on leased media sites is a stated risk.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "caution",
+   "finding": "Incorporated on 11 May 2020, so about 6.6 years of operating history.",
+   "source": "https://trendlyne.com/ipo/detail/2522/apar-advertisers-ltd/"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 20.0,
+  "pat_margin": 11.5,
+  "roe": 43.03,
+  "roce": 55.18,
+  "de": 0.02,
+  "pe": 10.13,
+  "pb": 2.03
+ },
+ "patGrowth": 91.8,
+ "peers": [
+  {
+   "name": "Signpost India",
+   "metrics": {
+    "pe": 14.9,
+    "roe": 24.4,
+    "pat_margin": 12.2
+   }
+  },
+  {
+   "name": "Bright Outdoor Media",
+   "metrics": {
+    "pe": 31.4,
+    "roe": 13.1,
+    "pat_margin": 15.7
+   }
+  },
+  {
+   "name": "Simca Advertising",
+   "metrics": {
+    "pe": 35.1,
+    "pat_margin": 13.1
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/apar-advertisers-ipo/3196/",
+   "title": "Apar Advertisers IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2522/apar-advertisers-ltd/",
+   "title": "Apar Advertisers IPO and peers — Trendlyne"
+  },
+  {
+   "url": "https://www.kotakneo.com/ipo/apar-advertisers-ipo/",
+   "title": "Apar Advertisers IPO financials — Kotak Neo"
+  },
+  {
+   "url": "https://www.investorgain.com/ipo/apar-advertisers-ipo/2350/",
+   "title": "Apar Advertisers IPO — InvestorGain"
+  }
+ ]
+}

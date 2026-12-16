@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -1669,7 +1669,12 @@
      ]
     }
    ],
-   "issuePrice": 240
+   "issuePrice": 240,
+   "listing": {
+    "date": "2026-12-15",
+    "open": 270.0,
+    "source": "https://upstox.com/news/market-news/ipo/mehta-hitech-industries-shares-list-at-12-5-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205035/"
+   }
   },
   "milestonegears": {
    "name": "Milestone Gears",
@@ -1736,7 +1741,12 @@
      ]
     }
    ],
-   "issuePrice": 222
+   "issuePrice": 222,
+   "listing": {
+    "date": "2026-12-15",
+    "open": 227.0,
+    "source": "https://hdfcsky.com/news/milestone-gears-shares-rise-2-25-percent-on-nse-debut"
+   }
   },
   "incredholdings": {
    "name": "InCred Holdings",
@@ -2062,6 +2072,15 @@
       "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-15",
+     "low": 0.2,
+     "high": 0.25,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+     ]
     }
    ],
    "issuePrice": 13
@@ -2370,6 +2389,14 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 10,
+     "high": 10,
+     "sources": [
+      "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
+     ]
     }
    ]
   },
@@ -2392,6 +2419,14 @@
      "high": 5,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 2,
+     "high": 2,
+     "sources": [
+      "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
      ]
     }
    ]
@@ -2467,6 +2502,29 @@
      "high": 0,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.investorgain.com/ipo/apar-advertisers-ipo/2350/"
+     ]
+    }
+   ]
+  },
+  "anjalilabtech": {
+   "name": "Anjali Labtech",
+   "readings": [
+    {
+     "date": "2026-12-15",
+     "low": 210,
+     "high": 290,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
      ]
     }
    ]

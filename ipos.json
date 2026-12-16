@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "ipos": [
   {
    "name": "Vishwas Refoils & Consumer",
@@ -688,24 +688,24 @@
    "listing": "2026-12-18",
    "band": "₹12 – ₹13",
    "hasReport": true,
-   "score": 15,
+   "score": 20,
    "registrar": "mufg",
    "allotment": "2026-12-16",
    "sub": {
-    "qib": 0.72,
-    "nii": 0.34,
-    "retail": 1.27,
-    "total": 0.72,
+    "qib": 1.71,
+    "nii": 1.58,
+    "retail": 2.88,
+    "total": 1.89,
     "retailShares": 257615384,
     "minAppShares": 1153,
     "retailApps": null,
-    "asOf": "2026-12-14 14:44",
-    "final": false,
-    "source": "https://www.chittorgarh.com/ipo_subscription/oyo-ipo/2843/"
+    "asOf": "2026-12-15 17:08",
+    "final": true,
+    "source": "https://hdfcsky.com/news/oravel-stays-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 78.7,
-    "oneIn": 1,
+    "chance": 34.7,
+    "oneIn": 3,
     "basis": "estimate"
    }
   },
@@ -723,24 +723,24 @@
    "listing": "2026-12-18",
    "band": "₹120 – ₹127",
    "hasReport": true,
-   "score": 0,
+   "score": 15,
    "registrar": "mufg",
    "allotment": "2026-12-16",
    "sub": {
-    "qib": 1.06,
-    "nii": 35.37,
-    "retail": 28.79,
-    "total": 15.41,
+    "qib": 143.61,
+    "nii": 146.41,
+    "retail": 82.16,
+    "total": 132.55,
     "retailShares": 10435892,
     "minAppShares": 118,
-    "retailApps": 1966462,
-    "asOf": "2026-12-14 16:12",
-    "final": false,
+    "retailApps": 5635876,
+    "asOf": "2026-12-15 20:12",
+    "final": true,
     "source": "https://www.ipoguru.in/ipo-subscription/atomberg-technologies-ipo"
    },
    "allot": {
-    "chance": 4.5,
-    "oneIn": 22,
+    "chance": 1.6,
+    "oneIn": 64,
     "basis": "applications"
    }
   },
@@ -758,25 +758,25 @@
    "listing": "2026-12-18",
    "band": "₹169 – ₹178",
    "hasReport": true,
-   "score": 25,
+   "score": 43,
    "registrar": "bigshare",
    "allotment": "2026-12-16",
    "sub": {
-    "qib": 2.88,
-    "nii": 1.34,
-    "retail": 0.39,
-    "total": 0.66,
+    "qib": 3.88,
+    "nii": 2.12,
+    "retail": 2.18,
+    "total": 2.18,
     "retailShares": 2840000,
     "minAppShares": 1600,
     "retailApps": null,
-    "asOf": "2026-12-14 17:44",
-    "final": false,
-    "source": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/"
+    "asOf": "2026-12-15 17:19",
+    "final": true,
+    "source": "https://hdfcsky.com/news/govindah-nutrition-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 45.9,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
@@ -794,9 +794,26 @@
    "listing": "2026-12-22",
    "band": "₹184 – ₹194",
    "hasReport": true,
-   "score": 44,
+   "score": 24,
    "registrar": "bigshare",
-   "allotment": "2026-12-18"
+   "allotment": "2026-12-18",
+   "sub": {
+    "qib": 3.76,
+    "nii": 0.95,
+    "retail": 0.08,
+    "total": 0.35,
+    "retailShares": 2580000,
+    "minAppShares": 1200,
+    "retailApps": null,
+    "asOf": "2026-12-15 17:19",
+    "final": false,
+    "source": "https://univest.in/blogs/dasra-healthcare-initial-public-offering-day-2-subscription-16-december-2026"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Alps Digital Devices",
@@ -813,9 +830,26 @@
    "listing": "2026-12-22",
    "band": "₹112 – ₹118",
    "hasReport": true,
-   "score": 43,
+   "score": 23,
    "registrar": "cameo",
-   "allotment": "2026-12-18"
+   "allotment": "2026-12-18",
+   "sub": {
+    "qib": 4.5,
+    "nii": 0.34,
+    "retail": 0.09,
+    "total": 1.33,
+    "retailShares": null,
+    "minAppShares": 2400,
+    "retailApps": null,
+    "asOf": "2026-12-15 (day 1 close)",
+    "final": false,
+    "source": "https://www.alphave.in/ipo/alps-digital-devices"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Meta Tech Ventures",
@@ -832,9 +866,26 @@
    "listing": "2026-12-22",
    "band": "₹77",
    "hasReport": true,
-   "score": 64,
+   "score": 25,
    "registrar": "kfin",
-   "allotment": "2026-12-18"
+   "allotment": "2026-12-18",
+   "sub": {
+    "qib": null,
+    "nii": 1.45,
+    "retail": 0.78,
+    "total": 1.12,
+    "retailShares": 998400,
+    "minAppShares": 3200,
+    "retailApps": null,
+    "asOf": "2026-12-15 17:14",
+    "final": false,
+    "source": "https://univest.in/blogs/meta-tech-ventures-initial-public-offering-day-2-subscription-16-december-2026"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Paptech Corp",
@@ -848,10 +899,27 @@
    "close": "2026-12-17",
    "listing": "2026-12-22",
    "band": "₹95 – ₹100",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 11,
    "registrar": "mufg",
-   "allotment": "2026-12-18"
+   "allotment": "2026-12-18",
+   "sub": {
+    "qib": 1.06,
+    "nii": 1.01,
+    "retail": 0.14,
+    "total": 0.64,
+    "retailShares": null,
+    "minAppShares": 2400,
+    "retailApps": null,
+    "asOf": "2026-12-15 18:24",
+    "final": false,
+    "source": "https://www.alphave.in/ipo/paptech-corp/subscription-status"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Svatantra Microfin",
@@ -973,8 +1041,8 @@
    "close": "2026-12-21",
    "listing": "2026-12-24",
    "band": "₹114 – ₹120",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 50,
    "registrar": "bigshare",
    "allotment": "2026-12-22"
   },
@@ -990,9 +1058,9 @@
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listing": "2026-12-28",
-   "band": "",
+   "band": "₹512 – ₹539",
    "hasReport": true,
-   "score": 36,
+   "score": 21,
    "registrar": "mufg",
    "allotment": "2026-12-23"
   },
@@ -1007,8 +1075,8 @@
    "close": "2026-12-22",
    "listing": "2026-12-28",
    "band": "₹71 – ₹75",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 68,
    "registrar": "bigshare",
    "allotment": "2026-12-23"
   },
@@ -1188,6 +1256,35 @@
     "HCCB",
     "Hindustan Coca Cola Beverages",
     "Coca Cola IPO"
+   ],
+   "board": "Mainboard",
+   "open": null,
+   "close": null,
+   "listing": null,
+   "band": "",
+   "hasReport": false,
+   "score": null
+  },
+  {
+   "name": "Tata Sons",
+   "aka": [
+    "Tata Sons IPO",
+    "Tata Son"
+   ],
+   "board": "Mainboard",
+   "open": null,
+   "close": null,
+   "listing": null,
+   "band": "",
+   "hasReport": false,
+   "score": null
+  },
+  {
+   "name": "JSW One Platforms",
+   "aka": [
+    "JSW One",
+    "JSW One IPO",
+    "JSW One Platform"
    ],
    "board": "Mainboard",
    "open": null,

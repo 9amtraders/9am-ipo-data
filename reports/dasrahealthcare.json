@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 600,
  "summary": "Dasra Healthcare (incorporated March 2024) runs the 150-bed Krishna Hospital in Bhilwara, Rajasthan, which it took over as a going concern on 31 Mar 2024. Restated revenue rose from ₹18.6 cr in FY23 to ₹46.1 cr in FY24 and ₹51.1 cr in FY25, while FY25 profit grew only 6.3% to ₹11.3 cr at a net margin of about 22%; FY26 full-year accounts were not found in public sources. Debt to equity was 1.06 at 30 Sep 2026, and ₹21 cr of the ₹72.75 cr fresh issue goes to repaying bank loans, with ₹18 cr for capex and renovation. At the upper band the post-issue P/E is about 19.6x, below the listed-peer median, but the price to book of 3.4x is above it.",
- "score": 44,
+ "score": 24,
  "checksScore": 57,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 10,
+   "detail": "Subscribed 0.08x retail, 3.76x QIB, 0.95x NII, 0.35x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "2 red flags took 10 points off.",
+ "capReason": "2 red flags took 10 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 13,
   "caution": 4,
