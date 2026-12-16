@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "as_of": "2026-12-15",
  "nifty_now": 25900.6,
  "unmapped": [
@@ -15,6 +15,76 @@
   "Vikram Solar"
  ],
  "policies": {
+  "india-us-interim-trade-2026": {
+   "policy_date": "2026-12-14",
+   "base_date": "2026-12-11",
+   "nifty_before": 25921.8,
+   "nifty_chg": -0.08,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 9.06,
+   "up": 6,
+   "down": 1,
+   "vs_nifty": 9.14,
+   "stocks": [
+    {
+     "name": "Apex Frozen Foods",
+     "group": "named",
+     "symbol": "APEX",
+     "before": 321.35,
+     "now": 373.6,
+     "chg": 16.26
+    },
+    {
+     "name": "Avanti Feeds",
+     "group": "named",
+     "symbol": "AVANTIFEED",
+     "before": 718.95,
+     "now": 843.25,
+     "chg": 17.29
+    },
+    {
+     "name": "Gokaldas Exports",
+     "group": "named",
+     "symbol": "GOKEX",
+     "before": 887.65,
+     "now": 927.9,
+     "chg": 4.53
+    },
+    {
+     "name": "Pearl Global",
+     "group": "named",
+     "symbol": "PGIL",
+     "before": 1565.4,
+     "now": 1545.1,
+     "chg": -1.3
+    },
+    {
+     "name": "Goldiam International",
+     "group": "named",
+     "symbol": "GOLDIAM",
+     "before": 278.8,
+     "now": 305.95,
+     "chg": 9.74
+    },
+    {
+     "name": "Raymond Lifestyle",
+     "group": "named",
+     "symbol": "RAYMONDLSL",
+     "before": 541.95,
+     "now": 595.0,
+     "chg": 9.79
+    },
+    {
+     "name": "Vaibhav Global",
+     "group": "named",
+     "symbol": "VAIBHAVGBL",
+     "before": 148.07,
+     "now": 158.64,
+     "chg": 7.14
+    }
+   ]
+  },
   "raw-sugar-dutyfree-2026": {
    "policy_date": "2026-12-12",
    "base_date": "2026-12-11",
