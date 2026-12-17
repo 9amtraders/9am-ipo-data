@@ -110,7 +110,7 @@ def odds(series):
     """Of shares closing above a line for the first time in at least a year, how many doubled within 250 sessions, and how many were back below the line after 250?
     Prices are put in the share terms of the crossing day, so a later split cannot turn a 200-rupee share into a 20-rupee one."""
     t = {l: [0, 0, 0] for l in LINES if 5 <= l <= 100}
-    for adj, f, _ in series:
+    for adj, f, *_ in series:
         n = len(adj); mx = np.maximum.accumulate(adj)
         for i in range(250, n - 250):
             if adj[i] <= mx[i-1]: continue
@@ -118,6 +118,31 @@ def odds(series):
             for l in t:
                 if a <= l < b: fut = adj[i+1:i+251] / f[i]; t[l][0] += 1; t[l][1] += bool(fut.max() >= 2 * l); t[l][2] += bool(fut[-1] < l)
     return [[l, *v] for l, v in t.items()]
+
+def after(series, days):
+    """What came next for shares priced 2 to 200 on the day they first stood 20%, 50% or 100% above their close 90 sessions earlier?
+    Each share counts again only after 90 sessions without that gain. 'any' = every such share on every 20th session, for comparison.
+    A share that stopped trading keeps its last price. -> {group: {horizon: [cases, median %, % up, % down 20%+, % up 50%+]}}"""
+    got = {g: {h: [] for h in (90, 250)} for g in ("20", "50", "100", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
+    for adj, f, ds, tv in series:
+        n = len(adj); raw = adj / f
+        if n < WIN + 21: continue
+        mtv = pd.Series(tv).rolling(20).median().to_numpy(); g = np.full(n, -1.); g[WIN:] = adj[WIN:] / adj[:-WIN] - 1; where = np.array([at[d] for d in ds])
+        def add(k, i):
+            if not (LO <= raw[i] < HI and mtv[i] >= MIN_TV): return
+            for h in got[k]:
+                if where[i] + h > last: continue
+                j = min(int(np.searchsorted(where, where[i] + h, "right")) - 1, n - 1); got[k][h].append(adj[j] / adj[i] - 1)
+        for k in ("20", "50", "100"):
+            seen = -999
+            for i in range(WIN, n):
+                if g[i] >= int(k) / 100:
+                    if i - seen > WIN: add(k, i)
+                    seen = i
+        for i in range(WIN, n):
+            if where[i] % 20 == 0: add("any", i)
+    q = lambda v: [len(v), round(100 * float(np.median(v)), 1), round(100 * float((v > 0).mean())), round(100 * float((v <= -.2).mean())), round(100 * float((v >= .5).mean()))] if len(v) else [0, 0, 0, 0, 0]
+    return {k: {str(h): q(np.array(v)) for h, v in x.items()} for k, x in got.items()}
 
 # ---------------------------------------------------------------- build
 def build(h, names, ca, surv, caps, small, log):
@@ -127,7 +152,7 @@ def build(h, names, ca, surv, caps, small, log):
         ds, c = x["date"].to_numpy(str), x["close"].to_numpy(float); syms = list(dict.fromkeys(x["sym"])); sym = x["sym"].iloc[-1]; ok = c > 0; ds, c, tv = ds[ok], c[ok], x["tv"].to_numpy(float)[ok]
         if len(c) < 30: continue
         sub = []; adj, f, st, used = adjust(ds, c, [e for s in syms for e in ca.get(s, [])], sub, sym, x["isin"].to_numpy(str)[ok])
-        series.append((adj[st:], f[st:], ds[st:]))
+        series.append((adj[st:], f[st:], ds[st:], tv[st:]))
         if ds[-1] != last or not LO <= adj[-1] < HI: continue
         log += sub; ds, adj, tv = ds[st:], adj[st:], tv[st:]
         if len(adj) < WIN + 10 or ds[0] >= win[0]: continue
@@ -147,7 +172,7 @@ def build(h, names, ca, surv, caps, small, log):
     for s in stocks: s["mc"] = cap.get(s["s"]); s.pop("_raw")
     stocks = [s for s in stocks if not (s["mc"] and s["mc"] > MAX_CAP)]
     stocks.sort(key=lambda s: -s["tv"])
-    return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "stocks": stocks}
+    return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "after": after(series, days), "stocks": stocks}
 
 def backers(hni, promoter, shown):
     """Recent deals from the HNI and Promoter Radars: symbol -> [[H or P, side, who, Rs crore, last date, tier], ...]. side: 1 bought, 0 sold, 2 both in similar size."""
@@ -199,5 +224,5 @@ def main():
     r["updated"] = f"{dt.datetime.now(IST):%Y-%m-%d %H:%M} IST"
     (OUT / "race.json").write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":"))); shown = {s["s"] for s in r["stocks"]}
     (OUT / "checks.json").write_text(json.dumps([x for x in log if x[0] in shown], indent=0))
-    print(f"{r['date']}: {len(shown)} shares, {sum(any(i == WIN-1 for _, i in s['h']) for s in r['stocks'])} first-time-in-5-years and {sum(any(i == WIN-1 for _, i in s['h1']) for s in r['stocks'])} first-time-in-a-year crossings today, {len(log)} corrections to review"); print("odds", r["odds"])
+    print(f"{r['date']}: {len(shown)} shares, {sum(any(i == WIN-1 for _, i in s['h']) for s in r['stocks'])} first-time-in-5-years and {sum(any(i == WIN-1 for _, i in s['h1']) for s in r['stocks'])} first-time-in-a-year crossings today, {len(log)} corrections to review"); print("odds", r["odds"]); print("after", r["after"])
 if __name__ == "__main__": main()
