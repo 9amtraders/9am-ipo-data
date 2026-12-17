@@ -91,20 +91,30 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 #r100 .odds .t b{flex:none}
 #r100 #r1-load{padding:60px 16px;text-align:center;font-weight:600}
 #r100 a{color:var(--hold)}
+#r100 #r1-head{font-size:clamp(20px,3.4vw,26px);line-height:1.25;font-weight:700;color:var(--ink);max-width:34ch}
+#r100 .key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 6px;font-weight:600}
+#r100 .key .ring{border:2.5px solid var(--red);width:14px;height:14px}
+#r100 .bd{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--hold);color:#fff;font-size:12px;line-height:18px;text-align:center;margin-right:6px;font-weight:800}
+#r100 .lb{padding-top:30px}
+#r100 .rows .no{display:inline-block;min-width:28px;height:28px;border-radius:14px;background:var(--up);color:#fff;font-size:15px;line-height:28px;text-align:center;margin-right:10px;font-weight:800}
+#r100 .who{margin-top:14px;font-size:15px}#r100 .who div{padding:8px 0;border-top:1px solid var(--line)}#r100 .who em{font-style:normal;font-weight:700}
+@media(min-width:800px){#r100 #r1-fast{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
 </style>
 <div id="r100">
 <div class="hd w"><h1>Race to ₹100</h1>
-<p class="mut">Small-cap stocks under ₹100, and up to ₹200, climbing one price line at a time. Each dotted line is a price they must close above for the first time.</p>
+<p class="mut">Small-cap stocks under ₹100, and up to ₹200, racing up one price line at a time.</p>
+<p id="r1-head"></p>
 <p class="s" id="r1-note"></p></div>
 <div id="r1-load">Loading today’s race…</div><div class="w" id="r1-app" hidden>
-<div class="chips" id="r1-years" role="group" aria-label="First time in"></div>
+<div class="chips" id="r1-states" role="group" aria-label="Who to show"></div>
 <div class="chips" id="r1-zones" role="group" aria-label="Price range"></div>
-<div class="chips" id="r1-states" role="group" aria-label="Status"></div>
 <div class="stage"><div>
 <div class="track"><svg id="r1-race" role="group" aria-label="Share price race"></svg>
 <div class="play"><button id="r1-play">Replay race</button><input type="range" id="r1-day" min="0" max="89" value="89" aria-label="Trading session"><span id="r1-date"></span></div></div>
-<p class="s mut" style="margin-top:8px">Height is price. Further right means a bigger rise in 90 sessions. Bubble size is money traded. The number is how many lines it crossed for the first time. <span id="r1-count"></span></p></div>
+<p class="s key"><span><i class="dot" style="background:var(--up)"></i>Running</span><span><i class="dot" style="background:var(--off)"></i>Not running</span><span><b class="bd">H</b>HNI deal</span><span><b class="bd">P</b>Promoter deal</span><span><i class="dot ring"></i>Surveillance</span></p>
+<p class="s mut">Running means up 20% or more in 90 sessions and within 10% of its highest close. Number 1 has risen the most. On H and P, green is buying, red is selling and blue is both. <span id="r1-count"></span></p></div>
 <aside id="r1-card" aria-live="polite"></aside></div>
+<section class="lb"><h2>Leaderboard</h2><p class="s mut">The numbers match the bubbles. Tap a runner to see who is buying or selling it.</p><div class="rows" id="r1-fast"></div></section>
 <section class="filters" aria-label="Filters">
 <label for="r1-q">Find a company<input type="search" id="r1-q" placeholder="Type a name"></label>
 <label for="r1-cap">Market cap<select id="r1-cap"><option value="0">All sizes</option><option value="100">₹100 crore and above</option><option value="500">₹500 crore and above</option><option value="1000">₹1,000 crore and above</option></select></label>
@@ -112,13 +122,13 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 <label class="ck" for="r1-asm"><input type="checkbox" id="r1-asm">Hide under surveillance</label>
 </section>
 <div class="two">
-<section><h2>Latest first-timers</h2><p class="s mut">Newest first. Each one closed above a line for the first time <span id="r1-per"></span>, or since listing.</p><div class="rows" id="r1-today"></div>
+<section><h2>Latest first-timers</h2><p class="s mut">Newest first. Each one closed above a line for the first time <span id="r1-per"></span>, or since listing.</p><div class="chips" id="r1-years" role="group" aria-label="First time in" style="margin-top:8px"></div><div class="rows" id="r1-today"></div>
 <details><summary id="r1-slipT">Slipped back</summary><div class="rows" id="r1-slip"></div></details></section>
-<section><h2>Fastest climbers</h2><p class="s mut">Most first-time lines crossed in 90 sessions.</p><div class="rows" id="r1-fast"></div></section>
-<section style="grid-column:1/-1"><h2>How many really double?</h2><p class="s mut">All NSE shares that crossed a line for the first time in at least a year, and where they were 250 sessions (about a year) later. Counts only shares still trading then. The past does not repeat on schedule.</p><div class="odds" id="r1-odds"></div></section>
+<section><h2>How many really double?</h2><p class="s mut">All NSE shares that crossed a line for the first time in at least a year, and where they were 250 sessions (about a year) later. Counts only shares still trading then. The past does not repeat on schedule.</p><div class="odds" id="r1-odds"></div></section>
 </div></div>
 <div class="w faq"><h2>Common questions</h2>
 <h3>What does “first time” mean here?</h3><p>The share closed above that price for the first time in 5 years, or in 1 year if you switch. For newer companies it means since listing. An older high, before those 5 years, is possible.</p>
+<h3>What do H and P mean?</h3><p>H is a bulk or block deal by a wealthy investor, and P is a promoter buying or selling in the open market, as shown on our HNI and Promoter Radars in the last few weeks. A deal near a price move does not prove one caused the other. HNI tiers run from 1, the best record, to 5.</p>
 <h3>Are these the best stocks under ₹100?</h3><p>No. This page shows which price lines were crossed. It does not judge the business, and a low share price does not mean a share is cheap.</p>
 <h3>Why is a company missing?</h3><p>We leave out large and mid caps, ETFs, shares listed for less than about 5 months and shares that trade under ₹25 lakh on a typical day. Companies listed only on BSE are not included yet.</p>
 <h3>When does it update?</h3><p>On weekday evenings, after NSE releases its closing prices.</p></div>
@@ -134,7 +144,11 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 const $=i=>document.getElementById('r1-'+i),root=document.getElementById('r100');
 function start(J){const L=J.lines,N=J.days.length;
 const fd=(d,y)=>{const[a,b,c]=d.split('-');return new Date(a,b-1,c).toLocaleDateString('en-IN',y?{day:'numeric',month:'short',year:'numeric'}:{day:'numeric',month:'short'})},dates=J.days.map(d=>fd(d));
-const ST=J.stocks.map((s,id)=>({id,n:s.n,sy:s.s,p:s.p,hi:s.hi,cap:s.mc,val:s.v,tv:s.tv,a:s.a,s:s.c.length,since:s.since,h5:s.h,hi5:s.hi,h1:s.h1,hi1:s.hi1,y1:s.y1}));
+const ST=J.stocks.map((s,id)=>({id,n:s.n,sy:s.s,p:s.p,hi:s.hi,cap:s.mc,val:s.v,tv:s.tv,a:s.a,s:s.c.length,since:s.since,h5:s.h,hi5:s.hi,h1:s.h1,hi1:s.hi1,y1:s.y1,d:s.d||[]}));
+// running: up 20%+ since the first session shown and within 10% of the highest close so far
+const gain=(s,d)=>s.p[d]/s.p[0]-1,run=(s,d)=>gain(s,d)>=.2&&s.p[d]>=.9*Math.max(...s.p.slice(0,d+1)),pct=g=>(g>=0?'+':'')+(g*100).toFixed(0)+'%',SIDE=[['sold','--red'],['bought','--up'],['bought and sold','--hold']];
+let NO={};const number=()=>{NO={};ST.filter(s=>run(s,N-1)&&pass(s,1)).sort((a,b)=>gain(b,N-1)-gain(a,N-1)).forEach((s,i)=>NO[s.id]=i+1)};
+const side=(s,k)=>{const v=s.d.filter(x=>x[0]==k);return v.length?(v.every(x=>x[1]==v[0][1])?v[0][1]:2):null};
 const mode=()=>{for(const s of ST){const y=S.y==5;s.hits=(y?s.h5:s.h1).map(([l,i])=>({l,i}));s.hi=y?s.hi5:s.hi1}};const per=()=>S.y==5?'in 5 years':'in a year';
 const K={broke:['Just broke','--up'],near:['Knocking','--near'],hold:['Holding','--hold'],slip:['Slipped back','--off'],lane:['In its lane','--lane']};
 const at=(s,d)=>{const h=s.hits.filter(x=>x.i<=d),p=s.p[d],top=h[h.length-1],max=Math.max(s.hi,...s.p.slice(0,d+1)),nx=L.find(l=>l>p);let k='lane';
@@ -142,51 +156,52 @@ const at=(s,d)=>{const h=s.hits.filter(x=>x.i<=d),p=s.p[d],top=h[h.length-1],max
 const Z=[['Full race',2,200],['Under ₹20',2,20],['₹20 to ₹50',20,50],['₹50 to ₹100',50,100],['Above ₹100',100,200]];
 const S=Object.assign({z:0,st:'',q:'',cap:'100',split:false,asm:false,sel:0,y:5});mode();let day=N-1,timer=0;
 const r=v=>'₹'+(v<100?v.toFixed(2):v.toFixed(1)),esc=t=>String(t).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';');
-const pass=s=>(+S.cap?s.cap>=+S.cap:true)&&!(S.split&&s.s)&&!(S.asm&&s.a)&&(s.n+' '+s.sy).toLowerCase().includes(S.q.trim().toLowerCase());
+const pass=(s,noq)=>(+S.cap?s.cap>=+S.cap:true)&&!(S.split&&s.s)&&!(S.asm&&s.a)&&(noq===1||(s.n+' '+s.sy).toLowerCase().includes(S.q.trim().toLowerCase()));
 const tag=s=>s.n.length>17?s.sy:s.n,e0=N-1,crore=c=>c?'₹'+Math.round(c).toLocaleString('en-IN')+' crore':'Not available';
-// about 32 bubbles: a share of each status, most traded first. Picking one status or searching shows more of it.
-const choose=v=>{const M=32,by=(a,b)=>b.tv-a.tv;v=[...v].sort(by);if(S.st||S.q.trim()||v.length<=M)return v.slice(0,M);const out=[];for(const[k,n]of[['broke',11],['near',8],['hold',6],['slip',4],['lane',0]])out.push(...v.filter(s=>at(s,e0).k==k).slice(0,n));// fill the rest evenly from each price band, so cheap shares are not crowded out
-const B=[2,10,20,30,40,60,80,100,200].map((l,i,a)=>v.filter(s=>s.p[e0]>=l&&s.p[e0]<a[i+1]&&!out.includes(s)));for(let i=0;i<M&&out.length<M;i++)for(const b of B)if(b[i]&&out.length<M)out.push(b[i]);return out};
+const V=[['','Runners',s=>run(s,e0)],['x','Crossed a line',s=>s.hits.length&&at(s,e0).k!='slip'],['m','HNI or promoter deal',s=>s.d.length],['g','Not running',s=>!run(s,e0)]];
+const choose=v=>S.q.trim()?v.slice(0,25):[...v].sort(S.st=='g'?(a,b)=>b.tv-a.tv:(a,b)=>gain(b,e0)-gain(a,e0)).slice(0,25);
 const list=v=>v.sort((a,b)=>a.p[N-1]/a.p[0]-b.p[N-1]/b.p[0]);
 function race(){const el=$('race'),W=el.clientWidth,H=el.clientHeight,[,lo,hi]=Z[S.z],ls=L.filter(l=>l>=lo&&l<=hi),T=22,B=H-16,X0=50,X1=W-12;
  const y=v=>{let i=ls.findIndex(l=>l>v);if(i<0)i=ls.length-1;i=Math.max(1,i);const a=ls[i-1],b=ls[i];return B-(i-1+Math.log(v/a)/Math.log(b/a))*(B-T)/(ls.length-1)};
- const pool=ST.filter(pass).filter(s=>{const p=s.p[N-1];return p>=lo&&(p<hi||hi==200)&&(!S.st||at(s,e0).k==S.st)}),all=list(choose(pool));$('count').textContent=`Showing ${all.length} of ${pool.length} shares, a mix from every price band.`;
+ const pool=ST.filter(s=>pass(s)).filter(s=>{const p=s.p[N-1];return p>=lo&&(p<hi||hi==200)}),want=S.q.trim()?pool:pool.filter(V.find(x=>x[0]==S.st)[2]),all=list(choose(want));$('count').textContent=`Showing ${all.length} of ${want.length}. Small grey dots are everyone else in the race.`;
  let o=ls.map(l=>{const g=l==100;return`<line x1="${X0-6}" x2="${W}" y1="${y(l)}" y2="${y(l)}" stroke="var(${g?'--red':'--mut'})" stroke-width="${g?2.5:1.2}" stroke-dasharray="${g?'9 5':'2 5'}"/><text x="${X0-11}" y="${y(l)+5}" text-anchor="end" font-size="${g?16:14}" font-weight="${g?800:600}">₹${l}</text>`}).join('');
- const R=W<600?.82:1,box=[],pos=all.map((s,i)=>({s,a:at(s,day),x:X0+16+(X1-X0-34)*(all.length<2?.5:i/(all.length-1)),y:y(Math.min(hi,Math.max(lo,s.p[day]))),r:R*Math.min(21,8+Math.sqrt(s.tv)*1.35)}));
+ const R=W<600?.82:1,box=[],pos=all.map((s,i)=>({s,a:at(s,day),x:X0+16+(X1-X0-34)*(all.length<2?.5:i/(all.length-1)),y:y(Math.min(hi,Math.max(lo,s.p[day]))),r:R*Math.min(21,12+Math.sqrt(s.tv)*.9)}));
+ const on=new Set(all.map(s=>s.id));o+=`<path d="${pool.filter(s=>!on.has(s.id)&&s.p[day]>=lo&&s.p[day]<=hi).map(s=>`M${(X0+6+(s.id*97.13%1000)/1000*(X1-X0-12)).toFixed(1)} ${y(s.p[day]).toFixed(1)}h0`).join('')}" stroke="var(--off)" stroke-width="5" stroke-linecap="round" opacity=".38" fill="none"/>`;
  const sel=pos.find(q=>q.s.id==S.sel);
  if(sel)o+=`<line x1="${sel.x}" x2="${sel.x}" y1="${y(Math.min(hi,Math.max(lo,sel.s.p[0])))}" y2="${sel.y}" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="1 6" stroke-linecap="round"/>`;
- pos.forEach(q=>{const b=q.r+(q.s.a?4:0);box.push([q.x-b,q.y-b,q.x+b,q.y+b])});
- o+=[...pos].sort((a,b)=>b.r-a.r).map(q=>`<g role="button" tabindex="0" data-id="${q.s.id}" aria-label="${esc(q.s.n)}, ${r(q.a.p)}, ${K[q.a.k][0]}"><circle cx="${q.x}" cy="${q.y}" r="${Math.max(q.r+3,17)}" fill="transparent"/>${q.s.a?`<circle cx="${q.x}" cy="${q.y}" r="${q.r+3}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`:''}<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="var(${K[q.a.k][1]})" stroke="${q==sel?'var(--ink)':'var(--track)'}" stroke-width="${q==sel?3:1.5}"/>${q.a.h.length?`<text x="${q.x}" y="${q.y+5}" text-anchor="middle" font-size="14" font-weight="800" style="fill:var(--bg)">${q.a.h.length}</text>`:''}</g>`).join('');
- const rank={broke:0,near:1,slip:2,hold:3,lane:4};
- if(!timer)for(const q of [...pos].sort((a,b)=>(b==sel)-(a==sel)||rank[a.a.k]-rank[b.a.k])){const w=(tag(q.s)==q.s.sy?tag(q.s).length*9.4:tag(q.s).length*7.3),c=[[q.x+q.r+6,q.y+4],[q.x-q.r-6-w,q.y+4],[q.x-w/2,q.y-q.r-7],[q.x-w/2,q.y+q.r+16]].find(([a,b])=>a>X0-4&&a+w<W-2&&b>14&&b<H-3&&!box.some(m=>a<m[2]+2&&a+w>m[0]-2&&b-12<m[3]&&b+3>m[1]));
+ pos.forEach(q=>{const b=q.r+(q.s.a||q.s.d.length?5:0);box.push([q.x-b,q.y-b,q.x+b,q.y+b])});
+ o+=[...pos].sort((a,b)=>b.r-a.r).map(q=>`<g role="button" tabindex="0" data-id="${q.s.id}" aria-label="${esc(q.s.n)}, ${r(q.a.p)}, ${run(q.s,day)?'running, number '+(NO[q.s.id]||''):'not running'}"><circle cx="${q.x}" cy="${q.y}" r="${Math.max(q.r+3,17)}" fill="transparent"/>${q.s.a?`<circle cx="${q.x}" cy="${q.y}" r="${q.r+3}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`:''}<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="var(${run(q.s,day)?'--up':'--off'})" stroke="${q==sel?'var(--ink)':'var(--track)'}" stroke-width="${q==sel?3:1.5}"/>${NO[q.s.id]?`<text x="${q.x}" y="${q.y+5}" text-anchor="middle" font-size="14" font-weight="800" style="fill:#fff">${NO[q.s.id]}</text>`:''}${day<e0?'':['H','P'].map(k=>{const v=side(q.s,k);if(v===null)return'';const bx=q.x+(k=='P'?1:-1)*(q.r*.7+5),by=q.y-q.r*.7-5;return`<circle cx="${bx}" cy="${by}" r="8.5" fill="var(${SIDE[v][1]})" stroke="#fff" stroke-width="1.5"/><text x="${bx}" y="${by+4.2}" text-anchor="middle" font-size="12" font-weight="800" style="fill:#fff">${k}</text>`}).join('')}</g>`).join('');
+ if(!timer)for(const q of [...pos].sort((a,b)=>(b==sel)-(a==sel)||(NO[a.s.id]||99)-(NO[b.s.id]||99))){const w=(tag(q.s)==q.s.sy?tag(q.s).length*9.4:tag(q.s).length*7.3),c=[[q.x+q.r+6,q.y+4],[q.x-q.r-6-w,q.y+4],[q.x-w/2,q.y-q.r-7],[q.x-w/2,q.y+q.r+16]].find(([a,b])=>a>X0-4&&a+w<W-2&&b>14&&b<H-3&&!box.some(m=>a<m[2]+2&&a+w>m[0]-2&&b-12<m[3]&&b+3>m[1]));
   if(c){box.push([c[0],c[1]-12,c[0]+w,c[1]+3]);o+=`<text x="${c[0]}" y="${c[1]}" font-size="13" font-weight="600" pointer-events="none" style="paint-order:stroke;stroke:var(--track);stroke-width:4px">${esc(tag(q.s))}</text>`}}
  if(!all.length)o+=`<text x="${W/2+20}" y="${H/2}" text-anchor="middle" font-size="16" font-weight="600">No company matches these filters</text>`;
  el.innerHTML=o;$('date').textContent=dates[day];$('day').value=day}
 function card(){const s=ST[S.sel],a=at(s,N-1),mx=Math.max(...s.p),mn=Math.min(...s.p),pts=s.p.map((v,i)=>`${(i/(N-1)*300).toFixed(1)},${(66-(v-mn)/(mx-mn)*60).toFixed(1)}`).join(' ');
- $('card').innerHTML=`<button id="r1-x" aria-label="Close">×</button><h3>${esc(s.n)}</h3><p class="s"><span class="dot" style="background:var(${K[a.k][1]})"></span><b>${K[a.k][0]}</b> <span class="mut">${esc(s.sy)}</span></p><p class="p">${r(a.p)}</p>${a.nx?`<p><b>Next line: ₹${a.nx}</b>, ${((a.nx/a.p-1)*100).toFixed(1)}% away</p>`:''}
+ $('card').innerHTML=`<button id="r1-x" aria-label="Close">×</button><h3>${esc(s.n)}</h3><p class="s"><span class="dot" style="background:var(${run(s,e0)?'--up':'--off'})"></span><b>${run(s,e0)?'Running'+(NO[s.id]?', number '+NO[s.id]:''):'Not running'}</b> <span class="mut">${esc(s.sy)}</span></p><p class="p">${r(a.p)}</p>${a.nx?`<p><b>Next line: ₹${a.nx}</b>, ${((a.nx/a.p-1)*100).toFixed(1)}% away</p>`:''}
  <svg viewBox="0 0 300 70" preserveAspectRatio="none" role="img" aria-label="90 session price line"><polyline points="${pts}" fill="none" stroke="var(--hold)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
- <p class="s mut">${a.h.length?'First time '+(s.since&&(S.y==5||s.y1)?'since '+fd(s.since,1):per()):'No first-time line in 90 sessions'}</p><div class="steps">${a.h.map(h=>`<span>₹${h.l} on ${dates[h.i]}</span>`).join('')}</div>
+ <div class="who"><b>Who is buying or selling?</b>${s.d.length?s.d.map(([k,v,w,c,d,tr])=>`<div>${k=='P'?'Promoter':'HNI'+(tr?', Tier '+(+tr):'')}: ${esc(w)} <em style="color:var(${SIDE[v][1]})">${SIDE[v][0]} ${c<.1?'under ₹0.1':'about ₹'+(+c).toFixed(c<10?1:0)} crore</em>, ${fd(d)}</div>`).join(''):'<div class="mut">No recent HNI or promoter deal on our radars.</div>'}</div>
+ <p class="s mut" style="margin-top:10px">${a.h.length?'First time '+(s.since&&(S.y==5||s.y1)?'since '+fd(s.since,1):per()):'No first-time line in 90 sessions'}</p><div class="steps">${a.h.map(h=>`<span>₹${h.l} on ${dates[h.i]}</span>`).join('')}</div>
  <dl><dt>90 sessions ago</dt><dd>${r(s.p[0])}</dd><dt>Change since</dt><dd>${a.p>=s.p[0]?'+':''}${((a.p/s.p[0]-1)*100).toFixed(0)}%</dd><dt>Market cap</dt><dd>${crore(s.cap)}</dd><dt>Traded that day</dt><dd>₹${s.val} crore</dd><dt>Recent split or bonus</dt><dd>${s.s?'Yes, adjusted':'No'}</dd></dl>${s.a?'<p class="flag">Under exchange surveillance: '+esc(s.a)+'</p>':''}`;
  $('x').onclick=()=>$('card').classList.remove('open')}
 const row=(s,right,l2,r2)=>`<button data-id="${s.id}"><b>${esc(s.n)}</b><span class="r">${right}</span><i>${l2}</i><i>${r2}</i></button>`;
-function lists(){const all=ST.filter(pass),e=N-1,none='<p class="mut" style="padding:10px 0">None with these filters.</p>';
+function lists(){const all=ST.filter(s=>pass(s)),e=N-1,none='<p class="mut" style="padding:10px 0">None with these filters.</p>';
  $('per').textContent=per();const td=all.filter(s=>s.hits.length&&at(s,e).k!='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i||b.tv-a.tv);
  $('today').innerHTML=td.slice(0,S.more?999:8).map(s=>{const a=at(s,e);return row(s,'Crossed ₹'+a.top.l,(a.top.i==e?'<b style="font-size:14px;color:var(--up)">Latest close</b>':dates[a.top.i])+`, now ${r(a.p)}`,`${crore(s.cap)}${s.a?', surveillance':''}`)}).join('')+(td.length>8&&!S.more?`<button class="more" data-more="1">Show all ${td.length}</button>`:'')||none;
- $('fast').innerHTML=all.filter(s=>at(s,e).k!='slip'&&s.hits.length).sort((a,b)=>b.hits.length-a.hits.length||b.p[e]/b.p[0]-a.p[e]/a.p[0]).slice(0,8).map(s=>row(s,s.hits.length+(s.hits.length>1?' lines':' line'),s.hits.map(h=>'₹'+h.l).join(' → '),`now ${r(s.p[e])}`)).join('')||none;
+ const lb=all.filter(s=>NO[s.id]).sort((a,b)=>NO[a.id]-NO[b.id]),deal=s=>['P','H'].map(k=>{const v=side(s,k);return v===null?'':`<b style="font-size:14px;color:var(${SIDE[v][1]})">${k=='P'?'Promoter':'HNI'} ${SIDE[v][0]}</b>`}).filter(Boolean).join(', ');
+ $('fast').innerHTML=lb.slice(0,S.lb?999:10).map(s=>`<button data-id="${s.id}"><b><span class="no">${NO[s.id]}</span>${esc(s.n)}</b><span class="r" style="color:var(--up)">${pct(gain(s,e))}</span><i>${r(s.p[0])} → ${r(s.p[e])}${s.a?', surveillance':''}</i><i>${deal(s)}</i></button>`).join('')+(lb.length>10&&!S.lb?`<button class="more" data-more="lb">Show all ${lb.length} runners</button>`:'')||none;
  const sl=all.filter(s=>at(s,e).k=='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i);$('slipT').textContent=`Slipped back (${sl.length})`;$('slip').innerHTML=sl.slice(0,40).map(s=>{const a=at(s,e);return row(s,r(a.p),`Crossed ₹${a.top.l} on ${dates[a.top.i]}`,`${((1-a.p/a.top.l)*100).toFixed(1)}% below it`)}).join('')||none}
-function chips(){const v=ST.filter(pass);$('years').innerHTML=[[5,'First time in 5 years'],[1,'First time in 1 year']].map(([y,n])=>`<button data-y="${y}" aria-pressed="${S.y==y}">${n}</button>`).join('');$('zones').innerHTML=Z.map((z,i)=>`<button data-z="${i}" aria-pressed="${S.z==i}">${z[0]}</button>`).join('');
- $('states').innerHTML=`<button data-s="" aria-pressed="${!S.st}">All ${v.length}</button>`+Object.entries(K).map(([k,[n,c]])=>`<button data-s="${k}" aria-pressed="${S.st==k}"><span class="dot" style="background:var(${c})"></span>${n} ${v.filter(s=>at(s,N-1).k==k).length}</button>`).join('')}
+function chips(){number();const v=ST.filter(s=>pass(s,1));$('head').textContent=`${v.filter(s=>gain(s,e0)<0).length} of ${v.length} cheap shares fell in the last 90 sessions. Only ${Object.keys(NO).length} are still running.`;$('years').innerHTML=[[5,'First time in 5 years'],[1,'First time in 1 year']].map(([y,n])=>`<button data-y="${y}" aria-pressed="${S.y==y}">${n}</button>`).join('');$('zones').innerHTML=Z.map((z,i)=>`<button data-z="${i}" aria-pressed="${S.z==i}">${z[0]}</button>`).join('');
+ $('states').innerHTML=V.map(([k,n,f])=>`<button data-s="${k}" aria-pressed="${S.st==k}">${k==''||k=='g'?`<span class="dot" style="background:var(${k?'--off':'--up'})"></span>`:''}${n} ${v.filter(f).length}</button>`).join('')}
 const all=()=>{chips();race();card();lists()};
 const stop=()=>{clearInterval(timer);timer=0;$('play').textContent='Replay race'};
 const pick=id=>{S.sel=+id;race();card();$('card').classList.add('open')};
-root.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-z],[data-s],[data-more],[data-y]');if(!t)return;const d=t.dataset;if(d.y){S.y=+d.y;stop();day=e0;mode();all();return}if(d.more){S.more=1;lists();return}if(d.id)pick(d.id);else{if(d.z)S.z=+d.z;else S.st=d.s;stop();day=N-1;const g=t.parentNode,x=g.scrollLeft;all();g.scrollLeft=x}});
+root.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-z],[data-s],[data-more],[data-y]');if(!t)return;const d=t.dataset;if(d.y){S.y=+d.y;stop();day=e0;mode();all();return}if(d.more){if(d.more=='lb')S.lb=1;else S.more=1;lists();return}if(d.id)pick(d.id);else{if(d.z)S.z=+d.z;else S.st=d.s;stop();day=N-1;const g=t.parentNode,x=g.scrollLeft;all();g.scrollLeft=x}});
 $('race').addEventListener('keydown',e=>{const g=e.target.closest('[data-id]');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();pick(g.dataset.id)}});
 $('play').onclick=()=>{if(timer){stop();race();return}$('card').classList.remove('open');if(day>=N-1)day=0;$('play').textContent='Pause';timer=setInterval(()=>{if(day>=N-1){stop();race()}else{day++;race()}},90)};
 $('day').oninput=e=>{stop();day=+e.target.value;race()};
 for(const i of['q','cap'])$(i).value=S[i];for(const i of['split','asm'])$(i).checked=S[i];
 for(const i of['q','cap','split','asm'])$(i).addEventListener('input',e=>{S[i]=e.target.type=='checkbox'?e.target.checked:e.target.value;all()});
 $('odds').innerHTML=J.odds.filter(o=>o[1]>=20&&[5,10,20,25,40,50,100].includes(o[0])).map(([l,c,d,b])=>`<div><div class="t"><b>₹${l} to ₹${l*2}</b><span>${d} of ${c} doubled within a year, ${b} ended below ₹${l}</span></div><div class="b"><i style="width:${d/c*100}%"></i></div></div>`).join('');
-const f0=ST.filter(pass).filter(s=>s.hits.length&&at(s,e0).k!='slip').sort((a,b)=>at(b,e0).top.i-at(a,e0).top.i);S.sel=(f0[0]||ST[0]).id;$('note').textContent=`Closing prices of ${fd(J.date,1)}. ${ST.length} small NSE companies between ₹2 and ₹200.`;$('load').remove();$('app').hidden=false;
+number();S.sel=ST.findIndex(s=>NO[s.id]==1);if(S.sel<0)S.sel=0;$('note').textContent=`Closing prices of ${fd(J.date,1)}. ${ST.length} small NSE companies between ₹2 and ₹200.`;$('load').remove();$('app').hidden=false;
 all();const ro=new ResizeObserver(race);ro.observe($('race'));}
 const src=/*SRC*/['https://raw.githubusercontent.com/9amtraders/9am-ipo-data/main/race/race.json','https://cdn.jsdelivr.net/gh/9amtraders/9am-ipo-data@main/race/race.json']/*END*/;
 (async()=>{for(const u of src){try{const r=await fetch(u);if(!r.ok)continue;start(await r.json());return}catch(e){console.error(e)}}const l=$('load');if(l)l.textContent='The race could not load. Please refresh in a minute.'})();

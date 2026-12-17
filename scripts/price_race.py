@@ -149,6 +149,17 @@ def build(h, names, ca, surv, caps, small, log):
     stocks.sort(key=lambda s: -s["tv"])
     return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "stocks": stocks}
 
+def backers(hni, promoter, shown):
+    """Recent deals from the HNI and Promoter Radars: symbol -> [[H or P, side, who, Rs crore, last date, tier], ...]. side: 1 bought, 0 sold, 2 both in similar size."""
+    by, out = {}, {}
+    for x in hni.get("recent", []):
+        if x["s"] in shown: g = by.setdefault((x["s"], x["nm"]), [0, 0, "", x.get("tr")]); g[0 if x["b"] else 1] += x["v"] or 0; g[2] = max(g[2], x["d"])
+    for (s, nm), (b, v, d, tr) in by.items():
+        side = 2 if min(b, v) > .7 * max(b, v) else int(b > v); out.setdefault(s, []).append(["H", side, nm, round(max(b, v) if side == 2 else abs(b - v), 2), d, tr])
+    for x in promoter.get("moves", []):
+        if x["s"] in shown: who = x["who"][0] if x.get("who") else "Promoter"; n = (x.get("np") or 1) - 1; out.setdefault(x["s"], []).append(["P", int(x["b"]), who + (f" and {n} more" if n > 0 else ""), x["v"], x["d"], x.get("tr")])
+    return {s: sorted(v, key=lambda z: (z[0] != "P", -z[3]))[:6] for s, v in out.items()}
+
 def main():
     import hni_radar as H
     today = dt.datetime.now(IST).date(); OUT.mkdir(exist_ok=True); h, names = history(today)
@@ -182,6 +193,9 @@ def main():
     for s in old.get("stocks", []): nm.setdefault(s["s"], s["n"])
     log = []; r = build(h, nm, ca, surv, caps, lambda s: sec.get(s, {}).get("mcap_category") not in ("Large Cap", "Mid Cap"), log)
     if len(r["stocks"]) < 100: sys.exit(f"Only {len(r['stocks'])} shares came out. Nothing was written.")
+    j = lambda p: json.loads((ROOT / p).read_text()) if (ROOT / p).exists() else {}
+    bk = backers(j("smartmoney/hni/radar.json"), j("smartmoney/radars/promoter.json"), {s["s"] for s in r["stocks"]})
+    for s in r["stocks"]: s["d"] = bk.get(s["s"], [])
     r["updated"] = f"{dt.datetime.now(IST):%Y-%m-%d %H:%M} IST"
     (OUT / "race.json").write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":"))); shown = {s["s"] for s in r["stocks"]}
     (OUT / "checks.json").write_text(json.dumps([x for x in log if x[0] in shown], indent=0))
