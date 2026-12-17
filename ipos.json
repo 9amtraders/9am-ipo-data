@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "ipos": [
   {
    "name": "Vishwas Refoils & Consumer",
@@ -799,15 +799,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": 3.76,
-    "nii": 0.95,
-    "retail": 0.08,
-    "total": 0.35,
+    "nii": 0.83,
+    "retail": 0.23,
+    "total": 0.43,
     "retailShares": 2580000,
     "minAppShares": 1200,
     "retailApps": null,
-    "asOf": "2026-12-15 17:19",
+    "asOf": "2026-12-16 17:10",
     "final": false,
-    "source": "https://univest.in/blogs/dasra-healthcare-initial-public-offering-day-2-subscription-16-december-2026"
+    "source": "https://hdfcsky.com/news/dasra-healthcare-ipo-subscription-status-day-2"
    },
    "allot": {
     "chance": 100.0,
@@ -835,15 +835,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": 4.5,
-    "nii": 0.34,
-    "retail": 0.09,
-    "total": 1.33,
-    "retailShares": null,
+    "nii": 0.24,
+    "retail": 0.32,
+    "total": 1.5,
+    "retailShares": 1598400,
     "minAppShares": 2400,
     "retailApps": null,
-    "asOf": "2026-12-15 (day 1 close)",
+    "asOf": "2026-12-16 17:05",
     "final": false,
-    "source": "https://www.alphave.in/ipo/alps-digital-devices"
+    "source": "https://hdfcsky.com/news/alps-digital-devices-ipo-subscription-status-day-2"
    },
    "allot": {
     "chance": 100.0,
@@ -866,25 +866,25 @@
    "listing": "2026-12-22",
    "band": "₹77",
    "hasReport": true,
-   "score": 25,
+   "score": 59,
    "registrar": "kfin",
    "allotment": "2026-12-18",
    "sub": {
     "qib": null,
-    "nii": 1.45,
-    "retail": 0.78,
-    "total": 1.12,
+    "nii": 5.28,
+    "retail": 4.07,
+    "total": 4.68,
     "retailShares": 998400,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-15 17:14",
+    "asOf": "2026-12-16 17:04",
     "final": false,
-    "source": "https://univest.in/blogs/meta-tech-ventures-initial-public-offering-day-2-subscription-16-december-2026"
+    "source": "https://hdfcsky.com/news/meta-tech-ventures-ipo-subscription-status-day-2"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 24.6,
+    "oneIn": 4,
+    "basis": "estimate"
    }
   },
   {
@@ -905,15 +905,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": 1.06,
-    "nii": 1.01,
-    "retail": 0.14,
-    "total": 0.64,
-    "retailShares": null,
+    "nii": 1.62,
+    "retail": 0.16,
+    "total": 0.9,
+    "retailShares": 1706400,
     "minAppShares": 2400,
     "retailApps": null,
-    "asOf": "2026-12-15 18:24",
+    "asOf": "2026-12-16 17:04",
     "final": false,
-    "source": "https://www.alphave.in/ipo/paptech-corp/subscription-status"
+    "source": "https://hdfcsky.com/news/paptech-corp-ipo-subscription-status-day-2"
    },
    "allot": {
     "chance": 100.0,
@@ -937,9 +937,26 @@
    "listing": "2026-12-23",
    "band": "₹104 – ₹110",
    "hasReport": true,
-   "score": 43,
+   "score": 21,
    "registrar": "mufg",
-   "allotment": "2026-12-21"
+   "allotment": "2026-12-21",
+   "sub": {
+    "qib": 1.13,
+    "nii": 0.05,
+    "retail": 0.12,
+    "total": 0.39,
+    "retailShares": 66910454,
+    "minAppShares": 136,
+    "retailApps": null,
+    "asOf": "2026-12-16 17:00",
+    "final": false,
+    "source": "https://hdfcsky.com/news/svatantra-microfin-ipo-subscription-status-day-1"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Sillverton Industries",
@@ -955,9 +972,26 @@
    "listing": "2026-12-23",
    "band": "₹68 – ₹72",
    "hasReport": true,
-   "score": 19,
+   "score": 0,
    "registrar": "bigshare",
-   "allotment": "2026-12-21"
+   "allotment": "2026-12-21",
+   "sub": {
+    "qib": 0.75,
+    "nii": 2.56,
+    "retail": 0.64,
+    "total": 1.08,
+    "retailShares": 20659722,
+    "minAppShares": 208,
+    "retailApps": null,
+    "asOf": "2026-12-16 16:59",
+    "final": false,
+    "source": "https://hdfcsky.com/news/sillverton-industries-ipo-subscription-status-day-1"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
+   }
   },
   {
    "name": "Carlsberg India",
@@ -1079,6 +1113,75 @@
    "score": 68,
    "registrar": "bigshare",
    "allotment": "2026-12-23"
+  },
+  {
+   "name": "Transline Technologies",
+   "aka": [
+    "Transline",
+    "Transline Tech",
+    "Trans Line Technologies"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "band": "₹265 – ₹280",
+   "hasReport": true,
+   "score": 23,
+   "registrar": "bigshare",
+   "allotment": "2026-12-24"
+  },
+  {
+   "name": "Eco Fuel Systems (India)",
+   "aka": [
+    "Ecofuel Systems India",
+    "Ecofuel",
+    "Eco Fuel",
+    "Eco Fuel Systems"
+   ],
+   "board": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "band": "₹102 – ₹108",
+   "hasReport": true,
+   "score": 49,
+   "registrar": "skyline",
+   "allotment": "2026-12-24"
+  },
+  {
+   "name": "Neptune Holidays",
+   "aka": [
+    "Neptune",
+    "Neptune Holiday",
+    "Neptune Tours"
+   ],
+   "board": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listing": "2026-12-29",
+   "band": "₹68 – ₹72",
+   "hasReport": true,
+   "score": 7,
+   "registrar": "bigshare",
+   "allotment": "2026-12-24"
+  },
+  {
+   "name": "Sagar Defence Engineering",
+   "aka": [
+    "Sagar Defence",
+    "Sagar Defense",
+    "Sagar Defense Engineering"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "band": "₹92 – ₹98",
+   "hasReport": true,
+   "score": 22,
+   "registrar": "mufg",
+   "allotment": "2026-12-28"
   },
   {
    "name": "Casagrand Premier Builder",

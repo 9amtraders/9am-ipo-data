@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -1804,7 +1804,12 @@
      ]
     }
    ],
-   "issuePrice": 130
+   "issuePrice": 130,
+   "listing": {
+    "date": "2026-12-16",
+    "open": 129.8,
+    "source": "https://univest.in/blogs/veritas-finance-vs-incred-holdings-listing-day-comparison-discount-subscription-financials-initial-public-offering-december-2026"
+   }
   },
   "veritasfinance": {
    "name": "Veritas Finance",
@@ -1861,7 +1866,12 @@
      ]
     }
    ],
-   "issuePrice": 351
+   "issuePrice": 351,
+   "listing": {
+    "date": "2026-12-16",
+    "open": 325,
+    "source": "https://www.ipoguru.in/news/veritas-finance-ipo-listing-price"
+   }
   },
   "yogirajpowertech": {
    "name": "Yogiraj Powertech",
@@ -1937,7 +1947,12 @@
      ]
     }
    ],
-   "issuePrice": 42
+   "issuePrice": 42,
+   "listing": {
+    "date": "2026-12-15",
+    "open": 45,
+    "source": "https://hdfcsky.com/news/mother-agri-food-shares-rise-7-14-percent-on-bse-debut"
+   }
   },
   "lalbabaengineering": {
    "name": "Lalbaba Engineering",
@@ -1982,6 +1997,15 @@
      "high": 97,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 102,
+     "high": 102,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
      ]
     }
    ],
@@ -2032,6 +2056,15 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 1.5,
+     "high": 1.5,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+     ]
     }
    ],
    "issuePrice": 179
@@ -2077,6 +2110,15 @@
      "date": "2026-12-15",
      "low": 0.2,
      "high": 0.25,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0.05,
+     "high": 0.3,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp",
       "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
@@ -2143,7 +2185,12 @@
      ]
     }
    ],
-   "issuePrice": 106
+   "issuePrice": 106,
+   "listing": {
+    "date": "2026-12-16",
+    "open": 105.9,
+    "source": "https://hdfcsky.com/news/aditya-creative-ornaments-shares-fall-0-09-percent-on-nse-debut"
+   }
   },
   "sobofilmsholdings": {
    "name": "Sobo Films Holdings",
@@ -2184,7 +2231,12 @@
      ]
     }
    ],
-   "issuePrice": 81
+   "issuePrice": 81,
+   "listing": {
+    "date": "2026-12-16",
+    "open": 79,
+    "source": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo"
+   }
   },
   "atombergtechnologies": {
    "name": "Atomberg Technologies",
@@ -2223,6 +2275,15 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 57,
+     "high": 57,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+     ]
     }
    ],
    "issuePrice": 127
@@ -2255,6 +2316,15 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 1,
+     "high": 1,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+     ]
     }
    ],
    "issuePrice": 178
@@ -2279,6 +2349,15 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 88,
+     "high": 101,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://www.ipomarket.in/gmp"
+     ]
     }
    ]
   },
@@ -2299,6 +2378,16 @@
      "high": 25,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 25,
+     "high": 25,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
      ]
     }
    ],
@@ -2322,6 +2411,16 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
     }
    ],
    "issuePrice": 118
@@ -2344,6 +2443,16 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 8,
+     "high": 8,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
     }
    ],
    "issuePrice": 77
@@ -2365,6 +2474,16 @@
      "high": 0,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
      ]
     }
    ],
@@ -2392,9 +2511,12 @@
     },
     {
      "date": "2026-12-16",
-     "low": 10,
+     "low": 6,
      "high": 10,
      "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp",
       "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
      ]
     }
@@ -2423,9 +2545,12 @@
     },
     {
      "date": "2026-12-16",
-     "low": 2,
+     "low": 1,
      "high": 2,
      "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp",
       "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
      ]
     }
@@ -2451,6 +2576,16 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 24,
+     "high": 26,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
     }
    ]
   },
@@ -2463,6 +2598,16 @@
      "high": 5,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 5,
+     "high": 5,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
      ]
     }
    ]
@@ -2477,6 +2622,16 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
     }
    ]
   },
@@ -2489,6 +2644,16 @@
      "high": 0,
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
      ]
     }
    ]
@@ -2509,6 +2674,9 @@
      "low": 0,
      "high": 0,
      "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp",
       "https://www.investorgain.com/ipo/apar-advertisers-ipo/2350/"
      ]
     }
@@ -2524,6 +2692,70 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp",
       "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "low": 295,
+     "high": 303,
+     "sources": [
+      "https://www.ipoguru.in/live-ipo-gmp",
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
+    }
+   ]
+  },
+  "translinetechnologies": {
+   "name": "Transline Technologies",
+   "readings": [
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 7,
+     "sources": [
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://ipoindex.in/ipo/transline-technologies-limited-ipo/"
+     ]
+    }
+   ]
+  },
+  "sagardefenceengineering": {
+   "name": "Sagar Defence Engineering",
+   "readings": [
+    {
+     "date": "2026-12-16",
+     "low": 20,
+     "high": 20,
+     "sources": [
+      "https://ipowatch.in/sagar-defence-engineering-ipo-gmp/"
+     ]
+    }
+   ]
+  },
+  "ecofuelsystemsindia": {
+   "name": "Eco Fuel Systems (India)",
+   "readings": [
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+      "https://www.ipomarket.in/gmp"
+     ]
+    }
+   ]
+  },
+  "neptuneholidays": {
+   "name": "Neptune Holidays",
+   "readings": [
+    {
+     "date": "2026-12-16",
+     "low": 0,
+     "high": 0,
+     "sources": [
       "https://www.ipomarket.in/gmp"
      ]
     }

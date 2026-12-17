@@ -1,0 +1,480 @@
+{
+ "id": "sagardefenceengineering",
+ "name": "Sagar Defence Engineering",
+ "board": "Mainboard",
+ "sector": "Unmanned and autonomous defence systems",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-22",
+ "close": "2026-12-24",
+ "listing": "2026-12-30",
+ "band": "₹92 – ₹98",
+ "issueSizeCr": 3409.5,
+ "freshCr": 1200.0,
+ "ofsCr": 2209.5,
+ "lotSize": 152,
+ "summary": "Sagar Defence Engineering, incorporated in 2015, designs and builds unmanned boats, underwater vehicles, drones and ground robots run on its own autonomy software. Revenue rose from ₹39.5 cr in FY24 to ₹254.6 cr in FY26 and profit after tax grew 184.8% in FY26 to ₹87.9 cr, but operating cash flow was negative ₹31.7 cr and the Government of India gave 96.8% of revenue. Of the ₹3,409.5 cr issue, ₹1,200 cr is fresh money, mostly for a new campus at Nellore, and ₹2,209.5 cr is an offer for sale by holders including promoters whose average cost is ₹0.01 a share. At the upper band the post-issue P/E is about 246x on FY26 profit. Figures are from the updated draft prospectus.",
+ "score": 22,
+ "checksScore": 64,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 184.8% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 15,
+   "detail": "P/E 246.1x vs peer median 145.3x, 69% above."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 64,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "counts": {
+  "pass": 20,
+  "caution": 1,
+  "flag": 8,
+  "na": 4
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 83,
+   "detail": "5 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 100,
+   "detail": "5 of 5 checks passed"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 32,
+   "detail": "1 of 4 checks passed · 2 flags · 1 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 17,
+   "detail": "0 of 3 checks passed · 2 flags"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 82,
+   "detail": "3 of 4 checks passed · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 100,
+   "detail": "3 of 3 checks passed"
+  },
+  {
+   "name": "Risk factors",
+   "score": 32,
+   "detail": "1 of 4 checks passed · 2 flags · 1 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹39.50 cr (FY24) to ₹254.59 cr (FY26), a CAGR of about 153.9%.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹39.5 cr, ₹103.9 cr, ₹254.6 cr (FY24–FY26).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings were ₹170.46 cr against net worth of ₹651.80 cr at September 2026, about 0.26 times (0.12 in FY26).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings fell from ₹72.21 cr (FY24) to ₹54.62 cr (FY26) while revenue rose over sixfold; they rose to ₹170.46 cr by September 2026.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: negative ₹1.4 cr, ₹268.0 cr, ₹451.4 cr (FY24–FY26).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹31.71 cr in FY26 and negative ₹165.15 cr in the six months to September 2026.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax grew 184.8% in FY26, from ₹30.86 cr to ₹87.90 cr.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from a loss in FY24 to 29.71% (FY25) and 34.53% (FY26).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on equity was 24.44% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 24.31% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 EBITDA margin of about 47.5% vs 40% for Data Patterns, 30% for Bharat Electronics and 12% for ideaForge.",
+   "source": "https://thedailybrief.zerodha.com/p/sagar-defence-wants-to-take-its-unmanned"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue P/E of about 246x on FY26 profit vs a median of about 145x for the listed peers compared here (17 November 2026 prices).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue price to book of about 10.1x (September 2026 net worth plus the new money) vs a peer median of about 13.6x worked out from the peer table.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market caps were not found, so the comparison can't be made; Sagar is at about 85x FY26 revenue.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Investors got shares at about ₹14.70 each between March and June 2026, about 85% below the upper band; a November 2026 placement was at ₹97.27.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters and promoter group hold 62.27% before the issue and about 52% after it, calculated from the up to ₹1,450 cr of shares they are selling.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "A subsidiary bought a ship repair business from the managing director's father for ₹75 cr in 2026, equal to about 29% of FY26 revenue.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "The updated draft prospectus lists no outstanding litigation or tax claims against the promoters.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "Offer for sale is ₹2,209.5 cr of the ₹3,409.5 cr issue, about 64.8%.",
+   "source": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "caution",
+   "finding": "The issue is about 15.8% of the post-issue market cap of about ₹21,630 cr at the upper band.",
+   "source": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "The promoter sellers' average cost is ₹0.01 a share against an upper band of ₹98.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "About 81% of the ₹1,200 cr fresh issue is for the Nellore campus, Chakan machinery and R&D (₹977.5 cr).",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "None of the listed uses of the fresh issue is debt repayment.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The amount for general corporate purposes and unidentified acquisitions is left blank in the updated draft prospectus.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The listed uses of money include no repayment of loans from promoters or group companies.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "The updated draft prospectus lists no outstanding litigation against the company.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "No criminal or regulatory cases are listed against the company or its promoters; directors are not mentioned separately.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Contingent liabilities were nil at 30 September 2026.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The Government of India gave 96.83% of FY26 revenue, and the top five customers 99.89%.",
+   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "The largest supplier's share was not found; the top five suppliers made up 34.24% of expenses in the six months to September 2026.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The company was incorporated in 2015, about 11 years ago.",
+   "source": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The previous auditor, Jain Ambavat & Associates, resigned in February 2026 citing professional commitments, capacity and the company's shift to Pune.",
+   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+  }
+ ],
+ "peers": [
+  "Data Patterns (India)",
+  "ideaForge Technology",
+  "MTAR Technologies",
+  "Apollo Micro Systems"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   153.9,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   34.53,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   24.44,
+   [
+    16.7,
+    null,
+    12.1,
+    11.21
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   24.31,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.26,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   246.1,
+   [
+    86.87,
+    null,
+    186.69,
+    145.35
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   10.05,
+   [
+    13.58,
+    null,
+    21.34,
+    12.93
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/",
+   "title": "Sagar Defence Engineering UDRHP financials and risks — IPOlytics"
+  },
+  {
+   "url": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs",
+   "title": "Sagar Defence UDRHP analysis — Priveq"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
+   "title": "Sagar Defence Engineering IPO — Chittorgarh"
+  },
+  {
+   "url": "https://ipowatch.in/sagar-defence-engineering-ipo-gmp/",
+   "title": "Sagar Defence Engineering IPO price band, dates and GMP — IPO Watch"
+  },
+  {
+   "url": "https://thedailybrief.zerodha.com/p/sagar-defence-wants-to-take-its-unmanned",
+   "title": "Sagar Defence wants to take its unmanned machines public — The Daily Brief by Zerodha"
+  },
+  {
+   "url": "https://www.angelone.in/ipo/sagar-defence-engineering-ipo",
+   "title": "Sagar Defence Engineering IPO — Angel One"
+  }
+ ],
+ "generatedAt": "2026-12-17T08:00:00+05:30"
+}

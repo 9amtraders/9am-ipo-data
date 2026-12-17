@@ -13,14 +13,14 @@
  "ofsCr": 750.0,
  "lotSize": 136,
  "summary": "Svatantra Microfin, promoted by Ananyashree Birla, is an NBFC-MFI that gives joint-liability microfinance loans mainly to women in rural and semi-urban India, with a housing finance subsidiary; AUM was about ₹25,933 cr at September 2026, about 88% of it unsecured microfinance, and five states hold nearly 68% of AUM. Total income grew from ₹2,465 cr in FY24 to ₹4,189 cr in FY26 and profit rose 45.8% in FY26 to ₹649.4 cr, but debt to equity was 3.93 and operating cash flow was -₹5,393 cr in FY26 as the loan book expanded. The ₹2,116 cr issue is a ₹1,366 cr fresh issue to add Tier I capital for onward lending plus a ₹750 cr offer for sale by Advent affiliate Violicina and Multiples funds. At the upper band the post-issue P/E is about 15.7x on FY26 profit, close to the 15.5x median of the three listed peers in the RHP, while price to book of about 1.67x is above their 1.28x median.",
- "score": 43,
+ "score": 21,
  "checksScore": 54,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 6,
+   "detail": "Subscribed 0.12x retail, 1.13x QIB, 0.05x NII, 0.39x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "3 red flags took 15 points off.",
+ "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 13,
   "caution": 2,

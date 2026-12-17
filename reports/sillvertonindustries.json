@@ -13,14 +13,14 @@
  "ofsCr": 169.2,
  "lotSize": 208,
  "summary": "Sillverton Industries makes eco-friendly specialty paper (writing and printing, kraft, cupstock and other grades) at a single plant in Muzaffarnagar, Uttar Pradesh, and sells mainly through dealers in UP, Delhi and Haryana. Revenue from operations grew from ₹880 cr in FY24 to ₹1,036 cr in FY26, but profit slipped 2.2% in FY26 to ₹101.6 cr and operating cash flow was only ₹33.1 cr as borrowings rose from ₹186 cr to ₹501 cr to fund a captive power plant and other capex. Of the ₹425 cr issue, ₹169.2 cr is an offer for sale by promoter-family holders whose average cost is under ₹1.50 a share, and most of the fresh money repays bridge loans and other borrowings. At the upper band the post-issue P/E is about 19.9x on FY26 profit, close to the listed peers' median, while the price to book of about 2.6x is well above theirs.",
- "score": 19,
+ "score": 0,
  "checksScore": 55,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 4,
+   "detail": "Subscribed 0.64x retail, 0.75x QIB, 2.56x NII, 1.08x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 12,
   "caution": 8,

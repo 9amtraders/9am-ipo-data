@@ -1,0 +1,216 @@
+{
+ "name": "Eco Fuel Systems (India)",
+ "board": "SME",
+ "sector": "CNG, LPG and LNG vehicle conversion kits",
+ "exchange": "NSE SME",
+ "open": "2026-12-21",
+ "close": "2026-12-23",
+ "listing": "2026-12-29",
+ "priceBand": "₹102 – ₹108",
+ "issueSizeCr": 64.83,
+ "freshCr": 64.83,
+ "ofsCr": 0,
+ "lotSize": 1200,
+ "researchedOn": "2026-12-17",
+ "summary": "Eco Fuel Systems (India), incorporated in 2003, distributes, fits and tests CNG, LPG and LNG conversion kits for vehicles and sells Italy's Lovato-branded kits in India. Revenue rose from ₹47.0 cr in FY23 to ₹81.0 cr in FY25 and profit after tax grew 66% in FY25 to ₹12.2 cr, but operating cash flow was negative in all three years. The ₹64.83 cr issue is entirely fresh money, mainly for working capital at the company and its subsidiary and about 20% for vehicles and product development. Its main kit supplier can end the agreement with one month's notice. Figures are from the draft prospectus; FY26 results were not found.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹47.02 cr (FY23) to ₹81.03 cr (FY25), a CAGR of about 31.3%.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹47.0 cr, ₹75.7 cr, ₹81.0 cr (FY23–FY25).",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was about 0.17 in FY25 (borrowings ₹11.82 cr vs net worth ₹71.03 cr).",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "fh4": {
+   "status": "pass",
+   "finding": "Borrowings fell from ₹18.77 cr (FY23) to ₹11.82 cr (FY25) while revenue rose about 72%.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹51.4 cr, ₹58.8 cr, ₹71.0 cr (FY23–FY25).",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹4.51 cr in FY25, and negative in FY24 and FY23 too.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax grew 66.0% in FY25, from ₹7.36 cr to ₹12.22 cr.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "PAT margin improved from 3.75% (FY23) to 9.72% (FY24) and 15.08% (FY25).",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on equity was 17.19% in FY25.",
+   "source": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 21.09% in FY25.",
+   "source": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "No directly comparable listed peer was identified.",
+   "source": ""
+  },
+  "va1": {
+   "status": "na",
+   "finding": "No directly comparable listed peer was identified; the post-issue P/E is about 19.2x on FY25 profit.",
+   "source": ""
+  },
+  "va2": {
+   "status": "na",
+   "finding": "No directly comparable listed peer was identified; the post-issue price to book is about 1.7x.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "No directly comparable listed peer was identified; market cap is about 2.9x FY25 revenue.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "Share issues or transfers in the 12 months before the IPO were not found beyond the September 2025 draft prospectus.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters are expected to hold about 71.16% after the issue.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Sales to and purchases from a group company were ₹7.45 cr (about 9% of FY25 revenue), and promoters lent the company another ₹11.83 cr.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Against the promoters, 25 tax cases (₹0.69 cr), one criminal case (₹0.50 cr) and one civil case (₹1.10 cr) are pending.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The whole ₹64.83 cr issue is fresh; there is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 27.6% of the ₹234.88 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "There is no offer for sale.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "up1": {
+   "status": "caution",
+   "finding": "About 20% of the fresh issue (₹12.98 cr) goes to capex on vehicles, product development and approvals; most of the rest is working capital.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "None of the listed uses of the fresh issue is debt repayment.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The amount for general corporate purposes is left blank in the draft prospectus.",
+   "source": ""
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "The listed uses include no repayment of promoter loans; ₹10.50 cr is lent to the company's own subsidiary for working capital.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "lg1": {
+   "status": "pass",
+   "finding": "The 19 tax cases against the company involve ₹0.57 cr, about 0.8% of FY25 net worth.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "lg2": {
+   "status": "caution",
+   "finding": "One criminal case involving ₹0.50 cr is pending against a promoter; none is listed against the company or other directors.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "lg3": {
+   "status": "pass",
+   "finding": "Contingent liabilities listed at March 2025 add up to about ₹4.94 cr, about 7% of net worth.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "The ten largest customers gave 59.92% of FY25 revenue.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/"
+  },
+  "rk2": {
+   "status": "flag",
+   "finding": "The largest supplier was 24% of FY25 purchases, but reliance on Landi Renzo for kits is a named risk and it can end the deal with one month's notice.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The company was incorporated in 2003.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The draft prospectus reports no auditor qualification needing adjustment.",
+   "source": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 31.3,
+  "pat_margin": 15.08,
+  "roe": 17.19,
+  "roce": 21.09,
+  "de": 0.17,
+  "pe": 19.22,
+  "pb": 1.73
+ },
+ "patGrowth": 66.0,
+ "peers": [],
+ "sources": [
+  {
+   "url": "https://www.arihantcapital.com/Files/research-reports/Eco_Fuel_Systems_DRHP.pdf",
+   "title": "Eco Fuel Systems (India) draft red herring prospectus"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/ecofuel-systems-india-ipo-review/",
+   "title": "Ecofuel Systems India IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009",
+   "title": "Ecofuel Systems (India) IPO — IPO Platform"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/eco-fuel-systems-india-ipo",
+   "title": "Eco Fuel Systems India IPO — Multibagg"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/eco-fuel-systems-promoter-cases-drhp",
+   "title": "Eco Fuel Systems promoter cases — Multibagg"
+  }
+ ]
+}

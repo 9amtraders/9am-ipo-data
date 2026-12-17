@@ -1,0 +1,212 @@
+{
+ "name": "Neptune Holidays",
+ "board": "SME",
+ "sector": "Travel and holiday packages",
+ "exchange": "BSE SME",
+ "open": "2026-12-21",
+ "close": "2026-12-23",
+ "listing": "2026-12-29",
+ "priceBand": "₹68 – ₹72",
+ "issueSizeCr": 33.18,
+ "freshCr": 26.68,
+ "ofsCr": 6.5,
+ "lotSize": 1600,
+ "researchedOn": "2026-12-17",
+ "summary": "Neptune Holidays is a Kolkata-based travel company, incorporated in 2009, that sells holiday packages, group and corporate travel, weddings, tickets and hotel bookings mainly through travel agents and tour operators. Revenue rose from ₹65.6 cr in FY23 to ₹122.8 cr in FY25, but profit after tax fell 24.3% in FY25 to ₹6.1 cr and operating cash flow turned negative in the first half of FY26. Of the ₹33.18 cr issue, ₹26.68 cr is fresh money and ₹6.50 cr an offer for sale; about 74% of the fresh money repays loans of the company and its subsidiary. Figures are from the draft prospectus; full-year FY26 results were not found.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue rose from ₹65.63 cr (FY23) to ₹122.79 cr (FY25), a CAGR of about 36.8% (FY23 is standalone).",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "fh2": {
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹65.6 cr, ₹102.0 cr, ₹122.8 cr (FY23–FY25).",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.77 at September 2025 and 0.72 in FY25.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 166% (₹7.33 cr to ₹19.48 cr) while revenue rose about 87% over FY23–FY25.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹12.7 cr, ₹20.8 cr, ₹27.0 cr (FY23–FY25).",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "fh6": {
+   "status": "caution",
+   "finding": "Operating cash flow was ₹2.60 cr in FY25, about 42% of profit, and negative ₹1.37 cr in the first half of FY26.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell 24.3% in FY25, from ₹8.11 cr to ₹6.14 cr.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "pr2": {
+   "status": "flag",
+   "finding": "PAT margin fell from 6.51% (FY23) and 7.96% (FY24) to 5.00% (FY25).",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on equity was 25.42% in FY25, down from 47.15% in FY24.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 23.24% in FY25, down from 30.25% in FY24.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins of the listed peers named for the issue were not found.",
+   "source": ""
+  },
+  "va1": {
+   "status": "na",
+   "finding": "P/E figures for the named listed peers were not found; Neptune's post-issue P/E is about 19.4x on FY25 profit.",
+   "source": ""
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Price to book figures for the named listed peers were not found; Neptune is at about 2.2x after the issue.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market caps were not found; Neptune's market cap is about 1x FY25 revenue.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "Details of share issues or transfers in the last 12 months were not found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "The promoter group is expected to hold about 72.16% after the issue.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+  },
+  "pg2": {
+   "status": "pass",
+   "finding": "None of the promoters' shares are pledged.",
+   "source": "https://www.ipoguru.in/ipo/neptune-holidays-sme-ipo"
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Related-party transaction totals were not found in public sources.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "Two tax cases against the promoters (₹1.87 lakh) and one against directors (₹0.68 lakh) are pending.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "Offer for sale is ₹6.50 cr of the ₹33.18 cr issue, about 19.6%.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 27.8% of the ₹119.17 cr post-issue market cap.",
+   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+  },
+  "is3": {
+   "status": "flag",
+   "finding": "The sellers' average cost is between ₹0.09 and ₹2.57 a share against an upper band of ₹72.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "None of the named uses is expansion; ₹19.86 cr of the ₹26.68 cr fresh issue repays loans.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "up2": {
+   "status": "flag",
+   "finding": "About 74% of the fresh issue (₹19.86 cr) repays loans of the company and its subsidiary.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "up3": {
+   "status": "na",
+   "finding": "The amount for general corporate purposes is left blank in the draft prospectus.",
+   "source": ""
+  },
+  "up4": {
+   "status": "na",
+   "finding": "The lenders being repaid are not named in the sources read.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "caution",
+   "finding": "Two tax cases and one civil case against the company involve ₹4.22 cr, about 15.6% of FY25 net worth.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "lg2": {
+   "status": "pass",
+   "finding": "No criminal cases are listed against the company, promoters or directors; the subsidiary has filed one.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "lg3": {
+   "status": "na",
+   "finding": "The draft prospectus says there are contingent liabilities, but the amount was not found.",
+   "source": ""
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "The top 10 customers gave 23.84% of revenue in the first half of FY26 and 19.55% in FY25.",
+   "source": "https://www.ipoguru.in/ipo/neptune-holidays-sme-ipo"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "The largest supplier's share was not found; the top 10 suppliers were 50.12% of purchases in the first half of FY26.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The company was incorporated in 2009.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  },
+  "rk4": {
+   "status": "pass",
+   "finding": "The auditors expressed no qualification, adverse remark or emphasis of matter for the periods covered.",
+   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 36.8,
+  "pat_margin": 5.0,
+  "roe": 25.42,
+  "roce": 23.24,
+  "de": 0.77,
+  "pe": 19.41,
+  "pb": 2.22
+ },
+ "patGrowth": -24.3,
+ "peers": [],
+ "sources": [
+  {
+   "url": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf",
+   "title": "Neptune Holidays abridged draft prospectus, March 2026"
+  },
+  {
+   "url": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/",
+   "title": "Neptune Holidays IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/neptune-holidays-sme-ipo",
+   "title": "Neptune Holidays IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/neptune-holidays-ipo-december-2026",
+   "title": "Neptune Holidays IPO dates and issue size — Multibagg"
+  }
+ ]
+}
