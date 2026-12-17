@@ -61,7 +61,9 @@ def history(today):
             for r in rows: new.append(r[:5]); names[r[1]] = r[5] or names.get(r[1], "")
             if n % 250 == 0: print(f"  {n} read")
     if bad: print("could not read:", bad[:20], len(bad))
-    if len(bad) > 3: sys.exit("Too many price files failed. Nothing was written.")
+    # weekends and today's unpublished file may be refused instead of "not found"; a missing trading day may not
+    real = [b for b in bad if b != iso(today) and dt.date.fromisoformat(b).weekday() < 5]
+    if len(real) > 3 or any(b > iso(today - dt.timedelta(days=8)) for b in real): sys.exit(f"Price files for trading days failed: {real[:10]}. Nothing was written.")
     if new: h = pd.concat([h, pd.DataFrame(new, columns=cols)] if len(h) else [pd.DataFrame(new, columns=cols)], ignore_index=True)
     h = h[h["date"] >= iso(start)].drop_duplicates(["date", "sym"], keep="last"); HIST.parent.mkdir(exist_ok=True); h.to_csv(HIST, index=False, compression="gzip")
     return h, names
