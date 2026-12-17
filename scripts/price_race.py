@@ -75,8 +75,10 @@ def group(h):
     for s, i in h[["sym", "isin"]].drop_duplicates().itertuples(index=False): up[f("S" + s)] = f("I" + i)
     return h["sym"].map(lambda s: f("S" + s))
 
-def adjust(ds, c, events, log, name=""):
-    """Returns (adjusted closes, later-factor per day, first usable index, applied events). events: [[ex date, factor], ...]"""
+def adjust(ds, c, events, log, name="", isin=None):
+    """Returns (adjusted closes, later-factor per day, first usable index, applied events). events: [[ex date, factor], ...]
+    A fall that is not a listed action is corrected only if the ISIN changed too (a face-value split). Without that it may be a demerger or a crash,
+    so it is left alone: the old high then stays too high, which can hide a crossing but never invent one."""
     n = len(c); f = np.ones(n); start = 0; used = []; by = {}
     for ex, k in events: by.setdefault(ex, []).append(k)
     done = set()
@@ -91,7 +93,7 @@ def adjust(ds, c, events, log, name=""):
         r = c[i] / c[i-1]
         if r < .7:
             k = min(FACT, key=lambda k: abs(math.log(r / k)))
-            if abs(math.log(r / k)) < .07: f[:i] *= k; used.append([str(ds[i]), round(k, 4)]); log.append([name, str(ds[i]), "split or bonus found from the price", round(k, 3), round(r, 3)])
+            if isin is not None and abs(math.log(r / k)) < .12 and len(set(isin[max(0, i-3):i+4])) > 1: f[:i] *= k; used.append([str(ds[i]), round(k, 4)]); log.append([name, str(ds[i]), "split found: new ISIN and matching price", round(k, 3), round(r, 3)])
             else: log.append([name, str(ds[i]), "big fall, not corrected", None, round(r, 3)])
         elif r > 1.6: start = i; log.append([name, str(ds[i]), "big jump, history restarted here", None, round(r, 3)])
     return c * f, f, start, used
@@ -124,7 +126,7 @@ def build(h, names, ca, surv, caps, small, log):
     for g, x in h.groupby("g", sort=False):
         ds, c = x["date"].to_numpy(str), x["close"].to_numpy(float); syms = list(dict.fromkeys(x["sym"])); sym = x["sym"].iloc[-1]; ok = c > 0; ds, c, tv = ds[ok], c[ok], x["tv"].to_numpy(float)[ok]
         if len(c) < 30: continue
-        sub = []; adj, f, st, used = adjust(ds, c, [e for s in syms for e in ca.get(s, [])], sub, sym)
+        sub = []; adj, f, st, used = adjust(ds, c, [e for s in syms for e in ca.get(s, [])], sub, sym, x["isin"].to_numpy(str)[ok])
         series.append((adj[st:], f[st:], ds[st:]))
         if ds[-1] != last or not LO <= adj[-1] < HI: continue
         log += sub; ds, adj, tv = ds[st:], adj[st:], tv[st:]
@@ -134,9 +136,13 @@ def build(h, names, ca, surv, caps, small, log):
         before = ds < win[0]; hi = float(adj[before].max()); p, cur = [], float(adj[before][-1]); m = dict(zip(ds, adj))
         for d in win: cur = float(m.get(d, cur)); p.append(cur)
         hits = [[l, i - 1] for l, i in crossings([hi] + p)]
+        # the same against the previous 250 sessions only ("first time in a year")
+        full = np.concatenate([adj[before], p]); k = len(full) - WIN; h1 = []
+        for i in range(WIN): m1 = full[max(0, k + i - 250):k + i].max(); h1 += [[l, i] for l in LINES if m1 <= l < p[i]]
+        hi1 = float(full[max(0, len(full) - 250):k].max())
         # listed inside the 5 years (or history restarted): say since when
         late = pos[ds[0]] > 15
-        stocks.append({"s": sym, "n": names.get(sym) or sym, "p": [round(v, 2) for v in p], "hi": round(hi, 2), "h": hits, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "_raw": float(c[-1])})
+        stocks.append({"s": sym, "n": names.get(sym) or sym, "p": [round(v, 2) for v in p], "hi": round(hi, 2), "h": hits, "hi1": round(hi1, 2), "h1": h1, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "y1": bool(pos[ds[0]] > len(days) - 250), "_raw": float(c[-1])})
     cap = caps([(s["s"], s["_raw"]) for s in stocks])
     for s in stocks: s["mc"] = cap.get(s["s"]); s.pop("_raw")
     stocks = [s for s in stocks if not (s["mc"] and s["mc"] > MAX_CAP)]
@@ -179,5 +185,5 @@ def main():
     r["updated"] = f"{dt.datetime.now(IST):%Y-%m-%d %H:%M} IST"
     (OUT / "race.json").write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":"))); shown = {s["s"] for s in r["stocks"]}
     (OUT / "checks.json").write_text(json.dumps([x for x in log if x[0] in shown], indent=0))
-    print(f"{r['date']}: {len(shown)} shares, {sum(any(i == WIN-1 for _, i in s['h']) for s in r['stocks'])} first-time crossings today, {len(log)} corrections to review"); print("odds", r["odds"])
+    print(f"{r['date']}: {len(shown)} shares, {sum(any(i == WIN-1 for _, i in s['h']) for s in r['stocks'])} first-time-in-5-years and {sum(any(i == WIN-1 for _, i in s['h1']) for s in r['stocks'])} first-time-in-a-year crossings today, {len(log)} corrections to review"); print("odds", r["odds"])
 if __name__ == "__main__": main()
