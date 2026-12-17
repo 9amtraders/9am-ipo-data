@@ -15,6 +15,154 @@
   "Vikram Solar"
  ],
  "policies": {
+  "india-eu-fta-2026": {
+   "policy_date": "2026-12-16",
+   "base_date": "2026-12-15",
+   "nifty_before": 25900.6,
+   "nifty_chg": -0.9,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -1.34,
+   "up": 3,
+   "down": 6,
+   "vs_nifty": -0.44,
+   "stocks": [
+    {
+     "name": "Gokaldas Exports",
+     "group": "named",
+     "symbol": "GOKEX",
+     "before": 927.9,
+     "now": 930.0,
+     "chg": 0.23
+    },
+    {
+     "name": "KPR Mill",
+     "group": "named",
+     "symbol": "KPRMILL",
+     "before": 1237.8,
+     "now": 1241.8,
+     "chg": 0.32
+    },
+    {
+     "name": "Welspun Living",
+     "group": "named",
+     "symbol": "WELSPUNLIV",
+     "before": 291.1,
+     "now": 286.2,
+     "chg": -1.68
+    },
+    {
+     "name": "Arvind",
+     "group": "named",
+     "symbol": "ARVIND",
+     "before": 551.1,
+     "now": 549.3,
+     "chg": -0.33
+    },
+    {
+     "name": "Pearl Global",
+     "group": "named",
+     "symbol": "PGIL",
+     "before": 1545.1,
+     "now": 1575.8,
+     "chg": 1.99
+    },
+    {
+     "name": "Goldiam International",
+     "group": "named",
+     "symbol": "GOLDIAM",
+     "before": 305.95,
+     "now": 303.75,
+     "chg": -0.72
+    },
+    {
+     "name": "Vaibhav Global",
+     "group": "named",
+     "symbol": "VAIBHAVGBL",
+     "before": 158.64,
+     "now": 152.82,
+     "chg": -3.67
+    },
+    {
+     "name": "Apex Frozen Foods",
+     "group": "named",
+     "symbol": "APEX",
+     "before": 373.6,
+     "now": 360.55,
+     "chg": -3.49
+    },
+    {
+     "name": "Avanti Feeds",
+     "group": "named",
+     "symbol": "AVANTIFEED",
+     "before": 843.25,
+     "now": 803.9,
+     "chg": -4.67
+    }
+   ]
+  },
+  "copper-data-cable-add-2026": {
+   "policy_date": "2026-12-15",
+   "base_date": "2026-12-14",
+   "nifty_before": 25931.5,
+   "nifty_chg": -1.02,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -1.93,
+   "up": 2,
+   "down": 4,
+   "vs_nifty": -0.91,
+   "stocks": [
+    {
+     "name": "Birla Cable",
+     "group": "named",
+     "symbol": "BIRLACABLE",
+     "before": 250.35,
+     "now": 255.55,
+     "chg": 2.08
+    },
+    {
+     "name": "Sterlite Technologies",
+     "group": "named",
+     "symbol": "STLTECH",
+     "before": 555.7,
+     "now": 522.85,
+     "chg": -5.91
+    },
+    {
+     "name": "RR Kabel",
+     "group": "named",
+     "symbol": "RRKABEL",
+     "before": 1609.9,
+     "now": 1616.7,
+     "chg": 0.42
+    },
+    {
+     "name": "KEI Industries",
+     "group": "named",
+     "symbol": "KEI",
+     "before": 3769.0,
+     "now": 3720.0,
+     "chg": -1.3
+    },
+    {
+     "name": "Polycab India",
+     "group": "named",
+     "symbol": "POLYCAB",
+     "before": 7425.0,
+     "now": 7408.0,
+     "chg": -0.23
+    },
+    {
+     "name": "Finolex Cables",
+     "group": "named",
+     "symbol": "FINCABLES",
+     "before": 1179.6,
+     "now": 1101.2,
+     "chg": -6.65
+    }
+   ]
+  },
   "india-us-interim-trade-2026": {
    "policy_date": "2026-12-14",
    "base_date": "2026-12-11",
@@ -154,6 +302,68 @@
      "group": "watch",
      "symbol": null,
      "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "india-canada-cepa-2026": {
+   "policy_date": "2026-12-12",
+   "base_date": "2026-12-11",
+   "nifty_before": 25921.8,
+   "nifty_chg": -0.98,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 2.25,
+   "up": 4,
+   "down": 2,
+   "vs_nifty": 3.23,
+   "stocks": [
+    {
+     "name": "Gokaldas Exports",
+     "group": "named",
+     "symbol": "GOKEX",
+     "before": 887.65,
+     "now": 930.0,
+     "chg": 4.77
+    },
+    {
+     "name": "Kitex Garments",
+     "group": "named",
+     "symbol": "KITEX",
+     "before": 169.02,
+     "now": 181.07,
+     "chg": 7.13
+    },
+    {
+     "name": "Arvind",
+     "group": "named",
+     "symbol": "ARVIND",
+     "before": 521.85,
+     "now": 549.3,
+     "chg": 5.26
+    },
+    {
+     "name": "Indo Count Industries",
+     "group": "named",
+     "symbol": "ICIL",
+     "before": 683.45,
+     "now": 678.4,
+     "chg": -0.74
+    },
+    {
+     "name": "Page Industries",
+     "group": "named",
+     "symbol": "PAGEIND",
+     "before": 31475.0,
+     "now": 30540.0,
+     "chg": -2.97
+    },
+    {
+     "name": "KPR Mill",
+     "group": "named",
+     "symbol": "KPRMILL",
+     "before": 1241.2,
+     "now": 1241.8,
+     "chg": 0.05
     }
    ]
   },
