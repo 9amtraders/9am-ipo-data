@@ -189,11 +189,61 @@
  "Triveni Engineering": [
   "TRIVENI"
  ],
- "Apex Frozen Foods": ["APEX"],
- "Avanti Feeds": ["AVANTIFEED"],
- "Gokaldas Exports": ["GOKEX"],
- "Pearl Global": ["PGIL"],
- "Goldiam International": ["GOLDIAM"],
- "Raymond Lifestyle": ["RAYMONDLSL"],
- "Vaibhav Global": ["VAIBHAVGBL"]
+ "Apex Frozen Foods": [
+  "APEX"
+ ],
+ "Avanti Feeds": [
+  "AVANTIFEED"
+ ],
+ "Gokaldas Exports": [
+  "GOKEX"
+ ],
+ "Pearl Global": [
+  "PGIL"
+ ],
+ "Goldiam International": [
+  "GOLDIAM"
+ ],
+ "Raymond Lifestyle": [
+  "RAYMONDLSL"
+ ],
+ "Vaibhav Global": [
+  "VAIBHAVGBL"
+ ],
+ "RR Kabel": [
+  "RRKABEL"
+ ],
+ "KEI Industries": [
+  "KEI"
+ ],
+ "Polycab India": [
+  "POLYCAB"
+ ],
+ "Finolex Cables": [
+  "FINCABLES"
+ ],
+ "Sterlite Technologies": [
+  "STLTECH"
+ ],
+ "Birla Cable": [
+  "BIRLACABLE"
+ ],
+ "Arvind": [
+  "ARVIND"
+ ],
+ "Kitex Garments": [
+  "KITEX"
+ ],
+ "Indo Count Industries": [
+  "ICIL"
+ ],
+ "KPR Mill": [
+  "KPRMILL"
+ ],
+ "Page Industries": [
+  "PAGEIND"
+ ],
+ "Welspun Living": [
+  "WELSPUNLIV"
+ ]
 }
