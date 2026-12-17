@@ -124,7 +124,7 @@ def after(series, days):
     Each share counts again only after 90 sessions without that gain. 'any' = every such share on every 20th session, for comparison.
     A share that stopped trading keeps its last price. -> {group: {horizon: [cases, median %, % up, % down 20%+, % up 50%+]}}"""
     got = {g: {h: [] for h in (90, 250)} for g in ("10", "20", "50", "100", "200", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
-    for adj, f, ds, tv in series:
+    for adj, f, ds, tv, _ in series:
         n = len(adj); raw = adj / f
         if n < WIN + 21: continue
         mtv = pd.Series(tv).rolling(20).median().to_numpy(); g = np.full(n, -1.); g[WIN:] = adj[WIN:] / adj[:-WIN] - 1; where = np.array([at[d] for d in ds])
@@ -144,15 +144,33 @@ def after(series, days):
     q = lambda v: [len(v), round(100 * float(np.median(v)), 1), round(100 * float((v > 0).mean())), round(100 * float((v <= -.2).mean())), round(100 * float((v >= .5).mean()))] if len(v) else [0, 0, 0, 0, 0]
     return {k: {str(h): q(np.array(v)) for h, v in x.items()} for k, x in got.items()}
 
+def by_sector(series, days, sector):
+    """Does the sector matter? For shares first up 20% in 90 sessions: [cases, doubled within 250 sessions, fell 20%+ by session 250, median %] per sector,
+    for all years and for the older and newer half apart, so one can see whether a good sector stayed good. Shares without a sector (often delisted) are left out."""
+    last = len(days) - 1; at = {d: i for i, d in enumerate(days)}; mid = (WIN + last - 250) // 2; rec = []
+    for adj, f, ds, tv, sym in series:
+        n = len(adj); sec = sector(sym)
+        if n < WIN + 21 or not sec: continue
+        raw = adj / f; mtv = pd.Series(tv).rolling(20).median().to_numpy(); seen = -999
+        for i in range(WIN, n):
+            if adj[i] / adj[i - WIN] - 1 < .2: continue
+            w = at[ds[i]]
+            if i - seen > WIN and LO <= raw[i] < HI and mtv[i] >= MIN_TV and w + 250 <= last:
+                fut = adj[i+1:i+251]
+                if len(fut): rec.append((sec, int(w > mid), fut.max() >= 2 * adj[i], fut[-1] / adj[i] - 1))
+            seen = i
+    q = lambda v: [len(v), int(sum(x[2] for x in v)), int(sum(x[3] <= -.2 for x in v)), round(100 * float(np.median([x[3] for x in v])), 1)] if v else [0, 0, 0, 0]
+    return {"split": str(days[mid]), "sectors": {s: {"all": q([x for x in rec if s in ("All", x[0])]), "old": q([x for x in rec if s in ("All", x[0]) and not x[1]]), "new": q([x for x in rec if s in ("All", x[0]) and x[1]])} for s in ["All"] + sorted({x[0] for x in rec})}}
+
 # ---------------------------------------------------------------- build
-def build(h, names, ca, surv, caps, small, log):
+def build(h, names, ca, surv, caps, small, log, sector=lambda s: ""):
     h = h.copy(); h["g"] = group(h); h = h.sort_values(["g", "date"]).drop_duplicates(["g", "date"], keep="last")
     days = np.array(sorted(h["date"].unique())); last, win = days[-1], days[-WIN:]; pos = {d: i for i, d in enumerate(days)}; series, stocks = [], []
     for g, x in h.groupby("g", sort=False):
         ds, c = x["date"].to_numpy(str), x["close"].to_numpy(float); syms = list(dict.fromkeys(x["sym"])); sym = x["sym"].iloc[-1]; ok = c > 0; ds, c, tv = ds[ok], c[ok], x["tv"].to_numpy(float)[ok]
         if len(c) < 30: continue
         sub = []; adj, f, st, used = adjust(ds, c, [e for s in syms for e in ca.get(s, [])], sub, sym, x["isin"].to_numpy(str)[ok])
-        series.append((adj[st:], f[st:], ds[st:], tv[st:]))
+        series.append((adj[st:], f[st:], ds[st:], tv[st:], sym))
         if ds[-1] != last or not LO <= adj[-1] < HI: continue
         log += sub; ds, adj, tv = ds[st:], adj[st:], tv[st:]
         if len(adj) < WIN + 10 or ds[0] >= win[0]: continue
@@ -167,12 +185,12 @@ def build(h, names, ca, surv, caps, small, log):
         hi1 = float(full[max(0, len(full) - 250):k].max())
         # listed inside the 5 years (or history restarted): say since when
         late = pos[ds[0]] > 15
-        stocks.append({"s": sym, "n": names.get(sym) or sym, "p": [round(v, 2) for v in p], "hi": round(hi, 2), "h": hits, "hi1": round(hi1, 2), "h1": h1, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "y1": bool(pos[ds[0]] > len(days) - 250), "_raw": float(c[-1])})
+        stocks.append({"s": sym, "k": sector(sym), "n": names.get(sym) or sym, "p": [round(v, 2) for v in p], "hi": round(hi, 2), "h": hits, "hi1": round(hi1, 2), "h1": h1, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "y1": bool(pos[ds[0]] > len(days) - 250), "_raw": float(c[-1])})
     cap = caps([(s["s"], s["_raw"]) for s in stocks])
     for s in stocks: s["mc"] = cap.get(s["s"]); s.pop("_raw")
     stocks = [s for s in stocks if not (s["mc"] and s["mc"] > MAX_CAP)]
     stocks.sort(key=lambda s: -s["tv"])
-    return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "after": after(series, days), "stocks": stocks}
+    return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "after": after(series, days), "sec": by_sector(series, days, sector), "stocks": stocks}
 
 def backers(hni, promoter, shown):
     """Recent deals from the HNI and Promoter Radars: symbol -> [[H or P, side, who, Rs crore, last date, tier], ...]. side: 1 bought, 0 sold, 2 both in similar size."""
@@ -216,7 +234,7 @@ def main():
     nm = {s: re.sub(r"(?i)\s*\b(limited|ltd\.?)\s*$", "", r["security"]).strip() for s, r in sec.items()}
     for s, n in names.items(): nm.setdefault(s, re.sub(r"(?i)\s*\b(limited|ltd\.?)\s*$", "", n).strip().title())
     for s in old.get("stocks", []): nm.setdefault(s["s"], s["n"])
-    log = []; r = build(h, nm, ca, surv, caps, lambda s: sec.get(s, {}).get("mcap_category") not in ("Large Cap", "Mid Cap"), log)
+    log = []; r = build(h, nm, ca, surv, caps, lambda s: sec.get(s, {}).get("mcap_category") not in ("Large Cap", "Mid Cap"), log, lambda s: sec.get(s, {}).get("sector") or "")
     if len(r["stocks"]) < 100: sys.exit(f"Only {len(r['stocks'])} shares came out. Nothing was written.")
     j = lambda p: json.loads((ROOT / p).read_text()) if (ROOT / p).exists() else {}
     bk = backers(j("smartmoney/hni/radar.json"), j("smartmoney/radars/promoter.json"), {s["s"] for s in r["stocks"]})
