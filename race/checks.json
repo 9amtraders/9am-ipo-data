@@ -9,8 +9,8 @@ null,
 [
 "KESORAMIND",
 "2025-03-10",
-"split or bonus found from the price",
-0.05,
+"big fall, not corrected",
+null,
 0.047
 ],
 [
@@ -23,8 +23,8 @@ null,
 [
 "NIITLTD",
 "2023-06-08",
-"split or bonus found from the price",
-0.25,
+"big fall, not corrected",
+null,
 0.239
 ],
 [
@@ -44,7 +44,7 @@ null,
 [
 "MAANALU",
 "2023-07-27",
-"split or bonus found from the price",
+"split found: new ISIN and matching price",
 0.25,
 0.262
 ],
@@ -58,8 +58,8 @@ null,
 [
 "ZEEL",
 "2024-01-23",
-"split or bonus found from the price",
-0.667,
+"big fall, not corrected",
+null,
 0.674
 ],
 [
@@ -72,29 +72,29 @@ null,
 [
 "SHANKARA",
 "2025-09-24",
-"split or bonus found from the price",
-0.25,
+"big fall, not corrected",
+null,
 0.245
 ],
 [
 "NDLVENTURE",
 "2022-11-22",
-"split or bonus found from the price",
-0.167,
+"big fall, not corrected",
+null,
 0.158
 ],
 [
 "KAMDHENU",
 "2022-09-06",
-"split or bonus found from the price",
-0.5,
+"big fall, not corrected",
+null,
 0.534
 ],
 [
 "ALLCARGO",
 "2025-11-12",
-"split or bonus found from the price",
-0.333,
+"big fall, not corrected",
+null,
 0.351
 ],
 [
@@ -114,15 +114,15 @@ null,
 [
 "ABFRL",
 "2025-05-22",
-"split or bonus found from the price",
-0.333,
+"big fall, not corrected",
+null,
 0.334
 ],
 [
 "GENESYS",
 "2026-08-06",
-"split or bonus found from the price",
-0.667,
+"big fall, not corrected",
+null,
 0.697
 ],
 [
@@ -142,8 +142,8 @@ null,
 [
 "DCMSRIND",
 "2025-12-26",
-"split or bonus found from the price",
-0.333,
+"big fall, not corrected",
+null,
 0.317
 ],
 [
