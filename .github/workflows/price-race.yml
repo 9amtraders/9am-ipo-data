@@ -1,0 +1,32 @@
+# Race to 100: first-time price-line crossings for small NSE shares. Writes only race/.
+name: Race to 100
+on:
+  workflow_run: {workflows: ["Four radars"], types: [completed]}
+  schedule:
+    - cron: "40 14 * * 1-5"   # 8:10 PM IST
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: price-race, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas numpy curl_cffi
+      # 5 years of prices live in the Actions cache; if it is ever lost, the next run reads them again
+      - uses: actions/cache/restore@v4
+        with: {path: .cache, key: "race-hist-${{ github.run_id }}", restore-keys: race-hist-}
+      - run: python -u scripts/price_race.py
+      - if: always()
+        uses: actions/cache/save@v4
+        with: {path: .cache, key: "race-hist-${{ github.run_id }}"}
+      - name: Commit data
+        run: |
+          git config user.name "9am-bot"; git config user.email "actions@users.noreply.github.com"
+          git add race
+          git diff --cached --quiet || git commit -qm "Race to 100 $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep 8; done; exit 1
