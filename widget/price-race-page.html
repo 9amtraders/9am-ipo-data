@@ -99,6 +99,17 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 #r100 .rows .no{display:inline-block;min-width:28px;height:28px;border-radius:14px;background:var(--up);color:#fff;font-size:15px;line-height:28px;text-align:center;margin-right:10px;font-weight:800}
 #r100 .who{margin-top:14px;font-size:15px}#r100 .who div{padding:8px 0;border-top:1px solid var(--line)}#r100 .who em{font-style:normal;font-weight:700}
 @media(min-width:800px){#r100 #r1-fast{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
+#r100 .late{margin-top:34px;padding:24px 16px;background:var(--track);margin-inline:-16px}
+#r100 #r1-late{display:grid;gap:12px;margin:16px 0 12px}
+#r100 .stg{background:#fff;padding:14px 16px;border-top:8px solid var(--c)}
+#r100 .stg h3{font-size:20px;font-weight:800}#r100 .stg .f{font-size:32px;font-weight:800;line-height:1.1;margin-top:8px}
+#r100 .m{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:8px 0 6px}#r100 .m i{height:12px;background:var(--c);opacity:.28}#r100 .m i.on{opacity:1;outline:2.5px solid var(--ink)}
+#r100 .m span{font-size:13px;font-style:normal}#r100 .m span.on{font-weight:800}
+#r100 .box{margin-top:14px;padding:14px;background:var(--track);font-size:15px}#r100 .box b.q{font-size:17px}
+#r100 .tg{font-size:13px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--c);color:var(--k);margin-left:8px;white-space:nowrap}
+@media(min-width:700px){#r100 #r1-late{grid-template-columns:repeat(4,minmax(0,1fr))}#r100 .late{margin-inline:0;border-radius:12px;padding:24px}}
+@media(max-width:799px){#r100 #r1-fast i+i{grid-column:1/-1;text-align:left}}
+#r100 #r1-fast .more{justify-self:start}
 </style>
 <div id="r100">
 <div class="hd w"><h1>Race to ₹100</h1>
@@ -115,6 +126,7 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 <p class="s mut">Running means up 20% or more in 90 sessions and within 10% of its highest close. Number 1 has risen the most. On H and P, green is buying, red is selling and blue is both. <span id="r1-count"></span></p></div>
 <aside id="r1-card" aria-live="polite"></aside></div>
 <section class="lb"><h2>Leaderboard</h2><p class="s mut">The numbers match the bubbles. Tap a runner to see who is buying or selling it.</p><div class="rows" id="r1-fast"></div></section>
+<section class="late"><h2>Am I too late?</h2><p class="mut">How far each runner has already gone, and what happened to past shares over the 90 sessions after they reached the same stage.</p><div id="r1-late"></div><p class="s mut" id="r1-any"></p></section>
 <section class="filters" aria-label="Filters">
 <label for="r1-q">Find a company<input type="search" id="r1-q" placeholder="Type a name"></label>
 <label for="r1-cap">Market cap<select id="r1-cap"><option value="0">All sizes</option><option value="100">₹100 crore and above</option><option value="500">₹500 crore and above</option><option value="1000">₹1,000 crore and above</option></select></label>
@@ -129,6 +141,7 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 <div class="w faq"><h2>Common questions</h2>
 <h3>What does “first time” mean here?</h3><p>The share closed above that price for the first time in 5 years, or in 1 year if you switch. For newer companies it means since listing. An older high, before those 5 years, is possible.</p>
 <h3>What do H and P mean?</h3><p>H is a bulk or block deal by a wealthy investor, and P is a promoter buying or selling in the open market, as shown on our HNI and Promoter Radars in the last few weeks. A deal near a price move does not prove one caused the other. HNI tiers run from 1, the best record, to 5.</p>
+<h3>Does “Early” mean I should buy?</h3><p>No. It only means the share has risen less so far. In the past, shares at the early stage did not do better than other cheap shares. What changed with each stage was the chance of a big fall.</p>
 <h3>Are these the best stocks under ₹100?</h3><p>No. This page shows which price lines were crossed. It does not judge the business, and a low share price does not mean a share is cheap.</p>
 <h3>Why is a company missing?</h3><p>We leave out large and mid caps, ETFs, shares listed for less than about 5 months and shares that trade under ₹25 lakh on a typical day. Companies listed only on BSE are not included yet.</p>
 <h3>When does it update?</h3><p>On weekday evenings, after NSE releases its closing prices.</p></div>
@@ -147,6 +160,9 @@ const fd=(d,y)=>{const[a,b,c]=d.split('-');return new Date(a,b-1,c).toLocaleDate
 const ST=J.stocks.map((s,id)=>({id,n:s.n,sy:s.s,p:s.p,hi:s.hi,cap:s.mc,val:s.v,tv:s.tv,a:s.a,s:s.c.length,since:s.since,h5:s.h,hi5:s.hi,h1:s.h1,hi1:s.hi1,y1:s.y1,d:s.d||[]}));
 // running: up 20%+ since the first session shown and within 10% of the highest close so far
 const gain=(s,d)=>s.p[d]/s.p[0]-1,run=(s,d)=>gain(s,d)>=.2&&s.p[d]>=.9*Math.max(...s.p.slice(0,d+1)),pct=g=>(g>=0?'+':'')+(g*100).toFixed(0)+'%',SIDE=[['sold','--red'],['bought','--up'],['bought and sold','--hold']];
+// how far a runner has gone; the figures are past results after shares first reached that stage
+const G=[[.2,'Early','Up 20% to 50%','#f4cd6a','#12204a','20'],[.5,'Midway','Up 50% to 100%','#eb9a3c','#12204a','50'],[1,'Late','Up 100% to 200%','#cf4f26','#fff','100'],[2,'Very late','Up over 200%','#8a1a12','#fff','200']],A=J.after||{};
+const stage=s=>{const g=gain(s,N-1);if(!run(s,N-1))return-1;let k=-1;G.forEach((x,i)=>{if(g>=x[0])k=i});return k},past=i=>{const a=(A[G[i][5]]||{})['90'];return a&&a[0]>=30?a:null};
 let NO={};const number=()=>{NO={};ST.filter(s=>run(s,N-1)&&pass(s,1)).sort((a,b)=>gain(b,N-1)-gain(a,N-1)).forEach((s,i)=>NO[s.id]=i+1)};
 const side=(s,k)=>{const v=s.d.filter(x=>x[0]==k);return v.length?(v.every(x=>x[1]==v[0][1])?v[0][1]:2):null};
 const mode=()=>{for(const s of ST){const y=S.y==5;s.hits=(y?s.h5:s.h1).map(([l,i])=>({l,i}));s.hi=y?s.hi5:s.hi1}};const per=()=>S.y==5?'in 5 years':'in a year';
@@ -178,6 +194,7 @@ function race(){const el=$('race'),W=el.clientWidth,H=el.clientHeight,[,lo,hi]=Z
 function card(){const s=ST[S.sel],a=at(s,N-1),mx=Math.max(...s.p),mn=Math.min(...s.p),pts=s.p.map((v,i)=>`${(i/(N-1)*300).toFixed(1)},${(66-(v-mn)/(mx-mn)*60).toFixed(1)}`).join(' ');
  $('card').innerHTML=`<button id="r1-x" aria-label="Close">×</button><h3>${esc(s.n)}</h3><p class="s"><span class="dot" style="background:var(${run(s,e0)?'--up':'--off'})"></span><b>${run(s,e0)?'Running'+(NO[s.id]?', number '+NO[s.id]:''):'Not running'}</b> <span class="mut">${esc(s.sy)}</span></p><p class="p">${r(a.p)}</p>${a.nx?`<p><b>Next line: ₹${a.nx}</b>, ${((a.nx/a.p-1)*100).toFixed(1)}% away</p>`:''}
  <svg viewBox="0 0 300 70" preserveAspectRatio="none" role="img" aria-label="90 session price line"><polyline points="${pts}" fill="none" stroke="var(--hold)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+ ${stage(s)<0?'':(k=>{const a=past(k);return`<div class="box"><b class="q">Am I too late? Stage: ${G[k][1]}</b><div class="m">${G.map((x,i)=>`<i style="--c:${x[3]}" class="${i==k?'on':''}"></i>`).join('')}${G.map((x,i)=>`<span class="${i==k?'on':''}">${x[1]}</span>`).join('')}</div>${a?`Already up ${(gain(s,e0)*100).toFixed(0)}%. After past shares reached this stage, <b>${a[3]} in 100 fell 20% or more</b> and ${a[2]} in 100 were higher 90 sessions later.`:'Too few past cases to say what came next.'}</div>`})(stage(s))}
  <div class="who"><b>Who is buying or selling?</b>${s.d.length?s.d.map(([k,v,w,c,d,tr])=>`<div>${k=='P'?'Promoter':'HNI'+(tr?', Tier '+(+tr):'')}: ${esc(w)} <em style="color:var(${SIDE[v][1]})">${SIDE[v][0]} ${c<.1?'under ₹0.1':'about ₹'+(+c).toFixed(c<10?1:0)} crore</em>, ${fd(d)}</div>`).join(''):'<div class="mut">No recent HNI or promoter deal on our radars.</div>'}</div>
  <p class="s mut" style="margin-top:10px">${a.h.length?'First time '+(s.since&&(S.y==5||s.y1)?'since '+fd(s.since,1):per()):'No first-time line in 90 sessions'}</p><div class="steps">${a.h.map(h=>`<span>₹${h.l} on ${dates[h.i]}</span>`).join('')}</div>
  <dl><dt>90 sessions ago</dt><dd>${r(s.p[0])}</dd><dt>Change since</dt><dd>${a.p>=s.p[0]?'+':''}${((a.p/s.p[0]-1)*100).toFixed(0)}%</dd><dt>Market cap</dt><dd>${crore(s.cap)}</dd><dt>Traded that day</dt><dd>₹${s.val} crore</dd><dt>Recent split or bonus</dt><dd>${s.s?'Yes, adjusted':'No'}</dd></dl>${s.a?'<p class="flag">Under exchange surveillance: '+esc(s.a)+'</p>':''}`;
@@ -187,7 +204,9 @@ function lists(){const all=ST.filter(s=>pass(s)),e=N-1,none='<p class="mut" styl
  $('per').textContent=per();const td=all.filter(s=>s.hits.length&&at(s,e).k!='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i||b.tv-a.tv);
  $('today').innerHTML=td.slice(0,S.more?999:8).map(s=>{const a=at(s,e);return row(s,'Crossed ₹'+a.top.l,(a.top.i==e?'<b style="font-size:14px;color:var(--up)">Latest close</b>':dates[a.top.i])+`, now ${r(a.p)}`,`${crore(s.cap)}${s.a?', surveillance':''}`)}).join('')+(td.length>8&&!S.more?`<button class="more" data-more="1">Show all ${td.length}</button>`:'')||none;
  const lb=all.filter(s=>NO[s.id]).sort((a,b)=>NO[a.id]-NO[b.id]),deal=s=>['P','H'].map(k=>{const v=side(s,k);return v===null?'':`<b style="font-size:14px;color:var(${SIDE[v][1]})">${k=='P'?'Promoter':'HNI'} ${SIDE[v][0]}</b>`}).filter(Boolean).join(', ');
- $('fast').innerHTML=lb.slice(0,S.lb?999:10).map(s=>`<button data-id="${s.id}"><b><span class="no">${NO[s.id]}</span>${esc(s.n)}</b><span class="r" style="color:var(--up)">${pct(gain(s,e))}</span><i>${r(s.p[0])} → ${r(s.p[e])}${s.a?', surveillance':''}</i><i>${deal(s)}</i></button>`).join('')+(lb.length>10&&!S.lb?`<button class="more" data-more="lb">Show all ${lb.length} runners</button>`:'')||none;
+ $('fast').innerHTML=lb.slice(0,S.lb?999:10).map(s=>`<button data-id="${s.id}"><b><span class="no">${NO[s.id]}</span>${esc(s.n)}<span class="tg" style="--c:${G[stage(s)][3]};--k:${G[stage(s)][4]}">${G[stage(s)][1]}</span></b><span class="r" style="color:var(--up)">${pct(gain(s,e))}</span><i>${r(s.p[0])} → ${r(s.p[e])}${s.a?', surveillance':''}</i><i>${deal(s)}</i></button>`).join('')+(lb.length>10&&!S.lb?`<button class="more" data-more="lb">Show all ${lb.length} runners</button>`:'')||none;
+ $('late').innerHTML=G.map((x,i)=>{const a=past(i),n=lb.filter(s=>stage(s)==i).length;return`<div class="stg" style="--c:${x[3]}"><h3>${x[1]}</h3><p class="s mut">${x[2]}. ${n} runner${n==1?'':'s'} now.</p>${a?`<p class="f">${a[3]} in 100</p><p class="s">fell 20% or more</p><p class="s" style="margin-top:8px">${a[2]} in 100 ended higher. Typical result ${a[1]>0?'+':''}${a[1]}%. ${a[0].toLocaleString('en-IN')} past cases.</p>`:'<p class="s" style="margin-top:8px">Too few past cases to show.</p>'}</div>`}).join('');
+ const an=(A.any||{})['90'];$('any').textContent=an?`For comparison, of all NSE shares between ₹2 and ₹200, ${an[3]} in 100 fell 20% or more and ${an[2]} in 100 ended higher over any 90 sessions. Based on 5 years of prices, before brokerage and tax. The past does not repeat on schedule.`:'';
  const sl=all.filter(s=>at(s,e).k=='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i);$('slipT').textContent=`Slipped back (${sl.length})`;$('slip').innerHTML=sl.slice(0,40).map(s=>{const a=at(s,e);return row(s,r(a.p),`Crossed ₹${a.top.l} on ${dates[a.top.i]}`,`${((1-a.p/a.top.l)*100).toFixed(1)}% below it`)}).join('')||none}
 function chips(){number();const v=ST.filter(s=>pass(s,1));$('head').textContent=`${v.filter(s=>gain(s,e0)<0).length} of ${v.length} cheap shares fell in the last 90 sessions. Only ${Object.keys(NO).length} are still running.`;$('years').innerHTML=[[5,'First time in 5 years'],[1,'First time in 1 year']].map(([y,n])=>`<button data-y="${y}" aria-pressed="${S.y==y}">${n}</button>`).join('');$('zones').innerHTML=Z.map((z,i)=>`<button data-z="${i}" aria-pressed="${S.z==i}">${z[0]}</button>`).join('');
  $('states').innerHTML=V.map(([k,n,f])=>`<button data-s="${k}" aria-pressed="${S.st==k}">${k==''||k=='g'?`<span class="dot" style="background:var(${k?'--off':'--up'})"></span>`:''}${n} ${v.filter(f).length}</button>`).join('')}
