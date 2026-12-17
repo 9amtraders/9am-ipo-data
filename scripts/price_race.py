@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parent.parent; OUT = ROOT / "race"; HIST = ROOT / ".cache" / "race_history.csv.gz"
 LINES = [2, 5, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100, 150, 200]
-YEARS, WIN = 5, 90                 # history kept; sessions shown on the page
+YEARS, WIN, STEP = 5, 180, 5        # years of history kept; sessions shown on the page, one point per STEP sessions (a week)
 LO, HI = 2, 200                    # price range of the race
 MIN_TV = 0.25                      # Rs crore traded on a typical (median) day of the last 20
 MAX_CAP = 30000                    # Rs crore; above this a company is not small
@@ -120,10 +120,10 @@ def odds(series):
     return [[l, *v] for l, v in t.items()]
 
 def after(series, days):
-    """What came next for shares priced 2 to 200 on the day they first stood 10%, 20%, 50%, 100% or 200% above their close 90 sessions earlier?
-    Each share counts again only after 90 sessions without that gain. 'any' = every such share on every 20th session, for comparison.
+    """What came next for shares priced 2 to 200 on the day they first stood 10%, 20%, 50%, 100% or 200% above their close WIN sessions earlier?
+    Each share counts again only after WIN sessions without that gain. 'any' = every such share on every 20th session, for comparison.
     A share that stopped trading keeps its last price. -> {group: {horizon: [cases, median %, % up, % down 20%+, % up 50%+]}}"""
-    got = {g: {h: [] for h in (90, 250)} for g in ("10", "20", "50", "100", "200", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
+    got = {g: {h: [] for h in (90, 180, 250)} for g in ("10", "20", "50", "100", "200", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
     for adj, f, ds, tv, _ in series:
         n = len(adj); raw = adj / f
         if n < WIN + 21: continue
@@ -145,7 +145,7 @@ def after(series, days):
     return {k: {str(h): q(np.array(v)) for h, v in x.items()} for k, x in got.items()}
 
 def by_sector(series, days, sector):
-    """Does the sector matter? For shares first up 20% in 90 sessions: [cases, doubled within 250 sessions, fell 20%+ by session 250, median %] per sector,
+    """Does the sector matter? For shares first up 20% in WIN sessions: [cases, doubled within 250 sessions, fell 20%+ by session 250, median %] per sector,
     for all years and for the older and newer half apart, so one can see whether a good sector stayed good. Shares without a sector (often delisted) are left out."""
     last = len(days) - 1; at = {d: i for i, d in enumerate(days)}; mid = (WIN + last - 250) // 2; rec = []
     for adj, f, ds, tv, sym in series:
@@ -178,19 +178,20 @@ def build(h, names, ca, surv, caps, small, log, sector=lambda s: ""):
         if tv20 < MIN_TV or not small(sym): continue
         before = ds < win[0]; hi = float(adj[before].max()); p, cur = [], float(adj[before][-1]); m = dict(zip(ds, adj))
         for d in win: cur = float(m.get(d, cur)); p.append(cur)
-        hits = [[l, i - 1] for l, i in crossings([hi] + p)]
+        wk = lambda i: -(-(i + 1) // STEP)                  # session of the window -> weekly point that first includes it
+        hits = [[l, wk(i - 1), str(win[i - 1])] for l, i in crossings([hi] + p)]
         # the same against the previous 250 sessions only ("first time in a year")
         full = np.concatenate([adj[before], p]); k = len(full) - WIN; h1 = []
-        for i in range(WIN): m1 = full[max(0, k + i - 250):k + i].max(); h1 += [[l, i] for l in LINES if m1 <= l < p[i]]
+        for i in range(WIN): m1 = full[max(0, k + i - 250):k + i].max(); h1 += [[l, wk(i), str(win[i])] for l in LINES if m1 <= l < p[i]]
         hi1 = float(full[max(0, len(full) - 250):k].max())
         # listed inside the 5 years (or history restarted): say since when
         late = pos[ds[0]] > 15
-        stocks.append({"s": sym, "k": sector(sym), "n": names.get(sym) or sym, "p": [round(v, 2) for v in p], "hi": round(hi, 2), "h": hits, "hi1": round(hi1, 2), "h1": h1, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "y1": bool(pos[ds[0]] > len(days) - 250), "_raw": float(c[-1])})
+        stocks.append({"s": sym, "k": sector(sym), "n": names.get(sym) or sym, "p": [round(v, 2) for v in ([float(adj[before][-1])] + p)[::STEP]], "hi": round(hi, 2), "h": hits, "hi1": round(hi1, 2), "h1": h1, "v": round(float(tv[-1]), 2), "tv": round(tv20, 2), "a": surv.get(sym, ""), "c": [e for e in used if e[0] >= win[0]], "since": str(ds[0]) if late else "", "y1": bool(pos[ds[0]] > len(days) - 250), "_raw": float(c[-1])})
     cap = caps([(s["s"], s["_raw"]) for s in stocks])
     for s in stocks: s["mc"] = cap.get(s["s"]); s.pop("_raw")
     stocks = [s for s in stocks if not (s["mc"] and s["mc"] > MAX_CAP)]
     stocks.sort(key=lambda s: -s["tv"])
-    return {"date": str(last), "from": str(days[0]), "days": [str(d) for d in win], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "after": after(series, days), "sec": by_sector(series, days, sector), "stocks": stocks}
+    return {"date": str(last), "from": str(days[0]), "win": WIN, "days": [str(d) for d in days[-WIN - 1:][::STEP]], "lines": LINES, "minTv": MIN_TV, "maxCap": MAX_CAP, "odds": odds(series), "after": after(series, days), "sec": by_sector(series, days, sector), "stocks": stocks}
 
 def backers(hni, promoter, shown):
     """Recent deals from the HNI and Promoter Radars: symbol -> [[H or P, side, who, Rs crore, last date, tier], ...]. side: 1 bought, 0 sold, 2 both in similar size."""
@@ -242,5 +243,5 @@ def main():
     r["updated"] = f"{dt.datetime.now(IST):%Y-%m-%d %H:%M} IST"
     (OUT / "race.json").write_text(json.dumps(r, ensure_ascii=False, separators=(",", ":"))); shown = {s["s"] for s in r["stocks"]}
     (OUT / "checks.json").write_text(json.dumps([x for x in log if x[0] in shown], indent=0))
-    print(f"{r['date']}: {len(shown)} shares, {sum(any(i == WIN-1 for _, i in s['h']) for s in r['stocks'])} first-time-in-5-years and {sum(any(i == WIN-1 for _, i in s['h1']) for s in r['stocks'])} first-time-in-a-year crossings today, {len(log)} corrections to review"); print("odds", r["odds"]); print("after", r["after"])
+    print(f"{r['date']}: {len(shown)} shares, {sum(any(x[2] == r['date'] for x in s['h']) for s in r['stocks'])} first-time-in-5-years and {sum(any(x[2] == r['date'] for x in s['h1']) for s in r['stocks'])} first-time-in-a-year crossings today, {len(log)} corrections to review"); print("odds", r["odds"]); print("after", r["after"])
 if __name__ == "__main__": main()

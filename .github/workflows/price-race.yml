@@ -1,9 +1,8 @@
 # Race to 100: first-time price-line crossings for small NSE shares. Writes only race/.
 name: Race to 100
 on:
-  workflow_run: {workflows: ["Four radars"], types: [completed]}
   schedule:
-    - cron: "40 14 * * 1-5"   # 8:10 PM IST
+    - cron: "10 4 * * 6"   # Saturday 9:40 AM IST, once a week, after Friday's close
   workflow_dispatch: {}
 permissions: {contents: write}
 concurrency: {group: price-race, cancel-in-progress: false}
