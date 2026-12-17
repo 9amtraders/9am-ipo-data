@@ -103,11 +103,11 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 #r100 #r1-late{display:grid;gap:12px;margin:16px 0 12px}
 #r100 .stg{background:#fff;padding:14px 16px;border-top:8px solid var(--c)}
 #r100 .stg h3{font-size:20px;font-weight:800}#r100 .stg .f{font-size:32px;font-weight:800;line-height:1.1;margin-top:8px}
-#r100 .m{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:8px 0 6px}#r100 .m i{height:12px;background:var(--c);opacity:.28}#r100 .m i.on{opacity:1;outline:2.5px solid var(--ink)}
+#r100 .m{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:8px 0 6px}#r100 .m i{height:12px;background:var(--c);opacity:.28}#r100 .m i.on{opacity:1;outline:2.5px solid var(--ink)}
 #r100 .m span{font-size:13px;font-style:normal}#r100 .m span.on{font-weight:800}
 #r100 .box{margin-top:14px;padding:14px;background:var(--track);font-size:15px}#r100 .box b.q{font-size:17px}
 #r100 .tg{font-size:13px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--c);color:var(--k);margin-left:8px;white-space:nowrap}
-@media(min-width:700px){#r100 #r1-late{grid-template-columns:repeat(4,minmax(0,1fr))}#r100 .late{margin-inline:0;border-radius:12px;padding:24px}}
+@media(min-width:900px){#r100 #r1-late{grid-template-columns:repeat(5,minmax(0,1fr))}#r100 .late{margin-inline:0;border-radius:12px;padding:24px}}
 @media(max-width:799px){#r100 #r1-fast i+i{grid-column:1/-1;text-align:left}}
 #r100 #r1-fast .more{justify-self:start}
 </style>
@@ -123,10 +123,10 @@ Meta description: Stocks under ₹100 on NSE: see which small cap shares closed 
 <div class="track"><svg id="r1-race" role="group" aria-label="Share price race"></svg>
 <div class="play"><button id="r1-play">Replay race</button><input type="range" id="r1-day" min="0" max="89" value="89" aria-label="Trading session"><span id="r1-date"></span></div></div>
 <p class="s key"><span><i class="dot" style="background:var(--up)"></i>Running</span><span><i class="dot" style="background:var(--off)"></i>Not running</span><span><b class="bd">H</b>HNI deal</span><span><b class="bd">P</b>Promoter deal</span><span><i class="dot ring"></i>Surveillance</span></p>
-<p class="s mut">Running means up 20% or more in 90 sessions and within 10% of its highest close. Number 1 has risen the most. On H and P, green is buying, red is selling and blue is both. <span id="r1-count"></span></p></div>
+<p class="s mut">Running means up 20% or more in 90 sessions and within 10% of its highest close. Number 1 has risen the most. Very early shares, up 10% to 20%, are not counted as runners yet. On H and P, green is buying, red is selling and blue is both. <span id="r1-count"></span></p></div>
 <aside id="r1-card" aria-live="polite"></aside></div>
-<section class="lb"><h2>Leaderboard</h2><p class="s mut">The numbers match the bubbles. Tap a runner to see who is buying or selling it.</p><div class="rows" id="r1-fast"></div></section>
-<section class="late"><h2>Am I too late?</h2><p class="mut">How far each runner has already gone, and what happened to past shares over the 90 sessions after they reached the same stage.</p><div id="r1-late"></div><p class="s mut" id="r1-any"></p></section>
+<section class="lb"><h2>Leaderboard</h2><p class="s mut">The numbers match the bubbles. Tap a runner to see who is buying or selling it.</p><div class="chips" id="r1-tabs" role="group" aria-label="Stage" style="margin-top:8px"></div><div class="rows" id="r1-fast"></div></section>
+<section class="late"><h2>Am I too late?</h2><p class="mut">How far each share has already gone, and what happened to past shares over the 90 sessions after they reached the same stage.</p><div id="r1-late"></div><p class="s mut" id="r1-any"></p></section>
 <section class="filters" aria-label="Filters">
 <label for="r1-q">Find a company<input type="search" id="r1-q" placeholder="Type a name"></label>
 <label for="r1-cap">Market cap<select id="r1-cap"><option value="0">All sizes</option><option value="100">₹100 crore and above</option><option value="500">₹500 crore and above</option><option value="1000">₹1,000 crore and above</option></select></label>
@@ -161,8 +161,8 @@ const ST=J.stocks.map((s,id)=>({id,n:s.n,sy:s.s,p:s.p,hi:s.hi,cap:s.mc,val:s.v,t
 // running: up 20%+ since the first session shown and within 10% of the highest close so far
 const gain=(s,d)=>s.p[d]/s.p[0]-1,run=(s,d)=>gain(s,d)>=.2&&s.p[d]>=.9*Math.max(...s.p.slice(0,d+1)),pct=g=>(g>=0?'+':'')+(g*100).toFixed(0)+'%',SIDE=[['sold','--red'],['bought','--up'],['bought and sold','--hold']];
 // how far a runner has gone; the figures are past results after shares first reached that stage
-const G=[[.2,'Early','Up 20% to 50%','#f4cd6a','#12204a','20'],[.5,'Getting late','Up 50% to 100%','#eb9a3c','#12204a','50'],[1,'Late','Up 100% to 200%','#cf4f26','#fff','100'],[2,'Very late','Up over 200%','#8a1a12','#fff','200']],A=J.after||{};
-const stage=s=>{const g=gain(s,N-1);if(!run(s,N-1))return-1;let k=-1;G.forEach((x,i)=>{if(g>=x[0])k=i});return k},past=i=>{const a=(A[G[i][5]]||{})['90'];return a&&a[0]>=30?a:null};
+const G=[[.1,'Very early','Up 10% to 20%','#fbe9b5','#12204a','10'],[.2,'Early','Up 20% to 50%','#f4cd6a','#12204a','20'],[.5,'Getting late','Up 50% to 100%','#eb9a3c','#12204a','50'],[1,'Late','Up 100% to 200%','#cf4f26','#fff','100'],[2,'Very late','Up over 200%','#8a1a12','#fff','200']],A=J.after||{};
+const stage=s=>{const g=gain(s,N-1);if(s.p[N-1]<.9*Math.max(...s.p))return-1;let k=-1;G.forEach((x,i)=>{if(g>=x[0])k=i});return k},past=i=>{const a=(A[G[i][5]]||{})['90'];return a&&a[0]>=30?a:null};
 let NO={};const number=()=>{NO={};ST.filter(s=>run(s,N-1)&&pass(s,1)).sort((a,b)=>gain(b,N-1)-gain(a,N-1)).forEach((s,i)=>NO[s.id]=i+1)};
 const side=(s,k)=>{const v=s.d.filter(x=>x[0]==k);return v.length?(v.every(x=>x[1]==v[0][1])?v[0][1]:2):null};
 const mode=()=>{for(const s of ST){const y=S.y==5;s.hits=(y?s.h5:s.h1).map(([l,i])=>({l,i}));s.hi=y?s.hi5:s.hi1}};const per=()=>S.y==5?'in 5 years':'in a year';
@@ -203,9 +203,10 @@ const row=(s,right,l2,r2)=>`<button data-id="${s.id}"><b>${esc(s.n)}</b><span cl
 function lists(){const all=ST.filter(s=>pass(s)),e=N-1,none='<p class="mut" style="padding:10px 0">None with these filters.</p>';
  $('per').textContent=per();const td=all.filter(s=>s.hits.length&&at(s,e).k!='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i||b.tv-a.tv);
  $('today').innerHTML=td.slice(0,S.more?999:8).map(s=>{const a=at(s,e);return row(s,'Crossed ₹'+a.top.l,(a.top.i==e?'<b style="font-size:14px;color:var(--up)">Latest close</b>':dates[a.top.i])+`, now ${r(a.p)}`,`${crore(s.cap)}${s.a?', surveillance':''}`)}).join('')+(td.length>8&&!S.more?`<button class="more" data-more="1">Show all ${td.length}</button>`:'')||none;
- const lb=all.filter(s=>NO[s.id]).sort((a,b)=>NO[a.id]-NO[b.id]),deal=s=>['P','H'].map(k=>{const v=side(s,k);return v===null?'':`<b style="font-size:14px;color:var(${SIDE[v][1]})">${k=='P'?'Promoter':'HNI'} ${SIDE[v][0]}</b>`}).filter(Boolean).join(', ');
- $('fast').innerHTML=lb.slice(0,S.lb?999:10).map(s=>`<button data-id="${s.id}"><b><span class="no">${NO[s.id]}</span>${esc(s.n)}<span class="tg" style="--c:${G[stage(s)][3]};--k:${G[stage(s)][4]}">${G[stage(s)][1]}</span></b><span class="r" style="color:var(--up)">${pct(gain(s,e))}</span><i>${r(s.p[0])} → ${r(s.p[e])}${s.a?', surveillance':''}</i><i>${deal(s)}</i></button>`).join('')+(lb.length>10&&!S.lb?`<button class="more" data-more="lb">Show all ${lb.length} runners</button>`:'')||none;
- $('late').innerHTML=G.map((x,i)=>{const a=past(i),n=lb.filter(s=>stage(s)==i).length;return`<div class="stg" style="--c:${x[3]}"><h3>${x[1]}</h3><p class="s mut">${x[2]}. ${n} runner${n==1?'':'s'} now.</p>${a?`<p class="f">${a[3]} in 100</p><p class="s">fell 20% or more</p><p class="s" style="margin-top:8px">${a[2]} in 100 ended higher. Typical result ${a[1]>0?'+':''}${a[1]}%. ${a[0].toLocaleString('en-IN')} past cases.</p>`:'<p class="s" style="margin-top:8px">Too few past cases to show.</p>'}</div>`}).join('');
+ const tb=S.t??-1,inT=i=>all.filter(s=>i<0?NO[s.id]:stage(s)==i),lb=inT(tb).sort((a,b)=>gain(b,e)-gain(a,e)),deal=s=>['P','H'].map(k=>{const v=side(s,k);return v===null?'':`<b style="font-size:14px;color:var(${SIDE[v][1]})">${k=='P'?'Promoter':'HNI'} ${SIDE[v][0]}</b>`}).filter(Boolean).join(', ');
+ $('fast').innerHTML=lb.slice(0,S.lb?999:10).map(s=>`<button data-id="${s.id}"><b>${NO[s.id]?`<span class="no">${NO[s.id]}</span>`:''}${esc(s.n)}<span class="tg" style="--c:${G[stage(s)][3]};--k:${G[stage(s)][4]}">${G[stage(s)][1]}</span></b><span class="r" style="color:var(--up)">${pct(gain(s,e))}</span><i>${r(s.p[0])} → ${r(s.p[e])}${s.a?', surveillance':''}</i><i>${deal(s)}</i></button>`).join('')+(lb.length>10&&!S.lb?`<button class="more" data-more="lb">Show all ${lb.length}</button>`:'')||none;
+ $('tabs').innerHTML=[['All runners',-1],...G.map((x,i)=>[x[1],i])].map(([n,i])=>`<button data-t="${i}" aria-pressed="${tb==i}">${i<0?'':`<span class="dot" style="background:${G[i][3]}"></span>`}${n} ${inT(i).length}</button>`).join('');
+ $('late').innerHTML=G.map((x,i)=>{const a=past(i),n=inT(i).length;return`<div class="stg" style="--c:${x[3]}"><h3>${x[1]}</h3><p class="s mut">${x[2]}. ${n} now.</p>${a?`<p class="f">${a[3]} in 100</p><p class="s">fell 20% or more</p><p class="s" style="margin-top:8px">${a[2]} in 100 ended higher. Typical result ${a[1]>0?'+':''}${a[1]}%. ${a[0].toLocaleString('en-IN')} past cases.</p>`:'<p class="s" style="margin-top:8px">Too few past cases to show.</p>'}</div>`}).join('');
  const an=(A.any||{})['90'];$('any').textContent=an?`For comparison, of all NSE shares between ₹2 and ₹200, ${an[3]} in 100 fell 20% or more and ${an[2]} in 100 ended higher over any 90 sessions. Based on 5 years of prices, before brokerage and tax. The past does not repeat on schedule.`:'';
  const sl=all.filter(s=>at(s,e).k=='slip').sort((a,b)=>at(b,e).top.i-at(a,e).top.i);$('slipT').textContent=`Slipped back (${sl.length})`;$('slip').innerHTML=sl.slice(0,40).map(s=>{const a=at(s,e);return row(s,r(a.p),`Crossed ₹${a.top.l} on ${dates[a.top.i]}`,`${((1-a.p/a.top.l)*100).toFixed(1)}% below it`)}).join('')||none}
 function chips(){number();const v=ST.filter(s=>pass(s,1));$('head').textContent=`${v.filter(s=>gain(s,e0)<0).length} of ${v.length} cheap shares fell in the last 90 sessions. Only ${Object.keys(NO).length} are still running.`;$('years').innerHTML=[[5,'First time in 5 years'],[1,'First time in 1 year']].map(([y,n])=>`<button data-y="${y}" aria-pressed="${S.y==y}">${n}</button>`).join('');$('zones').innerHTML=Z.map((z,i)=>`<button data-z="${i}" aria-pressed="${S.z==i}">${z[0]}</button>`).join('');
@@ -213,7 +214,7 @@ function chips(){number();const v=ST.filter(s=>pass(s,1));$('head').textContent=
 const all=()=>{chips();race();card();lists()};
 const stop=()=>{clearInterval(timer);timer=0;$('play').textContent='Replay race'};
 const pick=id=>{S.sel=+id;race();card();$('card').classList.add('open')};
-root.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-z],[data-s],[data-more],[data-y]');if(!t)return;const d=t.dataset;if(d.y){S.y=+d.y;stop();day=e0;mode();all();return}if(d.more){if(d.more=='lb')S.lb=1;else S.more=1;lists();return}if(d.id)pick(d.id);else{if(d.z)S.z=+d.z;else S.st=d.s;stop();day=N-1;const g=t.parentNode,x=g.scrollLeft;all();g.scrollLeft=x}});
+root.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-z],[data-s],[data-more],[data-y],[data-t]');if(!t)return;const d=t.dataset;if(d.t){S.t=+d.t;S.lb=0;const x=$('tabs').scrollLeft;lists();$('tabs').scrollLeft=x;return}if(d.y){S.y=+d.y;stop();day=e0;mode();all();return}if(d.more){if(d.more=='lb')S.lb=1;else S.more=1;lists();return}if(d.id)pick(d.id);else{if(d.z)S.z=+d.z;else S.st=d.s;stop();day=N-1;const g=t.parentNode,x=g.scrollLeft;all();g.scrollLeft=x}});
 $('race').addEventListener('keydown',e=>{const g=e.target.closest('[data-id]');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();pick(g.dataset.id)}});
 $('play').onclick=()=>{if(timer){stop();race();return}$('card').classList.remove('open');if(day>=N-1)day=0;$('play').textContent='Pause';timer=setInterval(()=>{if(day>=N-1){stop();race()}else{day++;race()}},90)};
 $('day').oninput=e=>{stop();day=+e.target.value;race()};

@@ -120,10 +120,10 @@ def odds(series):
     return [[l, *v] for l, v in t.items()]
 
 def after(series, days):
-    """What came next for shares priced 2 to 200 on the day they first stood 20%, 50%, 100% or 200% above their close 90 sessions earlier?
+    """What came next for shares priced 2 to 200 on the day they first stood 10%, 20%, 50%, 100% or 200% above their close 90 sessions earlier?
     Each share counts again only after 90 sessions without that gain. 'any' = every such share on every 20th session, for comparison.
     A share that stopped trading keeps its last price. -> {group: {horizon: [cases, median %, % up, % down 20%+, % up 50%+]}}"""
-    got = {g: {h: [] for h in (90, 250)} for g in ("20", "50", "100", "200", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
+    got = {g: {h: [] for h in (90, 250)} for g in ("10", "20", "50", "100", "200", "any")}; last = len(days) - 1; at = {d: i for i, d in enumerate(days)}
     for adj, f, ds, tv in series:
         n = len(adj); raw = adj / f
         if n < WIN + 21: continue
@@ -133,7 +133,7 @@ def after(series, days):
             for h in got[k]:
                 if where[i] + h > last: continue
                 j = min(int(np.searchsorted(where, where[i] + h, "right")) - 1, n - 1); got[k][h].append(adj[j] / adj[i] - 1)
-        for k in ("20", "50", "100", "200"):
+        for k in ("10", "20", "50", "100", "200"):
             seen = -999
             for i in range(WIN, n):
                 if g[i] >= int(k) / 100:
