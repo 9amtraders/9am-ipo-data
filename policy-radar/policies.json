@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "policies": [
+  {
+   "id": "defence-dfpm-2026",
+   "date": "2026-12-17",
+   "effective": "2026-12-21",
+   "title": "Defence Ministry raises purchase-approval limits to speed up buying",
+   "what": "Revised financial-powers rules (DFPM-2026), effective 21 Dec 2026, let the Secretary, Department of Military Affairs clear specified purchases such as ammunition, fuel, naval and aviation stores up to ₹1,000 cr. The aim is faster day-to-day buying worth over ₹1.25 lakh cr; it is a change in approval powers, not new orders or extra budget.",
+   "authority": "Ministry of Defence",
+   "category": "Procurement rule",
+   "stage": "Notified",
+   "impact": "Watch",
+   "sectors": "Defence",
+   "stocks": "",
+   "also_watch": "HAL, BEL",
+   "source_name": "Angel One — Defence Ministry boosts financial powers",
+   "source_url": "https://www.angelone.in/news/economy/defence-ministry-boosts-financial-powers-of-cfas-for-1-25-lakh-crore-procurement",
+   "added": "2026-12-18",
+   "verified": true
+  },
+  {
+   "id": "sbfas-local-content-2026",
+   "date": "2026-12-17",
+   "title": "Easier local-content rule planned for shipbuilding subsidy",
+   "what": "The Centre has cleared in principle a lower local-content bar for its shipbuilding subsidy: 25% Indian content would earn half the aid and 40% the full amount, where less than 30% now earns nothing. It is aimed at HD Hyundai's proposed ₹36,000 cr Thoothukudi yard, which could bring a large new rival for Indian shipyards. The formal order is still awaited.",
+   "authority": "Ministry of Ports, Shipping & Waterways",
+   "category": "Scheme",
+   "stage": "Proposed",
+   "impact": "Watch",
+   "next_step": "Formal government order revising the shipbuilding subsidy rules",
+   "sectors": "Shipbuilding",
+   "stocks": "",
+   "also_watch": "Cochin Shipyard, Mazagon Dock Shipbuilders, GRSE",
+   "source_name": "DT Next — Centre eases shipbuilding norms",
+   "source_url": "https://www.dtnext.in/news/business/centre-eases-shipbuilding-norms-to-woo-hyundai-for-rs-36000-cr-thoothukudi-yard",
+   "added": "2026-12-18",
+   "verified": true
+  },
   {
    "id": "india-eu-fta-2026",
    "date": "2026-12-16",
@@ -17,7 +53,10 @@
    "source_url": "https://www.brecorder.com/news/40454026/eu-and-india-sign-free-trade-agreement",
    "added": "2026-12-17",
    "verified": true,
-   "next_step": "European Parliament consent and domestic procedures, then entry into force"
+   "next_step": "European Parliament consent and domestic procedures, then entry into force",
+   "reaction_dir": "Mixed",
+   "reaction": "Around midday on 17 Dec 2026, the day after signing, Apex Frozen Foods was up 3.8%, Gokaldas Exports 2.0% and KPR Mill 1.1%, while Avanti Feeds was down 3.3% and Goldiam International 2.2%. These are intraday moves, not closing figures.",
+   "reaction_url": "https://univest.in/blogs/india-trade-deals-canada-us-eu-six-days"
   },
   {
    "id": "copper-data-cable-add-2026",
@@ -116,6 +155,23 @@
    "also_watch": "Hindalco",
    "source_name": "CAclubindia — Customs Notification No. 34/2026-Customs (ADD)",
    "source_url": "https://www.caclubindia.com/notice_circulars/customs-notification-no-34-2026-customs-add-anti-dumping-duty-on-aluminium-foil-continued-for-5-years-11795.asp",
+   "verified": true
+  },
+  {
+   "id": "cctv-memory-relax-2026",
+   "date": "2026-12-10",
+   "title": "Certified CCTV makers allowed to swap memory chips",
+   "what": "A MeitY circular of 10 Dec 2026 lets makers of already-certified CCTV cameras replace flash memory and RAM with compatible parts during the global memory shortage, subject to supply-chain and security checks by the test lab. The main processor and security chips still cannot be changed.",
+   "authority": "MeitY",
+   "category": "Certification",
+   "stage": "Notified",
+   "impact": "Positive",
+   "sectors": "Video surveillance",
+   "stocks": "Aditya Infotech (CP PLUS), Prizor Viztech",
+   "also_watch": "",
+   "source_name": "Trade Brains — government eases CCTV manufacturing rules",
+   "source_url": "https://tradebrains.in/indian-markets/government-eases-cctv-manufacturing-rules-what-has-changed-and-how-could-these-3-cctv-stocks-benefit-12906204",
+   "added": "2026-12-18",
    "verified": true
   },
   {
