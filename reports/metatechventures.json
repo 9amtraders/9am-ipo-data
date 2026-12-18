@@ -13,14 +13,14 @@
  "ofsCr": 3.23,
  "lotSize": 1600,
  "summary": "Varanasi-based Meta Tech Ventures Ltd (incorporated 7 Dec 2018) runs the Study At Home online courses business and the LeminAi business-messaging SaaS platform, launched in 2024. Restated revenue rose from Rs 542.26 lakh in FY24 to Rs 1,487.26 lakh in FY26, and PAT from Rs 10.17 lakh to Rs 416.17 lakh, with no borrowings in any period. LeminAi was 55.89% of FY26 revenue and 74.39% in the quarter to 30 Jun 2026, while top-3 suppliers were 61.39% of FY26 purchases and 91.22% in that quarter. The prospectus plans 73.42% of gross fresh proceeds for office and studio capex that is not bank-appraised and has no placed orders.",
- "score": 59,
+ "score": 81,
  "checksScore": 76,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 40,
-   "detail": "Subscribed 4.07x retail, 5.28x NII, 4.68x overall (bidding still open)."
+   "score": 85,
+   "detail": "Subscribed 70.44x retail, 58.6x NII, 64.52x overall."
   },
   {
    "name": "Profit growth (RHP)",

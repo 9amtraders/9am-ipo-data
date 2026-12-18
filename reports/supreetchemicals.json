@@ -1,0 +1,480 @@
+{
+ "id": "supreetchemicals",
+ "name": "Supreet Chemicals",
+ "board": "Mainboard",
+ "sector": "Specialty chemical intermediates",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-22",
+ "close": "2026-12-24",
+ "listing": "2026-12-30",
+ "band": "₹134 – ₹142",
+ "issueSizeCr": 400.0,
+ "freshCr": 400.0,
+ "ofsCr": 0.0,
+ "lotSize": 105,
+ "summary": "Supreet Chemicals makes specialty chemical intermediates such as aromatic amines, sulphonamides and amino phenols at three plants in Vapi, Gujarat. Revenue grew from ₹240 cr in FY24 to ₹407 cr in FY26, while profit after tax rose 12.1% in FY26 to ₹58.2 cr. The whole ₹400 cr issue is fresh money, with ₹272.5 cr for a fourth plant and ₹65 cr for repaying ICICI Bank loans. At the upper band the post-issue P/E is about 24.1x on FY26 profit, below the 37.7x median of the seven listed peers in the RHP; the largest customer gave 23.5% of FY26 revenue, and a tax matter of ₹8.24 cr is pending against a promoter-director.",
+ "score": 49,
+ "checksScore": 76,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 50,
+   "detail": "Profit after tax grew 12.1% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 100,
+   "detail": "P/E 24.1x vs peer median 37.4x, 36% below."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 76,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "2 red flags took 10 points off.",
+ "counts": {
+  "pass": 22,
+  "caution": 4,
+  "flag": 2,
+  "na": 5
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 83,
+   "detail": "5 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 76,
+   "detail": "3 of 5 checks passed · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 82,
+   "detail": "3 of 4 checks passed · 1 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 100,
+   "detail": "3 of 3 checks passed"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 82,
+   "detail": "3 of 4 checks passed · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 83,
+   "detail": "2 of 3 checks passed"
+  },
+  {
+   "name": "Risk factors",
+   "score": 75,
+   "detail": "2 of 4 checks passed"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹239.76 cr (FY24) to ₹407.29 cr (FY26), a CAGR of about 30.3%.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹239.8 cr, ₹362.5 cr, ₹407.3 cr (FY24–FY26).",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was 0.66 in FY26 and 0.45 at June 2026.",
+   "source": "https://flattrade.in/kosh/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings rose about 139% (₹80.89 cr to ₹193.35 cr) while revenue rose about 70% over FY24–FY26; they fell to ₹144.84 cr by June 2026.",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹186.5 cr, ₹237.2 cr, ₹294.2 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Operating cash flow was ₹54.10 cr in FY26, about 93% of the ₹58.22 cr profit.",
+   "source": "https://chanakyanipothi.com/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "caution",
+   "finding": "Profit after tax grew 12.1% in FY26, from ₹51.92 cr to ₹58.22 cr.",
+   "source": "https://flattrade.in/kosh/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin rose from 10.52% (FY24) to 14.06% (FY25) and held at 13.99% (FY26).",
+   "source": "https://chanakyanipothi.com/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on equity was 21.91% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 19.63% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer margins were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue P/E of about 24.1x on FY26 profit vs a median of 37.7x for the seven RHP peers (30 November 2026 prices).",
+   "source": "https://chanakyanipothi.com/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue price to book of about 1.7x vs a peer median of about 3.1x worked out from the RHP's peer P/E, EPS and net asset value.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market caps were not found, so the comparison can't be made; Supreet is at about 3.4x FY26 revenue.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "A pre-IPO placement of 69.7 lakh shares in December 2026 was at ₹142, the same as the upper band.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters and promoter group hold 52.32% after the issue, down from 73.22%.",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Total related-party transactions were not found; a promoter loan of ₹10.07 cr to the company was outstanding at June 2026.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "One tax matter of ₹8.24 cr is pending against a promoter who is also a director; no criminal case is listed.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The entire ₹400 cr issue is fresh; there is no offer for sale.",
+   "source": "https://flattrade.in/kosh/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The issue is about 28.6% of the ₹1,401 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://flattrade.in/kosh/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹272.5 cr, about 68% of the issue, builds a fourth manufacturing plant.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹65 cr, or 16.3% of the issue, goes to repaying borrowings.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The amount for general corporate purposes is not stated; the RHP only caps it at 25% of gross proceeds.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The loans listed for repayment are all from ICICI Bank.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Cases against the company add up to about ₹0.84 cr, roughly 0.3% of June 2026 net worth.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "No criminal cases, but one regulatory matter is pending and the company is among 500 units named in a river-pollution case now before the Supreme Court.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Contingent liabilities were ₹0.50 cr at June 2026, about 0.16% of net worth.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "The top 10 customers gave 55.53% of FY26 revenue, and the largest one 23.49%.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The largest supplier made up 25.80% of FY26 raw material cost.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The company was incorporated in 1992.",
+   "source": "https://flattrade.in/kosh/supreet-chemicals-ipo/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "The FY23 audit report carried an emphasis of matter on the September 2022 plant fire; the opinion was not modified. FY26 remarks were not found.",
+   "source": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf"
+  }
+ ],
+ "peers": [
+  "Deepak Nitrite",
+  "Aarti Industries",
+  "Atul",
+  "Balaji Amines"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   30.3,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   13.99,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   21.91,
+   [
+    9.81,
+    7.25,
+    11.47,
+    8.75
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   19.63,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.66,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   24.1,
+   [
+    38.01,
+    37.74,
+    21.96,
+    37.05
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   1.71,
+   [
+    3.58,
+    2.65,
+    2.39,
+    3.13
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.supreetchemicals.com/site/media/Supreet-Chemicals-Limited-RHP.pdf",
+   "title": "Supreet Chemicals Red Herring Prospectus"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
+   "title": "Supreet Chemicals IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/supreet-chemicals-ipo/2598/",
+   "title": "Supreet Chemicals IPO peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://chanakyanipothi.com/supreet-chemicals-ipo/",
+   "title": "Supreet Chemicals IPO valuation and peers — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://flattrade.in/kosh/supreet-chemicals-ipo/",
+   "title": "Supreet Chemicals IPO — Flattrade Kosh"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-supreet-chemicals-ipo-rhp",
+   "title": "Supreet Chemicals RHP analysis — Multibagg"
+  }
+ ],
+ "generatedAt": "2026-12-18T08:00:00+05:30"
+}

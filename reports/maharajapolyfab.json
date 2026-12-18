@@ -1,0 +1,468 @@
+{
+ "id": "maharajapolyfab",
+ "name": "Maharaja Polyfab",
+ "board": "SME",
+ "sector": "Woven plastic packaging",
+ "exchange": "BSE SME",
+ "open": "2026-12-22",
+ "close": "2026-12-24",
+ "listing": "2026-12-30",
+ "band": "₹84",
+ "issueSizeCr": 47.47,
+ "freshCr": 38.06,
+ "ofsCr": 9.41,
+ "lotSize": 1600,
+ "summary": "Maharaja Polyfab makes printed, coloured and laminated woven plastic bags for animal feed, seed, consumer goods and mining customers at one site in Bargarh, Odisha, where production began in 2023. Revenue grew from ₹18.5 cr in FY24 to ₹56.2 cr in FY26 and profit after tax rose from ₹2.9 cr to ₹10.7 cr in FY26, but operating cash flow has been negative every year. Of the ₹47.5 cr issue, ₹38.1 cr is fresh money, mostly for machinery at a third unit. At ₹84 the post-issue P/E is about 14.8x on FY26 profit, below the 23.9x median of the listed peers; investors got shares at ₹23 in February 2026, before a bonus issue.",
+ "score": 41,
+ "checksScore": 66,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 271.4% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 100,
+   "detail": "P/E 14.8x vs peer median 23.9x, 38% below."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 66,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
+ "counts": {
+  "pass": 19,
+  "caution": 4,
+  "flag": 5,
+  "na": 5
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 75,
+   "detail": "4 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 100,
+   "detail": "5 of 5 checks passed"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 67,
+   "detail": "2 of 3 checks passed · 1 flag"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 100,
+   "detail": "4 of 4 checks passed"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 60,
+   "detail": "1 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Risk factors",
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹18.50 cr (FY24) to ₹56.17 cr (FY26), a CAGR of about 74.2%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹18.5 cr, ₹23.5 cr, ₹56.2 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "caution",
+   "finding": "Debt to equity was 1.58 in FY26 and 1.35 at September 2026.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings rose about 118% (₹15.27 cr to ₹33.22 cr) while revenue rose about 204% over FY24–FY26.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹3.53 cr, ₹8.90 cr, ₹21.06 cr (FY24–FY26).",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹2.83 cr in FY26 and negative in every period shown.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax grew about 271% in FY26, from ₹2.87 cr to ₹10.66 cr.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 4.43% (FY24) to 12.24% (FY25) and 18.98% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on net worth was 50.62% in FY26, helped by the small equity base.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 31.52% in FY26.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "FY26 PAT margin of 18.98% vs a peer median of 9.31% (Aeroflex Neu 1.16%, Mega Flex 9.31%, RDB Rasayans 28.84%).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue P/E of about 14.8x on FY26 profit vs a peer median of 23.91x (RDB Rasayans 6.2x, Aeroflex 23.9x, Mega Flex 40.4x).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Reliable peer price to book figures were not found; Maharaja Polyfab is at about 2.4x post-issue.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market caps were not found, so the comparison can't be made; Maharaja Polyfab is at about 2.8x FY26 revenue.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Shares were issued at ₹23 in February 2026, about 73% below the issue price even before the later bonus issue.",
+   "source": "https://www.multibagg.ai/ipo/maharaja-polyfab-MBIPO1298"
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters and promoter group hold 60.31% after the issue, down from 87.25%.",
+   "source": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "caution",
+   "finding": "Related-party expenses were ₹6.21 cr in FY26, about 11% of revenue; the third unit is also leased from a promoter's spouse.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "Ten direct tax matters of ₹0.19 cr are pending against promoters; no criminal or SEBI action is listed.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "Offer for sale is ₹9.41 cr of the ₹47.47 cr issue, about 19.8%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The issue is about 30% of the ₹158.2 cr post-issue market cap.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "flag",
+   "finding": "The selling shareholders' average cost is ₹5.27 to ₹6.69 a share, so the ₹84 price is about 13 to 16 times their cost.",
+   "source": "https://www.ipoguru.in/ipo/maharaja-polyfab-sme-ipo"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹22.04 cr, about 58% of the fresh issue, buys plant and machinery for a third unit.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "₹6.50 cr, about 17% of the fresh issue, goes to repaying borrowings.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "General corporate purposes take ₹4.86 cr, about 10% of the issue.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The loans to be repaid are Bank of India facilities.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Six direct tax matters of ₹0.29 cr are pending against the company, about 1% of September 2026 net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "caution",
+   "finding": "No criminal cases, but applications over past share allotments and a missing accounting audit trail are pending with the Registrar of Companies.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "caution",
+   "finding": "The top 10 customers gave 54.63% of FY26 revenue, and the largest one 10.04%.",
+   "source": "https://www.ipoguru.in/ipo/maharaja-polyfab-sme-ipo"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The largest supplier made up 25.01% of purchases in the six months to September 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp"
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "Commercial production began in 2023, about 3 years ago; the company was incorporated in 2021.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/maharaja-polyfab-ipo-december-2026"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "RDB Rasayans",
+  "Mega Flex Plastics",
+  "Aeroflex Neu"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   74.2,
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   18.98,
+   [
+    28.84,
+    9.31,
+    1.16
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   50.62,
+   [
+    13.74,
+    11.64,
+    1.16
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   31.52,
+   [
+    18.39,
+    15.2,
+    3.53
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   1.58,
+   [
+    0.0,
+    0.03,
+    0.17
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   14.8,
+   [
+    6.24,
+    40.35,
+    23.91
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   2.41,
+   [
+    null,
+    null,
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-maharaja-polyfab-ipo-rhp",
+   "title": "Maharaja Polyfab prospectus analysis — Multibagg"
+  },
+  {
+   "url": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/",
+   "title": "Maharaja Polyfab IPO — Investorgain"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/maharaja-polyfab-sme-ipo",
+   "title": "Maharaja Polyfab IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/maharaja-polyfab-ipo-december-2026",
+   "title": "Maharaja Polyfab IPO opens 22 December — Multibagg"
+  },
+  {
+   "url": "https://www.multibagg.ai/ipo/maharaja-polyfab-MBIPO1298",
+   "title": "Maharaja Polyfab IPO — Multibagg"
+  }
+ ],
+ "generatedAt": "2026-12-18T08:00:00+05:30"
+}

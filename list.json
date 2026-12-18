@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "ipos": [
   {
    "name": "Vishwas Refoils & Consumer",
@@ -643,15 +643,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": 3.76,
-    "nii": 0.83,
-    "retail": 0.23,
-    "total": 0.43,
-    "asOf": "2026-12-16 17:10",
-    "final": false,
+    "nii": 2.13,
+    "retail": 2.1,
+    "total": 2.12,
+    "asOf": "2026-12-17 17:55",
+    "final": true,
     "retailShares": 2580000,
     "minAppShares": 1200,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/dasra-healthcare-ipo-subscription-status-day-2"
+    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
    }
   },
   {
@@ -671,16 +671,16 @@
    "registrar": "cameo",
    "allotment": "2026-12-18",
    "sub": {
-    "qib": 4.5,
-    "nii": 0.24,
-    "retail": 0.32,
-    "total": 1.5,
-    "asOf": "2026-12-16 17:05",
-    "final": false,
+    "qib": 24.72,
+    "nii": 33.96,
+    "retail": 15.15,
+    "total": 21.92,
+    "asOf": "2026-12-17 17:56",
+    "final": true,
     "retailShares": 1598400,
     "minAppShares": 2400,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/alps-digital-devices-ipo-subscription-status-day-2"
+    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
    }
   },
   {
@@ -701,15 +701,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": null,
-    "nii": 5.28,
-    "retail": 4.07,
-    "total": 4.68,
-    "asOf": "2026-12-16 17:04",
-    "final": false,
+    "nii": 58.6,
+    "retail": 70.44,
+    "total": 64.52,
+    "asOf": "2026-12-17 17:55",
+    "final": true,
     "retailShares": 998400,
     "minAppShares": 3200,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/meta-tech-ventures-ipo-subscription-status-day-2"
+    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
    }
   },
   {
@@ -728,15 +728,15 @@
    "allotment": "2026-12-18",
    "sub": {
     "qib": 1.06,
-    "nii": 1.62,
-    "retail": 0.16,
-    "total": 0.9,
-    "asOf": "2026-12-16 17:04",
-    "final": false,
+    "nii": 1.97,
+    "retail": 0.33,
+    "total": 1.14,
+    "asOf": "2026-12-17 17:55",
+    "final": true,
     "retailShares": 1706400,
     "minAppShares": 2400,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/paptech-corp-ipo-subscription-status-day-2"
+    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
    }
   },
   {
@@ -757,16 +757,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-21",
    "sub": {
-    "qib": 1.13,
-    "nii": 0.05,
-    "retail": 0.12,
-    "total": 0.39,
-    "asOf": "2026-12-16 17:00",
+    "qib": 1.14,
+    "nii": 0.16,
+    "retail": 0.27,
+    "total": 0.5,
+    "asOf": "2026-12-17 17:04",
     "final": false,
     "retailShares": 66910454,
     "minAppShares": 136,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/svatantra-microfin-ipo-subscription-status-day-1"
+    "source": "https://hdfcsky.com/news/svatantra-microfin-ipo-subscription-status-day-2"
    }
   },
   {
@@ -785,16 +785,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-21",
    "sub": {
-    "qib": 0.75,
-    "nii": 2.56,
-    "retail": 0.64,
-    "total": 1.08,
-    "asOf": "2026-12-16 16:59",
+    "qib": 1.64,
+    "nii": 3.92,
+    "retail": 1.93,
+    "total": 2.27,
+    "asOf": "2026-12-17 17:07",
     "final": false,
     "retailShares": 20659722,
     "minAppShares": 208,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/sillverton-industries-ipo-subscription-status-day-1"
+    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
    }
   },
   {
@@ -811,7 +811,19 @@
    "listing": "2026-12-24",
    "band": "₹404 – ₹425",
    "registrar": "mufg",
-   "allotment": "2026-12-22"
+   "allotment": "2026-12-22",
+   "sub": {
+    "qib": 0.22,
+    "nii": 1.46,
+    "retail": 0.85,
+    "total": 0.8,
+    "asOf": "2026-12-17 16:59",
+    "final": false,
+    "retailShares": 30246610,
+    "minAppShares": 35,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/carlsberg-india-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Ujin Pharma",
@@ -826,7 +838,19 @@
    "listing": "2026-12-24",
    "band": "₹145 – ₹153",
    "registrar": "kfin",
-   "allotment": "2026-12-22"
+   "allotment": "2026-12-22",
+   "sub": {
+    "qib": 0.17,
+    "nii": 1.31,
+    "retail": 0.2,
+    "total": 0.43,
+    "asOf": "2026-12-17 16:58",
+    "final": false,
+    "retailShares": 6702990,
+    "minAppShares": 90,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/ujin-pharma-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Hotel Polo Towers",
@@ -842,7 +866,19 @@
    "listing": "2026-12-24",
    "band": "₹255 – ₹268",
    "registrar": "mufg",
-   "allotment": "2026-12-22"
+   "allotment": "2026-12-22",
+   "sub": {
+    "qib": 0.0,
+    "nii": 0.16,
+    "retail": 0.04,
+    "total": 0.05,
+    "asOf": "2026-12-17 17:04",
+    "final": false,
+    "retailShares": 5458954,
+    "minAppShares": 55,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/hotel-polo-towers-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Appl Containers",
@@ -858,7 +894,19 @@
    "listing": "2026-12-24",
    "band": "₹774 – ₹819",
    "registrar": "bigshare",
-   "allotment": "2026-12-22"
+   "allotment": "2026-12-22",
+   "sub": {
+    "qib": 10.71,
+    "nii": 0.21,
+    "retail": 0.31,
+    "total": 3.26,
+    "asOf": "2026-12-17 17:04",
+    "final": false,
+    "retailShares": 1310750,
+    "minAppShares": 18,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/appl-containers-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Harit Industries",
@@ -872,7 +920,19 @@
    "listing": "2026-12-24",
    "band": "₹114 – ₹120",
    "registrar": "bigshare",
-   "allotment": "2026-12-22"
+   "allotment": "2026-12-22",
+   "sub": {
+    "qib": 12.93,
+    "nii": 4.53,
+    "retail": 0.09,
+    "total": 1.32,
+    "asOf": "2026-12-17 17:14",
+    "final": false,
+    "retailShares": 4101600,
+    "minAppShares": 2400,
+    "retailApps": null,
+    "source": "https://hdfcsky.com/news/harit-industries-ipo-subscription-status-day-1"
+   }
   },
   {
    "name": "Anjali Labtech",
@@ -961,8 +1021,55 @@
    "open": "2026-12-22",
    "close": "2026-12-24",
    "listing": "2026-12-30",
-   "band": "₹92 – ₹98",
+   "band": "₹93 – ₹98",
    "registrar": "mufg",
+   "allotment": "2026-12-28"
+  },
+  {
+   "name": "Krishna Buildspace",
+   "aka": [
+    "Krishna Build Space",
+    "Krishna Buildspace IPO",
+    "Krishna Build"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "band": "₹129 – ₹136",
+   "registrar": "mufg",
+   "allotment": "2026-12-28"
+  },
+  {
+   "name": "Supreet Chemicals",
+   "aka": [
+    "Supreet",
+    "Supreet Chemical",
+    "Supreet Chemicals IPO",
+    "Supreeth Chemicals"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "band": "₹134 – ₹142",
+   "registrar": "mufg",
+   "allotment": "2026-12-28"
+  },
+  {
+   "name": "Maharaja Polyfab",
+   "aka": [
+    "Maharaja Poly Fab",
+    "Maharaja Polyfab IPO",
+    "Maharaja Polyfabs",
+    "Maharaja"
+   ],
+   "board": "SME",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "band": "₹84",
+   "registrar": "purva",
    "allotment": "2026-12-28"
   },
   {

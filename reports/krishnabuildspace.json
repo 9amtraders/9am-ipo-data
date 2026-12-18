@@ -1,0 +1,476 @@
+{
+ "id": "krishnabuildspace",
+ "name": "Krishna Buildspace",
+ "board": "Mainboard",
+ "sector": "Construction and EPC",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-22",
+ "close": "2026-12-24",
+ "listing": "2026-12-30",
+ "band": "₹129 – ₹136",
+ "issueSizeCr": 134.64,
+ "freshCr": 122.4,
+ "ofsCr": 12.24,
+ "lotSize": 110,
+ "summary": "Krishna Buildspace is a Gujarat-based EPC contractor that designs and builds residential, commercial, industrial and institutional projects, with an unexecuted order book of ₹703.8 cr at October 2026. Revenue grew from ₹172 cr in FY24 to ₹256 cr in FY26 and profit after tax rose 66% in FY26 to ₹25.1 cr, but operating cash flow was negative in FY26 and again in the six months to September 2026. One customer gave 55.7% of revenue in those six months, and contingent liabilities were about 75% of net worth. At the upper band the post-issue P/E is about 21.4x on FY26 profit, above the 12.6x median of the listed peers named in the RHP.",
+ "score": 20,
+ "checksScore": 59,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 66.1% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 15,
+   "detail": "P/E 21.4x vs peer median 12.6x, 70% above."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 59,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "counts": {
+  "pass": 18,
+  "caution": 0,
+  "flag": 8,
+  "na": 7
+ },
+ "totalChecks": 33,
+ "confidence": "normal",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 83,
+   "detail": "5 of 6 checks passed · 1 flag"
+  },
+  {
+   "name": "Profitability",
+   "score": 100,
+   "detail": "5 of 5 checks passed"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 22,
+   "detail": "0 of 4 checks passed · 1 flag · 3 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 50,
+   "detail": "2 of 4 checks passed · 2 flags"
+  },
+  {
+   "name": "Issue structure",
+   "score": 77,
+   "detail": "2 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 33,
+   "detail": "1 of 3 checks passed · 2 flags"
+  },
+  {
+   "name": "Risk factors",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹172.08 cr (FY24) to ₹255.81 cr (FY26), a CAGR of about 21.9%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹172.1 cr, ₹183.3 cr, ₹255.8 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was 0.95 in FY26 and 0.94 at September 2026.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Borrowings rose 48.4% (₹52.17 cr to ₹77.40 cr) over FY24–FY26, just under revenue growth of 48.7%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹29.80 cr, ₹46.07 cr, ₹81.62 cr (FY24–FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Operating cash flow was negative ₹1.60 cr in FY26 and negative ₹8.57 cr in the six months to September 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax grew 66.1% in FY26, from ₹15.10 cr to ₹25.08 cr.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin improved from 6.54% (FY24) to 8.18% (FY25) and 9.76% (FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on equity was 39.28% in FY26.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 31.26% in FY26.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin of 8.80% in the six months to September 2026 vs a median of about 4.4% for the four RHP peers.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue P/E of about 21.4x on FY26 profit vs a peer median of 12.6x (Garuda 11.5x, Ahluwalia 13.7x, B.L. Kashyap 743.6x, Globe Civil 9.2x).",
+   "source": "https://chanakyanipothi.com/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer price to book figures were not found; Krishna Buildspace is at about 2.5x post-issue.",
+   "source": ""
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market caps were not found, so the comparison can't be made; Krishna Buildspace is at about 2.1x FY26 revenue.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "The last share issue found was in November 2025 at ₹81, about 13 months before the IPO; transfers in the last 12 months were not found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters and promoter group hold 71.23% after the issue, down from 95.24%.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "No promoter shares were pledged as of the RHP date.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/krishna-buildspace-shares-before-ipo-rhp"
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "Related-party transactions were ₹67.63 cr in FY26, about 26% of revenue.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "flag",
+   "finding": "Promoter Sandip Sorathia was convicted in a ₹0.60 cr cheque-bounce case in September 2025; the conviction is suspended and an appeal is pending.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "Offer for sale is ₹12.24 cr of the ₹134.64 cr issue, about 9.1%.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The issue is about 25.1% of the ₹536.5 cr post-issue market cap.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The selling promoters' average cost was not found.",
+   "source": ""
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "Only ₹5.17 cr (about 4% of the fresh issue) buys equipment; ₹80 cr goes to working capital.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "None of the listed uses of the fresh issue is debt repayment.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The amount for general corporate purposes is not stated.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The listed uses of money include no repayment of loans from promoters or group companies.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "pass",
+   "finding": "Four tax cases of ₹8.28 cr are pending against the company, about 8.7% of September 2026 net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "flag",
+   "finding": "A promoter's cheque-bounce conviction is under appeal, and Gujarat put the company's contractor registration in abeyance with a three-year road-works ban, on which the High Court gave interim relief.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "flag",
+   "finding": "Contingent liabilities were ₹71.82 cr at September 2026, 75.28% of net worth, mostly bank guarantees.",
+   "source": "https://www.ipoguru.in/ipo/krishna-buildspace-ipo"
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The largest customer gave 55.67% of revenue in the six months to September 2026, and the top ten 99.33%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Supplier concentration figures were not found.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The company was incorporated in 2013, about 13 years ago.",
+   "source": "https://flattrade.in/kosh/krishna-buildspace-ipo/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Auditor remarks were not found in public sources.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "Garuda Construction & Engineering",
+  "Ahluwalia Contracts (India)",
+  "B.L. Kashyap & Sons",
+  "Globe Civil Projects"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   21.9,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   9.76,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   39.28,
+   [
+    26.96,
+    12.91,
+    0.29,
+    9.79
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   31.26,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.95,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   21.4,
+   [
+    11.51,
+    13.7,
+    743.57,
+    9.15
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   2.46,
+   [
+    null,
+    null,
+    null,
+    null
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-krishna-buildspace-ipo-rhp",
+   "title": "Krishna Buildspace RHP analysis — Multibagg"
+  },
+  {
+   "url": "https://flattrade.in/kosh/krishna-buildspace-ipo/",
+   "title": "Krishna Buildspace IPO — Flattrade Kosh"
+  },
+  {
+   "url": "https://chanakyanipothi.com/krishna-buildspace-ipo/",
+   "title": "Krishna Buildspace IPO valuation and peers — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.ipoguru.in/ipo/krishna-buildspace-ipo",
+   "title": "Krishna Buildspace IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/krishna-buildspace-shares-before-ipo-rhp",
+   "title": "Krishna Buildspace share issues before the IPO — Multibagg"
+  }
+ ],
+ "generatedAt": "2026-12-18T08:00:00+05:30"
+}

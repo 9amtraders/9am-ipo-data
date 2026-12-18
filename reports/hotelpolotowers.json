@@ -13,14 +13,14 @@
  "ofsCr": 168.0,
  "lotSize": 55,
  "summary": "Hotel Polo Towers, incorporated in 1986, owns and runs upscale and midscale hotels and resorts in Northeast, East and North India under the Polo and Max brands, with nine operating properties and 425 keys as of August 2025. Revenue from operations grew from ₹89.9 cr in FY24 to ₹131.3 cr in FY26, but profit after tax slipped 1.9% in FY26 to ₹21.7 cr. The ₹418 cr issue is ₹250 cr fresh and ₹168 cr offer for sale by the promoters, and about 45% of the fresh issue goes to new and upgraded properties. At the upper band the post-issue P/E is about 83x on FY26 profit, about 30% above the median of the listed peers named in the RHP.",
- "score": 33,
+ "score": 8,
  "checksScore": 57,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.04x retail, 0x QIB, 0.16x NII, 0.05x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "2 red flags took 10 points off.",
+ "capReason": "2 red flags took 10 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 14,
   "caution": 1,

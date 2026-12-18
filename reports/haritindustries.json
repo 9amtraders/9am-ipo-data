@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1200,
  "summary": "Harit Industries makes curtain and upholstery fabric and readymade curtains, and processes fabric for others, from plants around Bhiwandi, Maharashtra. Revenue grew from ₹118 cr in FY24 to ₹140 cr in FY26 and profit rose about 16% in FY26 to ₹14.1 cr, a net margin of about 10%. The whole ₹70 cr issue is fresh money, but most of it repays loans and none is earmarked for new capacity. At the upper band the post-issue P/E is about 17x on FY26 profit (worked out from published EPS), below the median of three listed peers; loans taken from related parties were sizeable in FY25.",
- "score": 50,
+ "score": 25,
  "checksScore": 68,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 10,
+   "detail": "Subscribed 0.09x retail, 12.93x QIB, 4.53x NII, 1.32x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "2 red flags took 10 points off.",
+ "capReason": "2 red flags took 10 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 17,
   "caution": 6,

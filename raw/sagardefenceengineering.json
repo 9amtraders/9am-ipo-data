@@ -6,13 +6,13 @@
  "open": "2026-12-22",
  "close": "2026-12-24",
  "listing": "2026-12-30",
- "priceBand": "₹92 – ₹98",
+ "priceBand": "₹93 – ₹98",
  "issueSizeCr": 3409.5,
  "freshCr": 1200,
  "ofsCr": 2209.5,
  "lotSize": 152,
- "researchedOn": "2026-12-17",
- "summary": "Sagar Defence Engineering, incorporated in 2015, designs and builds unmanned boats, underwater vehicles, drones and ground robots run on its own autonomy software. Revenue rose from ₹39.5 cr in FY24 to ₹254.6 cr in FY26 and profit after tax grew 184.8% in FY26 to ₹87.9 cr, but operating cash flow was negative ₹31.7 cr and the Government of India gave 96.8% of revenue. Of the ₹3,409.5 cr issue, ₹1,200 cr is fresh money, mostly for a new campus at Nellore, and ₹2,209.5 cr is an offer for sale by holders including promoters whose average cost is ₹0.01 a share. At the upper band the post-issue P/E is about 246x on FY26 profit. Figures are from the updated draft prospectus.",
+ "researchedOn": "2026-12-18",
+ "summary": "Sagar Defence Engineering, incorporated in 2015, designs and builds unmanned boats, underwater vehicles, drones and ground robots run on its own autonomy software. Revenue rose from ₹39.5 cr in FY24 to ₹254.6 cr in FY26 and profit after tax grew 184.8% in FY26 to ₹87.9 cr, but operating cash flow was negative ₹31.7 cr and the Government of India gave 96.8% of revenue. Of the ₹3,409.5 cr issue, ₹1,200 cr is fresh money, mostly for a new campus at Nellore, and ₹2,209.5 cr is an offer for sale by holders including promoters whose average cost is ₹0.01 a share. At the upper band the post-issue P/E is about 246x on FY26 profit. Figures are from the red herring prospectus, with some details from the earlier updated draft.",
  "checks": {
   "fh1": {
    "status": "pass",
@@ -26,8 +26,8 @@
   },
   "fh3": {
    "status": "pass",
-   "finding": "Borrowings were ₹170.46 cr against net worth of ₹651.80 cr at September 2026, about 0.26 times (0.12 in FY26).",
-   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+   "finding": "Total debt including leases was 0.30 times equity at September 2026 (0.18 in FY26).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "fh4": {
    "status": "pass",
@@ -71,13 +71,13 @@
   },
   "va1": {
    "status": "flag",
-   "finding": "Post-issue P/E of about 246x on FY26 profit vs a median of about 145x for the listed peers compared here (17 November 2026 prices).",
-   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+   "finding": "Post-issue P/E of about 246x on FY26 profit vs a median of about 140x for the listed peers compared here (8 December 2026 prices).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "va2": {
    "status": "pass",
-   "finding": "Post-issue price to book of about 10.1x (September 2026 net worth plus the new money) vs a peer median of about 13.6x worked out from the peer table.",
-   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+   "finding": "Post-issue price to book of about 10.1x (September 2026 net worth plus the new money) vs a peer median of about 15.5x worked out from the peer table.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "va3": {
    "status": "na",
@@ -106,8 +106,8 @@
   },
   "pg4": {
    "status": "pass",
-   "finding": "The updated draft prospectus lists no outstanding litigation or tax claims against the promoters.",
-   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+   "finding": "The RHP lists no pending cases against the promoters, including SEBI or stock exchange matters.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "is1": {
    "status": "flag",
@@ -121,8 +121,8 @@
   },
   "is3": {
    "status": "flag",
-   "finding": "The promoter sellers' average cost is ₹0.01 a share against an upper band of ₹98.",
-   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+   "finding": "The promoter sellers' average cost is ₹0.01 a share against an upper band of ₹98; other sellers' is ₹5.71 to ₹15.29.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "up1": {
    "status": "pass",
@@ -136,7 +136,7 @@
   },
   "up3": {
    "status": "na",
-   "finding": "The amount for general corporate purposes and unidentified acquisitions is left blank in the updated draft prospectus.",
+   "finding": "The RHP analysis gives no amount for general corporate purposes and unidentified acquisitions.",
    "source": ""
   },
   "up4": {
@@ -146,13 +146,13 @@
   },
   "lg1": {
    "status": "pass",
-   "finding": "The updated draft prospectus lists no outstanding litigation against the company.",
-   "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
+   "finding": "The RHP lists no outstanding litigation against the company.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "lg2": {
    "status": "pass",
-   "finding": "No criminal or regulatory cases are listed against the company or its promoters; directors are not mentioned separately.",
-   "source": "https://priveq.in/blog/sagar-defence-udrhp-decode-3412-cr-ipo-65-is-ofs"
+   "finding": "The RHP lists no criminal or regulatory cases against the company, promoters or directors.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "lg3": {
    "status": "pass",
@@ -165,9 +165,9 @@
    "source": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/"
   },
   "rk2": {
-   "status": "na",
-   "finding": "The largest supplier's share was not found; the top five suppliers made up 34.24% of expenses in the six months to September 2026.",
-   "source": ""
+   "status": "pass",
+   "finding": "The largest supplier made up 10.09% of expenses in the six months to September 2026.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp"
   },
   "rk3": {
    "status": "pass",
@@ -185,7 +185,7 @@
   "pat_margin": 34.53,
   "roe": 24.44,
   "roce": 24.31,
-  "de": 0.26,
+  "de": 0.3,
   "pe": 246.1,
   "pb": 10.05
  },
@@ -195,8 +195,8 @@
    "name": "Data Patterns (India)",
    "metrics": {
     "roe": 16.7,
-    "pe": 86.87,
-    "pb": 13.58
+    "pe": 99.16,
+    "pb": 15.5
    }
   },
   {
@@ -207,20 +207,24 @@
    "name": "MTAR Technologies",
    "metrics": {
     "roe": 12.1,
-    "pe": 186.69,
-    "pb": 21.34
+    "pe": 229.89,
+    "pb": 26.28
    }
   },
   {
    "name": "Apollo Micro Systems",
    "metrics": {
     "roe": 11.21,
-    "pe": 145.35,
-    "pb": 12.93
+    "pe": 140.03,
+    "pb": 12.46
    }
   }
  ],
  "sources": [
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-sagar-defence-engineering-ipo-rhp",
+   "title": "Sagar Defence Engineering RHP analysis — Multibagg"
+  },
   {
    "url": "https://ipolytics.in/ipo/sagar-defence-engineering-limited-ipo/fundamentals/",
    "title": "Sagar Defence Engineering UDRHP financials and risks — IPOlytics"
