@@ -15,6 +15,74 @@
   "Vikram Solar"
  ],
  "policies": {
+  "defence-dfpm-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": -0.03,
+   "verdict": "Fell",
+   "basis": "watch",
+   "avg_chg": -0.57,
+   "up": 0,
+   "down": 2,
+   "vs_nifty": -0.54,
+   "stocks": [
+    {
+     "name": "HAL",
+     "group": "watch",
+     "symbol": "HAL",
+     "before": 5485.0,
+     "now": 5426.0,
+     "chg": -1.08
+    },
+    {
+     "name": "BEL",
+     "group": "watch",
+     "symbol": "BEL",
+     "before": 423.2,
+     "now": 423.0,
+     "chg": -0.05
+    }
+   ]
+  },
+  "sbfas-local-content-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": -0.03,
+   "verdict": "Rose",
+   "basis": "watch",
+   "avg_chg": 0.66,
+   "up": 2,
+   "down": 1,
+   "vs_nifty": 0.69,
+   "stocks": [
+    {
+     "name": "Cochin Shipyard",
+     "group": "watch",
+     "symbol": "COCHINSHIP",
+     "before": 1094.0,
+     "now": 1095.0,
+     "chg": 0.09
+    },
+    {
+     "name": "Mazagon Dock Shipbuilders",
+     "group": "watch",
+     "symbol": "MAZDOCK",
+     "before": 1873.8,
+     "now": 1865.0,
+     "chg": -0.47
+    },
+    {
+     "name": "GRSE",
+     "group": "watch",
+     "symbol": "GRSE",
+     "before": 2141.2,
+     "now": 2191.6,
+     "chg": 2.35
+    }
+   ]
+  },
   "india-eu-fta-2026": {
    "policy_date": "2026-12-16",
    "base_date": "2026-12-15",
@@ -386,6 +454,36 @@
      "before": 910.4,
      "now": 914.15,
      "chg": 0.41
+    }
+   ]
+  },
+  "cctv-memory-relax-2026": {
+   "policy_date": "2026-12-10",
+   "base_date": "2026-12-09",
+   "nifty_before": 25963.35,
+   "nifty_chg": -1.17,
+   "verdict": "Mixed",
+   "basis": "named",
+   "avg_chg": -0.93,
+   "up": 1,
+   "down": 1,
+   "vs_nifty": 0.24,
+   "stocks": [
+    {
+     "name": "Aditya Infotech (CP PLUS)",
+     "group": "named",
+     "symbol": "CPPLUS",
+     "before": 4528.5,
+     "now": 4414.7,
+     "chg": -2.51
+    },
+    {
+     "name": "Prizor Viztech",
+     "group": "named",
+     "symbol": "PRIZOR",
+     "before": 1518.85,
+     "now": 1528.7,
+     "chg": 0.65
     }
    ]
   },
