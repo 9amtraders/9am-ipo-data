@@ -13,14 +13,14 @@
  "ofsCr": 3672.8,
  "lotSize": 35,
  "summary": "Carlsberg India brews and sells Tuborg, Carlsberg and 1664 Blanc beer from 7 owned breweries and 8 co-manufacturers, with Tuborg Strong alone making up about 70% of gross sales. Revenue from operations (including excise) fell 2.2% to ₹8,709 cr in FY26, but profit grew 22% to ₹534.5 cr at a 13.7% net margin and 24.9% RoNW, with almost no debt. The ₹3,672.8 cr issue (band ₹404–₹425) is a pure offer for sale of 8.64 crore shares (15%) by promoter South Asian Breweries, whose average cost of ₹34.81 is about 12x the upper band, so the company receives no money. At ₹425 the post-issue P/E is 45.8x on FY26 earnings, below the listed-peer median of about 71.6x, while price to book of 11.4x is slightly above the peer median.",
- "score": 0,
+ "score": 4,
  "checksScore": 62,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 4,
-   "detail": "Subscribed 0.85x retail, 0.22x QIB, 1.46x NII, 0.8x overall (bidding still open)."
+   "score": 18,
+   "detail": "Subscribed 2.15x retail, 0.28x QIB, 5.44x NII, 2.32x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
   "pass": 16,
   "caution": 7,

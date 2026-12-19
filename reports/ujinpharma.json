@@ -13,14 +13,14 @@
  "ofsCr": 111.42,
  "lotSize": 90,
  "summary": "Ujin Pharma is a Mumbai-based importer and distributor of solvents, specialty chemicals, acids, monomers, pharma raw materials and nutraceuticals, with warehouses at Bhiwandi and Kandla and a chemical-processing subsidiary, Shiv Shakti Oxalate; the business began as a partnership in 2005. Revenue grew from ₹1,491 cr in FY24 to ₹2,194 cr in FY26 and profit more than tripled in FY26 to ₹45.2 cr, but the net margin is thin at about 2% and operating cash flow was negative ₹25.2 cr in FY26 as inventory built up. Borrowings nearly doubled over FY24–FY26 to ₹289 cr, contingent liabilities (mostly letters of credit) of ₹210 cr exceed net worth, and about 38% of the ₹293 cr issue is an offer for sale by promoters whose average cost is ₹0.77 a share. At the upper band the post-issue P/E is about 25.9x, below the median of the listed peers named in the RHP.",
- "score": 13,
+ "score": 16,
  "checksScore": 64,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 4,
-   "detail": "Subscribed 0.2x retail, 0.17x QIB, 1.31x NII, 0.43x overall (bidding still open)."
+   "score": 10,
+   "detail": "Subscribed 0.46x retail, 2.76x QIB, 1.86x NII, 1.42x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",

@@ -4,17 +4,17 @@
  "board": "Mainboard",
  "sector": "Video surveillance, biometrics and IT infrastructure",
  "exchange": "NSE, BSE",
- "open": "2026-12-21",
- "close": "2026-12-23",
- "listing": "2026-12-29",
+ "open": "2026-12-28",
+ "close": "2026-12-30",
+ "listing": "2027-01-04",
  "band": "₹265 – ₹280",
  "issueSizeCr": 453.36,
  "freshCr": 0.0,
  "ofsCr": 453.36,
  "lotSize": 53,
- "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems, mostly for government and public-sector clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26. The whole ₹453 cr issue is an offer for sale, so the company receives none of the money. At the upper band the post-issue P/E is about 35.7x on FY26 profit, and ten customers made up 81% of FY25 revenue.",
- "score": 23,
- "checksScore": 54,
+ "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems for government and private clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26, and the June 2026 quarter showed a loss of ₹2.27 cr. The whole issue of 1.62 crore shares (about ₹453 cr) is an offer for sale, mostly by promoters whose average cost is under ₹3 a share, so the company receives none of the money. At the upper band the post-issue P/E is about 35.7x on FY26 profit, and ten customers made up 71% of FY26 revenue.",
+ "score": 27,
+ "checksScore": 58,
  "drivers": [
   {
    "name": "Subscription demand",
@@ -31,22 +31,22 @@
   {
    "name": "P/E vs listed peers",
    "weight": 5,
-   "score": 60,
-   "detail": "P/E 35.7x vs peer median 31.3x, 14% above."
+   "score": 100,
+   "detail": "P/E 35.7x vs peer median 196.5x, 82% below."
   },
   {
    "name": "All 33 checks",
    "weight": 25,
-   "score": 54,
+   "score": 58,
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
  "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
-  "pass": 14,
-  "caution": 3,
+  "pass": 16,
+  "caution": 4,
   "flag": 7,
-  "na": 9
+  "na": 6
  },
  "totalChecks": 33,
  "confidence": "normal",
@@ -63,8 +63,8 @@
   },
   {
    "name": "Valuation vs peers",
-   "score": 28,
-   "detail": "0 of 4 checks passed · 1 flag · 2 not found"
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
   },
   {
    "name": "Promoter & governance",
@@ -73,8 +73,8 @@
   },
   {
    "name": "Issue structure",
-   "score": 27,
-   "detail": "0 of 3 checks passed · 1 flag · 1 not found"
+   "score": 17,
+   "detail": "0 of 3 checks passed · 2 flags"
   },
   {
    "name": "Use of proceeds",
@@ -83,13 +83,13 @@
   },
   {
    "name": "Legal & litigation",
-   "score": 60,
-   "detail": "1 of 3 checks passed · 1 not found"
+   "score": 67,
+   "detail": "1 of 3 checks passed"
   },
   {
    "name": "Risk factors",
-   "score": 40,
-   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+   "score": 70,
+   "detail": "2 of 4 checks passed · 1 not found"
   }
  ],
  "checks": [
@@ -130,8 +130,8 @@
    "name": "Net worth rising",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Net worth rose every year from ₹30.05 cr (FY23) to ₹83.70 cr (FY24) and ₹178.56 cr (FY25); the FY26 figure was not found.",
-   "source": "https://www.ipo360.in/company/transline-technologies-limited-ipo"
+   "finding": "Net worth rose every year: ₹83.70 cr, ₹178.56 cr, ₹249.09 cr (FY24–FY26); it slipped to ₹246.84 cr in June 2026 after a quarterly loss.",
+   "source": "https://ipowatch.in/transline-technologies-ipo-details/"
   },
   {
    "id": "fh6",
@@ -162,7 +162,7 @@
    "name": "Return on equity",
    "category": "Profitability",
    "status": "pass",
-   "finding": "Return on net worth was 36.86% in FY25; the FY26 figure was not found.",
+   "finding": "Return on net worth was 32.87% in FY26, down from 36.86% in FY25.",
    "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
   },
   {
@@ -170,7 +170,7 @@
    "name": "Return on capital employed",
    "category": "Profitability",
    "status": "pass",
-   "finding": "ROCE was 53.37% in FY25, down from 76.62% in FY24; the FY26 figure was not found.",
+   "finding": "ROCE was 46.99% in FY26, down from 53.37% in FY25.",
    "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
   },
   {
@@ -185,8 +185,8 @@
    "id": "va1",
    "name": "P/E vs listed peers",
    "category": "Valuation vs peers",
-   "status": "caution",
-   "finding": "Post-issue P/E of about 35.7x on FY26 profit vs a peer median of 31.27x (peer prices as of August 2025), about 14% above.",
+   "status": "pass",
+   "finding": "Post-issue P/E of about 35.7x on FY26 profit vs a peer median of 196.5x, which is inflated by two peers with very low profits; Allied Digital is at 16.4x.",
    "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
   },
   {
@@ -194,7 +194,7 @@
    "name": "Price to book vs listed peers",
    "category": "Valuation vs peers",
    "status": "flag",
-   "finding": "Price to book of about 14.1x on FY25 book value of ₹19.91 a share vs a peer median of about 4.0x worked out from the offer document's peer table.",
+   "finding": "Price to book of about 10.1x on FY26 book value of ₹27.78 a share vs a peer median of about 2.7x worked out from the peer table.",
    "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
   },
   {
@@ -265,9 +265,9 @@
    "id": "is3",
    "name": "Selling shareholders' cost",
    "category": "Issue structure",
-   "status": "na",
-   "finding": "The selling shareholders' average cost was not found.",
-   "source": ""
+   "status": "flag",
+   "finding": "The main sellers paid ₹0.97 to ₹2.49 a share on average, so the ₹280 upper band is over 100x their cost.",
+   "source": "https://translineindia.com/documents/ipo-documents/rhp.pdf"
   },
   {
    "id": "up1",
@@ -321,25 +321,25 @@
    "id": "lg3",
    "name": "Contingent liabilities",
    "category": "Legal & litigation",
-   "status": "na",
-   "finding": "Contingent liabilities were not found in public sources.",
-   "source": ""
+   "status": "caution",
+   "finding": "Contingent liabilities were ₹50.64 cr in FY26, or 20.33% of net worth, mostly performance bank guarantees.",
+   "source": "https://translineindia.com/documents/ipo-documents/rhp.pdf"
   },
   {
    "id": "rk1",
    "name": "Customer concentration",
    "category": "Risk factors",
-   "status": "flag",
-   "finding": "The top 10 customers gave 80.97% of FY25 revenue, and the largest one 25.53%.",
-   "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
+   "status": "caution",
+   "finding": "The top 10 customers gave 71.19% of FY26 revenue and the largest one 15.52%; the largest was 34.85% in the June 2026 quarter.",
+   "source": "https://translineindia.com/documents/ipo-documents/rhp.pdf"
   },
   {
    "id": "rk2",
    "name": "Supplier dependence",
    "category": "Risk factors",
-   "status": "na",
-   "finding": "Supplier concentration figures were not found.",
-   "source": ""
+   "status": "pass",
+   "finding": "The largest supplier was 18.53% of FY26 purchases and the top 10 were 66.40%.",
+   "source": "https://translineindia.com/documents/ipo-documents/rhp.pdf"
   },
   {
    "id": "rk3",
@@ -390,18 +390,18 @@
    "Return on equity",
    "%",
    "high",
-   36.86,
+   32.87,
    [
-    7.58,
-    19.98,
-    5.44
+    3.0,
+    1.36,
+    5.29
    ]
   ],
   [
    "Return on capital employed",
    "%",
    "high",
-   53.37,
+   46.99,
    [
     null,
     null,
@@ -425,24 +425,28 @@
    "low",
    35.7,
    [
-    212.58,
-    24.86,
-    31.27
+    494.83,
+    196.52,
+    16.41
    ]
   ],
   [
    "Price to book (post-issue)",
    "x",
    "low",
-   14.06,
+   10.08,
    [
-    15.85,
-    4.03,
-    1.46
+    12.71,
+    2.68,
+    0.87
    ]
   ]
  ],
  "sources": [
+  {
+   "url": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
+   "title": "Transline Technologies red herring prospectus, 17 December 2026"
+  },
   {
    "url": "https://paisakaudi.com/transline-technologies-ipo-review/",
    "title": "Transline Technologies IPO review — Paisa Kaudi"
@@ -472,5 +476,5 @@
    "title": "Transline Technologies FY26 results"
   }
  ],
- "generatedAt": "2026-12-17T08:00:00+05:30"
+ "generatedAt": "2026-12-19T08:00:00+05:30"
 }

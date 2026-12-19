@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -2144,7 +2144,12 @@
      ]
     }
    ],
-   "issuePrice": 13
+   "issuePrice": 13,
+   "listing": {
+    "date": "2026-12-18",
+    "open": 13.5,
+    "source": "https://hdfcsky.com/news/oyo-parent-oravel-stays-rises-3-85-percent-on-nse-debut"
+   }
   },
   "shreebalajeetapespackaging": {
    "name": "Shree Balajee Tapes & Packaging",
@@ -2314,7 +2319,12 @@
      ]
     }
    ],
-   "issuePrice": 127
+   "issuePrice": 127,
+   "listing": {
+    "date": "2026-12-18",
+    "open": 166.0,
+    "source": "https://www.angelone.in/news/ipos/atomberg-technologies-share-price-stock-lists-at-166-00-with-a-30-71-premium-on-nse"
+   }
   },
   "govindahnutrition": {
    "name": "Govindah Nutrition",
@@ -2364,7 +2374,12 @@
      ]
     }
    ],
-   "issuePrice": 178
+   "issuePrice": 178,
+   "listing": {
+    "date": "2026-12-18",
+    "open": 142.4,
+    "source": "https://hdfcsky.com/news/govindah-nutrition-shares-at-20-percent-discount-in-pre-open"
+   }
   },
   "carlsbergindia": {
    "name": "Carlsberg India",
@@ -2907,6 +2922,14 @@
       "https://www.ipoguru.in/live-ipo-gmp",
       "https://www.ipomarket.in/gmp"
      ]
+    },
+    {
+     "date": "2026-12-19",
+     "low": 24.5,
+     "high": 24.5,
+     "sources": [
+      "https://gmponipo.com/ipo-gmp-today"
+     ]
     }
    ]
   },
@@ -2951,6 +2974,19 @@
      "sources": [
       "https://www.ipoguru.in/live-ipo-gmp",
       "https://www.ipomarket.in/gmp"
+     ]
+    }
+   ]
+  },
+  "supreetchemicals": {
+   "name": "Supreet Chemicals",
+   "readings": [
+    {
+     "date": "2026-12-19",
+     "low": 3.25,
+     "high": 3.25,
+     "sources": [
+      "https://gmponipo.com/ipo-gmp-today"
      ]
     }
    ]

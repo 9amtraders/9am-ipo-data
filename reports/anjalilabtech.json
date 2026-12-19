@@ -13,14 +13,14 @@
  "ofsCr": 175.0,
  "lotSize": 27,
  "summary": "Anjali Labtech is a Surat-based, vertically integrated lab-grown diamond company that builds MPCVD diamond-growing machines, grows and polishes diamonds and makes lab-grown diamond jewellery from seven facilities. Revenue rose from ₹223 cr in FY24 to ₹616 cr in FY26 and profit after tax grew 36.9% in FY26 to ₹201 cr, with a return on equity of about 48%, although the profit margin fell from 39.5% in FY24 to 32.2% in FY26. Of the ₹1,100 cr issue, ₹925 cr is fresh money, mostly for new MPCVD machines, and ₹175 cr is an offer for sale by promoter-group members who got their shares at nil cost. At the upper band the post-issue P/E is about 44.8x on FY26 profit, roughly double that of Goldiam International, the only listed peer named; one customer made up 31.9% of FY26 revenue, and the company is a co-defendant in a ₹118.6 cr claim in the UAE.",
- "score": 21,
+ "score": 10,
  "checksScore": 52,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 28,
+   "detail": "Subscribed 3.12x retail, 0.01x QIB, 7.12x NII, 3.09x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
