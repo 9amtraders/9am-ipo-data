@@ -6,15 +6,126 @@
   "Adani Enterprises",
   "Apollo Tyres",
   "Avadh Sugar & Energy",
+  "BPCL",
+  "Bank of India",
   "Bannari Amman Sugars",
   "CEAT",
+  "Gujarat Fluorochemicals",
+  "HPCL",
+  "IOC",
+  "Indian Bank",
   "JK Tyre",
   "Larsen & Toubro",
   "MRF",
+  "MRPL",
+  "Navin Fluorine",
+  "Union Bank of India",
   "Uttam Sugar Mills",
   "Vikram Solar"
  ],
  "policies": {
+  "surya-ghar-pause-2026": {
+   "policy_date": "2026-12-18",
+   "base_date": "2026-12-17",
+   "nifty_before": 25660.25,
+   "nifty_chg": 0.27,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -6.74,
+   "up": 0,
+   "down": 3,
+   "vs_nifty": -7.01,
+   "stocks": [
+    {
+     "name": "Premier Energies",
+     "group": "named",
+     "symbol": "PREMIERENE",
+     "before": 786.8,
+     "now": 730.0,
+     "chg": -7.22
+    },
+    {
+     "name": "Waaree Energies",
+     "group": "named",
+     "symbol": "WAAREEENER",
+     "before": 2310.2,
+     "now": 2119.0,
+     "chg": -8.28
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "group": "named",
+     "symbol": "EMMVEE",
+     "before": 239.0,
+     "now": 227.7,
+     "chg": -4.73
+    }
+   ]
+  },
+  "psb-fdi-49-2026": {
+   "policy_date": "2026-12-18",
+   "base_date": "2026-12-17",
+   "nifty_before": 25660.25,
+   "nifty_chg": 0.27,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 3.36,
+   "up": 4,
+   "down": 0,
+   "vs_nifty": 3.09,
+   "stocks": [
+    {
+     "name": "State Bank of India",
+     "group": "named",
+     "symbol": "SBIN",
+     "before": 1082.8,
+     "now": 1112.0,
+     "chg": 2.7
+    },
+    {
+     "name": "Punjab National Bank",
+     "group": "named",
+     "symbol": "PNB",
+     "before": 143.86,
+     "now": 148.7,
+     "chg": 3.36
+    },
+    {
+     "name": "Canara Bank",
+     "group": "named",
+     "symbol": "CANBK",
+     "before": 125.4,
+     "now": 129.55,
+     "chg": 3.31
+    },
+    {
+     "name": "Bank of Baroda",
+     "group": "named",
+     "symbol": "BANKBARODA",
+     "before": 291.15,
+     "now": 303.0,
+     "chg": 4.07
+    },
+    {
+     "name": "Bank of India",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Union Bank of India",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Indian Bank",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
   "defence-dfpm-2026": {
    "policy_date": "2026-12-17",
    "base_date": "2026-12-16",
@@ -80,6 +191,132 @@
      "before": 2141.2,
      "now": 2160.4,
      "chg": 0.9
+    }
+   ]
+  },
+  "insoluble-sulphur-add-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": 0.24,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 11.45,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": 11.21,
+   "stocks": [
+    {
+     "name": "OCCL",
+     "group": "named",
+     "symbol": "OCCLLTD",
+     "before": 126.93,
+     "now": 141.46,
+     "chg": 11.45
+    },
+    {
+     "name": "Apollo Tyres",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "MRF",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "CEAT",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "JK Tyre",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "hfc-r32-blends-add-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": 0.24,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 1.43,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": 1.19,
+   "stocks": [
+    {
+     "name": "SRF",
+     "group": "named",
+     "symbol": "SRF",
+     "before": 2629.0,
+     "now": 2666.5,
+     "chg": 1.43
+    },
+    {
+     "name": "Gujarat Fluorochemicals",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Navin Fluorine",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "fuel-export-levy-cut-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": 0.24,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 0.48,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": 0.24,
+   "stocks": [
+    {
+     "name": "Reliance Industries",
+     "group": "named",
+     "symbol": "RELIANCE",
+     "before": 1240.0,
+     "now": 1246.0,
+     "chg": 0.48
+    },
+    {
+     "name": "IOC",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "BPCL",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "HPCL",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "MRPL",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
     }
    ]
   },
@@ -484,6 +721,36 @@
      "before": 1518.85,
      "now": 1491.25,
      "chg": -1.82
+    }
+   ]
+  },
+  "cpvc-circumvention-2026": {
+   "policy_date": "2026-12-07",
+   "base_date": "2026-12-04",
+   "nifty_before": 25698.9,
+   "nifty_chg": 0.12,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 4.63,
+   "up": 2,
+   "down": 0,
+   "vs_nifty": 4.51,
+   "stocks": [
+    {
+     "name": "DCW",
+     "group": "named",
+     "symbol": "DCW",
+     "before": 46.97,
+     "now": 49.7,
+     "chg": 5.81
+    },
+    {
+     "name": "Epigral",
+     "group": "named",
+     "symbol": "EPIGRAL",
+     "before": 973.45,
+     "now": 1007.15,
+     "chg": 3.46
     }
    ]
   },
@@ -1272,6 +1539,37 @@
      "before": 378.35,
      "now": 296.85,
      "chg": -21.54
+    }
+   ]
+  },
+  "us-graphite-electrodes-2026": {
+   "policy_date": "2026-09-30",
+   "base_date": "2026-09-29",
+   "nifty_before": 22716.2,
+   "nifty_chg": 13.26,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 8.33,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": -4.93,
+   "stocks": [
+    {
+     "name": "Graphite India",
+     "group": "named",
+     "symbol": "GRAPHITE",
+     "before": 801.55,
+     "now": 868.35,
+     "chg": 8.33
+    },
+    {
+     "name": "HEG",
+     "group": "named",
+     "symbol": "HEGRAPHITE",
+     "before": null,
+     "now": 597.8,
+     "chg": null,
+     "note": "not listed before the policy date"
     }
    ]
   },
