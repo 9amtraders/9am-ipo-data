@@ -12,9 +12,9 @@
  "freshCr": 26.68,
  "ofsCr": 6.5,
  "lotSize": 1600,
- "summary": "Neptune Holidays is a Kolkata-based travel company, incorporated in 2009, that sells holiday packages, group and corporate travel, weddings, tickets and hotel bookings mainly through travel agents and tour operators. Revenue rose from ₹65.6 cr in FY23 to ₹122.8 cr in FY25, but profit after tax fell 24.3% in FY25 to ₹6.1 cr and operating cash flow turned negative in the first half of FY26. Of the ₹33.18 cr issue, ₹26.68 cr is fresh money and ₹6.50 cr an offer for sale; about 74% of the fresh money repays loans of the company and its subsidiary. Figures are from the draft prospectus; full-year FY26 results were not found.",
- "score": 7,
- "checksScore": 54,
+ "summary": "Neptune Holidays is a Kolkata-based travel company, incorporated in 2009, that sells holiday packages, group and corporate travel, weddings, tickets and hotel bookings mainly through travel agents and tour operators. Revenue slipped about 4% in FY26 to ₹117.9 cr and profit after tax fell about 85% to ₹1.0 cr, though it reported ₹4.9 cr of profit in the June 2026 quarter alone. Borrowings rose from ₹20.5 cr in March 2026 to ₹37.3 cr in June 2026. Of the ₹33.18 cr issue, ₹26.68 cr is fresh money and ₹6.50 cr an offer for sale; about 74% of the fresh money repays loans of the company and its subsidiary. Some governance and legal findings are from the earlier draft prospectus.",
+ "score": 0,
+ "checksScore": 45,
  "drivers": [
   {
    "name": "Subscription demand",
@@ -26,45 +26,45 @@
    "name": "Profit growth (RHP)",
    "weight": 20,
    "score": 10,
-   "detail": "Profit after tax fell 24.3% in the latest year in the RHP."
+   "detail": "Profit after tax fell 85.3% in the latest year in the RHP."
   },
   {
    "name": "P/E vs listed peers",
    "weight": 5,
-   "score": 30,
-   "detail": "Peer P/E figures not found; scored from the P/E check."
+   "score": 15,
+   "detail": "P/E 119x vs peer median 63.6x, 87% above."
   },
   {
    "name": "All 33 checks",
    "weight": 25,
-   "score": 54,
+   "score": 45,
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "10 red flags took 50 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
  "counts": {
-  "pass": 14,
-  "caution": 2,
-  "flag": 7,
-  "na": 10
+  "pass": 11,
+  "caution": 3,
+  "flag": 10,
+  "na": 9
  },
  "totalChecks": 33,
  "confidence": "normal",
  "categories": [
   {
    "name": "Financial health",
-   "score": 75,
-   "detail": "4 of 6 checks passed · 1 flag"
+   "score": 67,
+   "detail": "3 of 6 checks passed · 1 flag"
   },
   {
    "name": "Profitability",
-   "score": 46,
-   "detail": "2 of 5 checks passed · 2 flags · 1 not found"
+   "score": 6,
+   "detail": "0 of 5 checks passed · 4 flags · 1 not found"
   },
   {
    "name": "Valuation vs peers",
-   "score": 30,
-   "detail": "Not found in public sources, scored as neutral"
+   "score": 22,
+   "detail": "0 of 4 checks passed · 1 flag · 3 not found"
   },
   {
    "name": "Promoter & governance",
@@ -97,81 +97,81 @@
    "id": "fh1",
    "name": "Revenue growth",
    "category": "Financial health",
-   "status": "pass",
-   "finding": "Revenue rose from ₹65.63 cr (FY23) to ₹122.79 cr (FY25), a CAGR of about 36.8% (FY23 is standalone).",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "caution",
+   "finding": "Revenue rose from ₹101.95 cr (FY24) to ₹117.85 cr (FY26), a CAGR of about 7.5%.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "fh2",
    "name": "Revenue rose every year",
    "category": "Financial health",
-   "status": "pass",
-   "finding": "Revenue grew every year: ₹65.6 cr, ₹102.0 cr, ₹122.8 cr (FY23–FY25).",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "flag",
+   "finding": "Revenue fell about 4% in FY26, from ₹122.79 cr to ₹117.85 cr.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "fh3",
    "name": "Debt to equity",
    "category": "Financial health",
-   "status": "pass",
-   "finding": "Debt to equity was 0.77 at September 2025 and 0.72 in FY25.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "caution",
+   "finding": "Debt to equity was 1.10 at June 2026, up from 0.71 in March 2026.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "fh4",
    "name": "Debt growing slower than revenue",
    "category": "Financial health",
-   "status": "flag",
-   "finding": "Borrowings rose about 166% (₹7.33 cr to ₹19.48 cr) while revenue rose about 87% over FY23–FY25.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "pass",
+   "finding": "Borrowings rose about 9% (₹18.84 cr to ₹20.52 cr) while revenue rose about 16% over FY24–FY26; they then jumped to ₹37.32 cr by June 2026.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "fh5",
    "name": "Net worth rising",
    "category": "Financial health",
    "status": "pass",
-   "finding": "Net worth rose every year: ₹12.7 cr, ₹20.8 cr, ₹27.0 cr (FY23–FY25).",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "finding": "Net worth rose every year: ₹20.8 cr, ₹27.0 cr, ₹29.0 cr (FY24–FY26).",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "fh6",
    "name": "Positive operating cash flow",
    "category": "Financial health",
-   "status": "caution",
-   "finding": "Operating cash flow was ₹2.60 cr in FY25, about 42% of profit, and negative ₹1.37 cr in the first half of FY26.",
-   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+   "status": "pass",
+   "finding": "Operating cash flow was ₹2.61 cr in FY26, above the ₹1.01 cr profit.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "pr1",
    "name": "Profit growth",
    "category": "Profitability",
    "status": "flag",
-   "finding": "Profit after tax fell 24.3% in FY25, from ₹8.11 cr to ₹6.14 cr.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "finding": "Profit after tax fell about 85% in FY26, from ₹6.87 cr to ₹1.01 cr.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "pr2",
    "name": "Profit margin trend",
    "category": "Profitability",
    "status": "flag",
-   "finding": "PAT margin fell from 6.51% (FY23) and 7.96% (FY24) to 5.00% (FY25).",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "finding": "PAT margin on revenue fell from about 8.7% (FY24) to 5.6% (FY25) and 0.9% (FY26).",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "pr3",
    "name": "Return on equity",
    "category": "Profitability",
-   "status": "pass",
-   "finding": "Return on equity was 25.42% in FY25, down from 47.15% in FY24.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "flag",
+   "finding": "Return on equity was 3.46% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "pr4",
    "name": "Return on capital employed",
    "category": "Profitability",
-   "status": "pass",
-   "finding": "ROCE was 23.24% in FY25, down from 30.25% in FY24.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "status": "flag",
+   "finding": "ROCE was 8.29% in FY26.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "pr5",
@@ -185,25 +185,25 @@
    "id": "va1",
    "name": "P/E vs listed peers",
    "category": "Valuation vs peers",
-   "status": "na",
-   "finding": "P/E figures for the named listed peers were not found; Neptune's post-issue P/E is about 19.4x on FY25 profit.",
-   "source": ""
+   "status": "flag",
+   "finding": "Post-issue P/E of about 119x on FY26 profit vs a median of 63.6x for the profitable peers listed (Thomas Cook 29.05x, Le Travenues 98.20x).",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "va2",
    "name": "Price to book vs listed peers",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "Price to book figures for the named listed peers were not found; Neptune is at about 2.2x after the issue.",
-   "source": ""
+   "finding": "Peer price to book figures were not found; Neptune is at about 2.2x after the issue.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "va3",
    "name": "Market cap to sales vs listed peers",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "Peer market caps were not found; Neptune's market cap is about 1x FY25 revenue.",
-   "source": ""
+   "finding": "Peer market caps were not found; Neptune's market cap is about 1x FY26 revenue.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "va4",
@@ -218,8 +218,8 @@
    "name": "Promoter holding after the issue",
    "category": "Promoter & governance",
    "status": "pass",
-   "finding": "The promoter group is expected to hold about 72.16% after the issue.",
-   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+   "finding": "Promoters are expected to hold about 71.55% after the issue.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "pg2",
@@ -258,8 +258,8 @@
    "name": "Free float after listing",
    "category": "Issue structure",
    "status": "pass",
-   "finding": "The issue is about 27.8% of the ₹119.17 cr post-issue market cap.",
-   "source": "https://chanakyanipothi.com/sme-ipo-watch/neptune-holidays-ipo-review/"
+   "finding": "The issue is about 27.6% of the ₹120.18 cr post-issue market cap.",
+   "source": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
   },
   {
    "id": "is3",
@@ -275,7 +275,7 @@
    "category": "Use of proceeds",
    "status": "flag",
    "finding": "None of the named uses is expansion; ₹19.86 cr of the ₹26.68 cr fresh issue repays loans.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "up2",
@@ -283,15 +283,15 @@
    "category": "Use of proceeds",
    "status": "flag",
    "finding": "About 74% of the fresh issue (₹19.86 cr) repays loans of the company and its subsidiary.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "up3",
    "name": "General corporate purposes",
    "category": "Use of proceeds",
    "status": "na",
-   "finding": "The amount for general corporate purposes is left blank in the draft prospectus.",
-   "source": ""
+   "finding": "Sources differ on whether the ₹6.82 cr (25.6%) left after loan repayment is all general corporate purposes or includes issue expenses.",
+   "source": "https://upstox.com/ipo/neptune-holidays-limited-ipo/"
   },
   {
    "id": "up4",
@@ -306,8 +306,8 @@
    "name": "Litigation against the company",
    "category": "Legal & litigation",
    "status": "caution",
-   "finding": "Two tax cases and one civil case against the company involve ₹4.22 cr, about 15.6% of FY25 net worth.",
-   "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
+   "finding": "Two tax matters of ₹4.22 cr and one other case of ₹0.07 cr against the company are about 14.8% of FY26 net worth.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "lg2",
@@ -330,16 +330,16 @@
    "name": "Customer concentration",
    "category": "Risk factors",
    "status": "pass",
-   "finding": "The top 10 customers gave 23.84% of revenue in the first half of FY26 and 19.55% in FY25.",
-   "source": "https://www.ipoguru.in/ipo/neptune-holidays-sme-ipo"
+   "finding": "The top 10 customers gave 18.41% of FY26 revenue and the largest one 11.59%.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "rk2",
    "name": "Supplier dependence",
    "category": "Risk factors",
    "status": "na",
-   "finding": "The largest supplier's share was not found; the top 10 suppliers were 50.12% of purchases in the first half of FY26.",
-   "source": ""
+   "finding": "The largest supplier's share was not found; the top 10 suppliers were 33.00% of operating costs in the June 2026 quarter.",
+   "source": "https://www.ipo360.in/company/neptune-holidays-limited-ipo"
   },
   {
    "id": "rk3",
@@ -358,59 +358,103 @@
    "source": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf"
   }
  ],
- "peers": [],
+ "peers": [
+  "Thomas Cook (India)",
+  "Le Travenues Technology (ixigo)",
+  "Easy Trip Planners"
+ ],
  "metrics": [
   [
    "Revenue growth (CAGR)",
    "%",
    "high",
-   36.8,
-   []
+   7.5,
+   [
+    null,
+    null,
+    null
+   ]
   ],
   [
    "Net profit margin",
    "%",
    "high",
-   5.0,
-   []
+   0.9,
+   [
+    null,
+    null,
+    null
+   ]
   ],
   [
    "Return on equity",
    "%",
    "high",
-   25.42,
-   []
+   3.46,
+   [
+    null,
+    null,
+    null
+   ]
   ],
   [
    "Return on capital employed",
    "%",
    "high",
-   23.24,
-   []
+   8.29,
+   [
+    null,
+    null,
+    null
+   ]
   ],
   [
    "Debt to equity",
    "x",
    "low",
-   0.77,
-   []
+   1.1,
+   [
+    null,
+    null,
+    null
+   ]
   ],
   [
    "P/E (post-issue, upper band)",
    "x",
    "low",
-   19.41,
-   []
+   119.0,
+   [
+    29.05,
+    98.2,
+    null
+   ]
   ],
   [
    "Price to book (post-issue)",
    "x",
    "low",
-   2.22,
-   []
+   2.16,
+   [
+    null,
+    null,
+    null
+   ]
   ]
  ],
  "sources": [
+  {
+   "url": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
+   "title": "Neptune Holidays IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.ipo360.in/company/neptune-holidays-limited-ipo",
+   "title": "Neptune Holidays IPO — IPO360"
+  },
+  {
+   "url": "https://upstox.com/ipo/neptune-holidays-limited-ipo/",
+   "title": "Neptune Holidays IPO — Upstox"
+  },
   {
    "url": "https://shcapl.com/wp-content/uploads/2026/04/Abridged-Draft-Prospectus_NHL_31.03.2026.pdf",
    "title": "Neptune Holidays abridged draft prospectus, March 2026"
@@ -428,5 +472,5 @@
    "title": "Neptune Holidays IPO dates and issue size — Multibagg"
   }
  ],
- "generatedAt": "2026-12-17T08:00:00+05:30"
+ "generatedAt": "2026-12-20T08:00:00+05:30"
 }

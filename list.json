@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "ipos": [
   {
    "name": "Vishwas Refoils & Consumer",
@@ -977,14 +977,14 @@
    "allotment": "2026-12-23",
    "sub": {
     "qib": 1.68,
-    "nii": 1.23,
-    "retail": 1.67,
-    "total": 1.55,
-    "asOf": "2026-12-18 19:55",
+    "nii": 1.67,
+    "retail": 1.69,
+    "total": 1.68,
+    "asOf": "2026-12-19 10:15",
     "final": false,
-    "source": "https://www.ipoplatform.com/ipo/subscription-status",
+    "source": "https://www.ipo360.in/company/apar-advertisers-limited-ipo",
     "minAppShares": 3200,
-    "retailShares": null,
+    "retailShares": 835200,
     "retailApps": null
    }
   },
@@ -1111,9 +1111,12 @@
    "band": ""
   },
   {
-   "name": "Acko",
+   "name": "Razorpay",
    "aka": [
-    "Acko General Insurance"
+    "Razorpay IPO",
+    "Razorpay Software",
+    "Razor Pay",
+    "Razorpay Payments"
    ],
    "board": "Mainboard",
    "open": null,
