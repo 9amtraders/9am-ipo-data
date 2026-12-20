@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "as_of": "2026-12-18",
  "nifty_now": 25728.55,
  "unmapped": [
@@ -120,6 +120,34 @@
     },
     {
      "name": "Indian Bank",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "regional-aircraft-scheme-2026": {
+   "policy_date": "2026-12-18",
+   "base_date": "2026-12-17",
+   "nifty_before": 25660.25,
+   "nifty_chg": 0.27,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 2.5,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": 2.23,
+   "stocks": [
+    {
+     "name": "HAL",
+     "group": "named",
+     "symbol": "HAL",
+     "before": 5426.0,
+     "now": 5561.5,
+     "chg": 2.5
+    },
+    {
+     "name": "Adani Enterprises",
      "group": "watch",
      "symbol": null,
      "note": "no NSE symbol mapped"
@@ -465,6 +493,28 @@
      "before": 1179.6,
      "now": 1079.0,
      "chg": -8.53
+    }
+   ]
+  },
+  "us-stainless-pipe-cvd-2026": {
+   "policy_date": "2026-12-15",
+   "base_date": "2026-12-14",
+   "nifty_before": 25931.5,
+   "nifty_chg": -0.78,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 4.27,
+   "up": 1,
+   "down": 0,
+   "vs_nifty": 5.05,
+   "stocks": [
+    {
+     "name": "Venus Pipes & Tubes",
+     "group": "named",
+     "symbol": "VENUSPIPES",
+     "before": 1670.2,
+     "now": 1741.6,
+     "chg": 4.27
     }
    ]
   },
