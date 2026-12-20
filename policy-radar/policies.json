@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "policies": [
   {
    "id": "surya-ghar-pause-2026",
@@ -35,11 +35,29 @@
    "also_watch": "Bank of India, Union Bank of India, Indian Bank",
    "source_name": "The Reader (PSU bank stocks report)",
    "source_url": "https://thereader.ai/news/market/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49-6b24fe586a459e1210788dba",
-   "next_step": "Bill to be introduced in Parliament (expected in the Winter Session starting 21 Dec 2026), then passage",
+   "next_step": "Bill listed for the Winter Session (21–30 Dec 2026): introduction in Parliament, then passage",
    "reaction_dir": "Up",
-   "reaction": "In afternoon trade on 18 Dec 2026 Punjab National Bank was up 2.2%, Canara Bank 2%, Bank of Baroda 1.8% and State Bank of India 1.1%. These are intraday moves, not closing figures.",
-   "reaction_url": "https://thereader.ai/news/market/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49-6b24fe586a459e1210788dba",
+   "reaction": "On 18 Dec 2026 the Nifty PSU Bank index ended up 2.8% and State Bank of India 2.7%. Earlier, in afternoon trade, Punjab National Bank was up 2.2%, Canara Bank 2% and Bank of Baroda 1.8%.",
+   "reaction_url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-18-nifty-50-snaps-3-day-losing-streak-sensex-ends-higher-bse-cipla-lead-pack-of-gainers/article-205296/",
    "added": "2026-12-19",
+   "verified": true
+  },
+  {
+   "id": "regional-aircraft-scheme-2026",
+   "date": "2026-12-18",
+   "title": "₹33,500 cr incentive plan for India-made regional aircraft under consideration",
+   "what": "The Civil Aviation Ministry has reportedly proposed upfront capital and interest subsidies for airlines and lessors that buy up to 400 smaller passenger aircraft made in India. It is not approved: the Finance Ministry and Cabinet still have to clear it. HAL plans to build the SJ-100 jet with Russia's United Aircraft Corporation.",
+   "authority": "Ministry of Civil Aviation",
+   "category": "Scheme",
+   "stage": "Proposed",
+   "impact": "Watch",
+   "sectors": "Aerospace, aviation",
+   "stocks": "HAL",
+   "also_watch": "Adani Enterprises",
+   "source_name": "Daily Prabhat (ANI/Reuters) — regional jet incentive scheme",
+   "source_url": "https://www.dailyprabhat.com/india-weighs-rs-33500-crore-incentive-scheme-to-boost-purchases-of-domestically-manufactured-regional-jets-report/",
+   "next_step": "Finance Ministry clearance, then Cabinet approval",
+   "added": "2026-12-20",
    "verified": true
   },
   {
@@ -176,6 +194,25 @@
    "reaction_dir": "Up",
    "reaction": "During trade on 16 Dec 2026 RR Kabel rose as much as 4.4%, KEI Industries was up 1.2% and Polycab 0.6%, while Finolex Cables gave up early gains. These are intraday moves, not closing figures.",
    "reaction_url": "https://www.business-standard.com/markets/news/rr-kabel-kei-inds-other-wire-cable-stocks-gain-up-to-4-here-s-why-126121600337_1.html"
+  },
+  {
+   "id": "us-stainless-pipe-cvd-2026",
+   "date": "2026-12-15",
+   "title": "US sets preliminary anti-subsidy rates on Indian welded stainless pipes",
+   "what": "The US set preliminary anti-subsidy rates of 4.09% for Venus Pipes, 8.06% for Suncity Metals and 6.91% for most other Indian exporters of welded stainless line and pressure pipe. Importers must post deposits at these rates, but they are not final duties, and a separate anti-dumping probe is still running.",
+   "authority": "US Department of Commerce",
+   "category": "Foreign duty",
+   "stage": "Probe",
+   "impact": "Watch",
+   "sectors": "Stainless steel pipes",
+   "stocks": "Venus Pipes & Tubes",
+   "also_watch": "",
+   "source_name": "US Commerce Department — preliminary determinations",
+   "source_url": "https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and",
+   "next_step": "US Commerce Department final determination, then a US International Trade Commission injury vote",
+   "expected_by": "2027-04-27",
+   "added": "2026-12-20",
+   "verified": true
   },
   {
    "id": "india-us-interim-trade-2026",
