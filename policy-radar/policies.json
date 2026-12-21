@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "policies": [
   {
    "id": "surya-ghar-pause-2026",
@@ -58,6 +58,24 @@
    "source_url": "https://www.dailyprabhat.com/india-weighs-rs-33500-crore-incentive-scheme-to-boost-purchases-of-domestically-manufactured-regional-jets-report/",
    "next_step": "Finance Ministry clearance, then Cabinet approval",
    "added": "2026-12-20",
+   "verified": true
+  },
+  {
+   "id": "almm-cells-no-extension-2026",
+   "date": "2026-12-18",
+   "effective": "2027-01-01",
+   "title": "No more blanket delay on Indian-made solar cells for rooftop net-metering and open-access projects",
+   "what": "MNRE said the exemption that let these projects use imported solar cells will not be extended across the board beyond 31 Dec 2026. Projects commissioned after that date must use cells from its approved list (ALMM List-II), though a committee can grant relief case by case. Analysts also warn that Indian cell capacity is growing faster than demand.",
+   "authority": "MNRE",
+   "category": "Approved list",
+   "stage": "Notified",
+   "impact": "Positive",
+   "sectors": "Solar",
+   "stocks": "Premier Energies, Emmvee Photovoltaic",
+   "also_watch": "Waaree Energies",
+   "source_name": "BusinessLine (via Now.Solar)",
+   "source_url": "https://now.solar/2026/12/19/no-extension-on-local-sourcing-norms-for-solar-pv-cells-govt-businessline/",
+   "added": "2026-12-21",
    "verified": true
   },
   {
@@ -328,6 +346,24 @@
    "verified": true
   },
   {
+   "id": "us-chromium-trioxide-2026",
+   "date": "2026-12-04",
+   "effective": "2026-12-04",
+   "title": "US imposes anti-subsidy and anti-dumping duties on Indian chromium trioxide",
+   "what": "The US issued final duty orders on chromium trioxide, a metal-plating chemical, from India. Vishnu Chemicals faces a 29.35% anti-subsidy rate, up from 2.44% at the preliminary stage, plus an 11.82% anti-dumping deposit rate. This makes its US sales of the product costlier.",
+   "authority": "US Department of Commerce",
+   "category": "Foreign duty",
+   "stage": "In force",
+   "impact": "Negative",
+   "sectors": "Specialty chemicals",
+   "stocks": "Vishnu Chemicals",
+   "also_watch": "",
+   "source_name": "US Federal Register — countervailing duty order",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24567/chromium-trioxide-from-india-countervailing-duty-order",
+   "added": "2026-12-21",
+   "verified": true
+  },
+  {
    "id": "qco-appliances-120-2026",
    "date": "2026-12-03",
    "effective": "2026-12-03",
@@ -493,6 +529,25 @@
    "also_watch": "JSW Energy, NHPC",
    "source_name": "Angel One — Cabinet approves grid storage scheme",
    "source_url": "https://www.angelone.in/news/market-updates/union-cabinet-approves-14-500-crore-grid-scale-storage-scheme-exide-amara-raja-and-others-in-focus"
+  },
+  {
+   "id": "us-seamless-pipe-probe-2026",
+   "date": "2026-11-04",
+   "title": "US opens dumping and subsidy probes into Indian seamless steel pipes",
+   "what": "The US is investigating seamless carbon and alloy steel pipe from India after a complaint by Tenaris USA, Vallourec Star and a steelworkers' union, which allege dumping margins of 41–64%. Those are claims, not duties. On 15 Dec 2026 the US pushed its preliminary anti-subsidy decision back to 15 Mar 2027.",
+   "authority": "US Department of Commerce",
+   "category": "Foreign duty",
+   "stage": "Probe",
+   "impact": "Watch",
+   "sectors": "Steel pipes and tubes",
+   "stocks": "",
+   "also_watch": "Maharashtra Seamless, Jindal Saw",
+   "source_name": "US Commerce Department — initiation fact sheet",
+   "source_url": "https://www.trade.gov/initiation-ad-cvd-investigations-seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe",
+   "next_step": "US preliminary anti-subsidy decision, then preliminary anti-dumping decision",
+   "expected_by": "2027-03-15",
+   "added": "2026-12-21",
+   "verified": true
   },
   {
    "id": "laptop-import-registration-2026",
