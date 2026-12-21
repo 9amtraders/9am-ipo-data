@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "ipos": [
-  {
-   "name": "Vishwas Refoils & Consumer",
-   "aka": [
-    "Vishwas Refoils",
-    "Vishwas Refoils and Consumer",
-    "Vishwas Refoil",
-    "Vishwas Re Foils",
-    "Vishwas Refoils & Consumer IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": "₹85 – ₹90",
-   "hasReport": true,
-   "score": 57,
-   "registrar": "mufg",
-   "allotment": "2026-12-08",
-   "sub": {
-    "qib": 3.57,
-    "nii": 19.01,
-    "retail": 8.82,
-    "total": 9.65,
-    "retailShares": 956800,
-    "minAppShares": 3200,
-    "retailApps": null,
-    "asOf": "2026-12-07 19:06",
-    "final": true,
-    "source": "https://ipogyani.com/ipo/vishwas-refoils-consumer-ipo/subscription"
-   },
-   "allot": {
-    "chance": 11.3,
-    "oneIn": 9,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Encube Ethicals",
-   "aka": [
-    "Encube",
-    "Encube Ethicals IPO",
-    "Encube Ethical",
-    "Encube Pharma",
-    "Encube Ethicals Ltd"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": "₹625 – ₹657",
-   "hasReport": true,
-   "score": 40,
-   "registrar": "mufg",
-   "allotment": "2026-12-08",
-   "sub": {
-    "qib": 237.95,
-    "nii": 66.15,
-    "retail": 8.28,
-    "total": 85.95,
-    "retailShares": 15033485,
-    "minAppShares": 22,
-    "retailApps": null,
-    "asOf": "2026-12-07 22:30",
-    "final": true,
-    "source": "https://www.multibagg.ai/market-pulse/articles/encube-ipo-qib-demand-cmxdio48m00042rqmo0k7iwly"
-   },
-   "allot": {
-    "chance": 12.1,
-    "oneIn": 8,
-    "basis": "estimate"
-   }
-  },
   {
    "name": "Integris Medtech",
    "aka": [
@@ -1076,7 +1004,7 @@
    "listing": "2026-12-24",
    "band": "₹255 – ₹268",
    "hasReport": true,
-   "score": 8,
+   "score": 5,
    "registrar": "mufg",
    "allotment": "2026-12-22",
    "sub": {
@@ -1349,7 +1277,7 @@
    "open": "2026-12-28",
    "close": "2026-12-30",
    "listing": "2027-01-04",
-   "band": "₹265 – ₹280",
+   "band": "₹265 – ₹280 (tentative)",
    "hasReport": true,
    "score": 27,
    "registrar": "bigshare",
@@ -1669,6 +1597,18 @@
    "archived": true
   },
   {
+   "name": "Encube Ethicals",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "listing": "2026-12-10",
+   "band": "₹625 – ₹657",
+   "hasReport": true,
+   "score": 31,
+   "archived": true
+  },
+  {
    "name": "Foodlink F&B Holdings (India)",
    "aka": [],
    "board": "Mainboard",
@@ -1822,6 +1762,18 @@
    "band": "₹88 – ₹94",
    "hasReport": true,
    "score": 38,
+   "archived": true
+  },
+  {
+   "name": "Vishwas Refoils & Consumer",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "listing": "2026-12-10",
+   "band": "₹85 – ₹90",
+   "hasReport": true,
+   "score": 59,
    "archived": true
   },
   {

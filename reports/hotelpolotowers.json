@@ -12,9 +12,9 @@
  "freshCr": 250.0,
  "ofsCr": 168.0,
  "lotSize": 55,
- "summary": "Hotel Polo Towers, incorporated in 1986, owns and runs upscale and midscale hotels and resorts in Northeast, East and North India under the Polo and Max brands, with nine operating properties and 425 keys as of August 2025. Revenue from operations grew from ₹89.9 cr in FY24 to ₹131.3 cr in FY26, but profit after tax slipped 1.9% in FY26 to ₹21.7 cr. The ₹418 cr issue is ₹250 cr fresh and ₹168 cr offer for sale by the promoters, and about 45% of the fresh issue goes to new and upgraded properties. At the upper band the post-issue P/E is about 83x on FY26 profit, about 30% above the median of the listed peers named in the RHP.",
- "score": 8,
- "checksScore": 57,
+ "summary": "Hotel Polo Towers, incorporated in 1986, owns and runs upscale and midscale hotels and resorts in Northeast, East and North India under the Polo and Max brands. Revenue from operations grew from ₹89.9 cr in FY24 to ₹131.3 cr in FY26, but profit after tax slipped 1.9% in FY26 to ₹21.7 cr. The ₹418 cr issue is ₹250 cr fresh and ₹168 cr offer for sale by the promoters, and at the upper band the post-issue P/E is about 83x on FY26 profit, about 30% above the median of the listed peers compared. The RHP lists 9 proceedings involving the promoters and ₹86 cr of claims against subsidiaries; agencies including the ED sought information on a 2011 sale, and the RHP says no charge was pending against the company or promoters.",
+ "score": 5,
+ "checksScore": 65,
  "drivers": [
   {
    "name": "Subscription demand",
@@ -37,29 +37,29 @@
   {
    "name": "All 33 checks",
    "weight": 25,
-   "score": 57,
+   "score": 65,
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "2 red flags took 10 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "3 red flags took 15 points off. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
-  "pass": 14,
-  "caution": 1,
-  "flag": 2,
-  "na": 16
+  "pass": 18,
+  "caution": 3,
+  "flag": 3,
+  "na": 9
  },
  "totalChecks": 33,
- "confidence": "low",
+ "confidence": "normal",
  "categories": [
   {
    "name": "Financial health",
-   "score": 88,
-   "detail": "5 of 6 checks passed · 1 not found"
+   "score": 100,
+   "detail": "6 of 6 checks passed"
   },
   {
    "name": "Profitability",
-   "score": 66,
-   "detail": "3 of 5 checks passed · 1 flag · 1 not found"
+   "score": 80,
+   "detail": "4 of 5 checks passed · 1 flag"
   },
   {
    "name": "Valuation vs peers",
@@ -68,8 +68,8 @@
   },
   {
    "name": "Promoter & governance",
-   "score": 48,
-   "detail": "1 of 4 checks passed · 3 not found"
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
   },
   {
    "name": "Issue structure",
@@ -83,13 +83,13 @@
   },
   {
    "name": "Legal & litigation",
-   "score": 30,
-   "detail": "Not found in public sources, scored as neutral"
+   "score": 67,
+   "detail": "1 of 3 checks passed"
   },
   {
    "name": "Risk factors",
-   "score": 48,
-   "detail": "1 of 4 checks passed · 3 not found"
+   "score": 65,
+   "detail": "2 of 4 checks passed · 2 not found"
   }
  ],
  "checks": [
@@ -137,9 +137,9 @@
    "id": "fh6",
    "name": "Positive operating cash flow",
    "category": "Financial health",
-   "status": "na",
-   "finding": "FY26 operating cash flow was not found in public sources (FY25 was ₹59.6 cr).",
-   "source": ""
+   "status": "pass",
+   "finding": "Operating cash flow was ₹29.40 cr in FY26, about 136% of the ₹21.67 cr profit, though down from ₹59.63 cr in FY25.",
+   "source": "https://ticker.finology.in/discover/market-update/hotel-polo-towers-ipo-analysis"
   },
   {
    "id": "pr1",
@@ -177,9 +177,9 @@
    "id": "pr5",
    "name": "Margin vs listed peers",
    "category": "Profitability",
-   "status": "na",
-   "finding": "Peer margins were not found in public sources.",
-   "source": ""
+   "status": "pass",
+   "finding": "FY26 EBITDA margin of 42.1% is third highest of the seven companies compared, behind Leela (50.9%) and Lemon Tree (48.1%).",
+   "source": "https://ipoanalysis.substack.com/p/hotel-polo-towers-ipo-checking-in"
   },
   {
    "id": "va1",
@@ -234,16 +234,16 @@
    "name": "Related-party transactions",
    "category": "Promoter & governance",
    "status": "na",
-   "finding": "Related-party transaction figures were not found in public sources.",
+   "finding": "The total of related-party transactions was not found; a Shillong plot is leased from a promoter-related party at ₹1 lakh a month plus a 15% revenue share.",
    "source": ""
   },
   {
    "id": "pg4",
    "name": "No regulatory action against promoters",
    "category": "Promoter & governance",
-   "status": "na",
-   "finding": "No information on regulatory action against promoters was found.",
-   "source": ""
+   "status": "flag",
+   "finding": "The promoters have 9 proceedings, including 1 criminal, 3 tax and 2 regulatory; the ED also stopped withdrawals from their personal accounts in 2020 while seeking information on a 2011 sale.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/hotel-polo-towers-ipo/"
   },
   {
    "id": "is1",
@@ -290,7 +290,7 @@
    "name": "General corporate purposes",
    "category": "Use of proceeds",
    "status": "na",
-   "finding": "General corporate purposes are combined with unidentified acquisitions and no separate amount is published.",
+   "finding": "General corporate purposes, unidentified acquisitions and issue expenses together take ₹95.61 cr (38.2% of the fresh issue); no separate amount is published.",
    "source": ""
   },
   {
@@ -305,32 +305,32 @@
    "id": "lg1",
    "name": "Litigation against the company",
    "category": "Legal & litigation",
-   "status": "na",
-   "finding": "Litigation amounts were not found in public sources.",
-   "source": ""
+   "status": "pass",
+   "finding": "11 proceedings worth ₹8.89 cr are pending against the company, about 6.8% of FY26 net worth; its subsidiaries face another 21 worth ₹86.24 cr.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/hotel-polo-towers-ipo/"
   },
   {
    "id": "lg2",
    "name": "Criminal or regulatory cases",
    "category": "Legal & litigation",
-   "status": "na",
-   "finding": "No information on criminal or regulatory cases was found.",
-   "source": ""
+   "status": "caution",
+   "finding": "One criminal case (alleged contaminated water on a flight) and 3 regulatory matters are pending against the company; a 2019 SEBI penalty of ₹5 lakh was paid.",
+   "source": "https://www.transiqueadvisors.com/ipo-benchmarking/hotel-polo-towers-ipo/"
   },
   {
    "id": "lg3",
    "name": "Contingent liabilities",
    "category": "Legal & litigation",
-   "status": "na",
-   "finding": "Contingent liabilities were not found in public sources.",
-   "source": ""
+   "status": "caution",
+   "finding": "Contingent liabilities were ₹33.53 cr in June 2026, about 24% of the ₹138.02 cr net worth.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-hotel-polo-towers-ipo-rhp-cmxk0bjmn0000ffo5mh0jefpd"
   },
   {
    "id": "rk1",
    "name": "Customer concentration",
    "category": "Risk factors",
    "status": "na",
-   "finding": "Customer concentration figures were not found in public sources.",
+   "finding": "No customer gave 10% or more of revenue, but the top 10 customers’ share was not found in public sources.",
    "source": ""
   },
   {
@@ -353,9 +353,9 @@
    "id": "rk4",
    "name": "Auditor remarks",
    "category": "Risk factors",
-   "status": "na",
-   "finding": "Auditor remarks were not found in public sources.",
-   "source": ""
+   "status": "pass",
+   "finding": "The auditor reported no qualifications requiring adjustments to the restated financial statements.",
+   "source": "https://ticker.finology.in/discover/market-update/hotel-polo-towers-ipo-analysis"
   }
  ],
  "peers": [
@@ -482,7 +482,23 @@
   {
    "url": "https://trendlyne.com/ipo/detail/2246/hotel-polo-towers-ltd",
    "title": "Hotel Polo Towers IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-hotel-polo-towers-ipo-rhp-cmxk0bjmn0000ffo5mh0jefpd",
+   "title": "Hotel Polo Towers IPO RHP analysis — Multibagg"
+  },
+  {
+   "url": "https://www.transiqueadvisors.com/ipo-benchmarking/hotel-polo-towers-ipo/",
+   "title": "Hotel Polo Towers IPO fact sheet — Transique Advisors"
+  },
+  {
+   "url": "https://ticker.finology.in/discover/market-update/hotel-polo-towers-ipo-analysis",
+   "title": "Hotel Polo Towers IPO analysis — Finology"
+  },
+  {
+   "url": "https://ipoanalysis.substack.com/p/hotel-polo-towers-ipo-checking-in",
+   "title": "Hotel Polo Towers IPO: Checking In from Shillong — IPO Analysis"
   }
  ],
- "generatedAt": "2026-12-14T08:00:00+05:30"
+ "generatedAt": "2026-12-21T08:00:00+05:30"
 }

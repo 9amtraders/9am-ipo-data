@@ -1,64 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "ipos": [
-  {
-   "name": "Vishwas Refoils & Consumer",
-   "aka": [
-    "Vishwas Refoils",
-    "Vishwas Refoils and Consumer",
-    "Vishwas Refoil",
-    "Vishwas Re Foils",
-    "Vishwas Refoils & Consumer IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": "₹85 – ₹90",
-   "registrar": "mufg",
-   "allotment": "2026-12-08",
-   "sub": {
-    "qib": 3.57,
-    "nii": 19.01,
-    "retail": 8.82,
-    "total": 9.65,
-    "asOf": "2026-12-07 19:06",
-    "final": true,
-    "retailShares": 956800,
-    "minAppShares": 3200,
-    "retailApps": null,
-    "source": "https://ipogyani.com/ipo/vishwas-refoils-consumer-ipo/subscription"
-   }
-  },
-  {
-   "name": "Encube Ethicals",
-   "aka": [
-    "Encube",
-    "Encube Ethicals IPO",
-    "Encube Ethical",
-    "Encube Pharma",
-    "Encube Ethicals Ltd"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "band": "₹625 – ₹657",
-   "registrar": "mufg",
-   "allotment": "2026-12-08",
-   "sub": {
-    "qib": 237.95,
-    "nii": 66.15,
-    "retail": 8.28,
-    "total": 85.95,
-    "asOf": "2026-12-07 22:30",
-    "final": true,
-    "retailShares": 15033485,
-    "minAppShares": 22,
-    "retailApps": null,
-    "source": "https://www.multibagg.ai/market-pulse/articles/encube-ipo-qib-demand-cmxdio48m00042rqmo0k7iwly"
-   }
-  },
   {
    "name": "Integris Medtech",
    "aka": [
@@ -1092,7 +1034,7 @@
    "open": "2026-12-28",
    "close": "2026-12-30",
    "listing": "2027-01-04",
-   "band": "₹265 – ₹280",
+   "band": "₹265 – ₹280 (tentative)",
    "registrar": "bigshare",
    "allotment": "2026-12-31"
   },

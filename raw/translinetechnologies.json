@@ -6,13 +6,13 @@
  "open": "2026-12-28",
  "close": "2026-12-30",
  "listing": "2027-01-04",
- "priceBand": "₹265 – ₹280",
+ "priceBand": "₹265 – ₹280 (tentative)",
  "issueSizeCr": 453.36,
  "freshCr": 0,
  "ofsCr": 453.36,
  "lotSize": 53,
  "researchedOn": "2026-12-19",
- "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems for government and private clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26, and the June 2026 quarter showed a loss of ₹2.27 cr. The whole issue of 1.62 crore shares (about ₹453 cr) is an offer for sale, mostly by promoters whose average cost is under ₹3 a share, so the company receives none of the money. At the upper band the post-issue P/E is about 35.7x on FY26 profit, and ten customers made up 71% of FY26 revenue.",
+ "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems for government and private clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26, and the June 2026 quarter showed a loss of ₹2.27 cr. The whole issue of 1.62 crore shares (about ₹453 cr) is an offer for sale, mostly by promoters whose average cost is under ₹3 a share, so the company receives none of the money. The price band is not officially confirmed yet; at the ₹280 top of the tentative band the post-issue P/E is about 35.7x on FY26 profit, and ten customers made up 71% of FY26 revenue.",
  "checks": {
   "fh1": {
    "status": "pass",
@@ -251,6 +251,10 @@
   {
    "url": "https://news.pressrelease.com/news/transline-technologies-ipo-fy26-results-show-higher-revenue-and-profit-22894355",
    "title": "Transline Technologies FY26 results"
+  },
+  {
+   "url": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-opens-on-december-28-can-it-become-a-multibagger-61089",
+   "title": "Transline Technologies IPO opens on December 28 — DSIJ"
   }
  ]
 }
