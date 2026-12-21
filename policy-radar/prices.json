@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "as_of": "2026-12-18",
  "nifty_now": 25728.55,
  "unmapped": [
@@ -151,6 +151,44 @@
      "group": "watch",
      "symbol": null,
      "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "almm-cells-no-extension-2026": {
+   "policy_date": "2026-12-18",
+   "base_date": "2026-12-17",
+   "nifty_before": 25660.25,
+   "nifty_chg": 0.27,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -5.97,
+   "up": 0,
+   "down": 2,
+   "vs_nifty": -6.24,
+   "stocks": [
+    {
+     "name": "Premier Energies",
+     "group": "named",
+     "symbol": "PREMIERENE",
+     "before": 786.8,
+     "now": 730.0,
+     "chg": -7.22
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "group": "named",
+     "symbol": "EMMVEE",
+     "before": 239.0,
+     "now": 227.7,
+     "chg": -4.73
+    },
+    {
+     "name": "Waaree Energies",
+     "group": "watch",
+     "symbol": "WAAREEENER",
+     "before": 2310.2,
+     "now": 2119.0,
+     "chg": -8.28
     }
    ]
   },
@@ -804,6 +842,28 @@
     }
    ]
   },
+  "us-chromium-trioxide-2026": {
+   "policy_date": "2026-12-04",
+   "base_date": "2026-12-03",
+   "nifty_before": 25648.5,
+   "nifty_chg": 0.31,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -0.79,
+   "up": 0,
+   "down": 1,
+   "vs_nifty": -1.1,
+   "stocks": [
+    {
+     "name": "Vishnu Chemicals",
+     "group": "named",
+     "symbol": "VISHNU",
+     "before": 527.75,
+     "now": 523.6,
+     "chg": -0.79
+    }
+   ]
+  },
   "qco-appliances-120-2026": {
    "policy_date": "2026-12-03",
    "base_date": "2026-12-02",
@@ -1211,6 +1271,36 @@
      "before": 79.4,
      "now": 76.2,
      "chg": -4.03
+    }
+   ]
+  },
+  "us-seamless-pipe-probe-2026": {
+   "policy_date": "2026-11-04",
+   "base_date": "2026-11-03",
+   "nifty_before": 23810.85,
+   "nifty_chg": 8.05,
+   "verdict": "Fell",
+   "basis": "watch",
+   "avg_chg": -7.6,
+   "up": 0,
+   "down": 2,
+   "vs_nifty": -15.65,
+   "stocks": [
+    {
+     "name": "Maharashtra Seamless",
+     "group": "watch",
+     "symbol": "MAHSEAMLES",
+     "before": 546.95,
+     "now": 502.2,
+     "chg": -8.18
+    },
+    {
+     "name": "Jindal Saw",
+     "group": "watch",
+     "symbol": "JINDALSAW",
+     "before": 246.98,
+     "now": 229.65,
+     "chg": -7.02
     }
    ]
   },
