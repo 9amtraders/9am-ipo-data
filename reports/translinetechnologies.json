@@ -7,12 +7,12 @@
  "open": "2026-12-28",
  "close": "2026-12-30",
  "listing": "2027-01-04",
- "band": "₹265 – ₹280 (tentative)",
- "issueSizeCr": 453.36,
+ "band": "₹252 – ₹265",
+ "issueSizeCr": 429.07,
  "freshCr": 0.0,
- "ofsCr": 453.36,
- "lotSize": 53,
- "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems for government and private clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26, and the June 2026 quarter showed a loss of ₹2.27 cr. The whole issue of 1.62 crore shares (about ₹453 cr) is an offer for sale, mostly by promoters whose average cost is under ₹3 a share, so the company receives none of the money. The price band is not officially confirmed yet; at the ₹280 top of the tentative band the post-issue P/E is about 35.7x on FY26 profit, and ten customers made up 71% of FY26 revenue.",
+ "ofsCr": 429.07,
+ "lotSize": 56,
+ "summary": "Transline Technologies is a Delhi-based company that installs video surveillance, biometric and IT infrastructure systems for government and private clients. Revenue grew 31.6% in FY26 to ₹488.5 cr and profit after tax grew 45.4% to ₹70.3 cr, but operating cash flow was negative in both FY25 and FY26 and the June 2026 quarter showed a loss of ₹2.27 cr. The whole ₹429.07 cr issue of 1.62 crore shares is an offer for sale, mostly by promoters whose average cost is under ₹3 a share, so the company receives none of the money and promoter holding falls from 70.81% to 52.81%. At the ₹265 upper band the post-issue P/E is about 33.8x on FY26 earnings and price to book about 9.5x, and ten customers made up 71% of FY26 revenue.",
  "score": 27,
  "checksScore": 58,
  "drivers": [
@@ -32,7 +32,7 @@
    "name": "P/E vs listed peers",
    "weight": 5,
    "score": 100,
-   "detail": "P/E 35.7x vs peer median 196.5x, 82% below."
+   "detail": "P/E 33.8x vs peer median 196.5x, 83% below."
   },
   {
    "name": "All 33 checks",
@@ -186,23 +186,23 @@
    "name": "P/E vs listed peers",
    "category": "Valuation vs peers",
    "status": "pass",
-   "finding": "Post-issue P/E of about 35.7x on FY26 profit vs a peer median of 196.5x, which is inflated by two peers with very low profits; Allied Digital is at 16.4x.",
-   "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
+   "finding": "Post-issue P/E of about 33.8x at ₹265 on FY26 EPS of ₹7.84 vs a peer median of 196.5x, which is inflated by two low-profit peers; Allied Digital is at 16.4x.",
+   "source": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-opens-on-december-28-can-it-become-a-multibagger-61089"
   },
   {
    "id": "va2",
    "name": "Price to book vs listed peers",
    "category": "Valuation vs peers",
    "status": "flag",
-   "finding": "Price to book of about 10.1x on FY26 book value of ₹27.78 a share vs a peer median of about 2.7x worked out from the peer table.",
-   "source": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd"
+   "finding": "Price to book of about 9.5x at ₹265 on FY26 net worth of ₹249.09 cr (about ₹27.78 a share) vs a peer median of about 2.7x.",
+   "source": "https://zerodha.com/ipo/440628/transline-technologies"
   },
   {
    "id": "va3",
    "name": "Market cap to sales vs listed peers",
    "category": "Valuation vs peers",
    "status": "na",
-   "finding": "Peer market caps were not found, so the comparison can't be made; Transline is at about 5.1x FY26 revenue.",
+   "finding": "Peer market caps were not found, so the comparison can't be made; Transline's ₹2,376 cr market cap at ₹265 is about 4.9x FY26 revenue.",
    "source": ""
   },
   {
@@ -218,8 +218,8 @@
    "name": "Promoter holding after the issue",
    "category": "Promoter & governance",
    "status": "pass",
-   "finding": "Promoters and promoter group hold 70.81% before the issue and about 52.8% after it, calculated from the shares they are selling.",
-   "source": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-what-investors-need-to-know-about-the-ai-security-play-id022-59985"
+   "finding": "Promoters and promoter group hold 70.81% before the issue and 52.81% after it.",
+   "source": "https://zerodha.com/ipo/440628/transline-technologies"
   },
   {
    "id": "pg2",
@@ -250,23 +250,23 @@
    "name": "Offer for sale share of the issue",
    "category": "Issue structure",
    "status": "flag",
-   "finding": "The whole issue of 1,61,91,500 shares (₹453.36 cr) is an offer for sale; there is no fresh issue.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "finding": "The whole issue of 1,61,91,500 shares (₹429.07 cr) is an offer for sale; there is no fresh issue.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "is2",
    "name": "Free float after listing",
    "category": "Issue structure",
    "status": "caution",
-   "finding": "The issue is about 18.1% of the ₹2,511 cr post-issue market cap.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "finding": "The ₹429.07 cr issue is about 18.1% of the ₹2,376.39 cr post-issue market cap at ₹265.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "is3",
    "name": "Selling shareholders' cost",
    "category": "Issue structure",
    "status": "flag",
-   "finding": "The main sellers paid ₹0.97 to ₹2.49 a share on average, so the ₹280 upper band is over 100x their cost.",
+   "finding": "The main sellers paid ₹0.97 to ₹2.49 a share on average, so the ₹265 upper band is over 100x their cost.",
    "source": "https://translineindia.com/documents/ipo-documents/rhp.pdf"
   },
   {
@@ -274,8 +274,8 @@
    "name": "Money for growth",
    "category": "Use of proceeds",
    "status": "flag",
-   "finding": "There is no fresh issue, so none of the proceeds go to the company for capex or expansion.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "finding": "There is no fresh issue, so none of the ₹429.07 cr goes to the company for capex or expansion.",
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "up2",
@@ -283,7 +283,7 @@
    "category": "Use of proceeds",
    "status": "pass",
    "finding": "No proceeds go to debt repayment because the issue is entirely an offer for sale.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "up3",
@@ -291,7 +291,7 @@
    "category": "Use of proceeds",
    "status": "pass",
    "finding": "No proceeds go to general corporate purposes; the company receives nothing from the offer.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "up4",
@@ -299,7 +299,7 @@
    "category": "Use of proceeds",
    "status": "pass",
    "finding": "The company receives no proceeds, so none repay loans from promoters or group companies.",
-   "source": "https://paisakaudi.com/transline-technologies-ipo-review/"
+   "source": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/"
   },
   {
    "id": "lg1",
@@ -423,7 +423,7 @@
    "P/E (post-issue, upper band)",
    "x",
    "low",
-   35.7,
+   33.8,
    [
     494.83,
     196.52,
@@ -434,7 +434,7 @@
    "Price to book (post-issue)",
    "x",
    "low",
-   10.08,
+   9.54,
    [
     12.71,
     2.68,
@@ -446,6 +446,14 @@
   {
    "url": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
    "title": "Transline Technologies red herring prospectus, 17 December 2026"
+  },
+  {
+   "url": "https://zerodha.com/ipo/440628/transline-technologies",
+   "title": "Transline Technologies IPO — Zerodha"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_faqs/transline-technologies-ipo/2575/",
+   "title": "Transline Technologies IPO FAQs — Chittorgarh"
   },
   {
    "url": "https://paisakaudi.com/transline-technologies-ipo-review/",
@@ -480,5 +488,5 @@
    "title": "Transline Technologies IPO opens on December 28 — DSIJ"
   }
  ],
- "generatedAt": "2026-12-19T08:00:00+05:30"
+ "generatedAt": "2026-12-22T08:00:00+05:30"
 }

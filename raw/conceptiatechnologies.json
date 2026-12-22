@@ -1,0 +1,229 @@
+{
+ "name": "Conceptia Technologies",
+ "board": "SME",
+ "sector": "Marine engineering services",
+ "exchange": "NSE SME",
+ "open": "2026-12-28",
+ "close": "2026-12-30",
+ "listing": "2027-01-04",
+ "priceBand": "₹77 – ₹81",
+ "issueSizeCr": 21.07,
+ "freshCr": 21.07,
+ "ofsCr": 0,
+ "lotSize": 1600,
+ "researchedOn": "2026-12-22",
+ "summary": "Conceptia Technologies, incorporated in 2004, provides naval architecture and marine engineering services, software and skilled manpower to shipbuilding, defence, energy and manufacturing clients, and had an unexecuted order book of ₹46.55 cr in September 2026. Revenue from operations rose from ₹68.2 cr in FY24 to ₹91.8 cr in FY26 after a dip in FY25, and profit more than tripled in FY26 to ₹6.03 cr. The ₹21.07 cr issue is entirely fresh, with ₹9.9 cr for working capital and ₹6.5 cr for repaying HDFC Bank loans, and promoters' holding falls to about 39.8% after the issue. Pending tax proceedings of ₹10.77 cr and contingent liabilities of ₹10.72 cr are each about half of net worth, and one supplier accounted for 76.7% of purchases in FY26.",
+ "checks": {
+  "fh1": {
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹68.2 cr (FY24) to ₹91.8 cr (FY26), a CAGR of about 16.0%.",
+   "source": "https://trendlyne.com/ipo/detail/2690/conceptia-technologies-ltd/"
+  },
+  "fh2": {
+   "status": "caution",
+   "finding": "Revenue fell from ₹68.2 cr (FY24) to ₹62.2 cr (FY25) before rising to ₹91.8 cr in FY26.",
+   "source": "https://trendlyne.com/ipo/detail/2690/conceptia-technologies-ltd/"
+  },
+  "fh3": {
+   "status": "pass",
+   "finding": "Debt to equity was 0.31 in June 2026 (borrowings ₹6.95 cr vs net worth ₹22.39 cr).",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose 76% (₹2.45 cr to ₹4.30 cr) while revenue rose about 35% over FY24–FY26.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹13.60 cr, ₹15.41 cr, ₹21.24 cr (FY24–FY26).",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "fh6": {
+   "status": "pass",
+   "finding": "Operating cash flow was ₹3.6 cr in FY26, about 60% of the ₹6.0 cr profit.",
+   "source": "https://trendlyne.com/ipo/detail/2690/conceptia-technologies-ltd/"
+  },
+  "pr1": {
+   "status": "pass",
+   "finding": "Profit after tax rose about 237% in FY26, from ₹1.79 cr to ₹6.03 cr.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "pr2": {
+   "status": "pass",
+   "finding": "Net margin moved from about 4.6% (FY24) to 2.9% (FY25) and 6.6% (FY26), higher over the three years.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 28.36% in FY26.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 35.85% in FY26.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Margins of the listed peers were not found in public sources.",
+   "source": ""
+  },
+  "va1": {
+   "status": "pass",
+   "finding": "Post-issue P/E of about 13.0x on FY26 profit vs a peer median of 124.5x (AXISCADES 111.4x, ASM Technologies 137.5x).",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "va2": {
+   "status": "pass",
+   "finding": "Post-issue price to book of about 1.85x (₹78.1 cr market cap vs ₹42.3 cr post-issue net worth) vs a peer median of about 22x.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  "va4": {
+   "status": "flag",
+   "finding": "A 15:1 bonus issue of 66 lakh shares was made in August 2026, and a February 2026 transfer at ₹200 works out to ₹12.50 after the bonus, far below ₹81.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "pg1": {
+   "status": "caution",
+   "finding": "Promoters hold 39.79% after the issue, down from 54.50%.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "pg2": {
+   "status": "pass",
+   "finding": "The DRHP states that none of the promoters' shares are pledged or encumbered.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "pg3": {
+   "status": "caution",
+   "finding": "Related-party transactions, including purchases, remuneration and loans, are called out as a risk factor; KMP pay and incentives were ₹2.71 cr in FY26.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "pg4": {
+   "status": "flag",
+   "finding": "One tax proceeding against the promoters is pending, with the amount described as negligible.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "is1": {
+   "status": "pass",
+   "finding": "The entire ₹21.07 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "is2": {
+   "status": "pass",
+   "finding": "The issue is about 27% of the ₹78.1 cr post-issue market cap.",
+   "source": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/"
+  },
+  "is3": {
+   "status": "pass",
+   "finding": "No selling shareholders, because there is no offer for sale.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "up1": {
+   "status": "flag",
+   "finding": "None of the proceeds fund capex, expansion, R&D or acquisitions; ₹9.9 cr (about 47%) goes to working capital.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹6.5 cr, or about 31% of the issue, goes to repaying borrowings.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "up3": {
+   "status": "pass",
+   "finding": "General corporate purposes are capped at 15% of the amount raised.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "up4": {
+   "status": "pass",
+   "finding": "All ₹6.5 cr of loans to be repaid are owed to HDFC Bank, not promoter entities.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "lg1": {
+   "status": "flag",
+   "finding": "Seven tax proceedings involving ₹10.77 cr are pending against the company, about 51% of its ₹21.24 cr net worth.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "lg2": {
+   "status": "pass",
+   "finding": "The DRHP reports no criminal or regulatory cases against the company, promoters or directors.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "lg3": {
+   "status": "flag",
+   "finding": "Contingent liabilities were ₹10.72 cr at March 2026, about 50.5% of net worth, mostly service tax demands under appeal.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "rk1": {
+   "status": "pass",
+   "finding": "The top 10 customers made up 43.0% of FY26 revenue; the largest made up 15.7%.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "rk2": {
+   "status": "flag",
+   "finding": "The largest supplier accounted for 76.7% of purchases in FY26.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "Incorporated in June 2004, giving about 22 years of operating history.",
+   "source": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf"
+  },
+  "rk4": {
+   "status": "na",
+   "finding": "The audit opinion was not found in public sources.",
+   "source": ""
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 16.0,
+  "pat_margin": 6.57,
+  "roe": 28.36,
+  "roce": 35.85,
+  "de": 0.31,
+  "pe": 12.95,
+  "pb": 1.85
+ },
+ "patGrowth": 236.9,
+ "peers": [
+  {
+   "name": "ASM Technologies",
+   "metrics": {
+    "roe": 19.79,
+    "pe": 137.48,
+    "pb": 33.35
+   }
+  },
+  {
+   "name": "AXISCADES Technologies",
+   "metrics": {
+    "roe": 9.89,
+    "pe": 111.41,
+    "pb": 11.02
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_29092026235125_ConceptiaDRHP.pdf",
+   "title": "Conceptia Technologies DRHP — NSE Emerge"
+  },
+  {
+   "url": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/",
+   "title": "Conceptia Technologies IPO — Investorgain"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2690/conceptia-technologies-ltd/",
+   "title": "Conceptia Technologies IPO — Trendlyne"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
+   "title": "Conceptia Technologies IPO details — Chittorgarh"
+  }
+ ]
+}

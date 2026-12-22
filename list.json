@@ -1,432 +1,6 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "ipos": [
-  {
-   "name": "Integris Medtech",
-   "aka": [
-    "Integris",
-    "Integris Medtech IPO",
-    "Integris Med Tech",
-    "Integris Medical",
-    "Integris Health"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": "₹450 – ₹473",
-   "registrar": "kfin",
-   "allotment": "2026-12-09",
-   "sub": {
-    "qib": 1.52,
-    "nii": 2.85,
-    "retail": 2.0,
-    "total": 1.97,
-    "asOf": "2026-12-08 17:53",
-    "final": true,
-    "retailShares": 2352225,
-    "minAppShares": 31,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/integris-medtech-ipo/2774/"
-   }
-  },
-  {
-   "name": "TMC Transformers (India)",
-   "aka": [
-    "TMC Transformers",
-    "TMC Transformer",
-    "TMC Transformers India",
-    "TMC",
-    "TMC Transformers IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": "₹611 – ₹642",
-   "registrar": "mufg",
-   "allotment": "2026-12-09",
-   "sub": {
-    "qib": 1.98,
-    "nii": 5.33,
-    "retail": 5.35,
-    "total": 3.5,
-    "asOf": "2026-12-08 17:53",
-    "final": true,
-    "retailShares": 853582,
-    "minAppShares": 23,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/"
-   }
-  },
-  {
-   "name": "Travelstack Tech",
-   "aka": [
-    "Travelstack",
-    "TravelPlus",
-    "FabHotels",
-    "Fab Hotels",
-    "Travel Stack Tech",
-    "Casa2 Stays",
-    "Travelstack Tech IPO",
-    "FabHotels IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": "₹166 – ₹175",
-   "registrar": "mufg",
-   "allotment": "2026-12-09",
-   "sub": {
-    "qib": 1.42,
-    "nii": 0.12,
-    "retail": 0.77,
-    "total": 0.95,
-    "asOf": "2026-12-08 17:30",
-    "final": true,
-    "retailShares": 3786580,
-    "minAppShares": 85,
-    "retailApps": null,
-    "source": "https://www.ipoguru.in/news/travelstack-tech-ipo-final-subscription"
-   }
-  },
-  {
-   "name": "Shree Balajee Tapes & Packaging",
-   "aka": [
-    "Shree Balajee Tapes",
-    "Shree Balaji Tapes",
-    "Balajee Tapes",
-    "Shri Balaji Tapes & Packaging"
-   ],
-   "board": "SME",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "band": "₹114",
-   "registrar": "mas",
-   "allotment": "2026-12-09",
-   "sub": {
-    "qib": null,
-    "nii": 0.6,
-    "retail": 4.59,
-    "total": 2.61,
-    "asOf": "2026-12-08 17:55",
-    "final": true,
-    "retailShares": 691200,
-    "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/"
-   }
-  },
-  {
-   "name": "Shreyas Fabtech",
-   "aka": [
-    "Shreyas Fab Tech",
-    "Shreyas",
-    "Shreyas Fabtech IPO",
-    "Shreyas Fabtec"
-   ],
-   "board": "SME",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "listing": "2026-12-14",
-   "band": "₹66 – ₹70",
-   "registrar": "mufg",
-   "allotment": "2026-12-10",
-   "sub": {
-    "qib": 3.52,
-    "nii": 17.84,
-    "retail": 5.68,
-    "total": 7.68,
-    "asOf": "2026-12-09 17:00",
-    "final": true,
-    "retailShares": 1924000,
-    "minAppShares": 4000,
-    "retailApps": null,
-    "source": "https://www.kotakneo.com/news/ipos/shreyas-fabtech-ipo-allotment-status-check-online/"
-   }
-  },
-  {
-   "name": "Gujarat Victory Forging",
-   "aka": [
-    "Gujarat Victory Forgings",
-    "Gujarat Victory",
-    "Victory Forging",
-    "GVFL",
-    "Gujarat Victory Forge"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "listing": "2026-12-14",
-   "band": "₹142 – ₹152",
-   "registrar": "kfin",
-   "allotment": "2026-12-10",
-   "sub": {
-    "qib": 1.45,
-    "nii": 5.9,
-    "retail": 2.61,
-    "total": 2.98,
-    "asOf": "2026-12-09 17:09",
-    "final": true,
-    "retailShares": 6475000,
-    "minAppShares": 98,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/gujarat-victory-forging-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Yogiraj Powertech",
-   "aka": [
-    "Yogiraj Power Tech",
-    "Yogiraj Power",
-    "Yogiraj"
-   ],
-   "board": "SME",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "listing": "2026-12-14",
-   "band": "₹81",
-   "registrar": "integrated",
-   "allotment": "2026-12-10",
-   "sub": {
-    "qib": null,
-    "nii": 0.56,
-    "retail": 2.93,
-    "total": 1.75,
-    "asOf": "2026-12-09 17:55",
-    "final": true,
-    "retailShares": 3088000,
-    "minAppShares": 3200,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/"
-   }
-  },
-  {
-   "name": "Cloud Interiors",
-   "aka": [
-    "Cloud Interior",
-    "Cloud Interiors IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "listing": "2026-12-14",
-   "band": "₹64 – ₹66",
-   "registrar": "bigshare",
-   "allotment": "2026-12-10",
-   "sub": {
-    "qib": 11.65,
-    "nii": 77.01,
-    "retail": 2.4,
-    "total": 21.14,
-    "asOf": "2026-12-09 17:14",
-    "final": true,
-    "retailShares": 4584000,
-    "minAppShares": 4000,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/cloud-interiors-ipo-subscription-status-day-3-issue-subscribed-21-14-times"
-   }
-  },
-  {
-   "name": "Mehta Hitech Industries",
-   "aka": [
-    "Mehta Hitech",
-    "Mehta Hi-tech",
-    "Mehta Hi Tech Industries",
-    "Mehta Cad Cam"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": "₹225 – ₹240",
-   "registrar": "kfin",
-   "allotment": "2026-12-11",
-   "sub": {
-    "qib": 65.14,
-    "nii": 227.9,
-    "retail": 35.41,
-    "total": 83.03,
-    "asOf": "2026-12-10 17:09",
-    "final": true,
-    "retailShares": 2196600,
-    "minAppShares": 60,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/mehta-hitech-industries-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Milestone Gears",
-   "aka": [
-    "Milestone Gear",
-    "Milestone Group",
-    "Milestone Gears IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": "₹211 – ₹222",
-   "registrar": "kfin",
-   "allotment": "2026-12-11",
-   "sub": {
-    "qib": 2.87,
-    "nii": 0.31,
-    "retail": 0.34,
-    "total": 1.06,
-    "asOf": "2026-12-10 17:09",
-    "final": true,
-    "retailShares": 15371621,
-    "minAppShares": 67,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/milestone-gears-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Mother Agri Food",
-   "aka": [
-    "Mother Agri",
-    "Mother Agri Foods",
-    "Mother Agri Food IPO",
-    "Mother Agro Food"
-   ],
-   "board": "SME",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "band": "₹40 – ₹42",
-   "registrar": "purva",
-   "allotment": "2026-12-11",
-   "sub": {
-    "qib": 1.8,
-    "nii": 7.16,
-    "retail": 3.45,
-    "total": 3.79,
-    "asOf": "2026-12-10 17:23",
-    "final": true,
-    "retailShares": 2112000,
-    "minAppShares": 6000,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/mother-agri-food-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Aditya Creative Ornaments",
-   "aka": [
-    "Aditya Creative",
-    "Aditya Ornaments",
-    "Aditya Creative Ornament",
-    "Aditya Creative Ornaments IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "listing": "2026-12-16",
-   "band": "₹101 – ₹106",
-   "registrar": "integrated",
-   "allotment": "2026-12-14",
-   "sub": {
-    "qib": 5.61,
-    "nii": 1.39,
-    "retail": 0.84,
-    "total": 1.43,
-    "asOf": "2026-12-11 17:54",
-    "final": true,
-    "retailShares": 2760000,
-    "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/aditya-creative-ornaments-ipo/3237/"
-   }
-  },
-  {
-   "name": "InCred Holdings",
-   "aka": [
-    "InCred",
-    "Incred Holding",
-    "InCred Finance",
-    "InCred Financial Services",
-    "InCred Holdings IPO",
-    "Incred IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "listing": "2026-12-16",
-   "band": "₹123 – ₹130",
-   "registrar": "mufg",
-   "allotment": "2026-12-14",
-   "sub": {
-    "qib": 13.05,
-    "nii": 1.82,
-    "retail": 0.91,
-    "total": 4.5,
-    "asOf": "2026-12-11 17:53",
-    "final": true,
-    "retailShares": 39955174,
-    "minAppShares": 115,
-    "retailApps": null,
-    "source": "https://www.chittorgarh.com/ipo_subscription/incred-holdings-ipo/2797/"
-   }
-  },
-  {
-   "name": "Veritas Finance",
-   "aka": [
-    "Veritas Finance Ltd",
-    "Veritas Finance IPO",
-    "Veritas NBFC",
-    "Veritas Finance Chennai",
-    "Veritas Fin"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "listing": "2026-12-16",
-   "band": "₹333 – ₹351",
-   "registrar": "kfin",
-   "allotment": "2026-12-14",
-   "sub": {
-    "qib": 3.13,
-    "nii": 0.55,
-    "retail": 0.17,
-    "total": 1.1,
-    "asOf": "2026-12-11 17:13",
-    "final": true,
-    "retailShares": 11801996,
-    "minAppShares": 42,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/veritas-finance-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Sobo Films Holdings",
-   "aka": [
-    "Sobo Films",
-    "Sobo Films Holding",
-    "SOBO Films",
-    "Sobo Film Holdings"
-   ],
-   "board": "SME",
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "listing": "2026-12-16",
-   "band": "₹81",
-   "registrar": "bigshare",
-   "allotment": "2026-12-14",
-   "sub": {
-    "qib": null,
-    "nii": 0.34,
-    "retail": 2.54,
-    "total": 1.44,
-    "asOf": "2026-12-11 17:53",
-    "final": true,
-    "retailShares": 1632000,
-    "minAppShares": 3200,
-    "retailApps": 1295,
-    "source": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/"
-   }
-  },
   {
    "name": "Lalbaba Engineering",
    "aka": [
@@ -755,16 +329,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-22",
    "sub": {
-    "qib": 0.28,
-    "nii": 5.44,
-    "retail": 2.15,
-    "total": 2.32,
-    "asOf": "2026-12-18 17:00",
-    "final": false,
+    "qib": 178.0,
+    "nii": 46.57,
+    "retail": 7.84,
+    "total": 64.75,
+    "asOf": "2026-12-21 17:54",
+    "final": true,
     "retailShares": 30246610,
     "minAppShares": 35,
     "retailApps": null,
-    "source": "https://www.ipo360.in/company/carlsberg-india-limited-ipo"
+    "source": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
    }
   },
   {
@@ -782,16 +356,16 @@
    "registrar": "kfin",
    "allotment": "2026-12-22",
    "sub": {
-    "qib": 2.76,
-    "nii": 1.86,
-    "retail": 0.46,
-    "total": 1.42,
-    "asOf": "2026-12-18 17:07",
-    "final": false,
+    "qib": 12.72,
+    "nii": 16.09,
+    "retail": 3.34,
+    "total": 8.75,
+    "asOf": "2026-12-21 21:00",
+    "final": true,
     "retailShares": 6702990,
     "minAppShares": 90,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/ujin-pharma-ipo-subscription-status-day-2"
+    "source": "https://www.arthneeti.com/ipo/ujin-pharma-ipo/subscription-status"
    }
   },
   {
@@ -810,16 +384,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-22",
    "sub": {
-    "qib": 0.0,
-    "nii": 0.25,
-    "retail": 0.07,
-    "total": 0.09,
-    "asOf": "2026-12-18 17:07",
-    "final": false,
-    "retailShares": 5458954,
+    "qib": 2.14,
+    "nii": 1.48,
+    "retail": 0.35,
+    "total": 1.09,
+    "asOf": "2026-12-21 19:00",
+    "final": true,
+    "retailShares": 5625401,
     "minAppShares": 55,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/hotel-polo-towers-ipo-subscription-status-day-2"
+    "source": "https://www.stockezee.com/ipo/hotel-polo-towers-ipo"
    }
   },
   {
@@ -838,16 +412,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-22",
    "sub": {
-    "qib": 10.71,
-    "nii": 0.71,
-    "retail": 1.04,
-    "total": 3.73,
-    "asOf": "2026-12-18 17:07",
-    "final": false,
+    "qib": 12.43,
+    "nii": 11.86,
+    "retail": 4.91,
+    "total": 8.55,
+    "asOf": "2026-12-21 19:00",
+    "final": true,
     "retailShares": 1310750,
     "minAppShares": 18,
     "retailApps": null,
-    "source": "https://hdfcsky.com/news/appl-containers-ipo-subscription-status-day-2"
+    "source": "https://www.stockezee.com/ipo/appl-containers-ipo"
    }
   },
   {
@@ -864,16 +438,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-22",
    "sub": {
-    "qib": 19.0,
-    "nii": 5.3,
-    "retail": 0.15,
-    "total": 1.63,
-    "asOf": "2026-12-18 17:45",
-    "final": false,
+    "qib": 61.44,
+    "nii": 13.28,
+    "retail": 0.7,
+    "total": 4.44,
+    "asOf": "2026-12-21 19:01",
+    "final": true,
     "retailShares": 4101600,
     "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/harit-industries-ipo-subscription-status-day-2"
+    "retailApps": 1203,
+    "source": "https://www.stockezee.com/ipo/harit-industries-ipo-sme-ipo"
    }
   },
   {
@@ -892,16 +466,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-23",
    "sub": {
-    "qib": 0.01,
-    "nii": 7.12,
-    "retail": 3.12,
-    "total": 3.09,
-    "asOf": "2026-12-18 17:08",
+    "qib": 0.22,
+    "nii": 39.14,
+    "retail": 10.53,
+    "total": 13.72,
+    "asOf": "2026-12-21 21:00",
     "final": false,
-    "source": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-    "retailShares": 7142856,
+    "retailShares": 7519531,
     "minAppShares": 27,
-    "retailApps": null
+    "retailApps": null,
+    "source": "https://www.arthneeti.com/ipo/anjali-labtech-ipo/subscription-status"
    }
   },
   {
@@ -919,15 +493,15 @@
    "allotment": "2026-12-23",
    "sub": {
     "qib": 1.68,
-    "nii": 1.67,
-    "retail": 1.69,
-    "total": 1.68,
-    "asOf": "2026-12-19 10:15",
+    "nii": 4.62,
+    "retail": 3.28,
+    "total": 3.12,
+    "asOf": "2026-12-21 17:07",
     "final": false,
-    "source": "https://www.ipo360.in/company/apar-advertisers-limited-ipo",
-    "minAppShares": 3200,
     "retailShares": 835200,
-    "retailApps": null
+    "minAppShares": 3200,
+    "retailApps": null,
+    "source": "https://www.chittorgarh.com/ipo_subscription/apar-advertisers-ipo/3196/"
    }
   },
   {
@@ -944,7 +518,19 @@
    "listing": "2026-12-29",
    "band": "₹102 – ₹108",
    "registrar": "skyline",
-   "allotment": "2026-12-24"
+   "allotment": "2026-12-24",
+   "sub": {
+    "qib": 3.33,
+    "nii": 0.97,
+    "retail": 0.1,
+    "total": 0.44,
+    "asOf": "2026-12-21 17:54",
+    "final": false,
+    "retailShares": 3648000,
+    "minAppShares": 2400,
+    "retailApps": 145,
+    "source": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/"
+   }
   },
   {
    "name": "Neptune Holidays",
@@ -959,7 +545,19 @@
    "listing": "2026-12-29",
    "band": "₹68 – ₹72",
    "registrar": "bigshare",
-   "allotment": "2026-12-24"
+   "allotment": "2026-12-24",
+   "sub": {
+    "qib": 0.0,
+    "nii": 0.01,
+    "retail": 0.02,
+    "total": 0.02,
+    "asOf": "2026-12-21 19:01",
+    "final": false,
+    "retailShares": 3136000,
+    "minAppShares": 3200,
+    "retailApps": 20,
+    "source": "https://www.stockezee.com/ipo/neptune-holidays-sme-ipo"
+   }
   },
   {
    "name": "Sagar Defence Engineering",
@@ -1034,8 +632,25 @@
    "open": "2026-12-28",
    "close": "2026-12-30",
    "listing": "2027-01-04",
-   "band": "₹265 – ₹280 (tentative)",
+   "band": "₹252 – ₹265",
    "registrar": "bigshare",
+   "allotment": "2026-12-31"
+  },
+  {
+   "name": "Conceptia Technologies",
+   "aka": [
+    "Conceptia",
+    "Conceptia Tech",
+    "Conceptia Technologies IPO",
+    "Conceptia Software Technologies",
+    "Conceptia Technology"
+   ],
+   "board": "SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "band": "₹77 – ₹81",
+   "registrar": "integrated",
    "allotment": "2026-12-31"
   },
   {

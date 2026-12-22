@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1600,
  "summary": "Apar Advertisers is a Mumbai-based outdoor advertising company that sells space on hoardings, railway and bus media, kiosks, malls and digital screens, mostly on leased sites. Revenue grew from ₹42.5 cr in FY24 to ₹61.3 cr in FY26 and profit rose about 92% in FY26 to ₹7.0 cr, with almost no debt. The whole ₹18.74 cr issue is fresh money, with ₹10.2 cr for converting existing billboards to digital. At the upper band the post-issue P/E is about 10.1x on FY26 profit, below the listed outdoor-advertising peers; details of litigation, customer concentration and related-party dealings were not found.",
- "score": 53,
+ "score": 60,
  "checksScore": 71,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 20,
-   "detail": "Subscribed 1.69x retail, 1.68x QIB, 1.67x NII, 1.68x overall (bidding still open)."
+   "score": 34,
+   "detail": "Subscribed 3.28x retail, 1.68x QIB, 4.62x NII, 3.12x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
