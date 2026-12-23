@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -2502,7 +2502,12 @@
      ]
     }
    ],
-   "issuePrice": 194
+   "issuePrice": 194,
+   "listing": {
+    "date": "2026-12-22",
+    "open": 180.0,
+    "source": "https://www.arthneeti.com/ipo"
+   }
   },
   "alpsdigitaldevices": {
    "name": "Alps Digital Devices",
@@ -2562,7 +2567,12 @@
      ]
     }
    ],
-   "issuePrice": 118
+   "issuePrice": 118,
+   "listing": {
+    "date": "2026-12-22",
+    "open": 118.0,
+    "source": "https://www.arthneeti.com/ipo"
+   }
   },
   "metatechventures": {
    "name": "Meta Tech Ventures",
@@ -2622,7 +2632,12 @@
      ]
     }
    ],
-   "issuePrice": 77
+   "issuePrice": 77,
+   "listing": {
+    "date": "2026-12-22",
+    "open": 61.6,
+    "source": "https://www.arthneeti.com/ipo"
+   }
   },
   "paptechcorp": {
    "name": "Paptech Corp",
@@ -2680,7 +2695,12 @@
      ]
     }
    ],
-   "issuePrice": 100
+   "issuePrice": 100,
+   "listing": {
+    "date": "2026-12-22",
+    "open": 100.08,
+    "source": "https://www.arthneeti.com/ipo"
+   }
   },
   "sillvertonindustries": {
    "name": "Sillverton Industries",
@@ -3229,6 +3249,14 @@
       "https://www.ipo360.in/company/eco-fuel-systems-india-limited-ipo",
       "https://gmponipo.com/ipo-gmp-today"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "low": 23,
+     "high": 23,
+     "sources": [
+      "https://ipotrack.in/ipo/eco-fuel-systems-india"
+     ]
     }
    ]
   },
@@ -3268,6 +3296,14 @@
      "sources": [
       "https://www.ipo360.in/company/neptune-holidays-limited-ipo",
       "https://gmponipo.com/ipo-gmp-today"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "low": 0,
+     "high": 0,
+     "sources": [
+      "https://ipotrack.in/ipo/neptune-holidays"
      ]
     }
    ]
