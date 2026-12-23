@@ -267,6 +267,14 @@ def latest_closes(symbols):
     return None, {}
 
 
+def drop_double_listed(deals):
+    """NSE lists many block-window trades in the bulk file too. Keep the BLOCK row and drop its
+    identical BULK twin, so the same trade is not added up twice."""
+    key = lambda r: (r["d"], r["s"], r["c"], r["b"], r["q"], r["p"])
+    blocks = {key(r) for r in deals if r["t"] == "BLOCK"}
+    return [r for r in deals if r["t"] == "BLOCK" or key(r) not in blocks]
+
+
 def main():
     old = {"deals": [], "sectors": {}}
     if OUT_FILE.exists():
@@ -286,6 +294,8 @@ def main():
         if key not in seen:
             seen.add(key)
             deals.append(r)
+
+    deals = drop_double_listed(deals)
 
     dates = sorted({r["d"] for r in deals}, reverse=True)[:KEEP_DAYS]
     keep = set(dates)
