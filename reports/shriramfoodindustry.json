@@ -1,0 +1,476 @@
+{
+ "id": "shriramfoodindustry",
+ "name": "Shriram Food Industry",
+ "board": "Mainboard",
+ "sector": "Non-basmati rice processing and export",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-28",
+ "close": "2026-12-30",
+ "listing": "2027-01-04",
+ "band": "₹52 – ₹57",
+ "issueSizeCr": 150.43,
+ "freshCr": 120.79,
+ "ofsCr": 29.64,
+ "lotSize": 260,
+ "summary": "Shriram Food Industry, part of the Greta Group and founded in 2014, processes and exports non-basmati rice in bulk, mostly under buyers' labels, from plants in Nagpur and Kachchh. Revenue roughly doubled from ₹666 cr in FY24 to ₹1,359 cr in FY25 but was flat at ₹1,346 cr in FY26, when profit after tax fell 24.3% to ₹32.4 cr on a thin 2.4% margin; borrowings rose to ₹254.5 cr by June 2026. Of the ₹150.43 cr issue, ₹120.79 cr is fresh money, of which ₹70 cr repays bank borrowings and the rest goes to general corporate purposes and issue expenses, with no money for new capacity. At the ₹57 upper band the post-issue P/E is about 18.5x FY26 earnings, above the 9.5x to 11.7x of the listed rice exporters named as peers, and the top ten customers made up 76.9% of revenue in the June 2026 quarter.",
+ "score": 4,
+ "checksScore": 46,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 10,
+   "detail": "Profit after tax fell 24.3% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 15,
+   "detail": "P/E 18.54x vs peer median 11.5x, 62% above."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 46,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "counts": {
+  "pass": 10,
+  "caution": 2,
+  "flag": 7,
+  "na": 14
+ },
+ "totalChecks": 33,
+ "confidence": "low",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 47,
+   "detail": "2 of 6 checks passed · 2 flags · 1 not found"
+  },
+  {
+   "name": "Profitability",
+   "score": 66,
+   "detail": "3 of 5 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 15,
+   "detail": "0 of 4 checks passed · 2 flags · 2 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 77,
+   "detail": "2 of 3 checks passed · 1 not found"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 45,
+   "detail": "1 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Risk factors",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue rose from ₹666.05 cr (FY24) to ₹1,346.15 cr (FY26), a CAGR of about 42.2%.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-industry-ipo"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Revenue slipped in the latest year, from ₹1,359.45 cr in FY25 to ₹1,346.15 cr in FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-industry-ipo"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "caution",
+   "finding": "Debt to equity was 1.33 in June 2026, up from 0.92 in March 2026.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "flag",
+   "finding": "Borrowings rose from ₹24.03 cr (FY24) to ₹162.83 cr (FY26), far faster than revenue, which about doubled.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹102.96 cr, ₹145.69 cr, ₹177.45 cr (FY24–FY26), and ₹191.36 cr in June 2026.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "na",
+   "finding": "FY26 cash flow from operations was not found; operating cash flow was negative in FY25 and the June 2026 quarter.",
+   "source": ""
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "flag",
+   "finding": "Profit after tax fell 24.3% in FY26, from ₹42.76 cr to ₹32.35 cr.",
+   "source": "https://chanakyanipothi.com/shriram-food-industry-ipo-review/"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin went from 2.17% in FY24 to 2.40% in FY26.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-industry-ipo"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on net worth was 20.02% in FY26.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 15.11% in FY26.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Peer profit or EBITDA margins were not found; Shriram's FY26 PAT margin was 2.40%.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue P/E of about 18.5x at ₹57 on FY26 earnings vs a listed-peer median of 11.47x (GRM Overseas 9.51x, Chaman Lal Setia 11.47x, Sarveshwar Foods 11.66x).",
+   "source": "https://chanakyanipothi.com/shriram-food-industry-ipo-review/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "flag",
+   "finding": "Post-issue price to book of about 1.9x (₹599.64 cr market cap on June 2026 net worth plus the fresh issue) vs a peer median of about 1.2x from the peers' P/E, EPS and NAV.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market caps were not found; Shriram's ₹599.64 cr market cap is about 0.45x FY26 revenue.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Share issues or transfers in the 12 months before the IPO were not found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters hold 100% before the issue and 74.90% after it.",
+   "source": "https://zerodha.com/ipo/466093/shriram-food-industry/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Related-party transaction totals were not found.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The ₹29.64 cr offer for sale is about 19.7% of the ₹150.43 cr issue.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The ₹150.43 cr issue is about 25.1% of the ₹599.64 cr post-issue market cap.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "na",
+   "finding": "The selling shareholders' average acquisition cost was not found.",
+   "source": ""
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "None of the ₹120.79 cr fresh issue is set aside for capex, expansion or acquisitions.",
+   "source": "https://zerodha.com/ipo/466093/shriram-food-industry/"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "caution",
+   "finding": "₹70 cr of the ₹120.79 cr fresh issue (about 58%) repays bank borrowings.",
+   "source": "https://zerodha.com/ipo/466093/shriram-food-industry/"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "General corporate purposes and issue expenses together take ₹50.79 cr (42%), but the split between them was not found.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The debt to be repaid is borrowing from banks or financial institutions, not promoter entities.",
+   "source": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Total outstanding litigation against the company was not found.",
+   "source": ""
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liabilities were not found.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The top ten customers made up 76.87% of revenue in the three months to June 2026.",
+   "source": "https://zerodha.com/ipo/466093/shriram-food-industry/"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "The company relies on third-party processors and over 200 brokers without long-term contracts, but supplier shares were not found.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The company was founded in 2014, about 12 years ago.",
+   "source": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "The audit opinion was not found in public sources.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "GRM Overseas",
+  "Chaman Lal Setia Exports",
+  "Sarveshwar Foods"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   42.2,
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   2.4,
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   20.02,
+   [
+    14.22,
+    14.61,
+    8.14
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   15.11,
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   1.33,
+   [
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   18.54,
+   [
+    9.51,
+    11.47,
+    11.66
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   1.92,
+   [
+    1.2,
+    1.57,
+    0.69
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://zerodha.com/ipo/466093/shriram-food-industry/",
+   "title": "Shriram Food Industry IPO — Zerodha"
+  },
+  {
+   "url": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/",
+   "title": "Shriram Food Industry IPO — Investorgain"
+  },
+  {
+   "url": "https://chanakyanipothi.com/shriram-food-industry-ipo-review/",
+   "title": "Shriram Food Industry IPO review — Chanakya Ni Pothi"
+  },
+  {
+   "url": "https://www.multibagg.ai/market-pulse/articles/ipo/shriram-food-industry-ipo",
+   "title": "Shriram Food Industry ₹150.43 cr IPO — Multibagg"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+   "title": "Shriram Food Industry IPO — Chittorgarh"
+  },
+  {
+   "url": "https://paisakaudi.com/shriram-food-industry-ipo-review/",
+   "title": "Shriram Food Industry IPO review — Paisa Kaudi"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/shriram-food-industry-ipo",
+   "title": "Shriram Food Industry IPO — IPOji"
+  }
+ ],
+ "generatedAt": "2026-12-24T08:00:00+05:30"
+}

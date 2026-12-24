@@ -13,14 +13,14 @@
  "ofsCr": 12.24,
  "lotSize": 110,
  "summary": "Krishna Buildspace is a Gujarat-based EPC contractor that designs and builds residential, commercial, industrial and institutional projects, with an unexecuted order book of ₹703.8 cr at October 2026. Revenue grew from ₹172 cr in FY24 to ₹256 cr in FY26 and profit after tax rose 66% in FY26 to ₹25.1 cr, but operating cash flow was negative in FY26 and again in the six months to September 2026. One customer gave 55.7% of revenue in those six months, and contingent liabilities were about 75% of net worth. At the upper band the post-issue P/E is about 21.4x on FY26 profit, above the 12.6x median of the listed peers named in the RHP.",
- "score": 20,
+ "score": 4,
  "checksScore": 59,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 16,
+   "detail": "Subscribed 1.18x retail, 1x QIB, 0.61x NII, 1.01x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",

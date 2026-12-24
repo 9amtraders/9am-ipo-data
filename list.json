@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "ipos": [
   {
    "name": "Lalbaba Engineering",
@@ -466,12 +466,12 @@
    "registrar": "mufg",
    "allotment": "2026-12-23",
    "sub": {
-    "qib": 0.22,
-    "nii": 39.14,
-    "retail": 10.53,
-    "total": 13.72,
-    "asOf": "2026-12-21 21:00",
-    "final": false,
+    "qib": 238.53,
+    "nii": 127.41,
+    "retail": 26.53,
+    "total": 108.72,
+    "asOf": "2026-12-23",
+    "final": true,
     "retailShares": 7519531,
     "minAppShares": 27,
     "retailApps": null,
@@ -520,16 +520,16 @@
    "registrar": "skyline",
    "allotment": "2026-12-24",
    "sub": {
-    "qib": 3.33,
-    "nii": 0.97,
-    "retail": 0.1,
-    "total": 0.44,
-    "asOf": "2026-12-21 17:54",
+    "qib": 4.35,
+    "nii": 1.23,
+    "retail": 0.79,
+    "total": 0.99,
+    "asOf": "2026-12-23",
     "final": false,
     "retailShares": 3648000,
     "minAppShares": 2400,
-    "retailApps": 145,
-    "source": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/"
+    "retailApps": null,
+    "source": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009"
    }
   },
   {
@@ -547,16 +547,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-24",
    "sub": {
-    "qib": 0.0,
-    "nii": 0.01,
-    "retail": 0.02,
-    "total": 0.02,
-    "asOf": "2026-12-21 19:01",
+    "qib": null,
+    "nii": 0.34,
+    "retail": null,
+    "total": 0.13,
+    "asOf": "2026-12-23 12:30",
     "final": false,
     "retailShares": 3136000,
     "minAppShares": 3200,
-    "retailApps": 20,
-    "source": "https://www.stockezee.com/ipo/neptune-holidays-sme-ipo"
+    "retailApps": null,
+    "source": "https://www.arthneeti.com/ipo/neptune-holidays-ipo/subscription-status"
    }
   },
   {
@@ -572,7 +572,19 @@
    "listing": "2026-12-30",
    "band": "₹93 – ₹98",
    "registrar": "mufg",
-   "allotment": "2026-12-28"
+   "allotment": "2026-12-28",
+   "sub": {
+    "qib": null,
+    "nii": 0.3,
+    "retail": 0.95,
+    "total": 0.25,
+    "asOf": "2026-12-23 17:21",
+    "final": false,
+    "retailShares": 36637095,
+    "minAppShares": 153,
+    "retailApps": null,
+    "source": "https://ipogyani.com/ipo/sagar-defence-engineering-ipo/subscription"
+   }
   },
   {
    "name": "Krishna Buildspace",
@@ -587,7 +599,19 @@
    "listing": "2026-12-30",
    "band": "₹129 – ₹136",
    "registrar": "mufg",
-   "allotment": "2026-12-28"
+   "allotment": "2026-12-28",
+   "sub": {
+    "qib": 1.0,
+    "nii": 0.61,
+    "retail": 1.18,
+    "total": 1.01,
+    "asOf": "2026-12-23 17:21",
+    "final": false,
+    "retailShares": 3465000,
+    "minAppShares": 110,
+    "retailApps": null,
+    "source": "https://ipogyani.com/ipo/krishna-buildspace-ipo/subscription"
+   }
   },
   {
    "name": "Supreet Chemicals",
@@ -603,7 +627,19 @@
    "listing": "2026-12-30",
    "band": "₹134 – ₹142",
    "registrar": "mufg",
-   "allotment": "2026-12-28"
+   "allotment": "2026-12-28",
+   "sub": {
+    "qib": 1.92,
+    "nii": 4.39,
+    "retail": 1.92,
+    "total": 2.45,
+    "asOf": "2026-12-23 17:21",
+    "final": false,
+    "retailShares": 10447762,
+    "minAppShares": 105,
+    "retailApps": null,
+    "source": "https://ipogyani.com/ipo/supreet-chemicals-ipo/subscription"
+   }
   },
   {
    "name": "Maharaja Polyfab",
@@ -619,7 +655,19 @@
    "listing": "2026-12-30",
    "band": "₹84",
    "registrar": "purva",
-   "allotment": "2026-12-28"
+   "allotment": "2026-12-28",
+   "sub": {
+    "qib": null,
+    "nii": 0.33,
+    "retail": null,
+    "total": 0.36,
+    "asOf": "2026-12-22 21:00",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": null,
+    "retailApps": null,
+    "source": "https://www.arthneeti.com/ipo/maharaja-polyfab-ipo/subscription-status"
+   }
   },
   {
    "name": "Transline Technologies",
@@ -651,6 +699,53 @@
    "listing": "2027-01-04",
    "band": "₹77 – ₹81",
    "registrar": "integrated",
+   "allotment": "2026-12-31"
+  },
+  {
+   "name": "Oswal Cables",
+   "aka": [
+    "Oswal Cables IPO",
+    "Oswal Cable",
+    "Oswaal Cables"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "band": "₹100 – ₹106",
+   "registrar": "mufg",
+   "allotment": "2026-12-31"
+  },
+  {
+   "name": "Shriram Food Industry",
+   "aka": [
+    "Shriram Food",
+    "Shriram Foods",
+    "Shree Ram Food Industry",
+    "Greta Group rice",
+    "Shriram Food Industry IPO"
+   ],
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "band": "₹52 – ₹57",
+   "registrar": "mufg",
+   "allotment": "2026-12-31"
+  },
+  {
+   "name": "Utazzo Services",
+   "aka": [
+    "Utazzo",
+    "Utazo Services",
+    "Utazzo Services IPO"
+   ],
+   "board": "SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "band": "₹63",
+   "registrar": "mas",
    "allotment": "2026-12-31"
   },
   {

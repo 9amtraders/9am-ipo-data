@@ -13,14 +13,14 @@
  "ofsCr": 9.41,
  "lotSize": 1600,
  "summary": "Maharaja Polyfab makes printed, coloured and laminated woven plastic bags for animal feed, seed, consumer goods and mining customers at one site in Bargarh, Odisha, where production began in 2023. Revenue grew from ₹18.5 cr in FY24 to ₹56.2 cr in FY26 and profit after tax rose from ₹2.9 cr to ₹10.7 cr in FY26, but operating cash flow has been negative every year. Of the ₹47.5 cr issue, ₹38.1 cr is fresh money, mostly for machinery at a third unit. At ₹84 the post-issue P/E is about 14.8x on FY26 profit, below the 23.9x median of the listed peers; investors got shares at ₹23 in February 2026, before a bonus issue.",
- "score": 41,
+ "score": 17,
  "checksScore": 66,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.33x NII, 0.36x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "5 red flags took 25 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the issue is not fully subscribed so far.",
  "counts": {
   "pass": 19,
   "caution": 4,

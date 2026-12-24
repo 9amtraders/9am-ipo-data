@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -2761,7 +2761,13 @@
       "https://gmpwala.in/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-23",
+    "open": 71,
+    "source": "https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html"
+   },
+   "issuePrice": 72
   },
   "svatantramicrofin": {
    "name": "Svatantra Microfin",
@@ -2823,7 +2829,13 @@
       "https://gmpwala.in/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-23",
+    "open": 112,
+    "source": "https://www.business-standard.com/markets/news/svatantra-microfin-shares-see-muted-debut-list-at-nearly-2-premium-126122300156_1.html"
+   },
+   "issuePrice": 110
   },
   "applcontainers": {
    "name": "Appl Containers",

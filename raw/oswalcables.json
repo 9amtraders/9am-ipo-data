@@ -1,0 +1,253 @@
+{
+ "name": "Oswal Cables",
+ "board": "Mainboard",
+ "sector": "Power conductors and cables",
+ "exchange": "NSE, BSE",
+ "open": "2026-12-28",
+ "close": "2026-12-30",
+ "listing": "2027-01-04",
+ "priceBand": "₹100 – ₹106",
+ "issueSizeCr": 435.0,
+ "freshCr": 300.0,
+ "ofsCr": 135.0,
+ "lotSize": 141,
+ "researchedOn": "2026-12-24",
+ "summary": "Oswal Cables, incorporated in 1971, makes power conductors up to 765 kV, LV/MV energy cables, building wires and railway signalling cables at plants in Jaipur and Medak, and energy transmission and distribution makes up over 80% of its revenue. Revenue rose from ₹487.8 cr in FY24 to ₹630.4 cr in FY25 but slipped to ₹614.8 cr in FY26, profit after tax fell 2.8% to ₹28.9 cr, operating cash flow was negative ₹52.5 cr in FY26 and borrowings more than doubled to ₹233.3 cr. Of the ₹435 cr issue, ₹300 cr is fresh money (₹178.7 cr for a new cables and wires plant, ₹48 cr for debt repayment) and ₹135 cr is an offer for sale by the Talera family. At the ₹106 upper band the post-issue market cap is about ₹2,303 cr, about 79.6x FY26 profit, against a median of about 38.6x for the listed peers, and contingent liabilities of ₹122.6 cr are large relative to net worth.",
+ "checks": {
+  "fh1": {
+   "status": "caution",
+   "finding": "Revenue rose from ₹487.75 cr (FY24) to ₹614.77 cr (FY26), a CAGR of about 12.3%.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "fh2": {
+   "status": "flag",
+   "finding": "Revenue fell in the latest year, from ₹630.42 cr in FY25 to ₹614.77 cr in FY26.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "fh3": {
+   "status": "caution",
+   "finding": "Debt to equity was 1.70 in FY26 and about 1.73 in September 2026 (borrowings ₹314.13 cr vs net worth ₹181.77 cr).",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "fh4": {
+   "status": "flag",
+   "finding": "Borrowings rose about 124% (₹104.34 cr to ₹233.32 cr) while revenue rose about 26% over FY24–FY26.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "fh5": {
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹78.95 cr, ₹108.58 cr, ₹137.45 cr (FY24–FY26), and ₹181.77 cr in September 2026.",
+   "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
+  },
+  "fh6": {
+   "status": "flag",
+   "finding": "Cash flow from operations was negative ₹52.50 cr in FY26, after ₹49.22 cr in FY25.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "pr1": {
+   "status": "flag",
+   "finding": "Profit after tax fell 2.8% in FY26, from ₹29.77 cr to ₹28.93 cr.",
+   "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
+  },
+  "pr2": {
+   "status": "caution",
+   "finding": "PAT margin on total income slipped from about 5.3% in FY24 (₹26.74 cr on ₹504.46 cr) to 4.62% in FY26, about 0.7 percentage points lower.",
+   "source": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/"
+  },
+  "pr3": {
+   "status": "pass",
+   "finding": "Return on net worth was 21.05% in FY26.",
+   "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
+  },
+  "pr4": {
+   "status": "pass",
+   "finding": "ROCE was 15.27% in FY26.",
+   "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
+  },
+  "pr5": {
+   "status": "na",
+   "finding": "Peer profit or EBITDA margins were not found, so the comparison can't be made; Oswal's FY26 EBITDA margin was 9.27%.",
+   "source": ""
+  },
+  "va1": {
+   "status": "flag",
+   "finding": "Post-issue P/E of about 79.6x at ₹106 (₹2,303.4 cr market cap on FY26 PAT of ₹28.93 cr) vs a listed-peer median of about 38.6x (KEI Industries 38.56x).",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "va2": {
+   "status": "na",
+   "finding": "Peer price-to-book figures were not found; Oswal's post-issue P/B is about 4.8x on September 2026 net worth plus the ₹300 cr fresh issue.",
+   "source": ""
+  },
+  "va3": {
+   "status": "na",
+   "finding": "Peer market caps were not found; Oswal's ₹2,303.4 cr market cap is about 3.7x FY26 revenue.",
+   "source": ""
+  },
+  "va4": {
+   "status": "na",
+   "finding": "The company raised about ₹140 cr from ValueQuest and Malabar Investments in December 2026, but the share price of that round was not found.",
+   "source": ""
+  },
+  "pg1": {
+   "status": "pass",
+   "finding": "Promoters hold 93.00% before the issue and 75.04% after it.",
+   "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
+  },
+  "pg2": {
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  "pg3": {
+   "status": "na",
+   "finding": "Premises are leased from promoters and group members, but related-party transaction totals were not found.",
+   "source": ""
+  },
+  "pg4": {
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  "is1": {
+   "status": "caution",
+   "finding": "The ₹135 cr offer for sale is about 31% of the ₹435 cr issue.",
+   "source": "https://www.5paisa.com/news/oswal-cables-sets-ipo-price-band-at-100-106-to-raise-435-crore"
+  },
+  "is2": {
+   "status": "caution",
+   "finding": "The ₹435 cr issue is about 18.9% of the ₹2,303.4 cr post-issue market cap.",
+   "source": "https://www.5paisa.com/news/oswal-cables-sets-ipo-price-band-at-100-106-to-raise-435-crore"
+  },
+  "is3": {
+   "status": "na",
+   "finding": "The selling shareholders' average acquisition cost was not found.",
+   "source": ""
+  },
+  "up1": {
+   "status": "pass",
+   "finding": "₹178.74 cr of the ₹300 cr fresh issue (about 60%) goes to capex for a new cables and wires plant.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "up2": {
+   "status": "pass",
+   "finding": "₹48 cr of the ₹300 cr fresh issue (16%) goes to repaying borrowings.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "up3": {
+   "status": "caution",
+   "finding": "General corporate purposes take ₹73.27 cr, about 24.4% of the ₹300 cr fresh issue.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "up4": {
+   "status": "na",
+   "finding": "The lenders whose loans will be repaid were not named in the sources found.",
+   "source": ""
+  },
+  "lg1": {
+   "status": "na",
+   "finding": "Total outstanding litigation against the company was not found.",
+   "source": ""
+  },
+  "lg2": {
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  "lg3": {
+   "status": "flag",
+   "finding": "Contingent liabilities of ₹122.61 cr, mostly bank guarantees and letters of credit, are about 67% of September 2026 net worth of ₹181.77 cr.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "rk1": {
+   "status": "caution",
+   "finding": "The top ten customers made up 57% to 79% of revenue across the six months to September 2026 and the last three years.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  },
+  "rk2": {
+   "status": "na",
+   "finding": "The top ten suppliers made up 68% to 85% of raw-material purchases, but the largest single supplier's share was not found.",
+   "source": ""
+  },
+  "rk3": {
+   "status": "pass",
+   "finding": "The company was incorporated in 1971.",
+   "source": "https://trendlyne.com/ipo/detail/2249/oswal-cables-ltd/"
+  },
+  "rk4": {
+   "status": "caution",
+   "finding": "The auditors included emphasis-of-matter paragraphs on a US duty refund claim, past write-offs pending regulatory clearance and balances pending confirmation.",
+   "source": "https://www.ipo360.in/company/oswal-cables-limited-ipo"
+  }
+ },
+ "ipoMetrics": {
+  "rev_cagr": 12.3,
+  "pat_margin": 4.62,
+  "roe": 21.05,
+  "roce": 15.27,
+  "de": 1.7,
+  "pe": 79.6,
+  "pb": 4.78
+ },
+ "patGrowth": -2.8,
+ "peers": [
+  {
+   "name": "KEI Industries",
+   "metrics": {
+    "roe": 13.78,
+    "pe": 38.56
+   }
+  },
+  {
+   "name": "Apar Industries",
+   "metrics": {
+    "roe": 18.11,
+    "pe": 63.8
+   }
+  },
+  {
+   "name": "Universal Cables",
+   "metrics": {
+    "roe": 8.63,
+    "pe": 22.84
+   }
+  },
+  {
+   "name": "Dynamic Cables",
+   "metrics": {
+    "roe": 18.47,
+    "pe": 19.37
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.ipo360.in/company/oswal-cables-limited-ipo",
+   "title": "Oswal Cables IPO — IPO360"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+   "title": "Oswal Cables IPO — Chittorgarh"
+  },
+  {
+   "url": "https://www.5paisa.com/news/oswal-cables-sets-ipo-price-band-at-100-106-to-raise-435-crore",
+   "title": "Oswal Cables sets IPO price band at ₹100–106 — 5paisa"
+  },
+  {
+   "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
+   "title": "Oswal Cables IPO — IPOji"
+  },
+  {
+   "url": "https://trendlyne.com/ipo/detail/2249/oswal-cables-ltd/",
+   "title": "Oswal Cables IPO — Trendlyne"
+  },
+  {
+   "url": "https://authenticpress.news/oswal-cables-limited-rs-435-crore-ipo-opens-on-december-28-price-band-fixed-at-rs100-106/",
+   "title": "Oswal Cables ₹435 cr IPO opens on December 28 — Authentic Press"
+  },
+  {
+   "url": "https://deshgujarat.com/2026/12/23/oswal-cables-limited-initial-public-offer-to-open-on-dec-28",
+   "title": "Oswal Cables IPO to open on Dec 28 — DeshGujarat"
+  }
+ ]
+}
