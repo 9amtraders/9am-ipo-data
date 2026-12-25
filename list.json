@@ -1,61 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ipos": [
-  {
-   "name": "Lalbaba Engineering",
-   "aka": [
-    "Lalbaba",
-    "Lal Baba Engineering",
-    "Lalbaba Engineering IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "band": "₹400 – ₹422",
-   "registrar": "mufg",
-   "allotment": "2026-12-15",
-   "sub": {
-    "qib": 148.87,
-    "nii": 70.77,
-    "retail": 16.92,
-    "total": 66.16,
-    "asOf": "2026-12-14 17:00",
-    "final": true,
-    "retailShares": 8020140,
-    "minAppShares": 35,
-    "retailApps": 3425183,
-    "source": "https://www.ipoji.com/ipo-subscription/lalbaba-engineering-ipo"
-   }
-  },
-  {
-   "name": "Social Worth Technologies",
-   "aka": [
-    "Social Worth",
-    "EarlySalary",
-    "Fibe",
-    "Social Worth Technologies IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "band": "₹170 – ₹179",
-   "registrar": "mufg",
-   "allotment": "2026-12-15",
-   "sub": {
-    "qib": 7.37,
-    "nii": 2.09,
-    "retail": 0.58,
-    "total": 2.79,
-    "asOf": "2026-12-14 17:40",
-    "final": true,
-    "retailShares": 28427964,
-    "minAppShares": 83,
-    "retailApps": 96376,
-    "source": "https://www.ipoguru.in/ipo-subscription/social-worth-technologies-ipo"
-   }
-  },
   {
    "name": "PRISM",
    "aka": [
@@ -492,12 +437,12 @@
    "registrar": "bigshare",
    "allotment": "2026-12-23",
    "sub": {
-    "qib": 1.68,
-    "nii": 4.62,
-    "retail": 3.28,
-    "total": 3.12,
-    "asOf": "2026-12-21 17:07",
-    "final": false,
+    "qib": 4.93,
+    "nii": 15.65,
+    "retail": 10.62,
+    "total": 10.08,
+    "asOf": "2026-12-22 17:54",
+    "final": true,
     "retailShares": 835200,
     "minAppShares": 3200,
     "retailApps": null,
@@ -521,15 +466,15 @@
    "allotment": "2026-12-24",
    "sub": {
     "qib": 4.35,
-    "nii": 1.23,
-    "retail": 0.79,
-    "total": 0.99,
-    "asOf": "2026-12-23",
-    "final": false,
+    "nii": 2.84,
+    "retail": 4.46,
+    "total": 3.89,
+    "asOf": "2026-12-23 17:00",
+    "final": true,
     "retailShares": 3648000,
     "minAppShares": 2400,
-    "retailApps": null,
-    "source": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009"
+    "retailApps": 6786,
+    "source": "https://www.ipoguru.in/ipo-subscription/ecofuel-systems-india-sme-ipo"
    }
   },
   {
@@ -547,16 +492,16 @@
    "registrar": "bigshare",
    "allotment": "2026-12-24",
    "sub": {
-    "qib": null,
-    "nii": 0.34,
-    "retail": null,
-    "total": 0.13,
-    "asOf": "2026-12-23 12:30",
-    "final": false,
+    "qib": 2.46,
+    "nii": 3.66,
+    "retail": 0.24,
+    "total": 1.12,
+    "asOf": "2026-12-23 17:00",
+    "final": true,
     "retailShares": 3136000,
     "minAppShares": 3200,
-    "retailApps": null,
-    "source": "https://www.arthneeti.com/ipo/neptune-holidays-ipo/subscription-status"
+    "retailApps": 239,
+    "source": "https://www.ipoguru.in/ipo-subscription/neptune-holidays-sme-ipo"
    }
   },
   {
@@ -574,16 +519,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": null,
-    "nii": 0.3,
-    "retail": 0.95,
-    "total": 0.25,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
-    "retailShares": 36637095,
+    "qib": 1.47,
+    "nii": 1.82,
+    "retail": 2.97,
+    "total": 1.84,
+    "asOf": "2026-12-24 17:00",
+    "final": true,
+    "retailShares": 34767857,
     "minAppShares": 153,
     "retailApps": null,
-    "source": "https://ipogyani.com/ipo/sagar-defence-engineering-ipo/subscription"
+    "source": "https://hdfcsky.com/news/sagar-defence-engineering-ipo-subscription-status-day-3"
    }
   },
   {
@@ -601,16 +546,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": 1.0,
-    "nii": 0.61,
-    "retail": 1.18,
-    "total": 1.01,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
+    "qib": 1.9,
+    "nii": 10.02,
+    "retail": 7.61,
+    "total": 6.5,
+    "asOf": "2026-12-24 16:59",
+    "final": true,
     "retailShares": 3465000,
     "minAppShares": 110,
     "retailApps": null,
-    "source": "https://ipogyani.com/ipo/krishna-buildspace-ipo/subscription"
+    "source": "https://hdfcsky.com/news/krishna-buildspace-ipo-subscription-status-day-3"
    }
   },
   {
@@ -629,16 +574,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": 1.92,
-    "nii": 4.39,
-    "retail": 1.92,
-    "total": 2.45,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
-    "retailShares": 10447762,
+    "qib": 29.01,
+    "nii": 125.58,
+    "retail": 20.06,
+    "total": 45.23,
+    "asOf": "2026-12-24 17:04",
+    "final": true,
+    "retailShares": 9859154,
     "minAppShares": 105,
     "retailApps": null,
-    "source": "https://ipogyani.com/ipo/supreet-chemicals-ipo/subscription"
+    "source": "https://hdfcsky.com/news/supreet-chemicals-ipo-subscription-status-day-3"
    }
   },
   {
@@ -658,15 +603,15 @@
    "allotment": "2026-12-28",
    "sub": {
     "qib": null,
-    "nii": 0.33,
-    "retail": null,
-    "total": 0.36,
-    "asOf": "2026-12-22 21:00",
-    "final": false,
-    "retailShares": null,
+    "nii": 0.8,
+    "retail": 1.83,
+    "total": 1.32,
+    "asOf": "2026-12-24 17:54",
+    "final": true,
+    "retailShares": 2560000,
     "minAppShares": null,
     "retailApps": null,
-    "source": "https://www.arthneeti.com/ipo/maharaja-polyfab-ipo/subscription-status"
+    "source": "https://www.chittorgarh.com/ipo_subscription/maharaja-polyfab-ipo/3263/"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -2442,7 +2442,12 @@
       "https://gmpwala.in/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-24",
+    "open": 509.0,
+    "source": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+   }
   },
   "dasrahealthcare": {
    "name": "Dasra Healthcare",
@@ -2899,7 +2904,12 @@
       "https://gmpwala.in/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-24",
+    "open": 850.0,
+    "source": "https://stockpil.com/carlsberg-india-ipo-listing-premium-hotel-polo-falls"
+   }
   },
   "ujinpharma": {
    "name": "Ujin Pharma",
@@ -2951,7 +2961,12 @@
       "https://www.ipo360.in/company/ujin-pharma-limited-ipo"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-24",
+    "open": 166.0,
+    "source": "https://stockpil.com/carlsberg-india-ipo-listing-premium-hotel-polo-falls"
+   }
   },
   "hotelpolotowers": {
    "name": "Hotel Polo Towers",
@@ -3003,7 +3018,12 @@
       "https://ipomaster.net/ipo-gmp"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-24",
+    "open": 240.0,
+    "source": "https://stockpil.com/carlsberg-india-ipo-listing-premium-hotel-polo-falls"
+   }
   },
   "haritindustries": {
    "name": "Harit Industries",

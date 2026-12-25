@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1200,
  "summary": "Eco Fuel Systems (India), incorporated in 2003, distributes, fits and tests CNG, LPG and LNG conversion kits for vehicles and sells Italy's Lovato-branded kits in India. Revenue grew about 17% in FY26 to ₹95.1 cr, but profit after tax was almost flat at ₹12.4 cr and operating cash flow was negative ₹13.6 cr. Its exclusive agreement with kit supplier Landi Renzo is valid only until 31 December 2026, two days after the planned listing. The ₹64.83 cr issue is entirely fresh money, about half of it for working capital, at a post-issue P/E of about 19x. Litigation, related-party and contingent liability figures are from the earlier draft prospectus.",
- "score": 9,
+ "score": 22,
  "checksScore": 61,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 0.79x retail, 4.35x QIB, 1.23x NII, 0.99x overall (bidding still open)."
+   "score": 36,
+   "detail": "Subscribed 4.46x retail, 4.35x QIB, 2.84x NII, 3.89x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "4 red flags took 20 points off. Capped at 50 because of 4 or more red flags.",
  "counts": {
   "pass": 15,
   "caution": 7,

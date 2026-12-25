@@ -1,75 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ipos": [
-  {
-   "name": "Lalbaba Engineering",
-   "aka": [
-    "Lalbaba",
-    "Lal Baba Engineering",
-    "Lalbaba Engineering IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "band": "₹400 – ₹422",
-   "hasReport": true,
-   "score": 49,
-   "registrar": "mufg",
-   "allotment": "2026-12-15",
-   "sub": {
-    "qib": 148.87,
-    "nii": 70.77,
-    "retail": 16.92,
-    "total": 66.16,
-    "retailShares": 8020140,
-    "minAppShares": 35,
-    "retailApps": 3425183,
-    "asOf": "2026-12-14 17:00",
-    "final": true,
-    "source": "https://www.ipoji.com/ipo-subscription/lalbaba-engineering-ipo"
-   },
-   "allot": {
-    "chance": 6.7,
-    "oneIn": 15,
-    "basis": "applications"
-   }
-  },
-  {
-   "name": "Social Worth Technologies",
-   "aka": [
-    "Social Worth",
-    "EarlySalary",
-    "Fibe",
-    "Social Worth Technologies IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "band": "₹170 – ₹179",
-   "hasReport": true,
-   "score": 25,
-   "registrar": "mufg",
-   "allotment": "2026-12-15",
-   "sub": {
-    "qib": 7.37,
-    "nii": 2.09,
-    "retail": 0.58,
-    "total": 2.79,
-    "retailShares": 28427964,
-    "minAppShares": 83,
-    "retailApps": 96376,
-    "asOf": "2026-12-14 17:40",
-    "final": true,
-    "source": "https://www.ipoguru.in/ipo-subscription/social-worth-technologies-ipo"
-   },
-   "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
-   }
-  },
   {
    "name": "PRISM",
    "aka": [
@@ -609,24 +540,24 @@
    "listing": "2026-12-28",
    "band": "₹71 – ₹75",
    "hasReport": true,
-   "score": 60,
+   "score": 70,
    "registrar": "bigshare",
    "allotment": "2026-12-23",
    "sub": {
-    "qib": 1.68,
-    "nii": 4.62,
-    "retail": 3.28,
-    "total": 3.12,
+    "qib": 4.93,
+    "nii": 15.65,
+    "retail": 10.62,
+    "total": 10.08,
     "retailShares": 835200,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-21 17:07",
-    "final": false,
+    "asOf": "2026-12-22 17:54",
+    "final": true,
     "source": "https://www.chittorgarh.com/ipo_subscription/apar-advertisers-ipo/3196/"
    },
    "allot": {
-    "chance": 30.5,
-    "oneIn": 3,
+    "chance": 9.4,
+    "oneIn": 11,
     "basis": "estimate"
    }
   },
@@ -644,25 +575,25 @@
    "listing": "2026-12-29",
    "band": "₹102 – ₹108",
    "hasReport": true,
-   "score": 9,
+   "score": 22,
    "registrar": "skyline",
    "allotment": "2026-12-24",
    "sub": {
     "qib": 4.35,
-    "nii": 1.23,
-    "retail": 0.79,
-    "total": 0.99,
+    "nii": 2.84,
+    "retail": 4.46,
+    "total": 3.89,
     "retailShares": 3648000,
     "minAppShares": 2400,
-    "retailApps": null,
-    "asOf": "2026-12-23",
-    "final": false,
-    "source": "https://www.ipoplatform.com/ipo/ecofuel-systems-india-ipo/4009"
+    "retailApps": 6786,
+    "asOf": "2026-12-23 17:00",
+    "final": true,
+    "source": "https://www.ipoguru.in/ipo-subscription/ecofuel-systems-india-sme-ipo"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 22.4,
+    "oneIn": 4,
+    "basis": "applications"
    }
   },
   {
@@ -682,16 +613,21 @@
    "registrar": "bigshare",
    "allotment": "2026-12-24",
    "sub": {
-    "qib": null,
-    "nii": 0.34,
-    "retail": null,
-    "total": 0.13,
+    "qib": 2.46,
+    "nii": 3.66,
+    "retail": 0.24,
+    "total": 1.12,
     "retailShares": 3136000,
     "minAppShares": 3200,
-    "retailApps": null,
-    "asOf": "2026-12-23 12:30",
-    "final": false,
-    "source": "https://www.arthneeti.com/ipo/neptune-holidays-ipo/subscription-status"
+    "retailApps": 239,
+    "asOf": "2026-12-23 17:00",
+    "final": true,
+    "source": "https://www.ipoguru.in/ipo-subscription/neptune-holidays-sme-ipo"
+   },
+   "allot": {
+    "chance": 100.0,
+    "oneIn": 1,
+    "basis": "undersubscribed"
    }
   },
   {
@@ -707,25 +643,25 @@
    "listing": "2026-12-30",
    "band": "₹93 – ₹98",
    "hasReport": true,
-   "score": 0,
+   "score": 7,
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": null,
-    "nii": 0.3,
-    "retail": 0.95,
-    "total": 0.25,
-    "retailShares": 36637095,
+    "qib": 1.47,
+    "nii": 1.82,
+    "retail": 2.97,
+    "total": 1.84,
+    "retailShares": 34767857,
     "minAppShares": 153,
     "retailApps": null,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
-    "source": "https://ipogyani.com/ipo/sagar-defence-engineering-ipo/subscription"
+    "asOf": "2026-12-24 17:00",
+    "final": true,
+    "source": "https://hdfcsky.com/news/sagar-defence-engineering-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 33.7,
+    "oneIn": 3,
+    "basis": "estimate"
    }
   },
   {
@@ -741,24 +677,24 @@
    "listing": "2026-12-30",
    "band": "₹129 – ₹136",
    "hasReport": true,
-   "score": 4,
+   "score": 14,
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": 1.0,
-    "nii": 0.61,
-    "retail": 1.18,
-    "total": 1.01,
+    "qib": 1.9,
+    "nii": 10.02,
+    "retail": 7.61,
+    "total": 6.5,
     "retailShares": 3465000,
     "minAppShares": 110,
     "retailApps": null,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
-    "source": "https://ipogyani.com/ipo/krishna-buildspace-ipo/subscription"
+    "asOf": "2026-12-24 16:59",
+    "final": true,
+    "source": "https://hdfcsky.com/news/krishna-buildspace-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 84.7,
-    "oneIn": 1,
+    "chance": 13.1,
+    "oneIn": 8,
     "basis": "estimate"
    }
   },
@@ -776,24 +712,24 @@
    "listing": "2026-12-30",
    "band": "₹134 – ₹142",
    "hasReport": true,
-   "score": 36,
+   "score": 64,
    "registrar": "mufg",
    "allotment": "2026-12-28",
    "sub": {
-    "qib": 1.92,
-    "nii": 4.39,
-    "retail": 1.92,
-    "total": 2.45,
-    "retailShares": 10447762,
+    "qib": 29.01,
+    "nii": 125.58,
+    "retail": 20.06,
+    "total": 45.23,
+    "retailShares": 9859154,
     "minAppShares": 105,
     "retailApps": null,
-    "asOf": "2026-12-23 17:21",
-    "final": false,
-    "source": "https://ipogyani.com/ipo/supreet-chemicals-ipo/subscription"
+    "asOf": "2026-12-24 17:04",
+    "final": true,
+    "source": "https://hdfcsky.com/news/supreet-chemicals-ipo-subscription-status-day-3"
    },
    "allot": {
-    "chance": 52.1,
-    "oneIn": 2,
+    "chance": 5.0,
+    "oneIn": 20,
     "basis": "estimate"
    }
   },
@@ -811,20 +747,25 @@
    "listing": "2026-12-30",
    "band": "₹84",
    "hasReport": true,
-   "score": 17,
+   "score": 23,
    "registrar": "purva",
    "allotment": "2026-12-28",
    "sub": {
     "qib": null,
-    "nii": 0.33,
-    "retail": null,
-    "total": 0.36,
-    "retailShares": null,
+    "nii": 0.8,
+    "retail": 1.83,
+    "total": 1.32,
+    "retailShares": 2560000,
     "minAppShares": null,
     "retailApps": null,
-    "asOf": "2026-12-22 21:00",
-    "final": false,
-    "source": "https://www.arthneeti.com/ipo/maharaja-polyfab-ipo/subscription-status"
+    "asOf": "2026-12-24 17:54",
+    "final": true,
+    "source": "https://www.chittorgarh.com/ipo_subscription/maharaja-polyfab-ipo/3263/"
+   },
+   "allot": {
+    "chance": 54.6,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
@@ -1338,6 +1279,18 @@
    "archived": true
   },
   {
+   "name": "Lalbaba Engineering",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "band": "₹400 – ₹422",
+   "hasReport": true,
+   "score": 37,
+   "archived": true
+  },
+  {
    "name": "Mahanadi Coalfields",
    "aka": [],
    "board": "Mainboard",
@@ -1491,6 +1444,18 @@
    "band": "₹81",
    "hasReport": true,
    "score": 0,
+   "archived": true
+  },
+  {
+   "name": "Social Worth Technologies",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "band": "₹170 – ₹179",
+   "hasReport": true,
+   "score": 47,
    "archived": true
   },
   {

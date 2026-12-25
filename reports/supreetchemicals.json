@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 105,
  "summary": "Supreet Chemicals makes specialty chemical intermediates such as aromatic amines, sulphonamides and amino phenols at three plants in Vapi, Gujarat. Revenue grew from ₹240 cr in FY24 to ₹407 cr in FY26, while profit after tax rose 12.1% in FY26 to ₹58.2 cr. The whole ₹400 cr issue is fresh money, with ₹272.5 cr for a fourth plant and ₹65 cr for repaying ICICI Bank loans. At the upper band the post-issue P/E is about 24.1x on FY26 profit, below the 37.7x median of the seven listed peers in the RHP; the largest customer gave 23.5% of FY26 revenue, and a tax matter of ₹8.24 cr is pending against a promoter-director.",
- "score": 36,
+ "score": 64,
  "checksScore": 76,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 24,
-   "detail": "Subscribed 1.92x retail, 1.92x QIB, 4.39x NII, 2.45x overall (bidding still open)."
+   "score": 79,
+   "detail": "Subscribed 20.06x retail, 29.01x QIB, 125.58x NII, 45.23x overall."
   },
   {
    "name": "Profit growth (RHP)",

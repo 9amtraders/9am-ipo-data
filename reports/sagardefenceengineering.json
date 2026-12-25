@@ -13,14 +13,14 @@
  "ofsCr": 2209.5,
  "lotSize": 152,
  "summary": "Sagar Defence Engineering, incorporated in 2015, designs and builds unmanned boats, underwater vehicles, drones and ground robots run on its own autonomy software. Revenue rose from ₹39.5 cr in FY24 to ₹254.6 cr in FY26 and profit after tax grew 184.8% in FY26 to ₹87.9 cr, but operating cash flow was negative ₹31.7 cr and the Government of India gave 96.8% of revenue. Of the ₹3,409.5 cr issue, ₹1,200 cr is fresh money, mostly for a new campus at Nellore, and ₹2,209.5 cr is an offer for sale by holders including promoters whose average cost is ₹0.01 a share. At the upper band the post-issue P/E is about 246x on FY26 profit. Figures are from the red herring prospectus, with some details from the earlier updated draft.",
- "score": 0,
+ "score": 7,
  "checksScore": 66,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 0,
-   "detail": "Subscribed 0.95x retail, 0.3x NII, 0.25x overall (bidding still open)."
+   "score": 20,
+   "detail": "Subscribed 2.97x retail, 1.47x QIB, 1.82x NII, 1.84x overall."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers. Capped at 25 because the retail portion is not fully subscribed so far.",
+ "capReason": "8 red flags took 40 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
  "counts": {
   "pass": 21,
   "caution": 1,
