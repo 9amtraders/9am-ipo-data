@@ -59,6 +59,58 @@
     }
    ]
   },
+  "surya-ghar-reopen-2026": {
+   "policy_date": "2026-12-22",
+   "base_date": "2026-12-21",
+   "nifty_before": 25562.55,
+   "nifty_chg": -1.1,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 1.38,
+   "up": 3,
+   "down": 1,
+   "vs_nifty": 2.48,
+   "stocks": [
+    {
+     "name": "IREDA",
+     "group": "named",
+     "symbol": "IREDA",
+     "before": 112.93,
+     "now": 115.05,
+     "chg": 1.88
+    },
+    {
+     "name": "Premier Energies",
+     "group": "named",
+     "symbol": "PREMIERENE",
+     "before": 693.2,
+     "now": 703.35,
+     "chg": 1.46
+    },
+    {
+     "name": "Waaree Energies",
+     "group": "named",
+     "symbol": "WAAREEENER",
+     "before": 2000.0,
+     "now": 1924.0,
+     "chg": -3.8
+    },
+    {
+     "name": "Emmvee Photovoltaic",
+     "group": "named",
+     "symbol": "EMMVEE",
+     "before": 223.8,
+     "now": 237.15,
+     "chg": 5.97
+    },
+    {
+     "name": "Vikram Solar",
+     "group": "named",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
   "surya-ghar-pause-2026": {
    "policy_date": "2026-12-18",
    "base_date": "2026-12-17",
