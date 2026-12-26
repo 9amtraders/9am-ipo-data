@@ -70,13 +70,6 @@ null,
 0.59
 ],
 [
-"SHANKARA",
-"2025-09-24",
-"big fall, not corrected",
-null,
-0.245
-],
-[
 "NDLVENTURE",
 "2022-11-22",
 "big fall, not corrected",
@@ -112,6 +105,13 @@ null,
 0.553
 ],
 [
+"RSWM",
+"2022-12-16",
+"big fall, not corrected",
+null,
+0.607
+],
+[
 "ABFRL",
 "2025-05-22",
 "big fall, not corrected",
@@ -133,24 +133,10 @@ null,
 0.137
 ],
 [
-"TIL",
-"2024-03-26",
-"big fall, not corrected",
-null,
-0.282
-],
-[
 "DCMSRIND",
 "2025-12-26",
 "big fall, not corrected",
 null,
 0.317
-],
-[
-"SADHNANIQ",
-"2026-02-18",
-"big fall, not corrected",
-null,
-0.296
 ]
 ]
