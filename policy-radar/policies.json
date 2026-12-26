@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "policies": [
   {
    "id": "r125-hfc-add-2026",
@@ -19,10 +19,31 @@
    "verified": true
   },
   {
+   "id": "surya-ghar-reopen-2026",
+   "date": "2026-12-22",
+   "effective": "2027-01-04",
+   "title": "PM Surya Ghar rooftop solar portal to reopen for new applications on 4 Jan 2027",
+   "what": "MNRE said the PM Surya Ghar portal, paused on 18 Dec after hitting 1 crore applications, will take fresh applications again from 4 PM on 4 Jan 2027 under the regular mode, easing worries about rooftop solar demand. Separately, Parliament's first supplementary demands for 2026-27 set aside about ₹27,455 cr for the scheme's capital spending.",
+   "authority": "MNRE",
+   "category": "Scheme",
+   "stage": "Notified",
+   "impact": "Positive",
+   "sectors": "Solar, Renewable finance",
+   "stocks": "IREDA, Premier Energies, Waaree Energies, Emmvee Photovoltaic, Vikram Solar",
+   "also_watch": "",
+   "source_name": "5paisa (MNRE notice of 22 Dec)",
+   "source_url": "https://www.5paisa.com/news/ireda-shares-rise-10-5-percent-pm-surya-ghar-portal-reopening",
+   "added": "2026-12-26",
+   "verified": true,
+   "reaction_dir": "Up",
+   "reaction": "In trade on 23 Dec 2026 IREDA rose as much as 10.5%, Premier Energies 3.2%, Emmvee Photovoltaic 3.1%, Waaree Energies 2.3% and Vikram Solar about 1.7% (intraday moves, not closing figures).",
+   "reaction_url": "https://www.5paisa.com/news/ireda-shares-rise-10-5-percent-pm-surya-ghar-portal-reopening"
+  },
+  {
    "id": "surya-ghar-pause-2026",
    "date": "2026-12-18",
    "title": "PM Surya Ghar rooftop solar scheme stops taking new applications",
-   "what": "The portal for the rooftop solar subsidy has paused fresh direct applications after reaching its target of 1 crore households. The government says the scheme has not been discontinued, but no reopening date is set, which clouds future demand for Indian-made panels.",
+   "what": "The portal for the rooftop solar subsidy paused fresh direct applications after reaching its target of 1 crore households. The government said the scheme was not discontinued; on 22 Dec 2026 MNRE set 4 Jan 2027 as the date new applications reopen (see the separate entry).",
    "authority": "MNRE",
    "category": "Scheme",
    "stage": "In force",
