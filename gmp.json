@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -3077,7 +3077,12 @@
       "https://gmpwala.in/"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-24",
+    "open": 114.0,
+    "source": "https://www.chittorgarh.com/ipo_faqs/harit-industries-ipo/2960/"
+   }
   },
   "aparadvertisers": {
    "name": "Apar Advertisers",
