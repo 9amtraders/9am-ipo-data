@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "ipos": [
   {
    "name": "PRISM",
@@ -852,8 +852,8 @@
    "close": "2026-12-30",
    "listing": "2027-01-04",
    "band": "₹63",
-   "hasReport": false,
-   "score": null,
+   "hasReport": true,
+   "score": 56,
    "registrar": "mas",
    "allotment": "2026-12-31"
   },
