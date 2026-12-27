@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "policies": [
   {
    "id": "r125-hfc-add-2026",
@@ -16,6 +16,23 @@
    "source_name": "Angel One — duty on Chinese R-125 imports",
    "source_url": "https://www.angelone.in/news/economy/government-imposes-anti-dumping-duty-on-chinese-hfc-component-r-125-imports-for-5-years",
    "added": "2026-12-24",
+   "verified": true
+  },
+  {
+   "id": "ptbp-add-2026",
+   "date": "2026-12-23",
+   "title": "Anti-dumping duty on PTBP chemical from China and Taiwan for 5 years",
+   "what": "The Finance Ministry notified anti-dumping duty on para-tertiary butyl phenol (PTBP), used in resins and additives, at $115/t on Chinese imports and $28/t on Taiwanese imports, for five years (Notification 44/2026-Customs (ADD)). Goods routed through those countries are also covered.",
+   "authority": "Finance Ministry (CBIC), on DGTR findings",
+   "category": "Trade remedy",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Specialty chemicals",
+   "stocks": "Deepak Nitrite",
+   "also_watch": "Vinati Organics",
+   "source_name": "Sahi — Deepak Nitrite to benefit from PTBP duty",
+   "source_url": "https://www.sahi.com/news/deepak-nitrite-to-benefit-as-india-imposes-5-year-anti-dumping-duty-on-ptbp-imports",
+   "added": "2026-12-27",
    "verified": true
   },
   {
@@ -208,6 +225,24 @@
    "source_url": "https://www.businesstoday.in/india/story/relief-for-fuel-exporters-govt-slashes-diesel-windfall-tax-to-rs0-5litre-cuts-atf-export-levy-to-0-574154-2026-12-18",
    "added": "2026-12-19",
    "verified": true
+  },
+  {
+   "id": "almm-inverters-draft-2026",
+   "date": "2026-12-17",
+   "title": "Draft: approved-list (ALMM) rule proposed for solar inverters",
+   "what": "MNRE released a draft order requiring solar inverters used in government, subsidised, DISCOM-linked, net-metering and open-access projects to come only from listed makers, with local manufacturing and data rules phased in from 31 Dec 2027 to 1 Jan 2030, citing cybersecurity risks. Comments were due by 31 Dec 2026.",
+   "authority": "Ministry of New and Renewable Energy",
+   "category": "Approved list",
+   "stage": "Draft",
+   "impact": "Watch",
+   "sectors": "Solar, Power electronics",
+   "stocks": "",
+   "also_watch": "Waaree Energies",
+   "source_name": "PV Tech — MNRE proposes ALMM regime for solar inverters",
+   "source_url": "https://www.pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters/",
+   "added": "2026-12-27",
+   "verified": true,
+   "next_step": "Final ALMM order for inverters after comments (due 31 Dec 2026)"
   },
   {
    "id": "india-eu-fta-2026",
