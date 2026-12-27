@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "as_of": "2026-12-24",
  "nifty_now": 25280.4,
  "unmapped": [
@@ -20,7 +20,8 @@
   "Navin Fluorine",
   "Union Bank of India",
   "Uttam Sugar Mills",
-  "Vikram Solar"
+  "Vikram Solar",
+  "Vinati Organics"
  ],
  "policies": {
   "r125-hfc-add-2026": {
@@ -53,6 +54,34 @@
     },
     {
      "name": "Navin Fluorine",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "ptbp-add-2026": {
+   "policy_date": "2026-12-23",
+   "base_date": "2026-12-22",
+   "nifty_before": 25465.2,
+   "nifty_chg": -0.73,
+   "verdict": "Fell",
+   "basis": "named",
+   "avg_chg": -0.74,
+   "up": 0,
+   "down": 1,
+   "vs_nifty": -0.01,
+   "stocks": [
+    {
+     "name": "Deepak Nitrite",
+     "group": "named",
+     "symbol": "DEEPAKNTR",
+     "before": 1581.8,
+     "now": 1570.1,
+     "chg": -0.74
+    },
+    {
+     "name": "Vinati Organics",
      "group": "watch",
      "symbol": null,
      "note": "no NSE symbol mapped"
@@ -472,6 +501,28 @@
      "group": "watch",
      "symbol": null,
      "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "almm-inverters-draft-2026": {
+   "policy_date": "2026-12-17",
+   "base_date": "2026-12-16",
+   "nifty_before": 25666.7,
+   "nifty_chg": -1.51,
+   "verdict": "Fell",
+   "basis": "watch",
+   "avg_chg": -17.03,
+   "up": 0,
+   "down": 1,
+   "vs_nifty": -15.52,
+   "stocks": [
+    {
+     "name": "Waaree Energies",
+     "group": "watch",
+     "symbol": "WAAREEENER",
+     "before": 2319.0,
+     "now": 1924.0,
+     "chg": -17.03
     }
    ]
   },
