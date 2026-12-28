@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -3413,6 +3413,19 @@
      "sources": [
       "https://www.ipo360.in/company/maharaja-polyfab-limited-ipo",
       "https://gmponipo.com/ipo-gmp-today"
+     ]
+    }
+   ]
+  },
+  "oswalcables": {
+   "name": "Oswal Cables",
+   "readings": [
+    {
+     "date": "2026-12-28",
+     "low": 6,
+     "high": 6,
+     "sources": [
+      "https://www.ipowiz.in/ipo/gmp/oswal-cables-ipo"
      ]
     }
    ]
