@@ -13,14 +13,14 @@
  "ofsCr": 29.64,
  "lotSize": 260,
  "summary": "Shriram Food Industry, part of the Greta Group and founded in 2014, processes and exports non-basmati rice in bulk, mostly under buyers' labels, from plants in Nagpur and Kachchh. Revenue roughly doubled from ₹666 cr in FY24 to ₹1,359 cr in FY25 but was flat at ₹1,346 cr in FY26, when profit after tax fell 24.3% to ₹32.4 cr on a thin 2.4% margin; borrowings rose to ₹254.5 cr by June 2026. Of the ₹150.43 cr issue, ₹120.79 cr is fresh money, of which ₹70 cr repays bank borrowings and the rest goes to general corporate purposes and issue expenses, with no money for new capacity. At the ₹57 upper band the post-issue P/E is about 18.5x FY26 earnings, above the 9.5x to 11.7x of the listed rice exporters named as peers, and the top ten customers made up 76.9% of revenue in the June 2026 quarter.",
- "score": 4,
+ "score": 0,
  "checksScore": 46,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 10,
+   "detail": "Subscribed 0.48x retail, 15.6x QIB, 8.04x NII, 2.82x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 10,
   "caution": 2,

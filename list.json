@@ -1,91 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "ipos": [
-  {
-   "name": "PRISM",
-   "aka": [
-    "OYO",
-    "Oravel Stays",
-    "OYO Rooms",
-    "Prism OYO",
-    "OYO IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
-   "band": "₹12 – ₹13",
-   "registrar": "mufg",
-   "allotment": "2026-12-16",
-   "sub": {
-    "qib": 1.71,
-    "nii": 1.58,
-    "retail": 2.88,
-    "total": 1.89,
-    "asOf": "2026-12-15 17:08",
-    "final": true,
-    "retailShares": 257615384,
-    "minAppShares": 1153,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/oravel-stays-ipo-subscription-status-day-3"
-   }
-  },
-  {
-   "name": "Atomberg Technologies",
-   "aka": [
-    "Atomberg",
-    "Atom Berg",
-    "Atomberg Fans",
-    "Atomberg Technologies IPO"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
-   "band": "₹120 – ₹127",
-   "registrar": "mufg",
-   "allotment": "2026-12-16",
-   "sub": {
-    "qib": 143.61,
-    "nii": 146.41,
-    "retail": 82.16,
-    "total": 132.55,
-    "asOf": "2026-12-15 20:12",
-    "final": true,
-    "retailShares": 10435892,
-    "minAppShares": 118,
-    "retailApps": 5635876,
-    "source": "https://www.ipoguru.in/ipo-subscription/atomberg-technologies-ipo"
-   }
-  },
-  {
-   "name": "Govindah Nutrition",
-   "aka": [
-    "Govindah",
-    "Govinda Nutrition",
-    "Govindah Nutrition IPO",
-    "Govindha Nutrition"
-   ],
-   "board": "SME",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "listing": "2026-12-18",
-   "band": "₹169 – ₹178",
-   "registrar": "bigshare",
-   "allotment": "2026-12-16",
-   "sub": {
-    "qib": 3.88,
-    "nii": 2.12,
-    "retail": 2.18,
-    "total": 2.18,
-    "asOf": "2026-12-15 17:19",
-    "final": true,
-    "retailShares": 2840000,
-    "minAppShares": 1600,
-    "retailApps": null,
-    "source": "https://hdfcsky.com/news/govindah-nutrition-ipo-subscription-status-day-3"
-   }
-  },
   {
    "name": "Dasra Healthcare",
    "aka": [
@@ -627,7 +542,19 @@
    "listing": "2027-01-04",
    "band": "₹252 – ₹265",
    "registrar": "bigshare",
-   "allotment": "2026-12-31"
+   "allotment": "2026-12-31",
+   "sub": {
+    "qib": 0.66,
+    "nii": 5.23,
+    "retail": 0.63,
+    "total": 1.63,
+    "asOf": "2026-12-28 23:37",
+    "final": false,
+    "retailShares": 5667025,
+    "minAppShares": 56,
+    "retailApps": null,
+    "source": "https://www.alphave.in/ipo"
+   }
   },
   {
    "name": "Conceptia Technologies",
@@ -644,7 +571,19 @@
    "listing": "2027-01-04",
    "band": "₹77 – ₹81",
    "registrar": "integrated",
-   "allotment": "2026-12-31"
+   "allotment": "2026-12-31",
+   "sub": {
+    "qib": 0.01,
+    "nii": 42.16,
+    "retail": 49.55,
+    "total": 34.46,
+    "asOf": "2026-12-28 23:37",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": 3200,
+    "retailApps": null,
+    "source": "https://www.alphave.in/ipo"
+   }
   },
   {
    "name": "Oswal Cables",
@@ -659,7 +598,19 @@
    "listing": "2027-01-04",
    "band": "₹100 – ₹106",
    "registrar": "mufg",
-   "allotment": "2026-12-31"
+   "allotment": "2026-12-31",
+   "sub": {
+    "qib": 0.17,
+    "nii": 0.41,
+    "retail": 0.56,
+    "total": 0.42,
+    "asOf": "2026-12-28 23:37",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": 141,
+    "retailApps": null,
+    "source": "https://www.alphave.in/ipo"
+   }
   },
   {
    "name": "Shriram Food Industry",
@@ -676,7 +627,19 @@
    "listing": "2027-01-04",
    "band": "₹52 – ₹57",
    "registrar": "mufg",
-   "allotment": "2026-12-31"
+   "allotment": "2026-12-31",
+   "sub": {
+    "qib": 15.6,
+    "nii": 8.04,
+    "retail": 0.48,
+    "total": 2.82,
+    "asOf": "2026-12-28 23:37",
+    "final": false,
+    "retailShares": null,
+    "minAppShares": 260,
+    "retailApps": null,
+    "source": "https://www.alphave.in/ipo"
+   }
   },
   {
    "name": "Utazzo Services",

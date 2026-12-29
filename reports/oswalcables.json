@@ -13,14 +13,14 @@
  "ofsCr": 135.0,
  "lotSize": 141,
  "summary": "Oswal Cables, incorporated in 1971, makes power conductors up to 765 kV, LV/MV energy cables, building wires and railway signalling cables at plants in Jaipur and Medak, and energy transmission and distribution makes up over 80% of its revenue. Revenue rose from ₹487.8 cr in FY24 to ₹630.4 cr in FY25 but slipped to ₹614.8 cr in FY26, profit after tax fell 2.8% to ₹28.9 cr, operating cash flow was negative ₹52.5 cr in FY26 and borrowings more than doubled to ₹233.3 cr. Of the ₹435 cr issue, ₹300 cr is fresh money (₹178.7 cr for a new cables and wires plant, ₹48 cr for debt repayment) and ₹135 cr is an offer for sale by the Talera family. At the ₹106 upper band the post-issue market cap is about ₹2,303 cr, about 79.6x FY26 profit, against a median of about 38.6x for the listed peers, and contingent liabilities of ₹122.6 cr are large relative to net worth.",
- "score": 8,
+ "score": 0,
  "checksScore": 43,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 50,
-   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+   "score": 0,
+   "detail": "Subscribed 0.56x retail, 0.17x QIB, 0.41x NII, 0.42x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers. Capped at 25 because the retail portion is not fully subscribed so far.",
  "counts": {
   "pass": 7,
   "caution": 8,

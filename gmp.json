@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -3189,7 +3189,12 @@
       "https://www.ipo360.in/company/anjali-labtech-limited-ipo"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-28",
+    "open": 807.4,
+    "source": "https://www.chittorgarh.com/ipo_faqs/anjali-labtech-ipo/2786/"
+   }
   },
   "translinetechnologies": {
    "name": "Transline Technologies",
