@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "policies": [
   {
    "id": "r125-hfc-add-2026",
@@ -28,12 +28,15 @@
    "stage": "In force",
    "impact": "Positive",
    "sectors": "Specialty chemicals",
-   "stocks": "Deepak Nitrite",
-   "also_watch": "Vinati Organics",
+   "stocks": "Deepak Nitrite, Vinati Organics",
+   "also_watch": "",
    "source_name": "Sahi — Deepak Nitrite to benefit from PTBP duty",
    "source_url": "https://www.sahi.com/news/deepak-nitrite-to-benefit-as-india-imposes-5-year-anti-dumping-duty-on-ptbp-imports",
    "added": "2026-12-27",
-   "verified": true
+   "verified": true,
+   "reaction_dir": "Up",
+   "reaction": "Vinati Organics, a PTBP maker that said it expects to benefit, rose about 5.7% on the NSE (₹1,108 to ₹1,171) in trade reported on 25 Dec 2026.",
+   "reaction_url": "https://www.equitybulls.com/news/381213/vinati-organics-expects-benefit-centre-imposes-anti-dumping"
   },
   {
    "id": "surya-ghar-reopen-2026",
@@ -626,7 +629,7 @@
    "id": "laptop-import-registration-2026",
    "date": "2026-11-01",
    "title": "Import registration for laptops and tablets",
-   "what": "DGFT moved laptop and tablet imports to a registration system from 1 Nov. Officials say it will be simple and non-restrictive at first, so watch for tightening.",
+   "what": "DGFT moved laptop and tablet imports to a registration system from 1 Nov. Officials say it will be simple and non-restrictive at first, so watch for tightening. On 21 Dec 2026 DGFT extended the system for all of 2027, with applications open from 23 Dec 2026.",
    "authority": "DGFT",
    "category": "Import curb",
    "stage": "In force",
