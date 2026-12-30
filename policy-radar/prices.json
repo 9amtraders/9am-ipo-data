@@ -20,8 +20,7 @@
   "Navin Fluorine",
   "Union Bank of India",
   "Uttam Sugar Mills",
-  "Vikram Solar",
-  "Vinati Organics"
+  "Vikram Solar"
  ],
  "policies": {
   "r125-hfc-add-2026": {
@@ -67,10 +66,10 @@
    "nifty_chg": -0.75,
    "verdict": "Rose",
    "basis": "named",
-   "avg_chg": 0.03,
-   "up": 1,
+   "avg_chg": 4.81,
+   "up": 2,
    "down": 0,
-   "vs_nifty": 0.78,
+   "vs_nifty": 5.56,
    "stocks": [
     {
      "name": "Deepak Nitrite",
@@ -82,9 +81,11 @@
     },
     {
      "name": "Vinati Organics",
-     "group": "watch",
-     "symbol": null,
-     "note": "no NSE symbol mapped"
+     "group": "named",
+     "symbol": "VINATIORGA",
+     "before": 1087.9,
+     "now": 1192.2,
+     "chg": 9.59
     }
    ]
   },
