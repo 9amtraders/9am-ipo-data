@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -3135,7 +3135,13 @@
       "https://www.ipo360.in/company/apar-advertisers-limited-ipo"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-28",
+    "open": 80.0,
+    "source": "https://univest.in/blogs/apar-advertisers-listing-today"
+   },
+   "issuePrice": 75
   },
   "anjalilabtech": {
    "name": "Anjali Labtech",
@@ -3300,7 +3306,13 @@
       "https://ipotrack.in/ipo/eco-fuel-systems-india"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-29",
+    "open": 90.0,
+    "source": "https://www.alphave.in/ipo/eco-fuel-systems-india/listing"
+   },
+   "issuePrice": 108
   },
   "neptuneholidays": {
    "name": "Neptune Holidays",
@@ -3348,7 +3360,13 @@
       "https://ipotrack.in/ipo/neptune-holidays"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-29",
+    "open": 72.0,
+    "source": "https://www.arthneeti.com/ipo/neptune-holidays-ipo/listing"
+   },
+   "issuePrice": 72
   },
   "supreetchemicals": {
    "name": "Supreet Chemicals",

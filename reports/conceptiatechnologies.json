@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1600,
  "summary": "Conceptia Technologies, incorporated in 2004, provides naval architecture and marine engineering services, software and skilled manpower to shipbuilding, defence, energy and manufacturing clients, and had an unexecuted order book of ₹46.55 cr in September 2026. Revenue from operations rose from ₹68.2 cr in FY24 to ₹91.8 cr in FY26 after a dip in FY25, and profit more than tripled in FY26 to ₹6.03 cr. The ₹21.07 cr issue is entirely fresh, with ₹9.9 cr for working capital and ₹6.5 cr for repaying HDFC Bank loans, and promoters' holding falls to about 39.8% after the issue. Pending tax proceedings of ₹10.77 cr and contingent liabilities of ₹10.72 cr are each about half of net worth, and one supplier accounted for 76.7% of purchases in FY26.",
- "score": 33,
+ "score": 76,
  "checksScore": 67,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 52,
-   "detail": "Subscribed 49.55x retail, 0.01x QIB, 42.16x NII, 34.46x overall (bidding still open)."
+   "score": 70,
+   "detail": "Subscribed 248.87x retail, 0.01x QIB, 239.75x NII, 180.66x overall (bidding still open)."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags.",
+ "capReason": "7 red flags took 35 points off. Capped at 50 because of 4 or more red flags. Raised to 76 (Strong) because the issue is subscribed 150x or more.",
  "counts": {
   "pass": 20,
   "caution": 3,

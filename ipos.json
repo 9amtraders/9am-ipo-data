@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "ipos": [
   {
    "name": "Dasra Healthcare",
@@ -675,25 +675,25 @@
    "listing": "2027-01-04",
    "band": "₹252 – ₹265",
    "hasReport": true,
-   "score": 5,
+   "score": 11,
    "registrar": "bigshare",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 0.66,
-    "nii": 5.23,
-    "retail": 0.63,
-    "total": 1.63,
+    "qib": 0.79,
+    "nii": 9.12,
+    "retail": 2.24,
+    "total": 3.3,
     "retailShares": 5667025,
     "minAppShares": 56,
     "retailApps": null,
-    "asOf": "2026-12-28 23:37",
+    "asOf": "2026-12-29 17:50",
     "final": false,
     "source": "https://www.alphave.in/ipo"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 44.6,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
@@ -711,24 +711,24 @@
    "listing": "2027-01-04",
    "band": "₹77 – ₹81",
    "hasReport": true,
-   "score": 33,
+   "score": 76,
    "registrar": "integrated",
    "allotment": "2026-12-31",
    "sub": {
     "qib": 0.01,
-    "nii": 42.16,
-    "retail": 49.55,
-    "total": 34.46,
-    "retailShares": null,
+    "nii": 239.75,
+    "retail": 248.87,
+    "total": 180.66,
+    "retailShares": 867200,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-28 23:37",
+    "asOf": "2026-12-29 17:50",
     "final": false,
     "source": "https://www.alphave.in/ipo"
    },
    "allot": {
-    "chance": 2.0,
-    "oneIn": 50,
+    "chance": 0.4,
+    "oneIn": 249,
     "basis": "estimate"
    }
   },
@@ -749,21 +749,21 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 0.17,
-    "nii": 0.41,
-    "retail": 0.56,
-    "total": 0.42,
-    "retailShares": null,
+    "qib": 0.46,
+    "nii": 1.74,
+    "retail": 1.67,
+    "total": 1.35,
+    "retailShares": 14957600,
     "minAppShares": 141,
     "retailApps": null,
-    "asOf": "2026-12-28 23:37",
+    "asOf": "2026-12-29 17:50",
     "final": false,
     "source": "https://www.alphave.in/ipo"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 59.9,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
@@ -785,21 +785,21 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 15.6,
-    "nii": 8.04,
-    "retail": 0.48,
-    "total": 2.82,
-    "retailShares": null,
+    "qib": 15.81,
+    "nii": 13.84,
+    "retail": 2.21,
+    "total": 5.71,
+    "retailShares": 18410000,
     "minAppShares": 260,
     "retailApps": null,
-    "asOf": "2026-12-28 23:37",
+    "asOf": "2026-12-29 17:50",
     "final": false,
     "source": "https://www.alphave.in/ipo"
    },
    "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
+    "chance": 45.2,
+    "oneIn": 2,
+    "basis": "estimate"
    }
   },
   {
