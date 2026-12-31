@@ -183,6 +183,7 @@ def load_sectors(old):
 NEWS_URL = "https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
 NEWS_STOCKS = 30            # headlines for the most-traded deal stocks of the last week
 NEWS_PER_STOCK = 3
+NEWS_MAX_MISSES = 3         # give up when Google News keeps refusing, so the job stays inside its time limit
 
 
 def clean_name(name, sym):
@@ -203,12 +204,18 @@ def fetch_news(deals, dates):
     top = sorted(tot, key=tot.get, reverse=True)[:NEWS_STOCKS]
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=10)
     out = {}
+    misses = 0
     for sym in top:
         q = f'"{clean_name(names[sym], sym)}" share OR stock when:10d'
         raw = fetch(NEWS_URL.format(q=urllib.parse.quote(q)), tries=2)
         time.sleep(1.2)
         if not raw:
+            misses += 1
+            if misses >= NEWS_MAX_MISSES:
+                print(f"news: Google News refused {misses} times in a row, stopping early", file=sys.stderr)
+                break
             continue
+        misses = 0
         try:
             items = ET.fromstring(raw).iter("item")
         except ET.ParseError:
@@ -311,7 +318,12 @@ def main():
     close_date, closes = latest_closes(used)
     if not closes:                               # keep yesterday's prices if NSE is slow
         close_date, closes = old.get("closeDate"), old.get("close", {})
-    news = fetch_news(deals, dates) or old.get("news", {})
+    news = fetch_news(deals, dates)
+    fresh = (dt.datetime.now(IST).date() - dt.timedelta(days=10)).isoformat()
+    for sym, items in old.get("news", {}).items():   # keep recent headlines Google would not send again today
+        keep = [n for n in items if n.get("d", "") >= fresh]
+        if keep:
+            news.setdefault(sym, keep)
     out = {
         "news": {k: v for k, v in news.items() if k in used},
         "updated": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M IST"),
