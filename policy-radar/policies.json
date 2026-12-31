@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "policies": [
+  {
+   "id": "jute-cvd-bd-nepal-2026",
+   "date": "2026-12-26",
+   "title": "Anti-subsidy duty on jute yarn, sacking and hessian from Bangladesh and Nepal",
+   "what": "The Finance Ministry imposed a five-year countervailing duty of $101.54–140.04 a tonne on jute yarn, twine, sacking and hessian from Bangladesh and $54.77–60.54 a tonne from Nepal (notified 26 Dec 2026). It comes on top of the anti-dumping duty in place since 2022, giving Indian jute mills more protection from cheaper imports.",
+   "authority": "Finance Ministry (Department of Revenue) on DGTR recommendation",
+   "category": "Trade remedy",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Jute",
+   "stocks": "",
+   "also_watch": "Ludlow Jute & Specialities, Cheviot Company, Gloster",
+   "source_name": "KNN India — Govt imposes five-year countervailing duty on jute imports",
+   "source_url": "https://knnindia.co.in/news/newsdetails/sectors/govt-imposes-five-year-countervailing-duty-on-jute-product-imports-from-bangladesh-nepal",
+   "added": "2026-12-31",
+   "verified": true
+  },
+  {
+   "id": "n-butanol-add-2026",
+   "date": "2026-12-24",
+   "title": "Anti-dumping duty on normal butanol from Taiwan and Saudi Arabia for 5 years",
+   "what": "The Finance Ministry imposed duties of $71–240 a tonne on n-butanol from Taiwan and $225 a tonne from Saudi Arabia for five years (Notification 46/2026-Customs (ADD), 24 Dec 2026), after a DGTR probe sought by Andhra Petrochemicals. Plasticiser and solvent makers that import n-butanol could face higher input costs.",
+   "authority": "Finance Ministry (CBIC) on DGTR recommendation",
+   "category": "Trade remedy",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Petrochemicals, Oxo-alcohols",
+   "stocks": "Andhra Petrochemicals",
+   "also_watch": "BPCL",
+   "source_name": "Peacock Tariff Consulting — Butanol Duty (Notification 46/2026-Customs ADD)",
+   "source_url": "https://www.peacocktariffconsulting.com/butanol-duty/",
+   "added": "2026-12-31",
+   "verified": true
+  },
   {
    "id": "r125-hfc-add-2026",
    "date": "2026-12-23",
