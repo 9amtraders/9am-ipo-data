@@ -4,17 +4,21 @@
  "nifty_now": 25078.65,
  "unmapped": [
   "Adani Enterprises",
+  "Andhra Petrochemicals",
   "Apollo Tyres",
   "Avadh Sugar & Energy",
   "BPCL",
   "Bank of India",
   "Bannari Amman Sugars",
   "CEAT",
+  "Cheviot Company",
+  "Gloster",
   "HPCL",
   "IOC",
   "Indian Bank",
   "JK Tyre",
   "Larsen & Toubro",
+  "Ludlow Jute & Specialities",
   "MRF",
   "MRPL",
   "Navin Fluorine",
@@ -23,6 +27,64 @@
   "Vikram Solar"
  ],
  "policies": {
+  "jute-cvd-bd-nepal-2026": {
+   "policy_date": "2026-12-26",
+   "base_date": "2026-12-24",
+   "nifty_before": 25280.4,
+   "nifty_chg": -0.8,
+   "verdict": null,
+   "basis": null,
+   "avg_chg": null,
+   "up": 0,
+   "down": 0,
+   "vs_nifty": null,
+   "stocks": [
+    {
+     "name": "Ludlow Jute & Specialities",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Cheviot Company",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Gloster",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
+  "n-butanol-add-2026": {
+   "policy_date": "2026-12-24",
+   "base_date": "2026-12-23",
+   "nifty_before": 25526.0,
+   "nifty_chg": -1.75,
+   "verdict": null,
+   "basis": null,
+   "avg_chg": null,
+   "up": 0,
+   "down": 0,
+   "vs_nifty": null,
+   "stocks": [
+    {
+     "name": "Andhra Petrochemicals",
+     "group": "named",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "BPCL",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    }
+   ]
+  },
   "r125-hfc-add-2026": {
    "policy_date": "2026-12-23",
    "base_date": "2026-12-22",
