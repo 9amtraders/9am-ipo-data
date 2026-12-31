@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ipos": [
   {
    "name": "Dasra Healthcare",
@@ -675,24 +675,24 @@
    "listing": "2027-01-04",
    "band": "₹252 – ₹265",
    "hasReport": true,
-   "score": 11,
+   "score": 22,
    "registrar": "bigshare",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 0.79,
-    "nii": 9.12,
-    "retail": 2.24,
-    "total": 3.3,
+    "qib": 1.64,
+    "nii": 36.28,
+    "retail": 7.22,
+    "total": 11.85,
     "retailShares": 5667025,
     "minAppShares": 56,
     "retailApps": null,
-    "asOf": "2026-12-29 17:50",
-    "final": false,
-    "source": "https://www.alphave.in/ipo"
+    "asOf": "2026-12-30 17:00",
+    "final": true,
+    "source": "https://www.arthneeti.com/ipo/transline-technologies-ipo/subscription-status"
    },
    "allot": {
-    "chance": 44.6,
-    "oneIn": 2,
+    "chance": 13.9,
+    "oneIn": 7,
     "basis": "estimate"
    }
   },
@@ -715,20 +715,20 @@
    "registrar": "integrated",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 0.01,
-    "nii": 239.75,
-    "retail": 248.87,
-    "total": 180.66,
+    "qib": 239.27,
+    "nii": 1996.64,
+    "retail": 999.55,
+    "total": 1036.79,
     "retailShares": 867200,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-29 17:50",
+    "asOf": "2026-12-30 18:00",
     "final": false,
-    "source": "https://www.alphave.in/ipo"
+    "source": "https://www.arthneeti.com/ipo/conceptia-technologies-ipo/subscription-status"
    },
    "allot": {
-    "chance": 0.4,
-    "oneIn": 249,
+    "chance": 0.1,
+    "oneIn": 1000,
     "basis": "estimate"
    }
   },
@@ -745,24 +745,24 @@
    "listing": "2027-01-04",
    "band": "₹100 – ₹106",
    "hasReport": true,
-   "score": 0,
+   "score": 2,
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 0.46,
-    "nii": 1.74,
-    "retail": 1.67,
-    "total": 1.35,
+    "qib": 1.44,
+    "nii": 14.01,
+    "retail": 4.89,
+    "total": 5.89,
     "retailShares": 14957600,
     "minAppShares": 141,
     "retailApps": null,
-    "asOf": "2026-12-29 17:50",
+    "asOf": "2026-12-30 17:20",
     "final": false,
-    "source": "https://www.alphave.in/ipo"
+    "source": "https://ipogyani.com/ipo/oswal-cables/subscription"
    },
    "allot": {
-    "chance": 59.9,
-    "oneIn": 2,
+    "chance": 20.4,
+    "oneIn": 5,
     "basis": "estimate"
    }
   },
@@ -785,20 +785,20 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 15.81,
-    "nii": 13.84,
-    "retail": 2.21,
-    "total": 5.71,
+    "qib": 15.85,
+    "nii": 15.27,
+    "retail": 2.99,
+    "total": 6.67,
     "retailShares": 18410000,
     "minAppShares": 260,
     "retailApps": null,
-    "asOf": "2026-12-29 17:50",
+    "asOf": "2026-12-30 10:36",
     "final": false,
-    "source": "https://www.alphave.in/ipo"
+    "source": "https://www.ipoji.com/ipo-subscription/shriram-food-industry-ipo"
    },
    "allot": {
-    "chance": 45.2,
-    "oneIn": 2,
+    "chance": 33.4,
+    "oneIn": 3,
     "basis": "estimate"
    }
   },
@@ -810,14 +810,13 @@
     "Utazzo Services IPO"
    ],
    "board": "SME",
-   "open": "2026-12-28",
-   "close": "2026-12-30",
-   "listing": "2027-01-04",
+   "open": null,
+   "close": null,
+   "listing": null,
    "band": "₹63",
    "hasReport": true,
    "score": 56,
-   "registrar": "mas",
-   "allotment": "2026-12-31"
+   "registrar": "mas"
   },
   {
    "name": "Casagrand Premier Builder",

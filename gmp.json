@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ipos": {
   "bombaycoatedspecialsteels": {
    "name": "Bombay Coated & Special Steels",
@@ -3256,7 +3256,12 @@
       "https://gmponipo.com/ipo-gmp-today"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-30",
+    "open": 105.0,
+    "source": "https://www.arthneeti.com/ipo/listing-today"
+   }
   },
   "ecofuelsystemsindia": {
    "name": "Eco Fuel Systems (India)",
@@ -3391,7 +3396,12 @@
       "https://gmponipo.com/ipo-gmp-today"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-30",
+    "open": 153.0,
+    "source": "https://www.arthneeti.com/ipo/supreet-chemicals-ipo/listing"
+   }
   },
   "krishnabuildspace": {
    "name": "Krishna Buildspace",
@@ -3415,7 +3425,12 @@
       "https://gmponipo.com/ipo-gmp-today"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-30",
+    "open": 138.99,
+    "source": "https://www.arthneeti.com/ipo/krishna-buildspace-ipo/listing"
+   }
   },
   "maharajapolyfab": {
    "name": "Maharaja Polyfab",
@@ -3438,7 +3453,12 @@
       "https://gmponipo.com/ipo-gmp-today"
      ]
     }
-   ]
+   ],
+   "listing": {
+    "date": "2026-12-30",
+    "open": 84.0,
+    "source": "https://www.arthneeti.com/ipo/maharaja-polyfab-ipo/listing"
+   }
   },
   "oswalcables": {
    "name": "Oswal Cables",
