@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "ipos": [
   {
    "name": "Dasra Healthcare",
@@ -716,19 +716,19 @@
    "allotment": "2026-12-31",
    "sub": {
     "qib": 239.27,
-    "nii": 1996.64,
-    "retail": 999.55,
-    "total": 1036.79,
+    "nii": 1997.13,
+    "retail": 1077.1,
+    "total": 1037.65,
     "retailShares": 867200,
     "minAppShares": 3200,
     "retailApps": null,
-    "asOf": "2026-12-30 18:00",
-    "final": false,
-    "source": "https://www.arthneeti.com/ipo/conceptia-technologies-ipo/subscription-status"
+    "asOf": "2026-12-30 17:00",
+    "final": true,
+    "source": "https://www.ipoji.com/ipo/conceptia-technologies-ipo"
    },
    "allot": {
     "chance": 0.1,
-    "oneIn": 1000,
+    "oneIn": 1077,
     "basis": "estimate"
    }
   },
@@ -749,19 +749,19 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 1.44,
-    "nii": 14.01,
-    "retail": 4.89,
-    "total": 5.89,
-    "retailShares": 14957600,
+    "qib": 1.46,
+    "nii": 14.59,
+    "retail": 5.09,
+    "total": 6.09,
+    "retailShares": 14363260,
     "minAppShares": 141,
     "retailApps": null,
-    "asOf": "2026-12-30 17:20",
-    "final": false,
-    "source": "https://ipogyani.com/ipo/oswal-cables/subscription"
+    "asOf": "2026-12-30 17:00",
+    "final": true,
+    "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
    },
    "allot": {
-    "chance": 20.4,
+    "chance": 19.6,
     "oneIn": 5,
     "basis": "estimate"
    }
@@ -781,25 +781,25 @@
    "listing": "2027-01-04",
    "band": "₹52 – ₹57",
    "hasReport": true,
-   "score": 0,
+   "score": 8,
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 15.85,
-    "nii": 15.27,
-    "retail": 2.99,
-    "total": 6.67,
+    "qib": 23.03,
+    "nii": 24.68,
+    "retail": 7.34,
+    "total": 12.51,
     "retailShares": 18410000,
     "minAppShares": 260,
-    "retailApps": null,
-    "asOf": "2026-12-30 10:36",
-    "final": false,
+    "retailApps": 440147,
+    "asOf": "2026-12-30 17:00",
+    "final": true,
     "source": "https://www.ipoji.com/ipo-subscription/shriram-food-industry-ipo"
    },
    "allot": {
-    "chance": 33.4,
-    "oneIn": 3,
-    "basis": "estimate"
+    "chance": 16.1,
+    "oneIn": 6,
+    "basis": "applications"
    }
   },
   {

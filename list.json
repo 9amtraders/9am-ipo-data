@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "ipos": [
   {
    "name": "Dasra Healthcare",
@@ -574,15 +574,15 @@
    "allotment": "2026-12-31",
    "sub": {
     "qib": 239.27,
-    "nii": 1996.64,
-    "retail": 999.55,
-    "total": 1036.79,
-    "asOf": "2026-12-30 18:00",
-    "final": false,
+    "nii": 1997.13,
+    "retail": 1077.1,
+    "total": 1037.65,
+    "asOf": "2026-12-30 17:00",
+    "final": true,
     "retailShares": 867200,
     "minAppShares": 3200,
     "retailApps": null,
-    "source": "https://www.arthneeti.com/ipo/conceptia-technologies-ipo/subscription-status"
+    "source": "https://www.ipoji.com/ipo/conceptia-technologies-ipo"
    }
   },
   {
@@ -600,16 +600,16 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 1.44,
-    "nii": 14.01,
-    "retail": 4.89,
-    "total": 5.89,
-    "asOf": "2026-12-30 17:20",
-    "final": false,
-    "retailShares": 14957600,
+    "qib": 1.46,
+    "nii": 14.59,
+    "retail": 5.09,
+    "total": 6.09,
+    "asOf": "2026-12-30 17:00",
+    "final": true,
+    "retailShares": 14363260,
     "minAppShares": 141,
     "retailApps": null,
-    "source": "https://ipogyani.com/ipo/oswal-cables/subscription"
+    "source": "https://www.ipoji.com/ipo/oswal-cables-ipo"
    }
   },
   {
@@ -629,15 +629,15 @@
    "registrar": "mufg",
    "allotment": "2026-12-31",
    "sub": {
-    "qib": 15.85,
-    "nii": 15.27,
-    "retail": 2.99,
-    "total": 6.67,
-    "asOf": "2026-12-30 10:36",
-    "final": false,
+    "qib": 23.03,
+    "nii": 24.68,
+    "retail": 7.34,
+    "total": 12.51,
+    "asOf": "2026-12-30 17:00",
+    "final": true,
     "retailShares": 18410000,
     "minAppShares": 260,
-    "retailApps": null,
+    "retailApps": 440147,
     "source": "https://www.ipoji.com/ipo-subscription/shriram-food-industry-ipo"
    }
   },
