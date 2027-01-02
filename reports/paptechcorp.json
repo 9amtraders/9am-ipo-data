@@ -13,14 +13,14 @@
  "ofsCr": 0.0,
  "lotSize": 1200,
  "summary": "Paptech Corp cuts paper reels into sheets and trades paper reels and sheets, mainly for small and medium packaging businesses, from units at Bhiwandi and Ahmedabad. Revenue rose from ₹72 cr in FY24 to ₹209 cr in FY26 and profit doubled in FY26 to ₹7.1 cr, but the net margin is thin at 3.4%. Debt to equity was 2.62 in FY26 and operating cash flow was negative in both FY25 and FY26. The whole ₹39.96 cr issue is fresh money, with about 40% for repaying bank loans and 39% for working capital; at the upper band the post-issue P/E is about 19.8x, above both listed peers.",
- "score": 11,
+ "score": 31,
  "checksScore": 62,
  "drivers": [
   {
    "name": "Subscription demand",
    "weight": 50,
-   "score": 10,
-   "detail": "Subscribed 0.33x retail, 1.06x QIB, 1.97x NII, 1.14x overall."
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
   },
   {
    "name": "Profit growth (RHP)",
@@ -41,7 +41,7 @@
    "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
   }
  ],
- "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers. Capped at 25 because the retail portion is not fully subscribed.",
+ "capReason": "6 red flags took 30 points off. Capped at 50 because of 4 or more red flags. Capped at 60 because the P/E is more than 50% above listed peers.",
  "counts": {
   "pass": 16,
   "caution": 6,

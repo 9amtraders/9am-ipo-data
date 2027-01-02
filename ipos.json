@@ -1,460 +1,6 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ipos": [
-  {
-   "name": "Dasra Healthcare",
-   "aka": [
-    "Dasra",
-    "Dasra Health",
-    "Dasra Healthcare IPO",
-    "Krishna Hospital Bhilwara",
-    "Dashra Healthcare"
-   ],
-   "board": "SME",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "listing": "2026-12-22",
-   "band": "₹184 – ₹194",
-   "hasReport": true,
-   "score": 32,
-   "registrar": "bigshare",
-   "allotment": "2026-12-18",
-   "sub": {
-    "qib": 3.76,
-    "nii": 2.13,
-    "retail": 2.1,
-    "total": 2.12,
-    "retailShares": 2580000,
-    "minAppShares": 1200,
-    "retailApps": null,
-    "asOf": "2026-12-17 17:55",
-    "final": true,
-    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
-   },
-   "allot": {
-    "chance": 47.6,
-    "oneIn": 2,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Alps Digital Devices",
-   "aka": [
-    "Alps Digital",
-    "Alps Devices",
-    "Alps Digital Devices IPO",
-    "Alps Distributors",
-    "Alps Digital Device"
-   ],
-   "board": "SME",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "listing": "2026-12-22",
-   "band": "₹112 – ₹118",
-   "hasReport": true,
-   "score": 50,
-   "registrar": "cameo",
-   "allotment": "2026-12-18",
-   "sub": {
-    "qib": 24.72,
-    "nii": 33.96,
-    "retail": 15.15,
-    "total": 21.92,
-    "retailShares": 1598400,
-    "minAppShares": 2400,
-    "retailApps": null,
-    "asOf": "2026-12-17 17:56",
-    "final": true,
-    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
-   },
-   "allot": {
-    "chance": 6.6,
-    "oneIn": 15,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Meta Tech Ventures",
-   "aka": [
-    "Meta Tech",
-    "Metatech Ventures",
-    "Study At Home",
-    "LeminAi",
-    "Meta Tech Ventures IPO"
-   ],
-   "board": "SME",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "listing": "2026-12-22",
-   "band": "₹77",
-   "hasReport": true,
-   "score": 81,
-   "registrar": "kfin",
-   "allotment": "2026-12-18",
-   "sub": {
-    "qib": null,
-    "nii": 58.6,
-    "retail": 70.44,
-    "total": 64.52,
-    "retailShares": 998400,
-    "minAppShares": 3200,
-    "retailApps": null,
-    "asOf": "2026-12-17 17:55",
-    "final": true,
-    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
-   },
-   "allot": {
-    "chance": 1.4,
-    "oneIn": 70,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Paptech Corp",
-   "aka": [
-    "Paptech",
-    "Paptech Corporation",
-    "Pap Tech Corp"
-   ],
-   "board": "SME",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "listing": "2026-12-22",
-   "band": "₹95 – ₹100",
-   "hasReport": true,
-   "score": 11,
-   "registrar": "mufg",
-   "allotment": "2026-12-18",
-   "sub": {
-    "qib": 1.06,
-    "nii": 1.97,
-    "retail": 0.33,
-    "total": 1.14,
-    "retailShares": 1706400,
-    "minAppShares": 2400,
-    "retailApps": null,
-    "asOf": "2026-12-17 17:55",
-    "final": true,
-    "source": "https://www.investorgain.com/report/ipo-subscription-live/333/all/"
-   },
-   "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
-   }
-  },
-  {
-   "name": "Svatantra Microfin",
-   "aka": [
-    "Svatantra",
-    "Svatantra Micro Finance",
-    "Svatantra Microfinance",
-    "Swatantra Microfin",
-    "Chaitanya India Fin Credit",
-    "Ananya Birla Svatantra"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "band": "₹104 – ₹110",
-   "hasReport": true,
-   "score": 31,
-   "registrar": "mufg",
-   "allotment": "2026-12-21",
-   "sub": {
-    "qib": 5.36,
-    "nii": 1.68,
-    "retail": 1.14,
-    "total": 2.45,
-    "retailShares": 66910454,
-    "minAppShares": 136,
-    "retailApps": null,
-    "asOf": "2026-12-18 17:53",
-    "final": true,
-    "source": "https://angelone.in/news/ipos/svatantra-microfin-limited-ipo-allotment-status"
-   },
-   "allot": {
-    "chance": 87.7,
-    "oneIn": 1,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Sillverton Industries",
-   "aka": [
-    "Sillverton",
-    "Silverton Industries",
-    "Silverton",
-    "Sillverton Paper"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "listing": "2026-12-23",
-   "band": "₹68 – ₹72",
-   "hasReport": true,
-   "score": 16,
-   "registrar": "bigshare",
-   "allotment": "2026-12-21",
-   "sub": {
-    "qib": 3.23,
-    "nii": 16.75,
-    "retail": 6.3,
-    "total": 7.66,
-    "retailShares": 20659722,
-    "minAppShares": 208,
-    "retailApps": null,
-    "asOf": "2026-12-18 17:53",
-    "final": true,
-    "source": "https://www.chittorgarh.com/ipo_subscription/sillverton-industries-ipo/2499/"
-   },
-   "allot": {
-    "chance": 15.9,
-    "oneIn": 6,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Carlsberg India",
-   "aka": [
-    "Carlsberg",
-    "Carlsberg India IPO",
-    "South Asian Breweries",
-    "Carlsburg India"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": "₹404 – ₹425",
-   "hasReport": true,
-   "score": 27,
-   "registrar": "mufg",
-   "allotment": "2026-12-22",
-   "sub": {
-    "qib": 178.0,
-    "nii": 46.57,
-    "retail": 7.84,
-    "total": 64.75,
-    "retailShares": 30246610,
-    "minAppShares": 35,
-    "retailApps": null,
-    "asOf": "2026-12-21 17:54",
-    "final": true,
-    "source": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
-   },
-   "allot": {
-    "chance": 12.8,
-    "oneIn": 8,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Ujin Pharma",
-   "aka": [
-    "Ujin",
-    "Ujin Pharmaceuticals",
-    "Ujjin Pharma"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": "₹145 – ₹153",
-   "hasReport": true,
-   "score": 36,
-   "registrar": "kfin",
-   "allotment": "2026-12-22",
-   "sub": {
-    "qib": 12.72,
-    "nii": 16.09,
-    "retail": 3.34,
-    "total": 8.75,
-    "retailShares": 6702990,
-    "minAppShares": 90,
-    "retailApps": null,
-    "asOf": "2026-12-21 21:00",
-    "final": true,
-    "source": "https://www.arthneeti.com/ipo/ujin-pharma-ipo/subscription-status"
-   },
-   "allot": {
-    "chance": 29.9,
-    "oneIn": 3,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Hotel Polo Towers",
-   "aka": [
-    "Polo Towers",
-    "Hotel Polo",
-    "Polo Hotels",
-    "HPT"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": "₹255 – ₹268",
-   "hasReport": true,
-   "score": 10,
-   "registrar": "mufg",
-   "allotment": "2026-12-22",
-   "sub": {
-    "qib": 2.14,
-    "nii": 1.48,
-    "retail": 0.35,
-    "total": 1.09,
-    "retailShares": 5625401,
-    "minAppShares": 55,
-    "retailApps": null,
-    "asOf": "2026-12-21 19:00",
-    "final": true,
-    "source": "https://www.stockezee.com/ipo/hotel-polo-towers-ipo"
-   },
-   "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
-   }
-  },
-  {
-   "name": "Appl Containers",
-   "aka": [
-    "APPL Containers",
-    "APPL",
-    "Appl Container",
-    "Apple Containers"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": "₹774 – ₹819",
-   "hasReport": true,
-   "score": 0,
-   "registrar": "bigshare",
-   "allotment": "2026-12-22",
-   "sub": {
-    "qib": 12.43,
-    "nii": 11.86,
-    "retail": 4.91,
-    "total": 8.55,
-    "retailShares": 1310750,
-    "minAppShares": 18,
-    "retailApps": null,
-    "asOf": "2026-12-21 19:00",
-    "final": true,
-    "source": "https://www.stockezee.com/ipo/appl-containers-ipo"
-   },
-   "allot": {
-    "chance": 20.4,
-    "oneIn": 5,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Harit Industries",
-   "aka": [
-    "Harit",
-    "Harit Industry"
-   ],
-   "board": "SME",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "listing": "2026-12-24",
-   "band": "₹114 – ₹120",
-   "hasReport": true,
-   "score": 25,
-   "registrar": "bigshare",
-   "allotment": "2026-12-22",
-   "sub": {
-    "qib": 61.44,
-    "nii": 13.28,
-    "retail": 0.7,
-    "total": 4.44,
-    "retailShares": 4101600,
-    "minAppShares": 2400,
-    "retailApps": 1203,
-    "asOf": "2026-12-21 19:01",
-    "final": true,
-    "source": "https://www.stockezee.com/ipo/harit-industries-ipo-sme-ipo"
-   },
-   "allot": {
-    "chance": 100.0,
-    "oneIn": 1,
-    "basis": "undersubscribed"
-   }
-  },
-  {
-   "name": "Anjali Labtech",
-   "aka": [
-    "Anjali Lab Tech",
-    "Anjali Labtech IPO",
-    "Anjali Diamond",
-    "Anjali Lab-grown Diamonds"
-   ],
-   "board": "Mainboard",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
-   "band": "₹512 – ₹539",
-   "hasReport": true,
-   "score": 39,
-   "registrar": "mufg",
-   "allotment": "2026-12-23",
-   "sub": {
-    "qib": 238.53,
-    "nii": 127.41,
-    "retail": 26.53,
-    "total": 108.72,
-    "retailShares": 7519531,
-    "minAppShares": 27,
-    "retailApps": null,
-    "asOf": "2026-12-23",
-    "final": true,
-    "source": "https://www.arthneeti.com/ipo/anjali-labtech-ipo/subscription-status"
-   },
-   "allot": {
-    "chance": 3.8,
-    "oneIn": 27,
-    "basis": "estimate"
-   }
-  },
-  {
-   "name": "Apar Advertisers",
-   "aka": [
-    "Apar Advertiser",
-    "Apar Ads"
-   ],
-   "board": "SME",
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "listing": "2026-12-28",
-   "band": "₹71 – ₹75",
-   "hasReport": true,
-   "score": 70,
-   "registrar": "bigshare",
-   "allotment": "2026-12-23",
-   "sub": {
-    "qib": 4.93,
-    "nii": 15.65,
-    "retail": 10.62,
-    "total": 10.08,
-    "retailShares": 835200,
-    "minAppShares": 3200,
-    "retailApps": null,
-    "asOf": "2026-12-22 17:54",
-    "final": true,
-    "source": "https://www.chittorgarh.com/ipo_subscription/apar-advertisers-ipo/3196/"
-   },
-   "allot": {
-    "chance": 9.4,
-    "oneIn": 11,
-    "basis": "estimate"
-   }
-  },
   {
    "name": "Eco Fuel Systems (India)",
    "aka": [
@@ -803,6 +349,26 @@
    }
   },
   {
+   "name": "Nexa Defence (I)",
+   "aka": [
+    "Nexa Defence",
+    "Nexa Defence India",
+    "Nexa Defense",
+    "Nexa Defence I",
+    "Nexa Mumbai",
+    "Nexa Defence IPO"
+   ],
+   "board": "SME",
+   "open": "2027-01-07",
+   "close": "2027-01-11",
+   "listing": "2027-01-14",
+   "band": "₹119 – ₹125",
+   "hasReport": true,
+   "score": 56,
+   "registrar": "bigshare",
+   "allotment": "2027-01-12"
+  },
+  {
    "name": "Utazzo Services",
    "aka": [
     "Utazzo",
@@ -1084,6 +650,30 @@
    "archived": true
   },
   {
+   "name": "Alps Digital Devices",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "band": "₹112 – ₹118",
+   "hasReport": true,
+   "score": 43,
+   "archived": true
+  },
+  {
+   "name": "Anjali Labtech",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "band": "₹512 – ₹539",
+   "hasReport": true,
+   "score": 21,
+   "archived": true
+  },
+  {
    "name": "Antala Industries",
    "aka": [],
    "board": "SME",
@@ -1093,6 +683,30 @@
    "band": "₹62 – ₹66",
    "hasReport": true,
    "score": 61,
+   "archived": true
+  },
+  {
+   "name": "Apar Advertisers",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "band": "₹71 – ₹75",
+   "hasReport": true,
+   "score": 68,
+   "archived": true
+  },
+  {
+   "name": "Appl Containers",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "band": "₹774 – ₹819",
+   "hasReport": true,
+   "score": 0,
    "archived": true
   },
   {
@@ -1132,6 +746,18 @@
    "archived": true
   },
   {
+   "name": "Carlsberg India",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "band": "₹404 – ₹425",
+   "hasReport": true,
+   "score": 20,
+   "archived": true
+  },
+  {
    "name": "Carver Roboweld",
    "aka": [],
    "board": "SME",
@@ -1165,6 +791,18 @@
    "band": "₹259 – ₹272",
    "hasReport": true,
    "score": 48,
+   "archived": true
+  },
+  {
+   "name": "Dasra Healthcare",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "band": "₹184 – ₹194",
+   "hasReport": true,
+   "score": 44,
    "archived": true
   },
   {
@@ -1216,6 +854,18 @@
    "archived": true
   },
   {
+   "name": "Harit Industries",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "band": "₹114 – ₹120",
+   "hasReport": true,
+   "score": 50,
+   "archived": true
+  },
+  {
    "name": "HGS (India)",
    "aka": [],
    "board": "SME",
@@ -1225,6 +875,18 @@
    "band": "₹114 – ₹120",
    "hasReport": true,
    "score": 36,
+   "archived": true
+  },
+  {
+   "name": "Hotel Polo Towers",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "band": "₹255 – ₹268",
+   "hasReport": true,
+   "score": 30,
    "archived": true
   },
   {
@@ -1324,6 +986,18 @@
    "archived": true
   },
   {
+   "name": "Meta Tech Ventures",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "band": "₹77",
+   "hasReport": true,
+   "score": 64,
+   "archived": true
+  },
+  {
    "name": "Milestone Gears",
    "aka": [],
    "board": "Mainboard",
@@ -1369,6 +1043,18 @@
    "band": "₹40 – ₹42",
    "hasReport": true,
    "score": 56,
+   "archived": true
+  },
+  {
+   "name": "Paptech Corp",
+   "aka": [],
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "band": "₹95 – ₹100",
+   "hasReport": true,
+   "score": 31,
    "archived": true
   },
   {
@@ -1432,6 +1118,18 @@
    "archived": true
   },
   {
+   "name": "Sillverton Industries",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "band": "₹68 – ₹72",
+   "hasReport": true,
+   "score": 19,
+   "archived": true
+  },
+  {
    "name": "Sobo Films Holdings",
    "aka": [],
    "board": "SME",
@@ -1453,6 +1151,18 @@
    "band": "₹170 – ₹179",
    "hasReport": true,
    "score": 47,
+   "archived": true
+  },
+  {
+   "name": "Svatantra Microfin",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listing": "2026-12-23",
+   "band": "₹104 – ₹110",
+   "hasReport": true,
+   "score": 43,
    "archived": true
   },
   {
@@ -1489,6 +1199,18 @@
    "band": "₹166 – ₹175",
    "hasReport": true,
    "score": 12,
+   "archived": true
+  },
+  {
+   "name": "Ujin Pharma",
+   "aka": [],
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "band": "₹145 – ₹153",
+   "hasReport": true,
+   "score": 36,
    "archived": true
   },
   {

@@ -1,0 +1,452 @@
+{
+ "id": "nexadefencei",
+ "name": "Nexa Defence (I)",
+ "board": "SME",
+ "sector": "Aerospace and defence equipment",
+ "exchange": "NSE Emerge",
+ "open": "2027-01-07",
+ "close": "2027-01-11",
+ "listing": "2027-01-14",
+ "band": "₹119 – ₹125",
+ "issueSizeCr": 42.05,
+ "freshCr": 42.05,
+ "ofsCr": 0.0,
+ "lotSize": 1000,
+ "summary": "Nexa Defence (I) makes ground support equipment, test rigs and test benches for aerospace and defence customers from two leased plants at Panvel and Belavali in Maharashtra; the company was incorporated in March 2025 and took over the promoter's proprietorship business, which dates from FY2015. Revenue rose from ₹18.9 cr in FY24 to ₹53.2 cr in FY26 and profit from ₹0.76 cr to ₹4.97 cr, though FY26 combines two entities and operating cash flow was negative ₹7.09 cr in the six months to September 2026. Customer concentration is very high: the top customer gave 51.65% and the top 10 gave 97.63% of revenue in that period, mostly government and defence bodies. The ₹42.05 cr issue is all fresh, with ₹27.70 cr for working capital and only ₹2.50 cr for machinery; at the upper band the post-issue P/E is about 30.9x against 65.8x for the one listed peer named.",
+ "score": 56,
+ "checksScore": 66,
+ "drivers": [
+  {
+   "name": "Subscription demand",
+   "weight": 50,
+   "score": 50,
+   "detail": "Subscription not available yet, scored as neutral until bidding opens."
+  },
+  {
+   "name": "Profit growth (RHP)",
+   "weight": 20,
+   "score": 100,
+   "detail": "Profit after tax grew 377.9% in the latest year in the RHP."
+  },
+  {
+   "name": "P/E vs listed peers",
+   "weight": 5,
+   "score": 100,
+   "detail": "P/E 30.87x vs peer median 65.8x, 53% below."
+  },
+  {
+   "name": "All 33 checks",
+   "weight": 25,
+   "score": 66,
+   "detail": "Financial health, governance, issue structure, use of proceeds, legal and risk checks."
+  }
+ ],
+ "capReason": "2 red flags took 10 points off.",
+ "counts": {
+  "pass": 18,
+  "caution": 0,
+  "flag": 2,
+  "na": 13
+ },
+ "totalChecks": 33,
+ "confidence": "low",
+ "categories": [
+  {
+   "name": "Financial health",
+   "score": 88,
+   "detail": "5 of 6 checks passed · 1 not found"
+  },
+  {
+   "name": "Profitability",
+   "score": 86,
+   "detail": "4 of 5 checks passed · 1 not found"
+  },
+  {
+   "name": "Valuation vs peers",
+   "score": 65,
+   "detail": "2 of 4 checks passed · 2 not found"
+  },
+  {
+   "name": "Promoter & governance",
+   "score": 48,
+   "detail": "1 of 4 checks passed · 3 not found"
+  },
+  {
+   "name": "Issue structure",
+   "score": 100,
+   "detail": "3 of 3 checks passed"
+  },
+  {
+   "name": "Use of proceeds",
+   "score": 57,
+   "detail": "2 of 4 checks passed · 1 flag · 1 not found"
+  },
+  {
+   "name": "Legal & litigation",
+   "score": 30,
+   "detail": "Not found in public sources, scored as neutral"
+  },
+  {
+   "name": "Risk factors",
+   "score": 40,
+   "detail": "1 of 4 checks passed · 1 flag · 2 not found"
+  }
+ ],
+ "checks": [
+  {
+   "id": "fh1",
+   "name": "Revenue growth",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue from operations rose from ₹18.94 cr (FY24) to ₹53.24 cr (FY26), a CAGR of about 67.7%.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "fh2",
+   "name": "Revenue rose every year",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Revenue grew every year: ₹18.94 cr, ₹26.45 cr, ₹53.24 cr (FY24–FY26).",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "fh3",
+   "name": "Debt to equity",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Debt to equity was 0.85 at 30 June 2026 (borrowings ₹8.37 cr), up from 0.03 at March 2026.",
+   "source": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830"
+  },
+  {
+   "id": "fh4",
+   "name": "Debt growing slower than revenue",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Total debt fell from ₹9.66 cr (FY24) to ₹0.20 cr (FY26) while revenue nearly tripled, though it rose to ₹8.37 cr by June 2026.",
+   "source": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830"
+  },
+  {
+   "id": "fh5",
+   "name": "Net worth rising",
+   "category": "Financial health",
+   "status": "pass",
+   "finding": "Net worth rose every year: ₹1.69 cr, ₹2.70 cr, ₹7.59 cr (FY24–FY26).",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "fh6",
+   "name": "Positive operating cash flow",
+   "category": "Financial health",
+   "status": "na",
+   "finding": "Full-year operating cash flow was not found; it was negative ₹7.09 cr in the six months to September 2026.",
+   "source": ""
+  },
+  {
+   "id": "pr1",
+   "name": "Profit growth",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Profit after tax rose from ₹1.04 cr in FY25 to ₹4.97 cr in FY26, about 378%.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "pr2",
+   "name": "Profit margin trend",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "PAT margin went from 4.01% (FY24) and 3.93% (FY25) to 9.34% (FY26).",
+   "source": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830"
+  },
+  {
+   "id": "pr3",
+   "name": "Return on equity",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "Return on equity was 65.48% in FY26 on a small equity base.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "pr4",
+   "name": "Return on capital employed",
+   "category": "Profitability",
+   "status": "pass",
+   "finding": "ROCE was 37.82% in FY26.",
+   "source": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830"
+  },
+  {
+   "id": "pr5",
+   "name": "Margin vs listed peers",
+   "category": "Profitability",
+   "status": "na",
+   "finding": "Margins of the listed peer were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va1",
+   "name": "P/E vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue P/E of about 30.9x at ₹125 vs 65.77x for TechEra Engineering, the only listed peer named.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/nexa-defence-ipo/3285/"
+  },
+  {
+   "id": "va2",
+   "name": "Price to book vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "pass",
+   "finding": "Post-issue price to book of about 2.75x (₹153.4 cr market cap vs ₹55.8 cr net worth after the fresh issue) vs 3.55x for TechEra Engineering.",
+   "source": "https://www.chittorgarh.com/ipo-recommendation/nexa-defence-ipo/3285/"
+  },
+  {
+   "id": "va3",
+   "name": "Market cap to sales vs listed peers",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "Peer market cap to sales figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "va4",
+   "name": "Recent pre-IPO share price",
+   "category": "Valuation vs peers",
+   "status": "na",
+   "finding": "No details of share issues or transfers in the 12 months before the IPO were found.",
+   "source": ""
+  },
+  {
+   "id": "pg1",
+   "name": "Promoter holding after the issue",
+   "category": "Promoter & governance",
+   "status": "pass",
+   "finding": "Promoters hold 66.06% after the issue, down from 91.00%.",
+   "source": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/"
+  },
+  {
+   "id": "pg2",
+   "name": "No pledged promoter shares",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on pledged promoter shares was found.",
+   "source": ""
+  },
+  {
+   "id": "pg3",
+   "name": "Related-party transactions",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "Both plants are leased from the promoter, but related-party amounts were not found.",
+   "source": ""
+  },
+  {
+   "id": "pg4",
+   "name": "No regulatory action against promoters",
+   "category": "Promoter & governance",
+   "status": "na",
+   "finding": "No information on regulatory action against promoters was found.",
+   "source": ""
+  },
+  {
+   "id": "is1",
+   "name": "Offer for sale share of the issue",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The entire ₹42.05 cr issue is fresh; there is no offer for sale.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "is2",
+   "name": "Free float after listing",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "The ₹42.05 cr issue is about 27.4% of the ₹153.4 cr post-issue market cap.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "is3",
+   "name": "Selling shareholders' cost",
+   "category": "Issue structure",
+   "status": "pass",
+   "finding": "There is no offer for sale, so no selling shareholders.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "up1",
+   "name": "Money for growth",
+   "category": "Use of proceeds",
+   "status": "flag",
+   "finding": "Only ₹2.50 cr (about 6% of the issue) goes to machinery capex; ₹27.70 cr goes to working capital.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "up2",
+   "name": "Debt repayment share",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "None of the proceeds is earmarked for debt repayment.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "up3",
+   "name": "General corporate purposes",
+   "category": "Use of proceeds",
+   "status": "na",
+   "finding": "The general corporate purposes amount was not stated in public sources.",
+   "source": ""
+  },
+  {
+   "id": "up4",
+   "name": "No repayment to promoter entities",
+   "category": "Use of proceeds",
+   "status": "pass",
+   "finding": "The stated objects are working capital and machinery; none repays promoter or group loans.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "lg1",
+   "name": "Litigation against the company",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Litigation amounts were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "lg2",
+   "name": "Criminal or regulatory cases",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "No information on criminal or regulatory cases was found.",
+   "source": ""
+  },
+  {
+   "id": "lg3",
+   "name": "Contingent liabilities",
+   "category": "Legal & litigation",
+   "status": "na",
+   "finding": "Contingent liability figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk1",
+   "name": "Customer concentration",
+   "category": "Risk factors",
+   "status": "flag",
+   "finding": "The top customer gave 51.65% and the top 10 gave 97.63% of revenue in the six months to September 2026.",
+   "source": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo"
+  },
+  {
+   "id": "rk2",
+   "name": "Supplier dependence",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "Supplier concentration figures were not found in public sources.",
+   "source": ""
+  },
+  {
+   "id": "rk3",
+   "name": "Operating history",
+   "category": "Risk factors",
+   "status": "pass",
+   "finding": "The business began as the promoter's proprietorship Nexa Mumbai in FY2015, about 11 years ago; the company itself was incorporated in 2025.",
+   "source": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830"
+  },
+  {
+   "id": "rk4",
+   "name": "Auditor remarks",
+   "category": "Risk factors",
+   "status": "na",
+   "finding": "No information on auditor remarks was found.",
+   "source": ""
+  }
+ ],
+ "peers": [
+  "TechEra Engineering (India)"
+ ],
+ "metrics": [
+  [
+   "Revenue growth (CAGR)",
+   "%",
+   "high",
+   67.7,
+   [
+    null
+   ]
+  ],
+  [
+   "Net profit margin",
+   "%",
+   "high",
+   9.34,
+   [
+    null
+   ]
+  ],
+  [
+   "Return on equity",
+   "%",
+   "high",
+   65.48,
+   [
+    5.26
+   ]
+  ],
+  [
+   "Return on capital employed",
+   "%",
+   "high",
+   37.82,
+   [
+    null
+   ]
+  ],
+  [
+   "Debt to equity",
+   "x",
+   "low",
+   0.85,
+   [
+    null
+   ]
+  ],
+  [
+   "P/E (post-issue, upper band)",
+   "x",
+   "low",
+   30.87,
+   [
+    65.77
+   ]
+  ],
+  [
+   "Price to book (post-issue)",
+   "x",
+   "low",
+   2.75,
+   [
+    3.55
+   ]
+  ]
+ ],
+ "sources": [
+  {
+   "url": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo",
+   "title": "Nexa Defence (I) SME IPO — IPO Guru"
+  },
+  {
+   "url": "https://www.ipoplatform.com/ipo/nexa-defence-ipo/4830",
+   "title": "Nexa Defence IPO — IPO Platform"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/",
+   "title": "Nexa Defence (I) IPO details — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo-recommendation/nexa-defence-ipo/3285/",
+   "title": "Nexa Defence IPO review and peer comparison — Chittorgarh"
+  },
+  {
+   "url": "https://www.chittorgarh.com/ipo_subscription/nexa-defence-ipo/3285/",
+   "title": "Nexa Defence IPO subscription and reservation — Chittorgarh"
+  }
+ ],
+ "generatedAt": "2027-01-02T08:00:00+05:30"
+}
