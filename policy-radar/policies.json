@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "policies": [
+  {
+   "id": "cotton-duty-waiver-jun2027",
+   "date": "2026-12-31",
+   "effective": "2027-01-01",
+   "title": "Duty-free cotton imports extended to 30 June 2027",
+   "what": "The Finance Ministry extended the full customs duty and farm cess exemption on raw cotton imports (heading 5201) by six months, from 31 Dec 2026 to 30 June 2027 (Notification 48/2026-Customs, 31 Dec 2026). Spinners, mills and garment exporters keep access to cheaper imported cotton while domestic prices stay high.",
+   "authority": "Finance Ministry (Department of Revenue, CBIC)",
+   "category": "Tax change",
+   "stage": "In force",
+   "impact": "Positive",
+   "sectors": "Textiles, Apparel",
+   "stocks": "KPR Mill, Page Industries, Welspun Living, Pearl Global Industries, Arvind, Vardhman Textiles, Indo Count Industries, Trident",
+   "also_watch": "Gokaldas Exports, Nitin Spinners, Raymond Lifestyle",
+   "source_name": "TaxGuru — Customs duty exemption on cotton imports extended till 30 June 2027",
+   "source_url": "https://taxguru.in/custom-duty/customs-duty-exemption-cotton-imports-extended-30-june-2027.html",
+   "added": "2027-01-02",
+   "verified": true
+  },
   {
    "id": "jute-cvd-bd-nepal-2026",
    "date": "2026-12-26",
