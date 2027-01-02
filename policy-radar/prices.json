@@ -22,11 +22,112 @@
   "MRF",
   "MRPL",
   "Navin Fluorine",
+  "Nitin Spinners",
   "Union Bank of India",
   "Uttam Sugar Mills",
   "Vikram Solar"
  ],
  "policies": {
+  "cotton-duty-waiver-jun2027": {
+   "policy_date": "2026-12-31",
+   "base_date": "2026-12-30",
+   "nifty_before": 25078.65,
+   "nifty_chg": 0.78,
+   "verdict": "Rose",
+   "basis": "named",
+   "avg_chg": 1.99,
+   "up": 6,
+   "down": 2,
+   "vs_nifty": 1.21,
+   "stocks": [
+    {
+     "name": "KPR Mill",
+     "group": "named",
+     "symbol": "KPRMILL",
+     "before": 1225.8,
+     "now": 1245.9,
+     "chg": 1.64
+    },
+    {
+     "name": "Page Industries",
+     "group": "named",
+     "symbol": "PAGEIND",
+     "before": 29510.0,
+     "now": 28745.0,
+     "chg": -2.59
+    },
+    {
+     "name": "Welspun Living",
+     "group": "named",
+     "symbol": "WELSPUNLIV",
+     "before": 269.6,
+     "now": 266.3,
+     "chg": -1.22
+    },
+    {
+     "name": "Pearl Global Industries",
+     "group": "named",
+     "symbol": "PGIL",
+     "before": 1698.3,
+     "now": 1707.2,
+     "chg": 0.52
+    },
+    {
+     "name": "Arvind",
+     "group": "named",
+     "symbol": "ARVIND",
+     "before": 529.35,
+     "now": 550.3,
+     "chg": 3.96
+    },
+    {
+     "name": "Vardhman Textiles",
+     "group": "named",
+     "symbol": "VTL",
+     "before": 484.8,
+     "now": 505.0,
+     "chg": 4.17
+    },
+    {
+     "name": "Indo Count Industries",
+     "group": "named",
+     "symbol": "ICIL",
+     "before": 666.45,
+     "now": 724.7,
+     "chg": 8.74
+    },
+    {
+     "name": "Trident",
+     "group": "named",
+     "symbol": "TRIDENT",
+     "before": 23.77,
+     "now": 23.93,
+     "chg": 0.67
+    },
+    {
+     "name": "Gokaldas Exports",
+     "group": "watch",
+     "symbol": "GOKEX",
+     "before": 916.8,
+     "now": 937.4,
+     "chg": 2.25
+    },
+    {
+     "name": "Nitin Spinners",
+     "group": "watch",
+     "symbol": null,
+     "note": "no NSE symbol mapped"
+    },
+    {
+     "name": "Raymond Lifestyle",
+     "group": "watch",
+     "symbol": "RAYMONDLSL",
+     "before": 524.45,
+     "now": 541.4,
+     "chg": 3.23
+    }
+   ]
+  },
   "jute-cvd-bd-nepal-2026": {
    "policy_date": "2026-12-26",
    "base_date": "2026-12-24",
